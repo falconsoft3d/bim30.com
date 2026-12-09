@@ -11,7 +11,7 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.170";
+export const VERSION = "1.0.171";
 /** La página de la licencia y cómo pedir la profesional. */
 export const LICENSE_PAGE: Record<Lang, string> = { es: "/licencia", en: "/en/license" };
 export const LICENSE_TEXT = "/LICENSE.md";
@@ -193,6 +193,14 @@ const es: Content = {
       image: "word",
       alt: "El presupuesto de la obra en un documento de Word abierto en su pestaña",
     },
+    {
+      tag: "PowerPoint",
+      title: "La presentación de la oferta, sin salir de la obra",
+      text: "Abra presentaciones de PowerPoint en su pestaña, preséntelas a pantalla completa y cambie el texto de los cuadros y de las tablas. Presupuesto en PowerPoint le da la presentación de la obra con la portada, los capítulos y el resumen, lista para la reunión con el cliente.",
+      points: ["pptx, pptm y ppsx: ver, presentar y cambiar los textos, con deshacer", "Los .ppt y .pps de PowerPoint 97-2003 se ven, se buscan y se presentan", "Lo que no se toca (animaciones, gráficos, transiciones) se guarda tal cual"],
+      image: "slides",
+      alt: "El presupuesto de la obra en una presentación de PowerPoint abierta en su pestaña",
+    },
   ],
   formats: {
     tag: "Formatos",
@@ -253,6 +261,7 @@ const es: Content = {
       { q: "¿Puedo usar mis Excel?", a: "Sí. En la pestaña Documentos se abren libros xlsx, xls y CSV en su propia pestaña, para editarlos o crear otros. Elija unas celdas y pulse Mediciones → Desde Excel: su suma pasa a la medición de la partida y se pone al día si el libro cambia." },
       { q: "¿Abre PDF?", a: "Sí. Documentos → Abrir documento abre un PDF en su pestaña para leerlo con zoom, buscar en él, copiar el texto de una página y añadirlo a una partida. No hace falta tener instalado ningún lector de PDF." },
       { q: "¿Abre documentos de Word?", a: "Sí. Abre, edita y crea .docx en su pestaña (negrita, títulos, listas, tablas…), y lee los .doc de Word 97-2003, que se guardan como .docx. Informes → Presupuesto en Word hace el documento de la obra. No hace falta tener Word instalado." },
+      { q: "¿Abre presentaciones de PowerPoint?", a: "Sí. Abre .pptx, .pptm y .ppsx en su pestaña para verlas, presentarlas a pantalla completa y cambiar el texto de sus cuadros y tablas, y lee los .ppt y .pps de PowerPoint 97-2003 para verlos y presentarlos. Informes → Presupuesto en PowerPoint hace la presentación de la obra. No hace falta tener PowerPoint instalado." },
       { q: "¿Es gratis?", a: "Para aprender, enseñar, investigar y uso no comercial, sí, con todas las funciones. Para el trabajo profesional (presupuestos para clientes, su empresa o como autónomo) necesita la licencia profesional, que se activa con una clave en Ayuda → Licencia…." },
       { q: "¿Está en inglés?", a: "Sí. La app trae español e inglés; el menú Idioma / Language cambia de uno a otro." },
     ],
@@ -319,6 +328,7 @@ const es: Content = {
     tag: "Novedades",
     title: "Qué cambia en cada versión",
     items: [
+      { version: "1.0.171", date: "9 dic 2026", text: "PowerPoint en pestañas: ver, presentar y cambiar el texto de .pptx y .ppsx (y leer .ppt y .pps de 97-2003); Presupuesto en PowerPoint con la portada, los capítulos y el resumen de la obra." },
       { version: "1.0.170", date: "9 dic 2026", text: "Word en pestañas: abrir, editar y crear .docx (y leer .doc), con formato, títulos, listas, tablas y saltos de página; Presupuesto en Word con los capítulos y el cierre de la obra." },
       { version: "1.0.169", date: "9 dic 2026", text: "PDF en pestañas: leerlos con zoom, buscar sin mayúsculas ni tildes, copiar el texto de la página y añadirlos a la partida, también en BC3." },
       { version: "1.0.168", date: "9 dic 2026", text: "Imágenes en pestañas: ver con zoom, girar, voltear, recortar, cambiar el tamaño y guardar en PNG o JPEG; fotos y planos en cada partida, también en BC3." },
@@ -459,6 +469,14 @@ const en: Content = {
       image: "word",
       alt: "The project's budget as a Word document open in its tab",
     },
+    {
+      tag: "PowerPoint",
+      title: "The bid presentation, without leaving the project",
+      text: "Open PowerPoint presentations in their tab, present them full screen and change the text of boxes and tables. Budget in PowerPoint gives you the project's presentation with a cover, the chapters and the summary, ready for the meeting with the client.",
+      points: ["pptx, pptm and ppsx: view, present and change the text, with undo", "PowerPoint 97-2003 .ppt and .pps files are viewed, searched and presented", "What you don't touch (animations, charts, transitions) is saved as it was"],
+      image: "slides",
+      alt: "The project's budget as a PowerPoint presentation open in its tab",
+    },
   ],
   formats: {
     tag: "Formats",
@@ -519,6 +537,7 @@ const en: Content = {
       { q: "Can I use my Excel files?", a: "Yes. The Documents tab opens xlsx, xls and CSV workbooks in their own tab, to edit them or create new ones. Select some cells and press Measurements → From Excel: their sum goes to the item's measurement and updates if the workbook changes." },
       { q: "Does it open PDFs?", a: "Yes. Documents → Open document opens a PDF in its tab to read it with zoom, search it, copy a page's text and add it to an item. No PDF reader needs to be installed." },
       { q: "Does it open Word documents?", a: "Yes. It opens, edits and creates .docx files in their tab (bold, headings, lists, tables…), and reads Word 97-2003 .doc files, which are saved as .docx. Reports → Budget in Word makes the project's document. Word does not need to be installed." },
+      { q: "Does it open PowerPoint presentations?", a: "Yes. It opens .pptx, .pptm and .ppsx files in their tab to view them, present them full screen and change the text of their boxes and tables, and it reads PowerPoint 97-2003 .ppt and .pps files to view and present them. Reports → Budget in PowerPoint makes the project's presentation. PowerPoint does not need to be installed." },
       { q: "Is it free?", a: "For learning, teaching, research and non-commercial use, yes, with every feature. For professional work (budgets for clients, your company or as a freelancer) you need the professional license, activated with a key in Help → License…." },
       { q: "Is it in English?", a: "Yes. The app comes in Spanish and English; the Idioma / Language menu switches between them." },
     ],
@@ -585,6 +604,7 @@ const en: Content = {
     tag: "What's new",
     title: "What changes in each version",
     items: [
+      { version: "1.0.171", date: "Dec 9, 2026", text: "PowerPoint in tabs: view, present and change the text of .pptx and .ppsx files (and read 97-2003 .ppt and .pps); Budget in PowerPoint with the project's cover, chapters and summary." },
       { version: "1.0.170", date: "Dec 9, 2026", text: "Word in tabs: open, edit and create .docx (and read .doc), with formatting, headings, lists, tables and page breaks; Budget in Word with the project's chapters and closing." },
       { version: "1.0.169", date: "Dec 9, 2026", text: "PDFs in tabs: read them with zoom, search ignoring case and accents, copy the page's text and add them to the item, in BC3 too." },
       { version: "1.0.168", date: "Dec 9, 2026", text: "Images in tabs: zoom, rotate, flip, crop, resize and save as PNG or JPEG; photos and drawings on each item, in BC3 too." },
