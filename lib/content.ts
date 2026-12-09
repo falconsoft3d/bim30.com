@@ -11,7 +11,7 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.174";
+export const VERSION = "1.0.175";
 /** La página de la licencia y cómo pedir la profesional. */
 export const LICENSE_PAGE: Record<Lang, string> = { es: "/licencia", en: "/en/license" };
 export const NEWS_PAGE: Record<Lang, string> = { es: "/novedades", en: "/en/news" };
@@ -359,6 +359,7 @@ const es: Content = {
     lead: "BIM30 sale con una versión nueva cada vez que mejora algo. Aquí está lo que trae cada una, de la más reciente a la más antigua; la app y el manual de la descarga siempre son los de la última.",
     back: "Volver a BIM30",
     items: [
+      { version: "1.0.175", date: "9 dic 2026", text: "Editar una celda se ve: el cuadro aparece encima con lo que se escribe y el teclado ya no salta al buscador. Dentro de una partida, su cantidad a la vista para cambiarla. Árbol con + y −." },
       { version: "1.0.174", date: "9 dic 2026", text: "Anotar un PDF: resaltar el texto al arrastrar, notas con comentario y recuadros en cuatro colores, guardados en el mismo PDF para verlos en cualquier lector; copiar todas las notas." },
       { version: "1.0.173", date: "9 dic 2026", text: "Partidas enlazadas con carpetas y archivos del equipo: la carpeta en su pestaña con lo que dice cada archivo (páginas, palabras, hojas, fecha de las fotos), buscar en todos sin tildes y pasárselo a la IA." },
       { version: "1.0.172", date: "9 dic 2026", text: "Servidores MCP en el asistente IA: herramientas de internet (con el conector de la API) y de su equipo (como en Claude Desktop, con permiso para cada llamada); probar e importar de Claude Desktop." },
@@ -668,6 +669,7 @@ const en: Content = {
     lead: "BIM30 gets a new version every time something improves. Here is what each one brings, newest first; the app and the manual you download are always the latest.",
     back: "Back to BIM30",
     items: [
+      { version: "1.0.175", date: "Dec 9, 2026", text: "Editing a cell shows: the box appears on top with what you type and keystrokes no longer jump to the search box. Inside an item, its quantity in sight to change it. Tree with + and −." },
       { version: "1.0.174", date: "Dec 9, 2026", text: "Annotate a PDF: highlight text by dragging, notes with comments and boxes in four colors, saved in the same PDF so any reader shows them; copy all the notes." },
       { version: "1.0.173", date: "Dec 9, 2026", text: "Items linked to folders and files on your computer: the folder in its tab with what each file says (pages, words, sheets, photo dates), search them all ignoring accents and give them to the AI." },
       { version: "1.0.172", date: "Dec 9, 2026", text: "MCP servers in the AI assistant: tools on the internet (through the API connector) and on your computer (as in Claude Desktop, with permission for each call); test them and import from Claude Desktop." },
