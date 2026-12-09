@@ -11,7 +11,7 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.164";
+export const VERSION = "1.0.165";
 
 type Feature = { icon: string; title: string; text: string };
 type Split = { tag: string; title: string; text: string; points: string[]; image: string; alt: string };
@@ -138,6 +138,14 @@ const es: Content = {
       image: "cert",
       alt: "La certificación de obra con anterior, actual y a origen",
     },
+    {
+      tag: "Asistente IA",
+      title: "Pregunte a la IA por su obra",
+      text: "La pestaña IA abre un chat con Claude que conoce la obra abierta: capítulos, partidas, precios, el cierre y la partida elegida con su descompuesto. Pídale un resumen, una revisión del presupuesto, la explicación de un precio, ideas para ahorrar o la memoria para el cliente.",
+      points: ["Respuesta en directo, con sugerencias para empezar", "Explica la partida elegida con su descompuesto", "Su clave API de Anthropic, guardada en el Llavero"],
+      image: "ai",
+      alt: "El asistente IA resumiendo la obra con sus capítulos e importes",
+    },
   ],
   formats: {
     tag: "Formatos",
@@ -169,6 +177,7 @@ const es: Content = {
       { name: "apu-report", label: "Informe APU (PDF)" },
       { name: "cert", label: "Certificación" },
       { name: "cert-report", label: "Certificación (PDF)" },
+      { name: "ai", label: "Asistente IA" },
       { name: "lock", label: "Bloqueo con PIN" },
     ],
   },
@@ -192,6 +201,7 @@ const es: Content = {
       { q: "¿Puedo traer partidas de una base de precios?", a: "Sí. Abra la base de precios en BC3, o use «Copiar BC3» en la web de la base y pegue la partida en un capítulo: entra con su descompuesto y su texto." },
       { q: "¿Hace análisis de precios unitarios (APU)?", a: "Sí. Cada presupuesto se calcula en estándar o en APU: rendimiento por partida, cuadrilla por línea, herramienta menor y AIU (administración, imprevistos y utilidad). Saca los informes APU y Presupuesto en formato estándar, en PDF o Excel." },
       { q: "¿Puedo certificar la obra?", a: "Sí. En la pestaña Certificación, cada certificación guarda lo ejecutado en su periodo (a mano, según el avance de la programación o todo lo pendiente) y calcula anterior, actual y a origen, con la retención de garantía y el líquido a percibir. Se imprime en PDF o Excel." },
+      { q: "¿Qué hace el asistente IA?", a: "Es un chat con Claude, la IA de Anthropic, que ve un resumen de la obra abierta (capítulos, partidas, precios y cierre) y la partida elegida. Resume, revisa el presupuesto, explica precios, propone ahorros y redacta textos. Necesita su propia clave API de Anthropic, que se guarda en el Llavero de macOS; el uso se cobra en esa cuenta." },
       { q: "¿Está en inglés?", a: "Sí. La app trae español e inglés; el menú Idioma / Language cambia de uno a otro." },
     ],
   },
@@ -297,6 +307,14 @@ const en: Content = {
       image: "cert",
       alt: "Work certification with previous, current and to date",
     },
+    {
+      tag: "AI assistant",
+      title: "Ask the AI about your project",
+      text: "The AI tab opens a chat with Claude that knows the open project: chapters, items, prices, the closing and the selected item with its breakdown. Ask it for a summary, a review of the budget, the explanation of a price, ways to save or the report for the client.",
+      points: ["Answers streamed live, with suggestions to start", "Explains the selected item with its breakdown", "Your own Anthropic API key, saved in the Keychain"],
+      image: "ai",
+      alt: "The AI assistant summarizing the project with its chapters and amounts",
+    },
   ],
   formats: {
     tag: "Formats",
@@ -328,6 +346,7 @@ const en: Content = {
       { name: "apu-report", label: "APU report (PDF)" },
       { name: "cert", label: "Certification" },
       { name: "cert-report", label: "Certification (PDF)" },
+      { name: "ai", label: "AI assistant" },
       { name: "lock", label: "PIN lock" },
     ],
   },
@@ -351,6 +370,7 @@ const en: Content = {
       { q: "Can I bring in items from a price database?", a: "Yes. Open the price database as BC3, or use “Copiar BC3” on the database's website and paste the item into a chapter: it comes in with its breakdown and its text." },
       { q: "Does it do unit price analysis (APU)?", a: "Yes. Each budget is calculated as standard or APU: yield per item, crew per line, minor tools and AIU (administration, contingencies and profit). It produces the APU and Budget reports in standard format, as PDF or Excel." },
       { q: "Can I certify the work?", a: "Yes. On the Certification tab, each certification stores what was done in its period (by hand, from the schedule progress or all that remains) and works out previous, current and to date, with the retention and the net amount payable. It prints to PDF or Excel." },
+      { q: "What does the AI assistant do?", a: "It is a chat with Claude, Anthropic's AI, which sees a summary of the open project (chapters, items, prices and closing) and the selected item. It summarizes, reviews the budget, explains prices, suggests savings and writes texts. It needs your own Anthropic API key, which is saved in the macOS Keychain; usage is billed to that account." },
       { q: "Is it in English?", a: "Yes. The app comes in Spanish and English; the Idioma / Language menu switches between them." },
     ],
   },
