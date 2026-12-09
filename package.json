@@ -1,6 +1,6 @@
 {
   "name": "bim30",
-  "version": "1.0.178",
+  "version": "1.0.179",
   "private": true,
   "scripts": {
     "dev": "next dev",
