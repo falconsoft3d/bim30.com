@@ -1,12 +1,13 @@
 {
   "name": "bim30",
-  "version": "1.0.161",
+  "version": "1.0.166",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "licencias": "node scripts/license.mjs json"
   },
   "dependencies": {
     "lucide-react": "^1.57.0",

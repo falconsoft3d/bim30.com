@@ -2,7 +2,7 @@ import { ArrowRight, BookOpen, ChartGantt, Check, Copy, Database, Download, File
 import type { ComponentType } from "react";
 import { OsIcon } from "@/components/os-icon";
 import { Screens } from "@/components/screens";
-import { CONTENT, DOWNLOADS, HOME, manualPdf, shot, type Lang } from "@/lib/content";
+import { CONTENT, DOWNLOADS, HOME, LICENSE_CONTACT, LICENSE_PAGE, manualPdf, shot, type Lang } from "@/lib/content";
 
 const ICONS: Record<string, ComponentType<{ className?: string }>> = {
   tree: FolderTree,
@@ -56,6 +56,7 @@ export function Landing({ lang }: { lang: Lang }) {
     ["#programacion", t.nav.schedule],
     ["#formatos", t.nav.formats],
     ["#capturas", t.nav.screens],
+    ["#licencia", t.nav.license],
     ["#preguntas", t.nav.faq],
   ];
   return (
@@ -285,6 +286,75 @@ export function Landing({ lang }: { lang: Lang }) {
           </div>
         </section>
 
+        {/* Novedades */}
+        <section id="novedades" className="scroll-mt-10 bg-white py-24">
+          <div className="mx-auto max-w-4xl px-5">
+            <div className="text-center">
+              <Tag>{t.news.tag}</Tag>
+              <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">{t.news.title}</h2>
+            </div>
+            <ol className="mt-12 space-y-4">
+              {t.news.items.map((n, i) => (
+                <li key={n.version} className={`flex gap-5 rounded-2xl p-5 ring-1 ${i === 0 ? "bg-brand/5 ring-brand/30" : "bg-soft ring-line"}`}>
+                  <div className="w-24 shrink-0">
+                    <p className={`font-bold ${i === 0 ? "text-brand" : "text-ink"}`}>{n.version}</p>
+                    <p className="text-xs text-muted">{n.date}</p>
+                  </div>
+                  <p className="leading-relaxed text-muted">{n.text}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+
+        {/* Licencia */}
+        <section id="licencia" className="scroll-mt-10 bg-night py-24 text-white">
+          <div className="mx-auto max-w-5xl px-5">
+            <div className="text-center">
+              <Tag light>{t.license.tag}</Tag>
+              <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">{t.license.title}</h2>
+              <p className="mx-auto mt-4 max-w-2xl text-lg text-white/70">{t.license.text}</p>
+            </div>
+            <div className="mt-12 grid gap-6 md:grid-cols-2">
+              {t.license.plans.map((p) => (
+                <div
+                  key={p.name}
+                  className={`flex flex-col rounded-2xl p-7 ${p.primary ? "bg-white text-ink shadow-2xl ring-2 ring-amber" : "bg-white/5 ring-1 ring-white/15"}`}
+                >
+                  <div className="flex items-baseline justify-between gap-4">
+                    <h3 className="text-xl font-bold">{p.name}</h3>
+                    <p className={`text-lg font-semibold ${p.primary ? "text-brand" : "text-amber"}`}>{p.price}</p>
+                  </div>
+                  <p className={`mt-3 text-sm leading-relaxed ${p.primary ? "text-muted" : "text-white/70"}`}>{p.who}</p>
+                  <ul className="mt-5 flex-1 space-y-2.5 text-sm">
+                    {p.items.map((it) => (
+                      <li key={it} className="flex gap-2.5">
+                        <Check className={`mt-0.5 size-4 shrink-0 ${p.primary ? "text-brand" : "text-amber"}`} aria-hidden />
+                        {it}
+                      </li>
+                    ))}
+                  </ul>
+                  <a
+                    href={p.primary ? LICENSE_CONTACT : "#descargar"}
+                    className={`mt-7 inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 font-semibold transition-colors ${
+                      p.primary ? "bg-brand text-white hover:bg-brand/90" : "bg-white/10 ring-1 ring-white/25 hover:bg-white/20"
+                    }`}
+                  >
+                    {p.cta}
+                    <ArrowRight className="size-4" aria-hidden />
+                  </a>
+                </div>
+              ))}
+            </div>
+            <p className="mt-8 text-center">
+              <a href={LICENSE_PAGE[lang]} className="inline-flex items-center gap-2 font-semibold text-amber hover:underline">
+                <FileText className="size-4" aria-hidden />
+                {t.license.more}
+              </a>
+            </p>
+          </div>
+        </section>
+
         {/* Preguntas */}
         <section id="preguntas" className="scroll-mt-10 bg-soft py-24">
           <div className="mx-auto max-w-3xl px-5">
@@ -365,7 +435,10 @@ export function Landing({ lang }: { lang: Lang }) {
             <a href="https://www.dmarlonstudio.com" className="hover:text-white">
               {t.footer.made}
             </a>{" "}
-            · © 2026 {t.footer.rights}
+            · © 2026 {t.footer.rights} ·{" "}
+            <a href={LICENSE_PAGE[lang]} className="hover:text-white">
+              {t.nav.license}
+            </a>
           </p>
           <a href={HOME[other]} hrefLang={other} className="hover:text-white">
             {t.footer.lang}

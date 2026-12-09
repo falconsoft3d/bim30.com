@@ -11,14 +11,19 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.165";
+export const VERSION = "1.0.166";
+/** La página de la licencia y cómo pedir la profesional. */
+export const LICENSE_PAGE: Record<Lang, string> = { es: "/licencia", en: "/en/license" };
+export const LICENSE_TEXT = "/LICENSE.md";
+export const LICENSE_CONTACT =
+  "https://github.com/falconsoft3d/bim30.com/issues/new?title=Licencia%20profesional%20BIM30&body=Titular%3A%0AEmpresa%3A%0APuestos%3A%0A";
 
 type Feature = { icon: string; title: string; text: string };
 type Split = { tag: string; title: string; text: string; points: string[]; image: string; alt: string };
 
 export type Content = {
   meta: { title: string; description: string };
-  nav: { features: string; schedule: string; formats: string; screens: string; faq: string; manual: string; download: string };
+  nav: { features: string; schedule: string; formats: string; screens: string; faq: string; license: string; manual: string; download: string };
   hero: {
     badge: string;
     title: string;
@@ -49,13 +54,22 @@ export type Content = {
     manualEn: string;
   };
   footer: { made: string; rights: string; lang: string };
+  license: {
+    tag: string;
+    title: string;
+    text: string;
+    plans: { name: string; price: string; who: string; items: string[]; cta: string; primary: boolean }[];
+    more: string;
+    page: { title: string; lead: string; how: string[]; howTitle: string; termsTitle: string; terms: string[]; fullTitle: string; fullNote: string; back: string; buy: string };
+  };
+  news: { tag: string; title: string; items: { version: string; date: string; text: string }[] };
 };
 
 const es: Content = {
   meta: {
     title: "BIM30 · Presupuestos y programación de obra para macOS y Windows",
     description:
-      "BIM30 hace el presupuesto de una obra y la programa: capítulos, partidas, descompuestos, mediciones BIM, márgenes, Gantt, camino crítico y valor ganado. Importa y exporta BC3, Excel BIM30 y Plantilla 2000, con la obra en SQLite. Gratis para macOS y Windows.",
+      "BIM30 hace el presupuesto de una obra y la programa: capítulos, partidas, descompuestos, mediciones BIM, márgenes, Gantt, camino crítico y valor ganado. Importa y exporta BC3, Excel BIM30 y Plantilla 2000, con la obra en SQLite. Gratis para aprender; licencia profesional para el uso en empresas. Para macOS y Windows.",
   },
   nav: {
     features: "Funciones",
@@ -63,17 +77,18 @@ const es: Content = {
     formats: "Formatos",
     screens: "Capturas",
     faq: "Preguntas",
+    license: "Licencia",
     manual: "Manual",
     download: "Descargar",
   },
   hero: {
-    badge: "Versión 1.0.161 · macOS y Windows",
+    badge: `Versión ${VERSION} · macOS y Windows`,
     title: "El presupuesto y la programación de su obra, en una sola app",
     lead: "Capítulos, partidas y descompuestos, mediciones con enlaces BIM, márgenes y venta, Gantt con camino crítico y el seguimiento con valor ganado. Lee y escribe BC3, Excel y Plantilla 2000, al céntimo.",
     mac: "Descargar para macOS",
     win: "Descargar para Windows",
     manual: "Leer el manual (PDF)",
-    note: "Gratis · Español e inglés · Sin cuentas ni conexión",
+    note: "Gratis para aprender · Licencia profesional para empresas · Español e inglés",
     alt: "BIM30 con un edificio de 12 viviendas abierto: el árbol de capítulos, la tabla de partidas, el visor BIM y las mediciones",
   },
   stats: [
@@ -178,6 +193,7 @@ const es: Content = {
       { name: "cert", label: "Certificación" },
       { name: "cert-report", label: "Certificación (PDF)" },
       { name: "ai", label: "Asistente IA" },
+      { name: "license", label: "Licencia" },
       { name: "lock", label: "Bloqueo con PIN" },
     ],
   },
@@ -202,22 +218,78 @@ const es: Content = {
       { q: "¿Hace análisis de precios unitarios (APU)?", a: "Sí. Cada presupuesto se calcula en estándar o en APU: rendimiento por partida, cuadrilla por línea, herramienta menor y AIU (administración, imprevistos y utilidad). Saca los informes APU y Presupuesto en formato estándar, en PDF o Excel." },
       { q: "¿Puedo certificar la obra?", a: "Sí. En la pestaña Certificación, cada certificación guarda lo ejecutado en su periodo (a mano, según el avance de la programación o todo lo pendiente) y calcula anterior, actual y a origen, con la retención de garantía y el líquido a percibir. Se imprime en PDF o Excel." },
       { q: "¿Qué hace el asistente IA?", a: "Es un chat con Claude, la IA de Anthropic, que ve un resumen de la obra abierta (capítulos, partidas, precios y cierre) y la partida elegida. Resume, revisa el presupuesto, explica precios, propone ahorros y redacta textos. Necesita su propia clave API de Anthropic, que se guarda en el Llavero de macOS; el uso se cobra en esa cuenta." },
+      { q: "¿Es gratis?", a: "Para aprender, enseñar, investigar y uso no comercial, sí, con todas las funciones. Para el trabajo profesional (presupuestos para clientes, su empresa o como autónomo) necesita la licencia profesional, que se activa con una clave en Ayuda → Licencia…." },
       { q: "¿Está en inglés?", a: "Sí. La app trae español e inglés; el menú Idioma / Language cambia de uno a otro." },
     ],
   },
   cta: {
     title: "Descargue BIM30",
-    text: "La misma app en español y en inglés. Gratis.",
+    text: "La misma app en español y en inglés. Gratis para aprender; para el trabajo profesional, active su licencia en Ayuda → Licencia….",
     mac: "macOS",
     win: "Windows",
     macNote: "Apple Silicon e Intel · macOS 11 o posterior",
     winNote: "Windows 10 y 11 de 64 bits",
     manualTitle: "El manual completo",
-    manualText: "Cada pestaña, cada panel y cada formato, paso a paso y con capturas: 33 páginas.",
+    manualText: "Cada pestaña, cada panel y cada formato, paso a paso y con capturas: 46 páginas.",
     manualEs: "Manual en español (PDF)",
     manualEn: "Manual in English (PDF)",
   },
   footer: { made: "Hecho con DMarlon Studio", rights: "BIM30", lang: "English" },
+  license: {
+    tag: "Licencia",
+    title: "Gratis para aprender. De pago para trabajar.",
+    text: "El código de BIM30 es público. Para aprender, enseñar e investigar es gratis; para hacer presupuestos de trabajo, necesita la licencia profesional. Las dos traen todas las funciones.",
+    plans: [
+      {
+        name: "Educativa",
+        price: "Gratis",
+        who: "Estudiantes, profesores, centros educativos, entidades sin ánimo de lucro, administraciones públicas y uso personal sin fines comerciales.",
+        items: ["Todas las funciones", "Sin clave ni registro", "Los PDF llevan «Licencia educativa · uso no comercial» al pie"],
+        cta: "Descargar",
+        primary: false,
+      },
+      {
+        name: "Profesional",
+        price: "Consúltenos",
+        who: "Presupuestos, mediciones, certificaciones y programación de obra para clientes, para su empresa o como autónomo.",
+        items: ["Todas las funciones", "Informes sin marca", "Una clave a su nombre, con los puestos que necesite", "Se activa sin conexión: no se envía ningún dato"],
+        cta: "Pedir la licencia profesional",
+        primary: true,
+      },
+    ],
+    more: "Leer la licencia completa",
+    page: {
+      title: "La licencia de BIM30",
+      lead: "El código fuente de BIM30 es público y se distribuye con la licencia PolyForm Noncommercial 1.0.0: gratis para cualquier fin no comercial. El uso comercial o profesional necesita una licencia profesional de BIM30.",
+      howTitle: "Cómo se consigue la licencia profesional",
+      how: [
+        "Pídala con el botón de abajo, con el titular, la empresa y cuántos puestos necesita.",
+        "Recibirá una clave que empieza por BIM30-, firmada con sus datos.",
+        "En la app, abra Ayuda → Licencia…, pegue la clave y pulse Activar. Se comprueba en el equipo, sin conexión.",
+      ],
+      termsTitle: "Qué incluye la licencia profesional",
+      terms: [
+        "El uso comercial y profesional de BIM30 por el titular, en tantos equipos a la vez como puestos tenga la licencia.",
+        "Las versiones nuevas que salgan mientras la licencia esté vigente (si tiene fecha de caducidad).",
+        "La licencia es nominativa: no se puede ceder ni revender.",
+        "Al caducar, la app vuelve a la licencia educativa (con la marca en los PDF); sus obras no cambian.",
+      ],
+      fullTitle: "El texto de la licencia",
+      fullNote: "El texto que vale es el de la licencia PolyForm Noncommercial 1.0.0, en inglés. Va también dentro de cada descarga:",
+      back: "Volver a BIM30",
+      buy: "Pedir la licencia profesional",
+    },
+  },
+  news: {
+    tag: "Novedades",
+    title: "Qué cambia en cada versión",
+    items: [
+      { version: "1.0.166", date: "9 dic 2026", text: "Licencia: gratis para aprender y uso no comercial; licencia profesional con una clave firmada que se activa en Ayuda → Licencia…, sin conexión. La versión de la app se ve entre paréntesis en el título." },
+      { version: "1.0.165", date: "9 dic 2026", text: "Asistente IA: un chat con Claude que conoce la obra abierta para resumirla, revisarla, explicar partidas, proponer ahorros y redactar la memoria." },
+      { version: "1.0.164", date: "9 dic 2026", text: "Certificación de obra por periodos (anterior, actual y a origen) con retención de garantía e informe en PDF y Excel." },
+      { version: "1.0.163", date: "9 dic 2026", text: "Preferencias locales: idioma, cálculo por defecto (Estándar o APU) y PIN de bloqueo cifrado." },
+    ],
+  },
 };
 
 const en: Content = {
@@ -232,17 +304,18 @@ const en: Content = {
     formats: "Formats",
     screens: "Screenshots",
     faq: "FAQ",
+    license: "License",
     manual: "Manual",
     download: "Download",
   },
   hero: {
-    badge: "Version 1.0.161 · macOS and Windows",
+    badge: `Version ${VERSION} · macOS and Windows`,
     title: "Your construction budget and schedule, in one app",
     lead: "Chapters, items and breakdowns, measurements with BIM links, margins and sale price, a Gantt chart with the critical path and tracking with earned value. It reads and writes BC3, Excel and Template 2000, to the cent.",
     mac: "Download for macOS",
     win: "Download for Windows",
     manual: "Read the manual (PDF)",
-    note: "Free · Spanish and English · No accounts, no connection needed",
+    note: "Free for learning · Professional license for companies · Spanish and English",
     alt: "BIM30 with a 12-home building open: the chapter tree, the item table, the BIM viewer and the measurements",
   },
   stats: [
@@ -347,6 +420,7 @@ const en: Content = {
       { name: "cert", label: "Certification" },
       { name: "cert-report", label: "Certification (PDF)" },
       { name: "ai", label: "AI assistant" },
+      { name: "license", label: "License" },
       { name: "lock", label: "PIN lock" },
     ],
   },
@@ -371,22 +445,78 @@ const en: Content = {
       { q: "Does it do unit price analysis (APU)?", a: "Yes. Each budget is calculated as standard or APU: yield per item, crew per line, minor tools and AIU (administration, contingencies and profit). It produces the APU and Budget reports in standard format, as PDF or Excel." },
       { q: "Can I certify the work?", a: "Yes. On the Certification tab, each certification stores what was done in its period (by hand, from the schedule progress or all that remains) and works out previous, current and to date, with the retention and the net amount payable. It prints to PDF or Excel." },
       { q: "What does the AI assistant do?", a: "It is a chat with Claude, Anthropic's AI, which sees a summary of the open project (chapters, items, prices and closing) and the selected item. It summarizes, reviews the budget, explains prices, suggests savings and writes texts. It needs your own Anthropic API key, which is saved in the macOS Keychain; usage is billed to that account." },
+      { q: "Is it free?", a: "For learning, teaching, research and non-commercial use, yes, with every feature. For professional work (budgets for clients, your company or as a freelancer) you need the professional license, activated with a key in Help → License…." },
       { q: "Is it in English?", a: "Yes. The app comes in Spanish and English; the Idioma / Language menu switches between them." },
     ],
   },
   cta: {
     title: "Download BIM30",
-    text: "The same app in Spanish and English. Free.",
+    text: "The same app in Spanish and English. Free for learning; for professional work, activate your license in Help → License….",
     mac: "macOS",
     win: "Windows",
     macNote: "Apple Silicon and Intel · macOS 11 or later",
     winNote: "64-bit Windows 10 and 11",
     manualTitle: "The full manual",
-    manualText: "Every tab, every panel and every format, step by step and with screenshots: 33 pages.",
+    manualText: "Every tab, every panel and every format, step by step and with screenshots: 46 pages.",
     manualEs: "Manual en español (PDF)",
     manualEn: "Manual in English (PDF)",
   },
   footer: { made: "Made with DMarlon Studio", rights: "BIM30", lang: "Español" },
+  license: {
+    tag: "License",
+    title: "Free for learning. Paid for work.",
+    text: "BIM30's source code is public. It is free for learning, teaching and research; to budget real jobs, you need the professional license. Both come with every feature.",
+    plans: [
+      {
+        name: "Educational",
+        price: "Free",
+        who: "Students, teachers, schools, non-profits, public administrations and personal non-commercial use.",
+        items: ["Every feature", "No key, no sign-up", "PDFs carry «Educational license · non-commercial use» in the footer"],
+        cta: "Download",
+        primary: false,
+      },
+      {
+        name: "Professional",
+        price: "Ask us",
+        who: "Budgets, measurements, certifications and construction schedules for clients, for your company or as a freelancer.",
+        items: ["Every feature", "Reports without the mark", "A key in your name, with the seats you need", "Activated offline: no data is sent"],
+        cta: "Request the professional license",
+        primary: true,
+      },
+    ],
+    more: "Read the full license",
+    page: {
+      title: "The BIM30 license",
+      lead: "BIM30's source code is public and distributed under the PolyForm Noncommercial 1.0.0 license: free for any non-commercial purpose. Commercial or professional use needs a BIM30 professional license.",
+      howTitle: "How to get the professional license",
+      how: [
+        "Request it with the button below, with the licensee, the company and how many seats you need.",
+        "You get a key that starts with BIM30-, signed with your details.",
+        "In the app, open Help → License…, paste the key and press Activate. It is checked on the computer, offline.",
+      ],
+      termsTitle: "What the professional license includes",
+      terms: [
+        "Commercial and professional use of BIM30 by the licensee, on as many computers at once as the license has seats.",
+        "New versions released while the license is valid (if it has an expiry date).",
+        "The license is personal: it cannot be transferred or resold.",
+        "When it expires, the app goes back to the educational license (with the mark on PDFs); your projects do not change.",
+      ],
+      fullTitle: "The license text",
+      fullNote: "The binding text is the PolyForm Noncommercial 1.0.0 license, in English. It is also inside every download:",
+      back: "Back to BIM30",
+      buy: "Request the professional license",
+    },
+  },
+  news: {
+    tag: "What's new",
+    title: "What changes in each version",
+    items: [
+      { version: "1.0.166", date: "Dec 9, 2026", text: "License: free for learning and non-commercial use; a professional license with a signed key, activated offline in Help → License…. The app version shows in brackets in the title." },
+      { version: "1.0.165", date: "Dec 9, 2026", text: "AI assistant: a chat with Claude that knows the open project to summarize it, review it, explain items, suggest savings and write the report." },
+      { version: "1.0.164", date: "Dec 9, 2026", text: "Work certification by periods (previous, current and to date) with retention, and a PDF and Excel report." },
+      { version: "1.0.163", date: "Dec 9, 2026", text: "Local preferences: language, default calculation (Standard or APU) and an encrypted lock PIN." },
+    ],
+  },
 };
 
 export const CONTENT: Record<Lang, Content> = { es, en };

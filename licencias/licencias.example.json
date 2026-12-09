@@ -1,0 +1,19 @@
+{
+  "licencias": [
+    {
+      "titular": "Ana Pérez",
+      "empresa": "Obras Pérez S.L.",
+      "puestos": 3,
+      "caduca": "2027-12-31",
+      "email": "ana@ejemplo.com",
+      "notas": "Licencia anual, 3 puestos"
+    },
+    {
+      "titular": "Luis Gómez",
+      "empresa": "",
+      "puestos": 1,
+      "caduca": "",
+      "notas": "Autónomo, sin caducidad"
+    }
+  ]
+}
