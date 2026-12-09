@@ -11,7 +11,7 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.169";
+export const VERSION = "1.0.170";
 /** La página de la licencia y cómo pedir la profesional. */
 export const LICENSE_PAGE: Record<Lang, string> = { es: "/licencia", en: "/en/license" };
 export const LICENSE_TEXT = "/LICENSE.md";
@@ -172,10 +172,10 @@ const es: Content = {
     {
       tag: "Fotos de obra",
       title: "Cada partida con sus fotos y planos",
-      text: "Abra fotos y planos en su pestaña, gírelos, recórtelos o cambie su tamaño, y añádalos a la partida: abajo, en la pestaña Imágenes y PDF, quedan en miniatura y se abren con doble clic. Viajan con la obra en SQLite y en BC3.",
+      text: "Abra fotos y planos en su pestaña, gírelos, recórtelos o cambie su tamaño, y añádalos a la partida: abajo, en la pestaña Imágenes y documentos, quedan en miniatura y se abren con doble clic. Viajan con la obra en SQLite y en BC3.",
       points: ["PNG, JPEG, BMP y GIF, derechas como las hizo el móvil", "Recortar, girar, voltear y cambiar el tamaño, con deshacer", "Guardar en PNG o JPEG"],
       image: "item-pics",
-      alt: "La pestaña Imágenes y PDF de una partida con el presupuesto en PDF y una foto de la obra",
+      alt: "La pestaña Imágenes y documentos de una partida con el presupuesto en PDF y una foto de la obra",
     },
     {
       tag: "PDF",
@@ -184,6 +184,14 @@ const es: Content = {
       points: ["Buscar sin mayúsculas ni tildes, con lo encontrado recuadrado", "Copiar el texto de una página para la memoria o un correo", "El PDF viaja con la obra en SQLite y en BC3"],
       image: "pdf",
       alt: "El presupuesto en PDF abierto en su pestaña con una palabra buscada recuadrada",
+    },
+    {
+      tag: "Word",
+      title: "La memoria y las cartas, en Word y junto a la obra",
+      text: "Abra, edite y cree documentos de Word en su pestaña, con las páginas como al imprimirlas. Presupuesto en Word le da el documento con los capítulos y el cierre de la obra, listo para completar la memoria o la oferta.",
+      points: ["docx y docm; los .doc de Word 97-2003 se leen y se guardan como .docx", "Negrita, títulos, alineación, listas, tablas y saltos de página, con deshacer", "Lo que no se toca (encabezados, campos, gráficos) se guarda tal cual"],
+      image: "word",
+      alt: "El presupuesto de la obra en un documento de Word abierto en su pestaña",
     },
   ],
   formats: {
@@ -244,6 +252,7 @@ const es: Content = {
       { q: "¿Qué hace el asistente IA?", a: "Es un chat con Claude, la IA de Anthropic, que ve un resumen de la obra abierta (capítulos, partidas, precios y cierre) y la partida elegida. Resume, revisa el presupuesto, explica precios, propone ahorros y redacta textos. Necesita su propia clave API de Anthropic, que se guarda en el Llavero de macOS; el uso se cobra en esa cuenta." },
       { q: "¿Puedo usar mis Excel?", a: "Sí. En la pestaña Documentos se abren libros xlsx, xls y CSV en su propia pestaña, para editarlos o crear otros. Elija unas celdas y pulse Mediciones → Desde Excel: su suma pasa a la medición de la partida y se pone al día si el libro cambia." },
       { q: "¿Abre PDF?", a: "Sí. Documentos → Abrir documento abre un PDF en su pestaña para leerlo con zoom, buscar en él, copiar el texto de una página y añadirlo a una partida. No hace falta tener instalado ningún lector de PDF." },
+      { q: "¿Abre documentos de Word?", a: "Sí. Abre, edita y crea .docx en su pestaña (negrita, títulos, listas, tablas…), y lee los .doc de Word 97-2003, que se guardan como .docx. Informes → Presupuesto en Word hace el documento de la obra. No hace falta tener Word instalado." },
       { q: "¿Es gratis?", a: "Para aprender, enseñar, investigar y uso no comercial, sí, con todas las funciones. Para el trabajo profesional (presupuestos para clientes, su empresa o como autónomo) necesita la licencia profesional, que se activa con una clave en Ayuda → Licencia…." },
       { q: "¿Está en inglés?", a: "Sí. La app trae español e inglés; el menú Idioma / Language cambia de uno a otro." },
     ],
@@ -310,6 +319,7 @@ const es: Content = {
     tag: "Novedades",
     title: "Qué cambia en cada versión",
     items: [
+      { version: "1.0.170", date: "9 dic 2026", text: "Word en pestañas: abrir, editar y crear .docx (y leer .doc), con formato, títulos, listas, tablas y saltos de página; Presupuesto en Word con los capítulos y el cierre de la obra." },
       { version: "1.0.169", date: "9 dic 2026", text: "PDF en pestañas: leerlos con zoom, buscar sin mayúsculas ni tildes, copiar el texto de la página y añadirlos a la partida, también en BC3." },
       { version: "1.0.168", date: "9 dic 2026", text: "Imágenes en pestañas: ver con zoom, girar, voltear, recortar, cambiar el tamaño y guardar en PNG o JPEG; fotos y planos en cada partida, también en BC3." },
       { version: "1.0.167", date: "9 dic 2026", text: "Documentos: libros de Excel (xlsx, xls y CSV) en pestañas junto a la obra, para abrirlos, editarlos y crearlos, y mediciones vinculadas a la suma de unas celdas que se ponen al día si cambia el libro." },
@@ -428,10 +438,10 @@ const en: Content = {
     {
       tag: "Site photos",
       title: "Each item with its photos and drawings",
-      text: "Open photos and drawings in their tab, rotate, crop or resize them, and add them to the item: at the bottom, on the Pictures and PDFs tab, they stay as thumbnails and open with a double-click. They travel with the project in SQLite and in BC3.",
+      text: "Open photos and drawings in their tab, rotate, crop or resize them, and add them to the item: at the bottom, on the Pictures and documents tab, they stay as thumbnails and open with a double-click. They travel with the project in SQLite and in BC3.",
       points: ["PNG, JPEG, BMP and GIF, upright as the phone took them", "Crop, rotate, flip and resize, with undo", "Save as PNG or JPEG"],
       image: "item-pics",
-      alt: "An item's Pictures and PDFs tab with the budget as a PDF and a site photo",
+      alt: "An item's Pictures and documents tab with the budget as a PDF and a site photo",
     },
     {
       tag: "PDF",
@@ -440,6 +450,14 @@ const en: Content = {
       points: ["Search ignoring case and accents, with the matches boxed", "Copy a page's text for the report or an email", "The PDF travels with the project in SQLite and in BC3"],
       image: "pdf",
       alt: "The budget as a PDF open in its tab with a searched word boxed",
+    },
+    {
+      tag: "Word",
+      title: "The project report and letters, in Word next to the project",
+      text: "Open, edit and create Word documents in their tab, with the pages as they print. Budget in Word gives you the document with the project's chapters and closing, ready to finish the report or the quote.",
+      points: ["docx and docm; Word 97-2003 .doc files are read and saved as .docx", "Bold, headings, alignment, lists, tables and page breaks, with undo", "What you don't touch (headers, fields, charts) is saved as it was"],
+      image: "word",
+      alt: "The project's budget as a Word document open in its tab",
     },
   ],
   formats: {
@@ -500,6 +518,7 @@ const en: Content = {
       { q: "What does the AI assistant do?", a: "It is a chat with Claude, Anthropic's AI, which sees a summary of the open project (chapters, items, prices and closing) and the selected item. It summarizes, reviews the budget, explains prices, suggests savings and writes texts. It needs your own Anthropic API key, which is saved in the macOS Keychain; usage is billed to that account." },
       { q: "Can I use my Excel files?", a: "Yes. The Documents tab opens xlsx, xls and CSV workbooks in their own tab, to edit them or create new ones. Select some cells and press Measurements → From Excel: their sum goes to the item's measurement and updates if the workbook changes." },
       { q: "Does it open PDFs?", a: "Yes. Documents → Open document opens a PDF in its tab to read it with zoom, search it, copy a page's text and add it to an item. No PDF reader needs to be installed." },
+      { q: "Does it open Word documents?", a: "Yes. It opens, edits and creates .docx files in their tab (bold, headings, lists, tables…), and reads Word 97-2003 .doc files, which are saved as .docx. Reports → Budget in Word makes the project's document. Word does not need to be installed." },
       { q: "Is it free?", a: "For learning, teaching, research and non-commercial use, yes, with every feature. For professional work (budgets for clients, your company or as a freelancer) you need the professional license, activated with a key in Help → License…." },
       { q: "Is it in English?", a: "Yes. The app comes in Spanish and English; the Idioma / Language menu switches between them." },
     ],
@@ -566,6 +585,7 @@ const en: Content = {
     tag: "What's new",
     title: "What changes in each version",
     items: [
+      { version: "1.0.170", date: "Dec 9, 2026", text: "Word in tabs: open, edit and create .docx (and read .doc), with formatting, headings, lists, tables and page breaks; Budget in Word with the project's chapters and closing." },
       { version: "1.0.169", date: "Dec 9, 2026", text: "PDFs in tabs: read them with zoom, search ignoring case and accents, copy the page's text and add them to the item, in BC3 too." },
       { version: "1.0.168", date: "Dec 9, 2026", text: "Images in tabs: zoom, rotate, flip, crop, resize and save as PNG or JPEG; photos and drawings on each item, in BC3 too." },
       { version: "1.0.167", date: "Dec 9, 2026", text: "Documents: Excel workbooks (xlsx, xls and CSV) in tabs next to the project, to open, edit and create them, and measurements linked to the sum of some cells that update when the workbook changes." },
