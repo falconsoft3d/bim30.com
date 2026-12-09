@@ -14,6 +14,7 @@ export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
 export const VERSION = "1.0.174";
 /** La página de la licencia y cómo pedir la profesional. */
 export const LICENSE_PAGE: Record<Lang, string> = { es: "/licencia", en: "/en/license" };
+export const NEWS_PAGE: Record<Lang, string> = { es: "/novedades", en: "/en/news" };
 export const LICENSE_TEXT = "/LICENSE.md";
 export const LICENSE_CONTACT =
   "https://github.com/falconsoft3d/bim30.com/issues/new?title=Licencia%20profesional%20BIM30&body=Titular%3A%0AEmpresa%3A%0APuestos%3A%0A";
@@ -23,7 +24,7 @@ type Split = { tag: string; title: string; text: string; points: string[]; image
 
 export type Content = {
   meta: { title: string; description: string };
-  nav: { features: string; schedule: string; formats: string; screens: string; faq: string; license: string; manual: string; download: string };
+  nav: { features: string; schedule: string; formats: string; screens: string; faq: string; license: string; news: string; manual: string; download: string };
   hero: {
     badge: string;
     title: string;
@@ -62,7 +63,7 @@ export type Content = {
     more: string;
     page: { title: string; lead: string; how: string[]; howTitle: string; termsTitle: string; terms: string[]; fullTitle: string; fullNote: string; back: string; buy: string };
   };
-  news: { tag: string; title: string; items: { version: string; date: string; text: string }[] };
+  news: { tag: string; title: string; lead: string; back: string; items: { version: string; date: string; text: string }[] };
 };
 
 const es: Content = {
@@ -78,6 +79,7 @@ const es: Content = {
     screens: "Capturas",
     faq: "Preguntas",
     license: "Licencia",
+    news: "Novedades",
     manual: "Manual",
     download: "Descargar",
   },
@@ -354,6 +356,8 @@ const es: Content = {
   news: {
     tag: "Novedades",
     title: "Qué cambia en cada versión",
+    lead: "BIM30 sale con una versión nueva cada vez que mejora algo. Aquí está lo que trae cada una, de la más reciente a la más antigua; la app y el manual de la descarga siempre son los de la última.",
+    back: "Volver a BIM30",
     items: [
       { version: "1.0.174", date: "9 dic 2026", text: "Anotar un PDF: resaltar el texto al arrastrar, notas con comentario y recuadros en cuatro colores, guardados en el mismo PDF para verlos en cualquier lector; copiar todas las notas." },
       { version: "1.0.173", date: "9 dic 2026", text: "Partidas enlazadas con carpetas y archivos del equipo: la carpeta en su pestaña con lo que dice cada archivo (páginas, palabras, hojas, fecha de las fotos), buscar en todos sin tildes y pasárselo a la IA." },
@@ -384,6 +388,7 @@ const en: Content = {
     screens: "Screenshots",
     faq: "FAQ",
     license: "License",
+    news: "What's new",
     manual: "Manual",
     download: "Download",
   },
@@ -660,6 +665,8 @@ const en: Content = {
   news: {
     tag: "What's new",
     title: "What changes in each version",
+    lead: "BIM30 gets a new version every time something improves. Here is what each one brings, newest first; the app and the manual you download are always the latest.",
+    back: "Back to BIM30",
     items: [
       { version: "1.0.174", date: "Dec 9, 2026", text: "Annotate a PDF: highlight text by dragging, notes with comments and boxes in four colors, saved in the same PDF so any reader shows them; copy all the notes." },
       { version: "1.0.173", date: "Dec 9, 2026", text: "Items linked to folders and files on your computer: the folder in its tab with what each file says (pages, words, sheets, photo dates), search them all ignoring accents and give them to the AI." },

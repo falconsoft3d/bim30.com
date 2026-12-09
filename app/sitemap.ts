@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return ["", "/en", "/licencia", "/en/license"].map((p) => ({ url: `https://www.bim30.com${p}`, lastModified: new Date() }));
+  return ["", "/en", "/licencia", "/en/license", "/novedades", "/en/news"].map((p) => ({ url: `https://www.bim30.com${p}`, lastModified: new Date() }));
 }

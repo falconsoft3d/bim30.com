@@ -2,7 +2,7 @@ import { ArrowRight, BookOpen, ChartGantt, Check, Copy, Database, Download, File
 import type { ComponentType } from "react";
 import { OsIcon } from "@/components/os-icon";
 import { Screens } from "@/components/screens";
-import { CONTENT, DOWNLOADS, HOME, LICENSE_CONTACT, LICENSE_PAGE, manualPdf, shot, type Lang } from "@/lib/content";
+import { CONTENT, DOWNLOADS, HOME, LICENSE_CONTACT, LICENSE_PAGE, NEWS_PAGE, manualPdf, shot, type Lang } from "@/lib/content";
 
 const ICONS: Record<string, ComponentType<{ className?: string }>> = {
   tree: FolderTree,
@@ -73,6 +73,9 @@ export function Landing({ lang }: { lang: Lang }) {
                 {label}
               </a>
             ))}
+            <a href={NEWS_PAGE[lang]} className="transition-colors hover:text-white">
+              {t.nav.news}
+            </a>
             <a href={manualPdf(lang)} className="transition-colors hover:text-white">
               {t.nav.manual}
             </a>
@@ -100,10 +103,13 @@ export function Landing({ lang }: { lang: Lang }) {
             aria-hidden
           />
           <div className="relative mx-auto max-w-7xl px-5 text-center">
-            <p className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-sm font-medium ring-1 ring-white/15">
+            <a
+              href={NEWS_PAGE[lang]}
+              className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-sm font-medium ring-1 ring-white/15 transition-colors hover:bg-white/15"
+            >
               <span className="size-2 rounded-full bg-amber" aria-hidden />
               {t.hero.badge}
-            </p>
+            </a>
             <h1 className="mx-auto mt-6 max-w-4xl text-4xl font-bold tracking-tight text-balance sm:text-6xl">{t.hero.title}</h1>
             <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-white/75 text-pretty">{t.hero.lead}</p>
             <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
@@ -286,27 +292,6 @@ export function Landing({ lang }: { lang: Lang }) {
           </div>
         </section>
 
-        {/* Novedades */}
-        <section id="novedades" className="scroll-mt-10 bg-white py-24">
-          <div className="mx-auto max-w-4xl px-5">
-            <div className="text-center">
-              <Tag>{t.news.tag}</Tag>
-              <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">{t.news.title}</h2>
-            </div>
-            <ol className="mt-12 space-y-4">
-              {t.news.items.map((n, i) => (
-                <li key={n.version} className={`flex gap-5 rounded-2xl p-5 ring-1 ${i === 0 ? "bg-brand/5 ring-brand/30" : "bg-soft ring-line"}`}>
-                  <div className="w-24 shrink-0">
-                    <p className={`font-bold ${i === 0 ? "text-brand" : "text-ink"}`}>{n.version}</p>
-                    <p className="text-xs text-muted">{n.date}</p>
-                  </div>
-                  <p className="leading-relaxed text-muted">{n.text}</p>
-                </li>
-              ))}
-            </ol>
-          </div>
-        </section>
-
         {/* Licencia */}
         <section id="licencia" className="scroll-mt-10 bg-night py-24 text-white">
           <div className="mx-auto max-w-5xl px-5">
@@ -438,6 +423,10 @@ export function Landing({ lang }: { lang: Lang }) {
             · © 2026 {t.footer.rights} ·{" "}
             <a href={LICENSE_PAGE[lang]} className="hover:text-white">
               {t.nav.license}
+            </a>{" "}
+            ·{" "}
+            <a href={NEWS_PAGE[lang]} className="hover:text-white">
+              {t.nav.news}
             </a>
           </p>
           <a href={HOME[other]} hrefLang={other} className="hover:text-white">
