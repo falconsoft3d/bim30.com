@@ -11,7 +11,7 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.163";
+export const VERSION = "1.0.164";
 
 type Feature = { icon: string; title: string; text: string };
 type Split = { tag: string; title: string; text: string; points: string[]; image: string; alt: string };
@@ -130,6 +130,14 @@ const es: Content = {
       image: "scurve",
       alt: "La curva S con los indicadores de plazo y de coste",
     },
+    {
+      tag: "Certificación",
+      title: "Certifique cada mes lo ejecutado y sepa lo que va a cobrar",
+      text: "Cada certificación guarda lo hecho en su periodo, y BIM30 calcula lo anterior, lo actual y lo a origen de cada partida al precio del presupuesto. El resumen sigue el cierre de la obra y descuenta la retención de garantía hasta el líquido a percibir.",
+      points: ["Escriba lo actual, lo a origen o el %", "Según el avance de la programación o todo lo pendiente", "Informe de la certificación en PDF y Excel"],
+      image: "cert",
+      alt: "La certificación de obra con anterior, actual y a origen",
+    },
   ],
   formats: {
     tag: "Formatos",
@@ -142,7 +150,7 @@ const es: Content = {
       ["Plantilla 2000", "Sí", "Sí", "La tabla PARTIDA, NAT, UNIDAD, DESCRIPCIÓN, MEDICIÓN, PRECIO e IMPORTE, con fórmulas"],
       ["SQLite", "Sí", "Sí", "La obra entera en un archivo para compartir, con la programación y el seguimiento"],
       ["XML de programación", "Sí", "Sí", "Tareas, duraciones, vínculos, restricciones, avance y línea base"],
-      ["Informes PDF y Excel", "—", "Sí", "APU formato estándar y Presupuesto formato estándar, listos para imprimir o seguir en Excel"],
+      ["Informes PDF y Excel", "—", "Sí", "APU formato estándar, Presupuesto formato estándar y Certificación, listos para imprimir o seguir en Excel"],
     ],
   },
   screens: {
@@ -159,6 +167,8 @@ const es: Content = {
       { name: "dark", label: "Modo oscuro" },
       { name: "apu", label: "APU" },
       { name: "apu-report", label: "Informe APU (PDF)" },
+      { name: "cert", label: "Certificación" },
+      { name: "cert-report", label: "Certificación (PDF)" },
       { name: "lock", label: "Bloqueo con PIN" },
     ],
   },
@@ -181,6 +191,7 @@ const es: Content = {
       { q: "¿Cómo comparto una obra con mi equipo?", a: "Guárdela: es un solo archivo SQLite con todo, también la programación y el seguimiento. Quien lo abra con BIM30 ve lo mismo." },
       { q: "¿Puedo traer partidas de una base de precios?", a: "Sí. Abra la base de precios en BC3, o use «Copiar BC3» en la web de la base y pegue la partida en un capítulo: entra con su descompuesto y su texto." },
       { q: "¿Hace análisis de precios unitarios (APU)?", a: "Sí. Cada presupuesto se calcula en estándar o en APU: rendimiento por partida, cuadrilla por línea, herramienta menor y AIU (administración, imprevistos y utilidad). Saca los informes APU y Presupuesto en formato estándar, en PDF o Excel." },
+      { q: "¿Puedo certificar la obra?", a: "Sí. En la pestaña Certificación, cada certificación guarda lo ejecutado en su periodo (a mano, según el avance de la programación o todo lo pendiente) y calcula anterior, actual y a origen, con la retención de garantía y el líquido a percibir. Se imprime en PDF o Excel." },
       { q: "¿Está en inglés?", a: "Sí. La app trae español e inglés; el menú Idioma / Language cambia de uno a otro." },
     ],
   },
@@ -278,6 +289,14 @@ const en: Content = {
       image: "scurve",
       alt: "The S-curve with the time and cost indicators",
     },
+    {
+      tag: "Certification",
+      title: "Certify the work done each month and know what you will be paid",
+      text: "Each certification stores what was done in its period, and BIM30 works out the previous, current and to-date amounts of each item at the budget price. The summary follows the project closing and takes off the retention down to the net amount payable.",
+      points: ["Type the current amount, the amount to date or the %", "From the schedule progress or all that remains", "Certification report as PDF and Excel"],
+      image: "cert",
+      alt: "Work certification with previous, current and to date",
+    },
   ],
   formats: {
     tag: "Formats",
@@ -290,7 +309,7 @@ const en: Content = {
       ["Template 2000", "Yes", "Yes", "The PARTIDA, NAT, UNIDAD, DESCRIPCIÓN, MEDICIÓN, PRECIO and IMPORTE table, with formulas"],
       ["SQLite", "Yes", "Yes", "The whole project in one file to share, with the schedule and the tracking"],
       ["Schedule XML", "Yes", "Yes", "Tasks, durations, links, constraints, progress and baseline"],
-      ["PDF and Excel reports", "—", "Yes", "APU standard format and Budget standard format, ready to print or to keep working in Excel"],
+      ["PDF and Excel reports", "—", "Yes", "APU standard format, Budget standard format and Certification, ready to print or to keep working in Excel"],
     ],
   },
   screens: {
@@ -307,6 +326,8 @@ const en: Content = {
       { name: "dark", label: "Dark mode" },
       { name: "apu", label: "APU" },
       { name: "apu-report", label: "APU report (PDF)" },
+      { name: "cert", label: "Certification" },
+      { name: "cert-report", label: "Certification (PDF)" },
       { name: "lock", label: "PIN lock" },
     ],
   },
@@ -329,6 +350,7 @@ const en: Content = {
       { q: "How do I share a project with my team?", a: "Save it: it is a single SQLite file with everything, the schedule and tracking included. Anyone who opens it with BIM30 sees the same." },
       { q: "Can I bring in items from a price database?", a: "Yes. Open the price database as BC3, or use “Copiar BC3” on the database's website and paste the item into a chapter: it comes in with its breakdown and its text." },
       { q: "Does it do unit price analysis (APU)?", a: "Yes. Each budget is calculated as standard or APU: yield per item, crew per line, minor tools and AIU (administration, contingencies and profit). It produces the APU and Budget reports in standard format, as PDF or Excel." },
+      { q: "Can I certify the work?", a: "Yes. On the Certification tab, each certification stores what was done in its period (by hand, from the schedule progress or all that remains) and works out previous, current and to date, with the retention and the net amount payable. It prints to PDF or Excel." },
       { q: "Is it in English?", a: "Yes. The app comes in Spanish and English; the Idioma / Language menu switches between them." },
     ],
   },
