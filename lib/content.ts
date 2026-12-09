@@ -11,7 +11,7 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.162";
+export const VERSION = "1.0.163";
 
 type Feature = { icon: string; title: string; text: string };
 type Split = { tag: string; title: string; text: string; points: string[]; image: string; alt: string };
@@ -94,7 +94,7 @@ const es: Content = {
       { icon: "database", title: "Banco de precios", text: "Todos los recursos de la obra: cambie un precio y cambia en todas las partidas; suba o baje un tipo entero un porcentaje." },
       { icon: "copy", title: "Copiar entre presupuestos", text: "Varios presupuestos en pestañas: compare, arrastre, copie y pegue capítulos y partidas completos, también desde bases de precios de la web." },
       { icon: "gantt", title: "Programación de obra", text: "Gantt con duraciones por rendimiento, vínculos con desfases, camino crítico, restricciones y calendario con festivos." },
-      { icon: "lock", title: "Modo oscuro y PIN", text: "Claro u oscuro, y una pantalla de bloqueo con PIN para dejar la obra a salvo cuando se levanta de la mesa." },
+      { icon: "lock", title: "Modo oscuro y PIN", text: "Claro u oscuro, y una pantalla de bloqueo con PIN cifrado (PBKDF2-SHA256) para dejar la obra a salvo cuando se levanta de la mesa." },
     ],
   },
   splits: [
@@ -192,7 +192,7 @@ const es: Content = {
     macNote: "Apple Silicon e Intel · macOS 11 o posterior",
     winNote: "Windows 10 y 11 de 64 bits",
     manualTitle: "El manual completo",
-    manualText: "Cada pestaña, cada panel y cada formato, paso a paso y con capturas: 32 páginas.",
+    manualText: "Cada pestaña, cada panel y cada formato, paso a paso y con capturas: 33 páginas.",
     manualEs: "Manual en español (PDF)",
     manualEn: "Manual in English (PDF)",
   },
@@ -242,7 +242,7 @@ const en: Content = {
       { icon: "database", title: "Price bank", text: "Every resource in the project: change a price and it changes in every item; raise or lower a whole kind by a percentage." },
       { icon: "copy", title: "Copy between budgets", text: "Several budgets in tabs: compare, drag, copy and paste whole chapters and items, also from web price databases." },
       { icon: "gantt", title: "Construction scheduling", text: "Gantt with durations from yield, links with lags, critical path, constraints and a calendar with holidays." },
-      { icon: "lock", title: "Dark mode and PIN", text: "Light or dark, and a lock screen with a PIN to keep the project safe when you step away from your desk." },
+      { icon: "lock", title: "Dark mode and PIN", text: "Light or dark, and a lock screen with an encrypted PIN (PBKDF2-SHA256) to keep the project safe when you step away from your desk." },
     ],
   },
   splits: [
@@ -340,7 +340,7 @@ const en: Content = {
     macNote: "Apple Silicon and Intel · macOS 11 or later",
     winNote: "64-bit Windows 10 and 11",
     manualTitle: "The full manual",
-    manualText: "Every tab, every panel and every format, step by step and with screenshots: 32 pages.",
+    manualText: "Every tab, every panel and every format, step by step and with screenshots: 33 pages.",
     manualEs: "Manual en español (PDF)",
     manualEn: "Manual in English (PDF)",
   },
