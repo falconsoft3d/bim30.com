@@ -1,12 +1,5 @@
-import { baseUrl } from 'app/sitemap'
+import type { MetadataRoute } from "next";
 
-export default function robots() {
-  return {
-    rules: [
-      {
-        userAgent: '*',
-      },
-    ],
-    sitemap: `${baseUrl}/sitemap.xml`,
-  }
+export default function robots(): MetadataRoute.Robots {
+  return { rules: [{ userAgent: "*", allow: "/" }], sitemap: "https://www.bim30.com/sitemap.xml" };
 }

@@ -1,42 +1,19 @@
-# Portfolio Blog Starter
+# bim30.com
 
-This is a porfolio site template complete with a blog. Includes:
+La web de **BIM30**, presupuestos y programación de obra para macOS y Windows
+(hecha con DMarlon Studio). Next.js 16 con Tailwind 4; español en `/` e inglés
+en `/en`.
 
-- MDX and Markdown support
-- Optimized for SEO (sitemap, robots, JSON-LD schema)
-- RSS Feed
-- Dynamic OG images
-- Syntax highlighting
-- Tailwind v4
-- Vercel Speed Insights / Web Analytics
-- Geist font
+- Textos: `lib/content.ts` (los dos idiomas, con la versión).
+- Descargas: la release `demos` de github.com/falconsoft3d/dmarlonstudio.com
+  (`cpp_budget-macOS.zip` y `cpp_budget-Windows.zip`).
+- Capturas en `public/shots/<idioma>` y manuales en `public/manual`: salen de
+  la landing de DMarlon Studio (`landing/public/demos/<idioma>/cpp_budget-*.jpg`
+  y `landing/public/docs/apps/cpp_budget-<idioma>.pdf`). Con cada versión de la
+  app, copiarlos de nuevo y subir `VERSION` en `lib/content.ts`.
 
-## Demo
-
-https://portfolio-blog-starter.vercel.app
-
-## How to Use
-
-You can choose from one of the following two methods to use this repository:
-
-### One-Click Deploy
-
-Deploy the example using [Vercel](https://vercel.com?utm_source=github&utm_medium=readme&utm_campaign=vercel-examples):
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/vercel/examples/tree/main/solutions/blog&project-name=blog&repository-name=blog)
-
-### Clone and Deploy
-
-Execute [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app) with [pnpm](https://pnpm.io/installation) to bootstrap the example:
-
-```bash
-pnpm create next-app --example https://github.com/vercel/examples/tree/main/solutions/blog blog
+```sh
+npm install
+npm run dev
+npm run build
 ```
-
-Then, run Next.js in development mode:
-
-```bash
-pnpm dev
-```
-
-Deploy it to the cloud with [Vercel](https://vercel.com/templates) ([Documentation](https://nextjs.org/docs/app/building-your-application/deploying)).

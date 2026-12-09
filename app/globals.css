@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* BIM30: el verde de obra y el amarillo de la señal, sobre blanco. */
+@theme {
+  --color-brand: #15803d;
+  --color-brand-strong: #166534;
+  --color-amber: #facc15;
+  --color-ink: #14201a;
+  --color-muted: #5b6760;
+  --color-line: #dfe5e1;
+  --color-soft: #f2f5f3;
+  --color-night: #0d1712;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--color-ink);
+  background: #fff;
+}
+
+/* El fondo del héroe: una rejilla de plano bajo el degradado. */
+.blueprint {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
