@@ -11,7 +11,7 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.173";
+export const VERSION = "1.0.174";
 /** La página de la licencia y cómo pedir la profesional. */
 export const LICENSE_PAGE: Record<Lang, string> = { es: "/licencia", en: "/en/license" };
 export const LICENSE_TEXT = "/LICENSE.md";
@@ -178,6 +178,14 @@ const es: Content = {
       alt: "La carpeta de una obra en su pestaña, con las páginas, palabras, hojas y fecha de las fotos de cada archivo",
     },
     {
+      tag: "PDF",
+      title: "Anote los planos y las ofertas en PDF",
+      text: "Resalte una partida de una oferta, deje una nota con su comentario en un plano o rodee una cota con un recuadro. Las notas se guardan dentro del mismo PDF, como las de cualquier lector, así que quien lo reciba las ve en Acrobat, Vista Previa o el navegador.",
+      points: ["Resaltar al arrastrar sobre el texto, en cuatro colores", "Notas con comentario y recuadros, con deshacer", "Copiar todas las notas para un correo o un acta"],
+      image: "pdf-notes",
+      alt: "Un presupuesto en PDF con una partida resaltada, una fila en un recuadro verde y una nota con su comentario",
+    },
+    {
       tag: "Documentos",
       title: "Sus Excel en pestañas, junto a la obra",
       text: "Abra los libros de Excel que le mandan (xlsx, xls o CSV) en su propia pestaña, edítelos con sus fórmulas, también en español, y lleve la suma de unas celdas a la medición de una partida. Si el libro cambia, la medición se pone al día.",
@@ -275,6 +283,7 @@ const es: Content = {
       { q: "¿Puedo certificar la obra?", a: "Sí. En la pestaña Certificación, cada certificación guarda lo ejecutado en su periodo (a mano, según el avance de la programación o todo lo pendiente) y calcula anterior, actual y a origen, con la retención de garantía y el líquido a percibir. Se imprime en PDF o Excel." },
       { q: "¿Qué hace el asistente IA?", a: "Es un chat con Claude, la IA de Anthropic, que ve un resumen de la obra abierta (capítulos, partidas, precios y cierre) y la partida elegida. Resume, revisa el presupuesto, explica precios, propone ahorros y redacta textos. Necesita su propia clave API de Anthropic, que se guarda en el Llavero de macOS; el uso se cobra en esa cuenta." },
       { q: "¿Se puede conectar la IA a otras herramientas (MCP)?", a: "Sí. En IA → Servidores MCP añada servidores MCP: los de internet con su URL https (y su token, si lo pide), que conecta la API de Anthropic, o programas de su equipo como en Claude Desktop (también se importan de su configuración). La app pregunta antes de usar cada herramienta de su equipo." },
+      { q: "¿Puedo anotar un PDF y que las notas se vean en otros programas?", a: "Sí. Abra el PDF en su pestaña y use Resaltar, Nota o Recuadro en la cinta de Documentos. Al guardar, las notas quedan dentro del mismo PDF como anotaciones normales: se ven en Acrobat, Vista Previa, Edge o Chrome, y lo que ya tenía el PDF (firmas, formularios) no se toca." },
       { q: "¿Puedo enlazar una partida con una carpeta de mi equipo?", a: "Sí. Elija la partida y pulse Documentos → Enlazar carpeta (o Enlazar archivo). La carpeta no se copia: se abre en su pestaña con lo que dice cada archivo (PDF, Word, PowerPoint, Excel, fotos), se busca en todos sin tildes y, con «Preguntar a la IA», lo que dicen va con su pregunta. El enlace se guarda en la obra y en el BC3." },
       { q: "¿Puedo usar mis Excel?", a: "Sí. En la pestaña Documentos se abren libros xlsx, xls y CSV en su propia pestaña, para editarlos o crear otros. Elija unas celdas y pulse Mediciones → Desde Excel: su suma pasa a la medición de la partida y se pone al día si el libro cambia." },
       { q: "¿Abre PDF?", a: "Sí. Documentos → Abrir documento abre un PDF en su pestaña para leerlo con zoom, buscar en él, copiar el texto de una página y añadirlo a una partida. No hace falta tener instalado ningún lector de PDF." },
@@ -346,6 +355,7 @@ const es: Content = {
     tag: "Novedades",
     title: "Qué cambia en cada versión",
     items: [
+      { version: "1.0.174", date: "9 dic 2026", text: "Anotar un PDF: resaltar el texto al arrastrar, notas con comentario y recuadros en cuatro colores, guardados en el mismo PDF para verlos en cualquier lector; copiar todas las notas." },
       { version: "1.0.173", date: "9 dic 2026", text: "Partidas enlazadas con carpetas y archivos del equipo: la carpeta en su pestaña con lo que dice cada archivo (páginas, palabras, hojas, fecha de las fotos), buscar en todos sin tildes y pasárselo a la IA." },
       { version: "1.0.172", date: "9 dic 2026", text: "Servidores MCP en el asistente IA: herramientas de internet (con el conector de la API) y de su equipo (como en Claude Desktop, con permiso para cada llamada); probar e importar de Claude Desktop." },
       { version: "1.0.171", date: "9 dic 2026", text: "PowerPoint en pestañas: ver, presentar y cambiar el texto de .pptx y .ppsx (y leer .ppt y .pps de 97-2003); Presupuesto en PowerPoint con la portada, los capítulos y el resumen de la obra." },
@@ -474,6 +484,14 @@ const en: Content = {
       alt: "A job folder in its tab, with the pages, words, sheets and photo dates of each file",
     },
     {
+      tag: "PDF",
+      title: "Mark up drawings and quotes in PDF",
+      text: "Highlight an item in a quote, leave a note with a comment on a drawing or draw a box around a dimension. The notes are saved inside the same PDF, like any reader's, so whoever receives it sees them in Acrobat, Preview or the browser.",
+      points: ["Highlight by dragging over the text, in four colors", "Notes with comments and boxes, with undo", "Copy all the notes for an email or meeting minutes"],
+      image: "pdf-notes",
+      alt: "A budget as a PDF with one item highlighted, one row in a green box and a note with its comment",
+    },
+    {
       tag: "Documents",
       title: "Your Excel files in tabs, next to the project",
       text: "Open the Excel workbooks you are sent (xlsx, xls or CSV) in their own tab, edit them with their formulas, in Spanish too, and take the sum of some cells to an item's measurement. If the workbook changes, the measurement updates.",
@@ -571,6 +589,7 @@ const en: Content = {
       { q: "Can I certify the work?", a: "Yes. On the Certification tab, each certification stores what was done in its period (by hand, from the schedule progress or all that remains) and works out previous, current and to date, with the retention and the net amount payable. It prints to PDF or Excel." },
       { q: "What does the AI assistant do?", a: "It is a chat with Claude, Anthropic's AI, which sees a summary of the open project (chapters, items, prices and closing) and the selected item. It summarizes, reviews the budget, explains prices, suggests savings and writes texts. It needs your own Anthropic API key, which is saved in the macOS Keychain; usage is billed to that account." },
       { q: "Can the AI connect to other tools (MCP)?", a: "Yes. In AI → MCP servers add MCP servers: internet ones with their https URL (and token, if required), which the Anthropic API connects, or programs on your computer as in Claude Desktop (they can also be imported from its configuration). The app asks before using each tool on your computer." },
+      { q: "Can I annotate a PDF and have the notes show in other programs?", a: "Yes. Open the PDF in its tab and use Highlight, Note or Box on the Documents ribbon. When you save, the notes stay inside the same PDF as standard annotations: they show in Acrobat, Preview, Edge or Chrome, and what the PDF already had (signatures, forms) is not touched." },
       { q: "Can I link an item to a folder on my computer?", a: "Yes. Select the item and press Documents → Link folder (or Link file). The folder is not copied: it opens in its tab with what each file says (PDF, Word, PowerPoint, Excel, photos), you can search them all ignoring accents and, with «Ask the AI», what they say goes with your question. The link is saved in the project and in BC3." },
       { q: "Can I use my Excel files?", a: "Yes. The Documents tab opens xlsx, xls and CSV workbooks in their own tab, to edit them or create new ones. Select some cells and press Measurements → From Excel: their sum goes to the item's measurement and updates if the workbook changes." },
       { q: "Does it open PDFs?", a: "Yes. Documents → Open document opens a PDF in its tab to read it with zoom, search it, copy a page's text and add it to an item. No PDF reader needs to be installed." },
@@ -642,6 +661,7 @@ const en: Content = {
     tag: "What's new",
     title: "What changes in each version",
     items: [
+      { version: "1.0.174", date: "Dec 9, 2026", text: "Annotate a PDF: highlight text by dragging, notes with comments and boxes in four colors, saved in the same PDF so any reader shows them; copy all the notes." },
       { version: "1.0.173", date: "Dec 9, 2026", text: "Items linked to folders and files on your computer: the folder in its tab with what each file says (pages, words, sheets, photo dates), search them all ignoring accents and give them to the AI." },
       { version: "1.0.172", date: "Dec 9, 2026", text: "MCP servers in the AI assistant: tools on the internet (through the API connector) and on your computer (as in Claude Desktop, with permission for each call); test them and import from Claude Desktop." },
       { version: "1.0.171", date: "Dec 9, 2026", text: "PowerPoint in tabs: view, present and change the text of .pptx and .ppsx files (and read 97-2003 .ppt and .pps); Budget in PowerPoint with the project's cover, chapters and summary." },
