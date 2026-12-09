@@ -11,7 +11,7 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.179";
+export const VERSION = "1.0.180";
 /** La página de la licencia y cómo pedir la profesional. */
 export const LICENSE_PAGE: Record<Lang, string> = { es: "/licencia", en: "/en/license" };
 export const NEWS_PAGE: Record<Lang, string> = { es: "/novedades", en: "/en/news" };
@@ -359,6 +359,7 @@ const es: Content = {
     lead: "BIM30 sale con una versión nueva cada vez que mejora algo. Aquí está lo que trae cada una, de la más reciente a la más antigua; la app y el manual de la descarga siempre son los de la última.",
     back: "Volver a BIM30",
     items: [
+      { version: "1.0.180", date: "9 dic 2026", text: "Nuevo pregunta qué crear: presupuesto, documento de Word, hoja de cálculo, PDF en blanco, imagen o presentación, cada uno en su pestaña." },
       { version: "1.0.179", date: "9 dic 2026", text: "Clic derecho en el árbol con su menú (abrir, nuevo, copiar, cortar, pegar, subir, bajar, eliminar…) y sin la barra del buscador: el candado y el usuario, junto a las pestañas de la cinta." },
       { version: "1.0.178", date: "9 dic 2026", text: "Ya no abre presupuestos por su cuenta: al arrancar o al cerrar el último, una pantalla de inicio para crear uno, abrir uno, el ejemplo o un documento." },
       { version: "1.0.177", date: "9 dic 2026", text: "La tabla nunca cambia de columnas: las mismas y con los mismos títulos en capítulos y partidas. La cantidad, abajo en la cabecera del panel de mediciones." },
@@ -673,6 +674,7 @@ const en: Content = {
     lead: "BIM30 gets a new version every time something improves. Here is what each one brings, newest first; the app and the manual you download are always the latest.",
     back: "Back to BIM30",
     items: [
+      { version: "1.0.180", date: "Dec 9, 2026", text: "New asks what to create: budget, Word document, spreadsheet, blank PDF, image or presentation, each in its own tab." },
       { version: "1.0.179", date: "Dec 9, 2026", text: "Right-click menu in the tree (open, new, copy, cut, paste, move, delete…) and no search bar: the padlock and the user sit next to the ribbon tabs." },
       { version: "1.0.178", date: "Dec 9, 2026", text: "It no longer opens budgets on its own: on startup or after closing the last one, a start screen to create one, open one, the sample or a document." },
       { version: "1.0.177", date: "Dec 9, 2026", text: "The table never changes its columns: the same ones with the same titles in chapters and items. The quantity, below in the header of the measurements panel." },
