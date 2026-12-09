@@ -11,7 +11,7 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.171";
+export const VERSION = "1.0.172";
 /** La página de la licencia y cómo pedir la profesional. */
 export const LICENSE_PAGE: Record<Lang, string> = { es: "/licencia", en: "/en/license" };
 export const LICENSE_TEXT = "/LICENSE.md";
@@ -162,6 +162,14 @@ const es: Content = {
       alt: "El asistente IA resumiendo la obra con sus capítulos e importes",
     },
     {
+      tag: "MCP",
+      title: "La IA, conectada a sus herramientas",
+      text: "Con servidores MCP, la IA consulta lo que no está en la obra: la tarifa de un proveedor, su ERP, una base de precios o las carpetas de las obras. Los de internet se conectan con una URL; los de su equipo son programas, como en Claude Desktop, y la app pregunta antes de cada llamada.",
+      points: ["Servidores en internet (https) o en su equipo (un programa)", "Probar cada servidor e importar los de Claude Desktop", "Permiso antes de cada herramienta de su equipo"],
+      image: "ai-mcp",
+      alt: "El asistente IA comparando el precio de una partida con la tarifa de un proveedor a través de un servidor MCP",
+    },
+    {
       tag: "Documentos",
       title: "Sus Excel en pestañas, junto a la obra",
       text: "Abra los libros de Excel que le mandan (xlsx, xls o CSV) en su propia pestaña, edítelos con sus fórmulas, también en español, y lleve la suma de unas celdas a la medición de una partida. Si el libro cambia, la medición se pone al día.",
@@ -258,6 +266,7 @@ const es: Content = {
       { q: "¿Hace análisis de precios unitarios (APU)?", a: "Sí. Cada presupuesto se calcula en estándar o en APU: rendimiento por partida, cuadrilla por línea, herramienta menor y AIU (administración, imprevistos y utilidad). Saca los informes APU y Presupuesto en formato estándar, en PDF o Excel." },
       { q: "¿Puedo certificar la obra?", a: "Sí. En la pestaña Certificación, cada certificación guarda lo ejecutado en su periodo (a mano, según el avance de la programación o todo lo pendiente) y calcula anterior, actual y a origen, con la retención de garantía y el líquido a percibir. Se imprime en PDF o Excel." },
       { q: "¿Qué hace el asistente IA?", a: "Es un chat con Claude, la IA de Anthropic, que ve un resumen de la obra abierta (capítulos, partidas, precios y cierre) y la partida elegida. Resume, revisa el presupuesto, explica precios, propone ahorros y redacta textos. Necesita su propia clave API de Anthropic, que se guarda en el Llavero de macOS; el uso se cobra en esa cuenta." },
+      { q: "¿Se puede conectar la IA a otras herramientas (MCP)?", a: "Sí. En IA → Servidores MCP añada servidores MCP: los de internet con su URL https (y su token, si lo pide), que conecta la API de Anthropic, o programas de su equipo como en Claude Desktop (también se importan de su configuración). La app pregunta antes de usar cada herramienta de su equipo." },
       { q: "¿Puedo usar mis Excel?", a: "Sí. En la pestaña Documentos se abren libros xlsx, xls y CSV en su propia pestaña, para editarlos o crear otros. Elija unas celdas y pulse Mediciones → Desde Excel: su suma pasa a la medición de la partida y se pone al día si el libro cambia." },
       { q: "¿Abre PDF?", a: "Sí. Documentos → Abrir documento abre un PDF en su pestaña para leerlo con zoom, buscar en él, copiar el texto de una página y añadirlo a una partida. No hace falta tener instalado ningún lector de PDF." },
       { q: "¿Abre documentos de Word?", a: "Sí. Abre, edita y crea .docx en su pestaña (negrita, títulos, listas, tablas…), y lee los .doc de Word 97-2003, que se guardan como .docx. Informes → Presupuesto en Word hace el documento de la obra. No hace falta tener Word instalado." },
@@ -328,6 +337,7 @@ const es: Content = {
     tag: "Novedades",
     title: "Qué cambia en cada versión",
     items: [
+      { version: "1.0.172", date: "9 dic 2026", text: "Servidores MCP en el asistente IA: herramientas de internet (con el conector de la API) y de su equipo (como en Claude Desktop, con permiso para cada llamada); probar e importar de Claude Desktop." },
       { version: "1.0.171", date: "9 dic 2026", text: "PowerPoint en pestañas: ver, presentar y cambiar el texto de .pptx y .ppsx (y leer .ppt y .pps de 97-2003); Presupuesto en PowerPoint con la portada, los capítulos y el resumen de la obra." },
       { version: "1.0.170", date: "9 dic 2026", text: "Word en pestañas: abrir, editar y crear .docx (y leer .doc), con formato, títulos, listas, tablas y saltos de página; Presupuesto en Word con los capítulos y el cierre de la obra." },
       { version: "1.0.169", date: "9 dic 2026", text: "PDF en pestañas: leerlos con zoom, buscar sin mayúsculas ni tildes, copiar el texto de la página y añadirlos a la partida, también en BC3." },
@@ -438,6 +448,14 @@ const en: Content = {
       alt: "The AI assistant summarizing the project with its chapters and amounts",
     },
     {
+      tag: "MCP",
+      title: "The AI, connected to your tools",
+      text: "With MCP servers, the AI checks what is not in the project: a supplier's price list, your ERP, a price database or the project folders. Internet ones connect with a URL; the ones on your computer are programs, as in Claude Desktop, and the app asks before each call.",
+      points: ["Servers on the internet (https) or on your computer (a program)", "Test each server and import the ones from Claude Desktop", "Permission before each tool on your computer"],
+      image: "ai-mcp",
+      alt: "The AI assistant comparing an item's price with a supplier's price list through an MCP server",
+    },
+    {
       tag: "Documents",
       title: "Your Excel files in tabs, next to the project",
       text: "Open the Excel workbooks you are sent (xlsx, xls or CSV) in their own tab, edit them with their formulas, in Spanish too, and take the sum of some cells to an item's measurement. If the workbook changes, the measurement updates.",
@@ -534,6 +552,7 @@ const en: Content = {
       { q: "Does it do unit price analysis (APU)?", a: "Yes. Each budget is calculated as standard or APU: yield per item, crew per line, minor tools and AIU (administration, contingencies and profit). It produces the APU and Budget reports in standard format, as PDF or Excel." },
       { q: "Can I certify the work?", a: "Yes. On the Certification tab, each certification stores what was done in its period (by hand, from the schedule progress or all that remains) and works out previous, current and to date, with the retention and the net amount payable. It prints to PDF or Excel." },
       { q: "What does the AI assistant do?", a: "It is a chat with Claude, Anthropic's AI, which sees a summary of the open project (chapters, items, prices and closing) and the selected item. It summarizes, reviews the budget, explains prices, suggests savings and writes texts. It needs your own Anthropic API key, which is saved in the macOS Keychain; usage is billed to that account." },
+      { q: "Can the AI connect to other tools (MCP)?", a: "Yes. In AI → MCP servers add MCP servers: internet ones with their https URL (and token, if required), which the Anthropic API connects, or programs on your computer as in Claude Desktop (they can also be imported from its configuration). The app asks before using each tool on your computer." },
       { q: "Can I use my Excel files?", a: "Yes. The Documents tab opens xlsx, xls and CSV workbooks in their own tab, to edit them or create new ones. Select some cells and press Measurements → From Excel: their sum goes to the item's measurement and updates if the workbook changes." },
       { q: "Does it open PDFs?", a: "Yes. Documents → Open document opens a PDF in its tab to read it with zoom, search it, copy a page's text and add it to an item. No PDF reader needs to be installed." },
       { q: "Does it open Word documents?", a: "Yes. It opens, edits and creates .docx files in their tab (bold, headings, lists, tables…), and reads Word 97-2003 .doc files, which are saved as .docx. Reports → Budget in Word makes the project's document. Word does not need to be installed." },
@@ -604,6 +623,7 @@ const en: Content = {
     tag: "What's new",
     title: "What changes in each version",
     items: [
+      { version: "1.0.172", date: "Dec 9, 2026", text: "MCP servers in the AI assistant: tools on the internet (through the API connector) and on your computer (as in Claude Desktop, with permission for each call); test them and import from Claude Desktop." },
       { version: "1.0.171", date: "Dec 9, 2026", text: "PowerPoint in tabs: view, present and change the text of .pptx and .ppsx files (and read 97-2003 .ppt and .pps); Budget in PowerPoint with the project's cover, chapters and summary." },
       { version: "1.0.170", date: "Dec 9, 2026", text: "Word in tabs: open, edit and create .docx (and read .doc), with formatting, headings, lists, tables and page breaks; Budget in Word with the project's chapters and closing." },
       { version: "1.0.169", date: "Dec 9, 2026", text: "PDFs in tabs: read them with zoom, search ignoring case and accents, copy the page's text and add them to the item, in BC3 too." },
