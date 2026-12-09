@@ -11,7 +11,7 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.168";
+export const VERSION = "1.0.169";
 /** La página de la licencia y cómo pedir la profesional. */
 export const LICENSE_PAGE: Record<Lang, string> = { es: "/licencia", en: "/en/license" };
 export const LICENSE_TEXT = "/LICENSE.md";
@@ -172,10 +172,18 @@ const es: Content = {
     {
       tag: "Fotos de obra",
       title: "Cada partida con sus fotos y planos",
-      text: "Abra fotos y planos en su pestaña, gírelos, recórtelos o cambie su tamaño, y añádalos a la partida: abajo, en la pestaña Imágenes, quedan en miniatura y se abren con doble clic. Viajan con la obra en SQLite y en BC3.",
+      text: "Abra fotos y planos en su pestaña, gírelos, recórtelos o cambie su tamaño, y añádalos a la partida: abajo, en la pestaña Imágenes y PDF, quedan en miniatura y se abren con doble clic. Viajan con la obra en SQLite y en BC3.",
       points: ["PNG, JPEG, BMP y GIF, derechas como las hizo el móvil", "Recortar, girar, voltear y cambiar el tamaño, con deshacer", "Guardar en PNG o JPEG"],
       image: "item-pics",
-      alt: "La pestaña Imágenes de una partida con una foto de la obra",
+      alt: "La pestaña Imágenes y PDF de una partida con el presupuesto en PDF y una foto de la obra",
+    },
+    {
+      tag: "PDF",
+      title: "Lea los PDF sin salir de la obra",
+      text: "Fichas técnicas, planos, pliegos u ofertas: ábralos en su pestaña, busque una palabra en todo el PDF, copie el texto de la página y añádalos a la partida, junto a sus fotos.",
+      points: ["Buscar sin mayúsculas ni tildes, con lo encontrado recuadrado", "Copiar el texto de una página para la memoria o un correo", "El PDF viaja con la obra en SQLite y en BC3"],
+      image: "pdf",
+      alt: "El presupuesto en PDF abierto en su pestaña con una palabra buscada recuadrada",
     },
   ],
   formats: {
@@ -235,6 +243,7 @@ const es: Content = {
       { q: "¿Puedo certificar la obra?", a: "Sí. En la pestaña Certificación, cada certificación guarda lo ejecutado en su periodo (a mano, según el avance de la programación o todo lo pendiente) y calcula anterior, actual y a origen, con la retención de garantía y el líquido a percibir. Se imprime en PDF o Excel." },
       { q: "¿Qué hace el asistente IA?", a: "Es un chat con Claude, la IA de Anthropic, que ve un resumen de la obra abierta (capítulos, partidas, precios y cierre) y la partida elegida. Resume, revisa el presupuesto, explica precios, propone ahorros y redacta textos. Necesita su propia clave API de Anthropic, que se guarda en el Llavero de macOS; el uso se cobra en esa cuenta." },
       { q: "¿Puedo usar mis Excel?", a: "Sí. En la pestaña Documentos se abren libros xlsx, xls y CSV en su propia pestaña, para editarlos o crear otros. Elija unas celdas y pulse Mediciones → Desde Excel: su suma pasa a la medición de la partida y se pone al día si el libro cambia." },
+      { q: "¿Abre PDF?", a: "Sí. Documentos → Abrir documento abre un PDF en su pestaña para leerlo con zoom, buscar en él, copiar el texto de una página y añadirlo a una partida. No hace falta tener instalado ningún lector de PDF." },
       { q: "¿Es gratis?", a: "Para aprender, enseñar, investigar y uso no comercial, sí, con todas las funciones. Para el trabajo profesional (presupuestos para clientes, su empresa o como autónomo) necesita la licencia profesional, que se activa con una clave en Ayuda → Licencia…." },
       { q: "¿Está en inglés?", a: "Sí. La app trae español e inglés; el menú Idioma / Language cambia de uno a otro." },
     ],
@@ -301,6 +310,7 @@ const es: Content = {
     tag: "Novedades",
     title: "Qué cambia en cada versión",
     items: [
+      { version: "1.0.169", date: "9 dic 2026", text: "PDF en pestañas: leerlos con zoom, buscar sin mayúsculas ni tildes, copiar el texto de la página y añadirlos a la partida, también en BC3." },
       { version: "1.0.168", date: "9 dic 2026", text: "Imágenes en pestañas: ver con zoom, girar, voltear, recortar, cambiar el tamaño y guardar en PNG o JPEG; fotos y planos en cada partida, también en BC3." },
       { version: "1.0.167", date: "9 dic 2026", text: "Documentos: libros de Excel (xlsx, xls y CSV) en pestañas junto a la obra, para abrirlos, editarlos y crearlos, y mediciones vinculadas a la suma de unas celdas que se ponen al día si cambia el libro." },
       { version: "1.0.166", date: "9 dic 2026", text: "Licencia: gratis para aprender y uso no comercial; licencia profesional con una clave firmada que se activa en Ayuda → Licencia…, sin conexión. La versión de la app se ve entre paréntesis en el título." },
@@ -418,10 +428,18 @@ const en: Content = {
     {
       tag: "Site photos",
       title: "Each item with its photos and drawings",
-      text: "Open photos and drawings in their tab, rotate, crop or resize them, and add them to the item: at the bottom, on the Pictures tab, they stay as thumbnails and open with a double-click. They travel with the project in SQLite and in BC3.",
+      text: "Open photos and drawings in their tab, rotate, crop or resize them, and add them to the item: at the bottom, on the Pictures and PDFs tab, they stay as thumbnails and open with a double-click. They travel with the project in SQLite and in BC3.",
       points: ["PNG, JPEG, BMP and GIF, upright as the phone took them", "Crop, rotate, flip and resize, with undo", "Save as PNG or JPEG"],
       image: "item-pics",
-      alt: "An item's Pictures tab with a site photo",
+      alt: "An item's Pictures and PDFs tab with the budget as a PDF and a site photo",
+    },
+    {
+      tag: "PDF",
+      title: "Read PDFs without leaving the project",
+      text: "Data sheets, drawings, specifications or quotes: open them in their tab, search a word in the whole PDF, copy the page's text and add them to the item, next to its photos.",
+      points: ["Search ignoring case and accents, with the matches boxed", "Copy a page's text for the report or an email", "The PDF travels with the project in SQLite and in BC3"],
+      image: "pdf",
+      alt: "The budget as a PDF open in its tab with a searched word boxed",
     },
   ],
   formats: {
@@ -481,6 +499,7 @@ const en: Content = {
       { q: "Can I certify the work?", a: "Yes. On the Certification tab, each certification stores what was done in its period (by hand, from the schedule progress or all that remains) and works out previous, current and to date, with the retention and the net amount payable. It prints to PDF or Excel." },
       { q: "What does the AI assistant do?", a: "It is a chat with Claude, Anthropic's AI, which sees a summary of the open project (chapters, items, prices and closing) and the selected item. It summarizes, reviews the budget, explains prices, suggests savings and writes texts. It needs your own Anthropic API key, which is saved in the macOS Keychain; usage is billed to that account." },
       { q: "Can I use my Excel files?", a: "Yes. The Documents tab opens xlsx, xls and CSV workbooks in their own tab, to edit them or create new ones. Select some cells and press Measurements → From Excel: their sum goes to the item's measurement and updates if the workbook changes." },
+      { q: "Does it open PDFs?", a: "Yes. Documents → Open document opens a PDF in its tab to read it with zoom, search it, copy a page's text and add it to an item. No PDF reader needs to be installed." },
       { q: "Is it free?", a: "For learning, teaching, research and non-commercial use, yes, with every feature. For professional work (budgets for clients, your company or as a freelancer) you need the professional license, activated with a key in Help → License…." },
       { q: "Is it in English?", a: "Yes. The app comes in Spanish and English; the Idioma / Language menu switches between them." },
     ],
@@ -547,6 +566,7 @@ const en: Content = {
     tag: "What's new",
     title: "What changes in each version",
     items: [
+      { version: "1.0.169", date: "Dec 9, 2026", text: "PDFs in tabs: read them with zoom, search ignoring case and accents, copy the page's text and add them to the item, in BC3 too." },
       { version: "1.0.168", date: "Dec 9, 2026", text: "Images in tabs: zoom, rotate, flip, crop, resize and save as PNG or JPEG; photos and drawings on each item, in BC3 too." },
       { version: "1.0.167", date: "Dec 9, 2026", text: "Documents: Excel workbooks (xlsx, xls and CSV) in tabs next to the project, to open, edit and create them, and measurements linked to the sum of some cells that update when the workbook changes." },
       { version: "1.0.166", date: "Dec 9, 2026", text: "License: free for learning and non-commercial use; a professional license with a signed key, activated offline in Help → License…. The app version shows in brackets in the title." },
