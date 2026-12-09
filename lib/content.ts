@@ -11,7 +11,7 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.166";
+export const VERSION = "1.0.167";
 /** La página de la licencia y cómo pedir la profesional. */
 export const LICENSE_PAGE: Record<Lang, string> = { es: "/licencia", en: "/en/license" };
 export const LICENSE_TEXT = "/LICENSE.md";
@@ -161,6 +161,14 @@ const es: Content = {
       image: "ai",
       alt: "El asistente IA resumiendo la obra con sus capítulos e importes",
     },
+    {
+      tag: "Documentos",
+      title: "Sus Excel en pestañas, junto a la obra",
+      text: "Abra los libros de Excel que le mandan (xlsx, xls o CSV) en su propia pestaña, edítelos con sus fórmulas, también en español, y lleve la suma de unas celdas a la medición de una partida. Si el libro cambia, la medición se pone al día.",
+      points: ["Barra de fórmulas, autosuma y copiar y pegar con Excel", "Las fórmulas de los Excel de obras reales dan lo mismo que en Excel", "Mediciones vinculadas a unas celdas, guardadas con la obra"],
+      image: "book",
+      alt: "Un libro de Excel abierto en su pestaña con cuatro celdas elegidas y su suma",
+    },
   ],
   formats: {
     tag: "Formatos",
@@ -210,7 +218,7 @@ const es: Content = {
     tag: "Preguntas",
     title: "Preguntas frecuentes",
     items: [
-      { q: "¿Cuánto cuesta?", a: "Nada. Se descarga y se usa sin cuentas, sin suscripción y sin conexión a internet." },
+      { q: "¿Cuánto cuesta?", a: "Para aprender y para uso no comercial, nada: se descarga y se usa sin cuentas, sin suscripción y sin conexión a internet. El uso profesional necesita la licencia profesional (vea Licencia)." },
       { q: "¿En qué sistemas funciona?", a: "En macOS (Apple Silicon e Intel) y en Windows 10 y 11 de 64 bits. Es una app nativa: abre al momento y ocupa unos pocos megas." },
       { q: "¿Puedo abrir mis presupuestos de otros programas?", a: "Sí, si los exporta en BC3 (FIEBDC-3), el formato estándar del sector, o en Excel. BIM30 recalcula todo desde los recursos con el mismo redondeo y el total sale al céntimo." },
       { q: "¿Cómo comparto una obra con mi equipo?", a: "Guárdela: es un solo archivo SQLite con todo, también la programación y el seguimiento. Quien lo abra con BIM30 ve lo mismo." },
@@ -218,6 +226,7 @@ const es: Content = {
       { q: "¿Hace análisis de precios unitarios (APU)?", a: "Sí. Cada presupuesto se calcula en estándar o en APU: rendimiento por partida, cuadrilla por línea, herramienta menor y AIU (administración, imprevistos y utilidad). Saca los informes APU y Presupuesto en formato estándar, en PDF o Excel." },
       { q: "¿Puedo certificar la obra?", a: "Sí. En la pestaña Certificación, cada certificación guarda lo ejecutado en su periodo (a mano, según el avance de la programación o todo lo pendiente) y calcula anterior, actual y a origen, con la retención de garantía y el líquido a percibir. Se imprime en PDF o Excel." },
       { q: "¿Qué hace el asistente IA?", a: "Es un chat con Claude, la IA de Anthropic, que ve un resumen de la obra abierta (capítulos, partidas, precios y cierre) y la partida elegida. Resume, revisa el presupuesto, explica precios, propone ahorros y redacta textos. Necesita su propia clave API de Anthropic, que se guarda en el Llavero de macOS; el uso se cobra en esa cuenta." },
+      { q: "¿Puedo usar mis Excel?", a: "Sí. En la pestaña Documentos se abren libros xlsx, xls y CSV en su propia pestaña, para editarlos o crear otros. Elija unas celdas y pulse Mediciones → Desde Excel: su suma pasa a la medición de la partida y se pone al día si el libro cambia." },
       { q: "¿Es gratis?", a: "Para aprender, enseñar, investigar y uso no comercial, sí, con todas las funciones. Para el trabajo profesional (presupuestos para clientes, su empresa o como autónomo) necesita la licencia profesional, que se activa con una clave en Ayuda → Licencia…." },
       { q: "¿Está en inglés?", a: "Sí. La app trae español e inglés; el menú Idioma / Language cambia de uno a otro." },
     ],
@@ -284,6 +293,7 @@ const es: Content = {
     tag: "Novedades",
     title: "Qué cambia en cada versión",
     items: [
+      { version: "1.0.167", date: "9 dic 2026", text: "Documentos: libros de Excel (xlsx, xls y CSV) en pestañas junto a la obra, para abrirlos, editarlos y crearlos, y mediciones vinculadas a la suma de unas celdas que se ponen al día si cambia el libro." },
       { version: "1.0.166", date: "9 dic 2026", text: "Licencia: gratis para aprender y uso no comercial; licencia profesional con una clave firmada que se activa en Ayuda → Licencia…, sin conexión. La versión de la app se ve entre paréntesis en el título." },
       { version: "1.0.165", date: "9 dic 2026", text: "Asistente IA: un chat con Claude que conoce la obra abierta para resumirla, revisarla, explicar partidas, proponer ahorros y redactar la memoria." },
       { version: "1.0.164", date: "9 dic 2026", text: "Certificación de obra por periodos (anterior, actual y a origen) con retención de garantía e informe en PDF y Excel." },
@@ -296,7 +306,7 @@ const en: Content = {
   meta: {
     title: "BIM30 · Construction budgets and scheduling for macOS and Windows",
     description:
-      "BIM30 budgets a construction project and schedules it: chapters, items, breakdowns, BIM measurements, margins, Gantt, critical path and earned value. It imports and exports BC3, BIM30 Excel and Template 2000, with the project in SQLite. Free for macOS and Windows.",
+      "BIM30 budgets a construction project and schedules it: chapters, items, breakdowns, BIM measurements, margins, Gantt, critical path and earned value. It imports and exports BC3, BIM30 Excel and Template 2000, with the project in SQLite. Free for learning; a professional license for business use. For macOS and Windows.",
   },
   nav: {
     features: "Features",
@@ -388,6 +398,14 @@ const en: Content = {
       image: "ai",
       alt: "The AI assistant summarizing the project with its chapters and amounts",
     },
+    {
+      tag: "Documents",
+      title: "Your Excel files in tabs, next to the project",
+      text: "Open the Excel workbooks you are sent (xlsx, xls or CSV) in their own tab, edit them with their formulas, in Spanish too, and take the sum of some cells to an item's measurement. If the workbook changes, the measurement updates.",
+      points: ["Formula bar, AutoSum and copy and paste with Excel", "Formulas in the Excel files of real projects give the same results as in Excel", "Measurements linked to cells, saved with the project"],
+      image: "book",
+      alt: "An Excel workbook open in its tab with four cells selected and their sum",
+    },
   ],
   formats: {
     tag: "Formats",
@@ -437,7 +455,7 @@ const en: Content = {
     tag: "FAQ",
     title: "Frequently asked questions",
     items: [
-      { q: "How much does it cost?", a: "Nothing. Download it and use it with no account, no subscription and no internet connection." },
+      { q: "How much does it cost?", a: "For learning and non-commercial use, nothing: download it and use it with no account, no subscription and no internet connection. Professional use needs the professional license (see License)." },
       { q: "Which systems does it run on?", a: "macOS (Apple Silicon and Intel) and 64-bit Windows 10 and 11. It is a native app: it opens at once and takes a few megabytes." },
       { q: "Can I open my budgets from other programs?", a: "Yes, if you export them as BC3 (FIEBDC-3), the industry standard format, or as Excel. BIM30 recalculates everything from the resources with the same rounding and the total comes out to the cent." },
       { q: "How do I share a project with my team?", a: "Save it: it is a single SQLite file with everything, the schedule and tracking included. Anyone who opens it with BIM30 sees the same." },
@@ -445,6 +463,7 @@ const en: Content = {
       { q: "Does it do unit price analysis (APU)?", a: "Yes. Each budget is calculated as standard or APU: yield per item, crew per line, minor tools and AIU (administration, contingencies and profit). It produces the APU and Budget reports in standard format, as PDF or Excel." },
       { q: "Can I certify the work?", a: "Yes. On the Certification tab, each certification stores what was done in its period (by hand, from the schedule progress or all that remains) and works out previous, current and to date, with the retention and the net amount payable. It prints to PDF or Excel." },
       { q: "What does the AI assistant do?", a: "It is a chat with Claude, Anthropic's AI, which sees a summary of the open project (chapters, items, prices and closing) and the selected item. It summarizes, reviews the budget, explains prices, suggests savings and writes texts. It needs your own Anthropic API key, which is saved in the macOS Keychain; usage is billed to that account." },
+      { q: "Can I use my Excel files?", a: "Yes. The Documents tab opens xlsx, xls and CSV workbooks in their own tab, to edit them or create new ones. Select some cells and press Measurements → From Excel: their sum goes to the item's measurement and updates if the workbook changes." },
       { q: "Is it free?", a: "For learning, teaching, research and non-commercial use, yes, with every feature. For professional work (budgets for clients, your company or as a freelancer) you need the professional license, activated with a key in Help → License…." },
       { q: "Is it in English?", a: "Yes. The app comes in Spanish and English; the Idioma / Language menu switches between them." },
     ],
@@ -511,6 +530,7 @@ const en: Content = {
     tag: "What's new",
     title: "What changes in each version",
     items: [
+      { version: "1.0.167", date: "Dec 9, 2026", text: "Documents: Excel workbooks (xlsx, xls and CSV) in tabs next to the project, to open, edit and create them, and measurements linked to the sum of some cells that update when the workbook changes." },
       { version: "1.0.166", date: "Dec 9, 2026", text: "License: free for learning and non-commercial use; a professional license with a signed key, activated offline in Help → License…. The app version shows in brackets in the title." },
       { version: "1.0.165", date: "Dec 9, 2026", text: "AI assistant: a chat with Claude that knows the open project to summarize it, review it, explain items, suggest savings and write the report." },
       { version: "1.0.164", date: "Dec 9, 2026", text: "Work certification by periods (previous, current and to date) with retention, and a PDF and Excel report." },
