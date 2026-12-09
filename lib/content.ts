@@ -11,7 +11,7 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.167";
+export const VERSION = "1.0.168";
 /** La página de la licencia y cómo pedir la profesional. */
 export const LICENSE_PAGE: Record<Lang, string> = { es: "/licencia", en: "/en/license" };
 export const LICENSE_TEXT = "/LICENSE.md";
@@ -169,6 +169,14 @@ const es: Content = {
       image: "book",
       alt: "Un libro de Excel abierto en su pestaña con cuatro celdas elegidas y su suma",
     },
+    {
+      tag: "Fotos de obra",
+      title: "Cada partida con sus fotos y planos",
+      text: "Abra fotos y planos en su pestaña, gírelos, recórtelos o cambie su tamaño, y añádalos a la partida: abajo, en la pestaña Imágenes, quedan en miniatura y se abren con doble clic. Viajan con la obra en SQLite y en BC3.",
+      points: ["PNG, JPEG, BMP y GIF, derechas como las hizo el móvil", "Recortar, girar, voltear y cambiar el tamaño, con deshacer", "Guardar en PNG o JPEG"],
+      image: "item-pics",
+      alt: "La pestaña Imágenes de una partida con una foto de la obra",
+    },
   ],
   formats: {
     tag: "Formatos",
@@ -293,6 +301,7 @@ const es: Content = {
     tag: "Novedades",
     title: "Qué cambia en cada versión",
     items: [
+      { version: "1.0.168", date: "9 dic 2026", text: "Imágenes en pestañas: ver con zoom, girar, voltear, recortar, cambiar el tamaño y guardar en PNG o JPEG; fotos y planos en cada partida, también en BC3." },
       { version: "1.0.167", date: "9 dic 2026", text: "Documentos: libros de Excel (xlsx, xls y CSV) en pestañas junto a la obra, para abrirlos, editarlos y crearlos, y mediciones vinculadas a la suma de unas celdas que se ponen al día si cambia el libro." },
       { version: "1.0.166", date: "9 dic 2026", text: "Licencia: gratis para aprender y uso no comercial; licencia profesional con una clave firmada que se activa en Ayuda → Licencia…, sin conexión. La versión de la app se ve entre paréntesis en el título." },
       { version: "1.0.165", date: "9 dic 2026", text: "Asistente IA: un chat con Claude que conoce la obra abierta para resumirla, revisarla, explicar partidas, proponer ahorros y redactar la memoria." },
@@ -405,6 +414,14 @@ const en: Content = {
       points: ["Formula bar, AutoSum and copy and paste with Excel", "Formulas in the Excel files of real projects give the same results as in Excel", "Measurements linked to cells, saved with the project"],
       image: "book",
       alt: "An Excel workbook open in its tab with four cells selected and their sum",
+    },
+    {
+      tag: "Site photos",
+      title: "Each item with its photos and drawings",
+      text: "Open photos and drawings in their tab, rotate, crop or resize them, and add them to the item: at the bottom, on the Pictures tab, they stay as thumbnails and open with a double-click. They travel with the project in SQLite and in BC3.",
+      points: ["PNG, JPEG, BMP and GIF, upright as the phone took them", "Crop, rotate, flip and resize, with undo", "Save as PNG or JPEG"],
+      image: "item-pics",
+      alt: "An item's Pictures tab with a site photo",
     },
   ],
   formats: {
@@ -530,6 +547,7 @@ const en: Content = {
     tag: "What's new",
     title: "What changes in each version",
     items: [
+      { version: "1.0.168", date: "Dec 9, 2026", text: "Images in tabs: zoom, rotate, flip, crop, resize and save as PNG or JPEG; photos and drawings on each item, in BC3 too." },
       { version: "1.0.167", date: "Dec 9, 2026", text: "Documents: Excel workbooks (xlsx, xls and CSV) in tabs next to the project, to open, edit and create them, and measurements linked to the sum of some cells that update when the workbook changes." },
       { version: "1.0.166", date: "Dec 9, 2026", text: "License: free for learning and non-commercial use; a professional license with a signed key, activated offline in Help → License…. The app version shows in brackets in the title." },
       { version: "1.0.165", date: "Dec 9, 2026", text: "AI assistant: a chat with Claude that knows the open project to summarize it, review it, explain items, suggest savings and write the report." },
