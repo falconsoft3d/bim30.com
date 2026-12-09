@@ -11,7 +11,7 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.161";
+export const VERSION = "1.0.162";
 
 type Feature = { icon: string; title: string; text: string };
 type Split = { tag: string; title: string; text: string; points: string[]; image: string; alt: string };
@@ -90,7 +90,7 @@ const es: Content = {
       { icon: "tree", title: "Capítulos y partidas", text: "El árbol de la obra con capítulos en verde, partidas en amarillo y cada recurso con su icono. Doble clic para entrar en una partida." },
       { icon: "layers", title: "Descompuestos", text: "Materiales, mano de obra, equipos, subcontratos y medios auxiliares en porcentaje, con su rendimiento y su precio." },
       { icon: "ruler", title: "Mediciones BIM", text: "Unidades, largo, ancho, alto y fórmulas, con el identificador IFC de cada elemento y el edificio resaltado." },
-      { icon: "percent", title: "Coste, margen y venta", text: "Margen por partida o de la obra, gastos generales, beneficio industrial e IVA, y el resumen de en qué se va el dinero." },
+      { icon: "percent", title: "Estándar o APU", text: "Gastos generales, beneficio e IVA, o el análisis de precios unitarios con rendimiento, cuadrilla, herramienta menor y AIU. Margen y venta por partida." },
       { icon: "database", title: "Banco de precios", text: "Todos los recursos de la obra: cambie un precio y cambia en todas las partidas; suba o baje un tipo entero un porcentaje." },
       { icon: "copy", title: "Copiar entre presupuestos", text: "Varios presupuestos en pestañas: compare, arrastre, copie y pegue capítulos y partidas completos, también desde bases de precios de la web." },
       { icon: "gantt", title: "Programación de obra", text: "Gantt con duraciones por rendimiento, vínculos con desfases, camino crítico, restricciones y calendario con festivos." },
@@ -105,6 +105,14 @@ const es: Content = {
       points: ["Los porcentajes se aplican a las líneas anteriores, como en el programa de origen", "Deshacer y rehacer para todo", "Buscador de toda la obra: código, partida o recurso"],
       image: "inside",
       alt: "Dentro de una partida: sus materiales, mano de obra y medios auxiliares",
+    },
+    {
+      tag: "APU",
+      title: "Analice cada precio unitario, con su AIU",
+      text: "Con el cálculo APU, cada partida lleva su rendimiento y cada cuadrilla da las horas de su mano de obra y sus equipos. La descomposición se ordena por grupos con sus subtotales, y el cierre suma administración, imprevistos y utilidad, con el IVA sobre la utilidad.",
+      points: ["Cantidad = cuadrilla × jornada ÷ rendimiento", "Herramienta menor como % de la mano de obra", "Informes APU y Presupuesto en formato estándar, en PDF y Excel"],
+      image: "apu",
+      alt: "La descomposición de una partida en el cálculo APU, por grupos y con la cuadrilla",
     },
     {
       tag: "Programación",
@@ -134,6 +142,7 @@ const es: Content = {
       ["Plantilla 2000", "Sí", "Sí", "La tabla PARTIDA, NAT, UNIDAD, DESCRIPCIÓN, MEDICIÓN, PRECIO e IMPORTE, con fórmulas"],
       ["SQLite", "Sí", "Sí", "La obra entera en un archivo para compartir, con la programación y el seguimiento"],
       ["XML de programación", "Sí", "Sí", "Tareas, duraciones, vínculos, restricciones, avance y línea base"],
+      ["Informes PDF y Excel", "—", "Sí", "APU formato estándar y Presupuesto formato estándar, listos para imprimir o seguir en Excel"],
     ],
   },
   screens: {
@@ -148,6 +157,8 @@ const es: Content = {
       { name: "gantt-resources", label: "Recursos" },
       { name: "summary", label: "Resumen" },
       { name: "dark", label: "Modo oscuro" },
+      { name: "apu", label: "APU" },
+      { name: "apu-report", label: "Informe APU (PDF)" },
       { name: "lock", label: "Bloqueo con PIN" },
     ],
   },
@@ -169,6 +180,7 @@ const es: Content = {
       { q: "¿Puedo abrir mis presupuestos de otros programas?", a: "Sí, si los exporta en BC3 (FIEBDC-3), el formato estándar del sector, o en Excel. BIM30 recalcula todo desde los recursos con el mismo redondeo y el total sale al céntimo." },
       { q: "¿Cómo comparto una obra con mi equipo?", a: "Guárdela: es un solo archivo SQLite con todo, también la programación y el seguimiento. Quien lo abra con BIM30 ve lo mismo." },
       { q: "¿Puedo traer partidas de una base de precios?", a: "Sí. Abra la base de precios en BC3, o use «Copiar BC3» en la web de la base y pegue la partida en un capítulo: entra con su descompuesto y su texto." },
+      { q: "¿Hace análisis de precios unitarios (APU)?", a: "Sí. Cada presupuesto se calcula en estándar o en APU: rendimiento por partida, cuadrilla por línea, herramienta menor y AIU (administración, imprevistos y utilidad). Saca los informes APU y Presupuesto en formato estándar, en PDF o Excel." },
       { q: "¿Está en inglés?", a: "Sí. La app trae español e inglés; el menú Idioma / Language cambia de uno a otro." },
     ],
   },
@@ -180,7 +192,7 @@ const es: Content = {
     macNote: "Apple Silicon e Intel · macOS 11 o posterior",
     winNote: "Windows 10 y 11 de 64 bits",
     manualTitle: "El manual completo",
-    manualText: "Cada pestaña, cada panel y cada formato, paso a paso y con capturas: 26 páginas.",
+    manualText: "Cada pestaña, cada panel y cada formato, paso a paso y con capturas: 32 páginas.",
     manualEs: "Manual en español (PDF)",
     manualEn: "Manual in English (PDF)",
   },
@@ -226,7 +238,7 @@ const en: Content = {
       { icon: "tree", title: "Chapters and items", text: "The project tree with chapters in green, items in yellow and each resource with its icon. Double-click to go into an item." },
       { icon: "layers", title: "Breakdowns", text: "Materials, labor, equipment, subcontracts and auxiliary means in percent, with their yield and price." },
       { icon: "ruler", title: "BIM measurements", text: "Units, length, width, height and formulas, with the IFC identifier of each element and the building highlighted." },
-      { icon: "percent", title: "Cost, margin and sale", text: "Margin per item or for the project, overheads, industrial profit and VAT, and a summary of where the money goes." },
+      { icon: "percent", title: "Standard or APU", text: "Overheads, profit and VAT, or unit price analysis with yield, crew, minor tools and AIU. Margin and sale per item." },
       { icon: "database", title: "Price bank", text: "Every resource in the project: change a price and it changes in every item; raise or lower a whole kind by a percentage." },
       { icon: "copy", title: "Copy between budgets", text: "Several budgets in tabs: compare, drag, copy and paste whole chapters and items, also from web price databases." },
       { icon: "gantt", title: "Construction scheduling", text: "Gantt with durations from yield, links with lags, critical path, constraints and a calendar with holidays." },
@@ -241,6 +253,14 @@ const en: Content = {
       points: ["Percentages apply to the previous lines, as in the source program", "Undo and redo for everything", "Search the whole project: code, item or resource"],
       image: "inside",
       alt: "Inside an item: its materials, labor and auxiliary means",
+    },
+    {
+      tag: "APU",
+      title: "Analyze every unit price, with its AIU",
+      text: "With the APU calculation, each item has its yield and each crew gives the hours of its labor and equipment. The breakdown is grouped with subtotals, and the closing adds administration, contingencies and profit, with VAT on the profit.",
+      points: ["Quantity = crew × working day ÷ yield", "Minor tools as a % of labor", "APU and Budget reports in standard format, as PDF and Excel"],
+      image: "apu",
+      alt: "An item's breakdown in the APU calculation, grouped and with the crew",
     },
     {
       tag: "Scheduling",
@@ -270,6 +290,7 @@ const en: Content = {
       ["Template 2000", "Yes", "Yes", "The PARTIDA, NAT, UNIDAD, DESCRIPCIÓN, MEDICIÓN, PRECIO and IMPORTE table, with formulas"],
       ["SQLite", "Yes", "Yes", "The whole project in one file to share, with the schedule and the tracking"],
       ["Schedule XML", "Yes", "Yes", "Tasks, durations, links, constraints, progress and baseline"],
+      ["PDF and Excel reports", "—", "Yes", "APU standard format and Budget standard format, ready to print or to keep working in Excel"],
     ],
   },
   screens: {
@@ -284,6 +305,8 @@ const en: Content = {
       { name: "gantt-resources", label: "Resources" },
       { name: "summary", label: "Summary" },
       { name: "dark", label: "Dark mode" },
+      { name: "apu", label: "APU" },
+      { name: "apu-report", label: "APU report (PDF)" },
       { name: "lock", label: "PIN lock" },
     ],
   },
@@ -305,6 +328,7 @@ const en: Content = {
       { q: "Can I open my budgets from other programs?", a: "Yes, if you export them as BC3 (FIEBDC-3), the industry standard format, or as Excel. BIM30 recalculates everything from the resources with the same rounding and the total comes out to the cent." },
       { q: "How do I share a project with my team?", a: "Save it: it is a single SQLite file with everything, the schedule and tracking included. Anyone who opens it with BIM30 sees the same." },
       { q: "Can I bring in items from a price database?", a: "Yes. Open the price database as BC3, or use “Copiar BC3” on the database's website and paste the item into a chapter: it comes in with its breakdown and its text." },
+      { q: "Does it do unit price analysis (APU)?", a: "Yes. Each budget is calculated as standard or APU: yield per item, crew per line, minor tools and AIU (administration, contingencies and profit). It produces the APU and Budget reports in standard format, as PDF or Excel." },
       { q: "Is it in English?", a: "Yes. The app comes in Spanish and English; the Idioma / Language menu switches between them." },
     ],
   },
@@ -316,7 +340,7 @@ const en: Content = {
     macNote: "Apple Silicon and Intel · macOS 11 or later",
     winNote: "64-bit Windows 10 and 11",
     manualTitle: "The full manual",
-    manualText: "Every tab, every panel and every format, step by step and with screenshots: 26 pages.",
+    manualText: "Every tab, every panel and every format, step by step and with screenshots: 32 pages.",
     manualEs: "Manual en español (PDF)",
     manualEn: "Manual in English (PDF)",
   },
