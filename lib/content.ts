@@ -11,7 +11,7 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.180";
+export const VERSION = "1.0.181";
 /** La página de la licencia y cómo pedir la profesional. */
 export const LICENSE_PAGE: Record<Lang, string> = { es: "/licencia", en: "/en/license" };
 export const NEWS_PAGE: Record<Lang, string> = { es: "/novedades", en: "/en/news" };
@@ -70,7 +70,7 @@ const es: Content = {
   meta: {
     title: "BIM30 · Presupuestos y programación de obra para macOS y Windows",
     description:
-      "BIM30 hace el presupuesto de una obra y la programa: capítulos, partidas, descompuestos, mediciones BIM, márgenes, Gantt, camino crítico y valor ganado. Importa y exporta BC3, Excel BIM30 y Plantilla 2000, con la obra en SQLite. Gratis para aprender; licencia profesional para el uso en empresas. Para macOS y Windows.",
+      "BIM30 hace el presupuesto de una obra y la programa: capítulos, partidas, descompuestos, mediciones BIM, márgenes, Gantt, camino crítico y valor ganado. Importa y exporta BC3, Excel BIM30 y Plantilla 2000, con la obra en su archivo .b30. Gratis para aprender; licencia profesional para el uso en empresas. Para macOS y Windows.",
   },
   nav: {
     features: "Funciones",
@@ -207,7 +207,7 @@ const es: Content = {
       tag: "PDF",
       title: "Lea los PDF sin salir de la obra",
       text: "Fichas técnicas, planos, pliegos u ofertas: ábralos en su pestaña, busque una palabra en todo el PDF, copie el texto de la página y añádalos a la partida, junto a sus fotos.",
-      points: ["Buscar sin mayúsculas ni tildes, con lo encontrado recuadrado", "Copiar el texto de una página para la memoria o un correo", "El PDF viaja con la obra en SQLite y en BC3"],
+      points: ["Buscar sin mayúsculas ni tildes, con lo encontrado recuadrado", "Copiar el texto de una página para la memoria o un correo", "El PDF viaja con la obra en su .b30 y en BC3"],
       image: "pdf",
       alt: "El presupuesto en PDF abierto en su pestaña con una palabra buscada recuadrada",
     },
@@ -269,7 +269,7 @@ const es: Content = {
     items: [
       { title: "Descargue e instale", text: "Elija macOS o Windows, descomprima el archivo y abra la app. En macOS, arrástrela a Aplicaciones." },
       { title: "Abra una obra", text: "Pruebe con el ejemplo (un edificio de 12 viviendas), importe un BC3 o un Excel, o empiece una nueva." },
-      { title: "Guárdela y compártala", text: "Toda la obra va en un archivo SQLite: envíelo o déjelo en una carpeta compartida, o exporte a BC3 y Excel." },
+      { title: "Guárdela y compártala", text: "Toda la obra va en un archivo .b30 (por dentro, SQLite): envíelo o déjelo en una carpeta compartida, o exporte a BC3 y Excel." },
     ],
   },
   faq: {
@@ -279,7 +279,7 @@ const es: Content = {
       { q: "¿Cuánto cuesta?", a: "Para aprender y para uso no comercial, nada: se descarga y se usa sin cuentas, sin suscripción y sin conexión a internet. El uso profesional necesita la licencia profesional (vea Licencia)." },
       { q: "¿En qué sistemas funciona?", a: "En macOS (Apple Silicon e Intel) y en Windows 10 y 11 de 64 bits. Es una app nativa: abre al momento y ocupa unos pocos megas." },
       { q: "¿Puedo abrir mis presupuestos de otros programas?", a: "Sí, si los exporta en BC3 (FIEBDC-3), el formato estándar del sector, o en Excel. BIM30 recalcula todo desde los recursos con el mismo redondeo y el total sale al céntimo." },
-      { q: "¿Cómo comparto una obra con mi equipo?", a: "Guárdela: es un solo archivo SQLite con todo, también la programación y el seguimiento. Quien lo abra con BIM30 ve lo mismo." },
+      { q: "¿Cómo comparto una obra con mi equipo?", a: "Guárdela: es un solo archivo .b30 con todo, también la programación y el seguimiento. Quien lo abra con BIM30 ve lo mismo." },
       { q: "¿Puedo traer partidas de una base de precios?", a: "Sí. Abra la base de precios en BC3, o use «Copiar BC3» en la web de la base y pegue la partida en un capítulo: entra con su descompuesto y su texto." },
       { q: "¿Hace análisis de precios unitarios (APU)?", a: "Sí. Cada presupuesto se calcula en estándar o en APU: rendimiento por partida, cuadrilla por línea, herramienta menor y AIU (administración, imprevistos y utilidad). Saca los informes APU y Presupuesto en formato estándar, en PDF o Excel." },
       { q: "¿Puedo certificar la obra?", a: "Sí. En la pestaña Certificación, cada certificación guarda lo ejecutado en su periodo (a mano, según el avance de la programación o todo lo pendiente) y calcula anterior, actual y a origen, con la retención de garantía y el líquido a percibir. Se imprime en PDF o Excel." },
@@ -359,6 +359,7 @@ const es: Content = {
     lead: "BIM30 sale con una versión nueva cada vez que mejora algo. Aquí está lo que trae cada una, de la más reciente a la más antigua; la app y el manual de la descarga siempre son los de la última.",
     back: "Volver a BIM30",
     items: [
+      { version: "1.0.181", date: "9 dic 2026", text: "La obra se guarda en su propio archivo .b30 (por dentro, SQLite); en Mac, doble clic en el Finder para abrirla. Los .sqlite de antes se siguen abriendo." },
       { version: "1.0.180", date: "9 dic 2026", text: "Nuevo pregunta qué crear: presupuesto, documento de Word, hoja de cálculo, PDF en blanco, imagen o presentación, cada uno en su pestaña." },
       { version: "1.0.179", date: "9 dic 2026", text: "Clic derecho en el árbol con su menú (abrir, nuevo, copiar, cortar, pegar, subir, bajar, eliminar…) y sin la barra del buscador: el candado y el usuario, junto a las pestañas de la cinta." },
       { version: "1.0.178", date: "9 dic 2026", text: "Ya no abre presupuestos por su cuenta: al arrancar o al cerrar el último, una pantalla de inicio para crear uno, abrir uno, el ejemplo o un documento." },
@@ -385,7 +386,7 @@ const en: Content = {
   meta: {
     title: "BIM30 · Construction budgets and scheduling for macOS and Windows",
     description:
-      "BIM30 budgets a construction project and schedules it: chapters, items, breakdowns, BIM measurements, margins, Gantt, critical path and earned value. It imports and exports BC3, BIM30 Excel and Template 2000, with the project in SQLite. Free for learning; a professional license for business use. For macOS and Windows.",
+      "BIM30 budgets a construction project and schedules it: chapters, items, breakdowns, BIM measurements, margins, Gantt, critical path and earned value. It imports and exports BC3, BIM30 Excel and Template 2000, with the project in its .b30 file. Free for learning; a professional license for business use. For macOS and Windows.",
   },
   nav: {
     features: "Features",
@@ -522,7 +523,7 @@ const en: Content = {
       tag: "PDF",
       title: "Read PDFs without leaving the project",
       text: "Data sheets, drawings, specifications or quotes: open them in their tab, search a word in the whole PDF, copy the page's text and add them to the item, next to its photos.",
-      points: ["Search ignoring case and accents, with the matches boxed", "Copy a page's text for the report or an email", "The PDF travels with the project in SQLite and in BC3"],
+      points: ["Search ignoring case and accents, with the matches boxed", "Copy a page's text for the report or an email", "The PDF travels with the project in its .b30 file and in BC3"],
       image: "pdf",
       alt: "The budget as a PDF open in its tab with a searched word boxed",
     },
@@ -584,7 +585,7 @@ const en: Content = {
     items: [
       { title: "Download and install", text: "Choose macOS or Windows, unzip the file and open the app. On macOS, drag it to Applications." },
       { title: "Open a project", text: "Try the sample (a building with 12 homes), import a BC3 or Excel file, or start a new one." },
-      { title: "Save it and share it", text: "The whole project goes into a SQLite file: send it or leave it in a shared folder, or export to BC3 and Excel." },
+      { title: "Save it and share it", text: "The whole project goes into a .b30 file (SQLite inside): send it or leave it in a shared folder, or export to BC3 and Excel." },
     ],
   },
   faq: {
@@ -594,7 +595,7 @@ const en: Content = {
       { q: "How much does it cost?", a: "For learning and non-commercial use, nothing: download it and use it with no account, no subscription and no internet connection. Professional use needs the professional license (see License)." },
       { q: "Which systems does it run on?", a: "macOS (Apple Silicon and Intel) and 64-bit Windows 10 and 11. It is a native app: it opens at once and takes a few megabytes." },
       { q: "Can I open my budgets from other programs?", a: "Yes, if you export them as BC3 (FIEBDC-3), the industry standard format, or as Excel. BIM30 recalculates everything from the resources with the same rounding and the total comes out to the cent." },
-      { q: "How do I share a project with my team?", a: "Save it: it is a single SQLite file with everything, the schedule and tracking included. Anyone who opens it with BIM30 sees the same." },
+      { q: "How do I share a project with my team?", a: "Save it: it is a single .b30 file with everything, the schedule and tracking included. Anyone who opens it with BIM30 sees the same." },
       { q: "Can I bring in items from a price database?", a: "Yes. Open the price database as BC3, or use “Copiar BC3” on the database's website and paste the item into a chapter: it comes in with its breakdown and its text." },
       { q: "Does it do unit price analysis (APU)?", a: "Yes. Each budget is calculated as standard or APU: yield per item, crew per line, minor tools and AIU (administration, contingencies and profit). It produces the APU and Budget reports in standard format, as PDF or Excel." },
       { q: "Can I certify the work?", a: "Yes. On the Certification tab, each certification stores what was done in its period (by hand, from the schedule progress or all that remains) and works out previous, current and to date, with the retention and the net amount payable. It prints to PDF or Excel." },
@@ -674,6 +675,7 @@ const en: Content = {
     lead: "BIM30 gets a new version every time something improves. Here is what each one brings, newest first; the app and the manual you download are always the latest.",
     back: "Back to BIM30",
     items: [
+      { version: "1.0.181", date: "Dec 9, 2026", text: "Projects are saved in their own .b30 file (SQLite inside); on Mac, double-click it in the Finder to open it. Older .sqlite files still open." },
       { version: "1.0.180", date: "Dec 9, 2026", text: "New asks what to create: budget, Word document, spreadsheet, blank PDF, image or presentation, each in its own tab." },
       { version: "1.0.179", date: "Dec 9, 2026", text: "Right-click menu in the tree (open, new, copy, cut, paste, move, delete…) and no search bar: the padlock and the user sit next to the ribbon tabs." },
       { version: "1.0.178", date: "Dec 9, 2026", text: "It no longer opens budgets on its own: on startup or after closing the last one, a start screen to create one, open one, the sample or a document." },
