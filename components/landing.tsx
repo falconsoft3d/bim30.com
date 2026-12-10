@@ -2,6 +2,7 @@ import { ArrowRight, BookOpen, ChartGantt, Check, Copy, Database, Download, File
 import type { ComponentType } from "react";
 import { OsIcon } from "@/components/os-icon";
 import { Screens } from "@/components/screens";
+import { EXAMPLES_PAGE, EXAMPLES_TEXT } from "@/lib/examples";
 import { CONTENT, DOWNLOADS, HOME, LICENSE_CONTACT, LICENSE_PAGE, NEWS_PAGE, FAQ_PAGE, manualPdf, shot, type Lang } from "@/lib/content";
 
 const ICONS: Record<string, ComponentType<{ className?: string }>> = {
@@ -72,6 +73,9 @@ export function Landing({ lang }: { lang: Lang }) {
                 {label}
               </a>
             ))}
+            <a href={EXAMPLES_PAGE[lang]} className="transition-colors hover:text-white">
+              {EXAMPLES_TEXT[lang].nav}
+            </a>
             <a href={FAQ_PAGE[lang]} className="transition-colors hover:text-white">
               {t.nav.faq}
             </a>
@@ -410,6 +414,10 @@ export function Landing({ lang }: { lang: Lang }) {
             ·{" "}
             <a href={FAQ_PAGE[lang]} className="hover:text-white">
               {t.nav.faq}
+            </a>{" "}
+            ·{" "}
+            <a href={EXAMPLES_PAGE[lang]} className="hover:text-white">
+              {EXAMPLES_TEXT[lang].nav}
             </a>
           </p>
           <a href={HOME[other]} hrefLang={other} className="hover:text-white">
