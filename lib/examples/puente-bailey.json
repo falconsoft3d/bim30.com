@@ -69,8 +69,9 @@
     112.8
    ],
    [
-    "Luz entre apoyos (m)",
-    30.48
+    "Luz entre apoyos",
+    30.48,
+    "m"
    ]
   ],
   "analysis": {
@@ -1258,8 +1259,9 @@
     112.8
    ],
    [
-    "Span between bearings (m)",
-    30.48
+    "Span between bearings",
+    30.48,
+    "m"
    ]
   ],
   "analysis": {

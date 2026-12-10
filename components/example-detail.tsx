@@ -164,7 +164,7 @@ function Rooms({ lang, d, u }: { lang: Lang; d: ExampleData; u: ExamplesUi }) {
           <li key={String(r[0])} className="flex justify-between py-1.5">
             <span>{String(r[0])}</span>
             <span className="tabular-nums text-muted">
-              {num(lang, Number(r[1]))} {s.area}
+              {num(lang, Number(r[1]))} {r.length > 2 ? String(r[2]) : s.area}
             </span>
           </li>
         ))}
