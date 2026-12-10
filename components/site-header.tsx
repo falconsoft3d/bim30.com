@@ -1,6 +1,7 @@
 import { CONTENT, FAQ_PAGE, HOME, NEWS_PAGE, manualPdf, type Lang } from "@/lib/content";
 import { EXAMPLES_PAGE, EXAMPLES_TEXT } from "@/lib/examples";
 import { MobileMenu } from "@/components/mobile-menu";
+import { BLOG_PAGE, BLOG_UI } from "@/lib/blog";
 
 export function Logo({ light = false }: { light?: boolean }) {
   return (
@@ -27,6 +28,7 @@ export function SiteHeader({ lang, alt, overlay = false }: { lang: Lang; alt: Re
     [`${home}/#capturas`, t.nav.screens],
     [`${home}/#licencia`, t.nav.license],
     [EXAMPLES_PAGE[lang], EXAMPLES_TEXT[lang].nav],
+    [BLOG_PAGE[lang], BLOG_UI[lang].nav],
     [FAQ_PAGE[lang], t.nav.faq],
     [NEWS_PAGE[lang], t.nav.news],
     [manualPdf(lang), t.nav.manual],
