@@ -11,7 +11,7 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.187";
+export const VERSION = "1.0.188";
 /** La página de la licencia y cómo pedir la profesional. */
 export const LICENSE_PAGE: Record<Lang, string> = { es: "/licencia", en: "/en/license" };
 export const NEWS_PAGE: Record<Lang, string> = { es: "/novedades", en: "/en/news" };
@@ -124,6 +124,14 @@ const es: Content = {
       points: ["Los porcentajes se aplican a las líneas anteriores, como en el programa de origen", "Deshacer y rehacer para todo", "Buscador de toda la obra: código, partida o recurso"],
       image: "inside",
       alt: "Dentro de una partida: sus materiales, mano de obra y medios auxiliares",
+    },
+    {
+      tag: "Base de precios",
+      title: "Una base de conceptos para copiar al presupuesto",
+      text: "Abra una obra o un BC3 como base de precios, busque por código o descripción y vea la ficha de cada partida: su precio por unidad, la mano de obra por unidad, lo que rinde en una jornada y su descompuesto por grupos. Copiar al presupuesto la lleva al capítulo que tenga a la vista, con todos sus recursos.",
+      points: ["Varias bases a la vez, que se vuelven a abrir solas", "Los recursos que ya están iguales se usan, no se repiten", "Funciona sin obra abierta: al copiar se crea una"],
+      image: "pdb",
+      alt: "La pestaña Base de precios con la ficha de una zapata de hormigón y su descompuesto",
     },
     {
       tag: "Plano",
@@ -317,10 +325,11 @@ const es: Content = {
       { q: "¿En qué sistemas funciona?", a: "En macOS (Apple Silicon e Intel) y en Windows 10 y 11 de 64 bits. Es una app nativa: abre al momento y ocupa unos pocos megas." },
       { q: "¿Puedo abrir mis presupuestos de otros programas?", a: "Sí, si los exporta en BC3 (FIEBDC-3), el formato estándar del sector, o en Excel. BIM30 recalcula todo desde los recursos con el mismo redondeo, y el total sale igual." },
       { q: "¿Cómo comparto una obra con mi equipo?", a: "Guárdela: es un solo archivo .b30 con todo, también la programación y el seguimiento. Quien lo abra con BIM30 ve lo mismo." },
-      { q: "¿Puedo traer partidas de una base de precios?", a: "Sí. Abra la base de precios en BC3, o use «Copiar BC3» en la web de la base y pegue la partida en un capítulo: entra con su descompuesto y su texto." },
+      { q: "¿Puedo traer partidas de una base de precios?", a: "Sí. En la pestaña Base de precios abra la base (un BC3, una obra .b30 o un Excel), busque la partida, vea su ficha con el precio, la mano de obra y el descompuesto, y pulse Copiar al presupuesto: entra en el capítulo que tenga a la vista con su descompuesto y su texto. También puede usar «Copiar BC3» en la web de una base y pegar la partida en un capítulo." },
+      { q: "¿Qué dice la ficha de una partida en la base de precios?", a: "Su código, su descripción y su precio por unidad; las horas de mano de obra por unidad; lo que hace el oficio principal en una jornada de 8 horas (8 ÷ horas por unidad, por ejemplo 20 m³/jornada con 0,4 h/m³); y el descompuesto por grupos (mano de obra, equipo, materiales, otros) con sus subtotales y el coste directo." },
       { q: "¿Hace análisis de precios unitarios (APU)?", a: "Sí. Cada presupuesto se calcula en estándar o en APU: rendimiento por partida, cuadrilla por línea, herramienta menor y AIU (administración, imprevistos y utilidad). Saca los informes APU y Presupuesto en formato estándar, en PDF o Excel." },
       { q: "¿Puedo certificar la obra?", a: "Sí. En la pestaña Certificación, cada certificación guarda lo ejecutado en su periodo (a mano, según el avance de la programación o todo lo pendiente) y calcula anterior, actual y a origen, con la retención de garantía y el líquido a percibir. Se imprime en PDF o Excel." },
-      { q: "¿Qué hace el asistente IA?", a: "Es un chat con la IA que elija (Claude de Anthropic, GPT de OpenAI, Gemini de Google, OpenRouter, DeepSeek, Mistral, Groq, o un modelo en su equipo con Ollama o LM Studio, sin que la obra salga de él), con su propia clave, que ve un resumen de la obra abierta (capítulos, partidas, precios y cierre) y la partida elegida. Resume, revisa el presupuesto, explica precios, propone ahorros y redacta textos. Necesita su propia clave API de Anthropic, que se guarda en el Llavero de macOS; el uso se cobra en esa cuenta." },
+      { q: "¿Qué hace el asistente IA?", a: "Es un chat con la IA que elija (Claude de Anthropic, GPT de OpenAI, Gemini de Google, OpenRouter, DeepSeek, Mistral, Groq, o un modelo en su equipo con Ollama o LM Studio, sin que la obra salga de él), con su propia clave, que ve un resumen de la obra abierta (capítulos, partidas, precios y cierre) y la partida elegida. Resume, revisa el presupuesto, explica precios, propone ahorros y redacta textos. Necesita la clave del servicio elegido (Ollama y LM Studio no la piden), que se guarda en el Llavero; el uso se cobra en esa cuenta." },
       { q: "¿Se puede conectar la IA a otras herramientas (MCP)?", a: "Sí. En IA → Servidores MCP añada servidores MCP: los de internet con su URL https (y su token, si lo pide), que conecta la API de Anthropic, o programas de su equipo como en Claude Desktop (también se importan de su configuración). La app pregunta antes de usar cada herramienta de su equipo." },
       { q: "¿Puedo anotar un PDF y que las notas se vean en otros programas?", a: "Sí. Abra el PDF en su pestaña y use Resaltar, Nota o Recuadro en la cinta de Documentos. Al guardar, las notas quedan dentro del mismo PDF como anotaciones normales: se ven en Acrobat, Vista Previa, Edge o Chrome, y lo que ya tenía el PDF (firmas, formularios) no se toca." },
       { q: "¿Puedo enlazar una partida con una carpeta de mi equipo?", a: "Sí. Elija la partida y pulse Documentos → Enlazar carpeta (o Enlazar archivo). La carpeta no se copia: se abre en su pestaña con lo que dice cada archivo (PDF, Word, PowerPoint, Excel, fotos), se busca en todos sin tildes y, con «Preguntar a la IA», lo que dicen va con su pregunta. El enlace se guarda en la obra y en el BC3." },
@@ -343,7 +352,7 @@ const es: Content = {
     macNote: "Apple Silicon e Intel · macOS 11 o posterior",
     winNote: "Windows 10 y 11 de 64 bits",
     manualTitle: "El manual completo",
-    manualText: "Cada pestaña, cada panel y cada formato, paso a paso y con capturas: 80 páginas.",
+    manualText: "Cada pestaña, cada panel y cada formato, paso a paso y con capturas: 83 páginas.",
     manualEs: "Manual en español (PDF)",
     manualEn: "Manual in English (PDF)",
   },
@@ -399,6 +408,7 @@ const es: Content = {
     lead: "BIM30 sale con una versión nueva cada vez que mejora algo. Aquí está lo que trae cada una, de la más reciente a la más antigua; la app y el manual de la descarga siempre son los de la última.",
     back: "Volver a BIM30",
     items: [
+      { version: "1.0.188", date: "10 dic 2026", text: "Nueva pestaña Base de precios: abra una obra o un BC3 como base de conceptos, busque, vea la ficha de cada partida (precio por unidad, mano de obra, rendimiento por jornada y descompuesto) y cópiela al presupuesto con un clic." },
       { version: "1.0.187", date: "10 dic 2026", text: "El asistente IA con cualquier servicio: Claude, OpenAI, Gemini, OpenRouter, DeepSeek, Mistral, Groq u Ollama y LM Studio en su equipo, cada uno con su clave y su modelo, con herramientas MCP. Importar de Claude lee también los servidores de Claude Code." },
       { version: "1.0.186", date: "10 dic 2026", text: "Materiales en el CAD (ladrillo, bloque, hormigón, piedra, madera, vidrio, teja…) con sus juntas en la vista 3D, y render con IA: la vista 3D convertida en una foto realista con Google Gemini u OpenAI, guardada junto a la obra y en las fotos de la partida." },
       { version: "1.0.185", date: "10 dic 2026", text: "Vista 3D del plano: los muros con sus huecos, las puertas con su hoja, las ventanas con su vidrio y los forjados y zapatas a su cota; se gira, se acerca y se elige con un clic, y el corte a 1,5 m deja ver la planta por dentro. Los avisos salen centrados sobre la ventana." },
@@ -484,6 +494,14 @@ const en: Content = {
       points: ["Percentages apply to the previous lines, as in the source program", "Undo and redo for everything", "Search the whole project: code, item or resource"],
       image: "inside",
       alt: "Inside an item: its materials, labor and auxiliary means",
+    },
+    {
+      tag: "Price database",
+      title: "A concept database to copy into the budget",
+      text: "Open a project or a BC3 file as a price database, search by code or description and see each item's card: its unit price, the labor per unit, what it yields in a day and its breakdown by group. Copy to budget brings it into the chapter you are looking at, with all its resources.",
+      points: ["Several databases at once, which open again by themselves", "Resources already there with the same price are reused, not repeated", "It works with no project open: copying creates one"],
+      image: "pdb",
+      alt: "The Price database tab with the card of a concrete footing and its breakdown",
     },
     {
       tag: "Plan",
@@ -677,10 +695,11 @@ const en: Content = {
       { q: "Which systems does it run on?", a: "macOS (Apple Silicon and Intel) and 64-bit Windows 10 and 11. It is a native app: it opens at once and takes a few megabytes." },
       { q: "Can I open my budgets from other programs?", a: "Yes, if you export them as BC3 (FIEBDC-3), the industry standard format, or as Excel. BIM30 recalculates everything from the resources with the same rounding, and the total comes out the same." },
       { q: "How do I share a project with my team?", a: "Save it: it is a single .b30 file with everything, the schedule and tracking included. Anyone who opens it with BIM30 sees the same." },
-      { q: "Can I bring in items from a price database?", a: "Yes. Open the price database as BC3, or use “Copiar BC3” on the database's website and paste the item into a chapter: it comes in with its breakdown and its text." },
+      { q: "Can I bring in items from a price database?", a: "Yes. On the Price database tab open the database (a BC3 file, a .b30 project or an Excel workbook), find the item, see its card with the price, the labor and the breakdown, and click Copy to budget: it goes into the chapter you are looking at with its breakdown and its text. You can also use “Copiar BC3” on a database's website and paste the item into a chapter." },
+      { q: "What does an item's card in the price database show?", a: "Its code, description and unit price; the labor hours per unit; what the main trade does in an 8-hour day (8 ÷ hours per unit, for example 20 m³/day with 0.4 h/m³); and the breakdown by group (labor, equipment, materials, others) with subtotals and the direct cost." },
       { q: "Does it do unit price analysis (APU)?", a: "Yes. Each budget is calculated as standard or APU: yield per item, crew per line, minor tools and AIU (administration, contingencies and profit). It produces the APU and Budget reports in standard format, as PDF or Excel." },
       { q: "Can I certify the work?", a: "Yes. On the Certification tab, each certification stores what was done in its period (by hand, from the schedule progress or all that remains) and works out previous, current and to date, with the retention and the net amount payable. It prints to PDF or Excel." },
-      { q: "What does the AI assistant do?", a: "It is a chat with the AI you choose (Anthropic's Claude, OpenAI's GPT, Google's Gemini, OpenRouter, DeepSeek, Mistral, Groq, or a model on your computer with Ollama or LM Studio, without the project leaving it), with your own key, which sees a summary of the open project (chapters, items, prices and closing) and the selected item. It summarizes, reviews the budget, explains prices, suggests savings and writes texts. It needs your own Anthropic API key, which is saved in the macOS Keychain; usage is billed to that account." },
+      { q: "What does the AI assistant do?", a: "It is a chat with the AI you choose (Anthropic's Claude, OpenAI's GPT, Google's Gemini, OpenRouter, DeepSeek, Mistral, Groq, or a model on your computer with Ollama or LM Studio, without the project leaving it), with your own key, which sees a summary of the open project (chapters, items, prices and closing) and the selected item. It summarizes, reviews the budget, explains prices, suggests savings and writes texts. It needs the key of the chosen service (Ollama and LM Studio need none), which is saved in the keychain; usage is billed to that account." },
       { q: "Can the AI connect to other tools (MCP)?", a: "Yes. In AI → MCP servers add MCP servers: internet ones with their https URL (and token, if required), which the Anthropic API connects, or programs on your computer as in Claude Desktop (they can also be imported from its configuration). The app asks before using each tool on your computer." },
       { q: "Can I annotate a PDF and have the notes show in other programs?", a: "Yes. Open the PDF in its tab and use Highlight, Note or Box on the Documents ribbon. When you save, the notes stay inside the same PDF as standard annotations: they show in Acrobat, Preview, Edge or Chrome, and what the PDF already had (signatures, forms) is not touched." },
       { q: "Can I link an item to a folder on my computer?", a: "Yes. Select the item and press Documents → Link folder (or Link file). The folder is not copied: it opens in its tab with what each file says (PDF, Word, PowerPoint, Excel, photos), you can search them all ignoring accents and, with «Ask the AI», what they say goes with your question. The link is saved in the project and in BC3." },
@@ -703,7 +722,7 @@ const en: Content = {
     macNote: "Apple Silicon and Intel · macOS 11 or later",
     winNote: "64-bit Windows 10 and 11",
     manualTitle: "The full manual",
-    manualText: "Every tab, every panel and every format, step by step and with screenshots: 80 pages.",
+    manualText: "Every tab, every panel and every format, step by step and with screenshots: 83 pages.",
     manualEs: "Manual en español (PDF)",
     manualEn: "Manual in English (PDF)",
   },
@@ -759,6 +778,7 @@ const en: Content = {
     lead: "BIM30 gets a new version every time something improves. Here is what each one brings, newest first; the app and the manual you download are always the latest.",
     back: "Back to BIM30",
     items: [
+      { version: "1.0.188", date: "Dec 10, 2026", text: "New Price database tab: open a project or a BC3 file as a concept database, search it, see each item's card (unit price, labor, output per day and breakdown) and copy it into the budget with one click." },
       { version: "1.0.187", date: "Dec 10, 2026", text: "The AI assistant with any service: Claude, OpenAI, Gemini, OpenRouter, DeepSeek, Mistral, Groq or Ollama and LM Studio on your computer, each with its key and model, with MCP tools. Import from Claude also reads Claude Code's servers." },
       { version: "1.0.186", date: "Dec 10, 2026", text: "Materials in the CAD (brick, block, concrete, stone, wood, glass, roof tile…) with their joints in the 3D view, and AI render: the 3D view turned into a photorealistic image with Google Gemini or OpenAI, saved next to the project and in the item's photos." },
       { version: "1.0.185", date: "Dec 10, 2026", text: "3D view of the plan: walls with their openings, doors with their leaf, windows with their glass and slabs and footings at their elevation; orbit, zoom and select with a click, and the cut at 1.5 m shows the floor inside. Dialogs now appear centred on the window." },
