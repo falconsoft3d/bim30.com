@@ -11,7 +11,7 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.185";
+export const VERSION = "1.0.186";
 /** La página de la licencia y cómo pedir la profesional. */
 export const LICENSE_PAGE: Record<Lang, string> = { es: "/licencia", en: "/en/license" };
 export const NEWS_PAGE: Record<Lang, string> = { es: "/novedades", en: "/en/news" };
@@ -140,6 +140,14 @@ const es: Content = {
       points: ["Sale del mismo plano: lo que cambia en planta cambia en 3D", "La partida elegida se resalta también en 3D", "Corte a 1,5 m con lo cortado en gris, como una sección"],
       image: "cad-3d",
       alt: "La planta tipo del ejemplo en 3D, con las fachadas y las ventanas de sus cuatro plantas",
+    },
+    {
+      tag: "Render",
+      title: "Materiales y una foto realista con IA",
+      text: "Ponga a cada objeto su material (ladrillo, bloque, hormigón, piedra, madera, vidrio, teja…) y la vista 3D lo enseña con sus juntas. Render con IA manda esa vista a Google Gemini o a OpenAI, con su clave, y devuelve una foto realista del edificio con la misma geometría y los mismos huecos, con la luz, el jardín, el coche o las personas que pida.",
+      points: ["La foto se guarda junto a la obra y va a las fotos de la partida", "La descripción nombra el material de cada elemento", "La clave de cada servicio se guarda en el Llavero"],
+      image: "cad-mat",
+      alt: "Una fachada de ladrillo elegida en la vista 3D, con su material a la derecha",
     },
     {
       tag: "Arquitectura",
@@ -335,7 +343,7 @@ const es: Content = {
     macNote: "Apple Silicon e Intel · macOS 11 o posterior",
     winNote: "Windows 10 y 11 de 64 bits",
     manualTitle: "El manual completo",
-    manualText: "Cada pestaña, cada panel y cada formato, paso a paso y con capturas: 76 páginas.",
+    manualText: "Cada pestaña, cada panel y cada formato, paso a paso y con capturas: 79 páginas.",
     manualEs: "Manual en español (PDF)",
     manualEn: "Manual in English (PDF)",
   },
@@ -391,6 +399,7 @@ const es: Content = {
     lead: "BIM30 sale con una versión nueva cada vez que mejora algo. Aquí está lo que trae cada una, de la más reciente a la más antigua; la app y el manual de la descarga siempre son los de la última.",
     back: "Volver a BIM30",
     items: [
+      { version: "1.0.186", date: "10 dic 2026", text: "Materiales en el CAD (ladrillo, bloque, hormigón, piedra, madera, vidrio, teja…) con sus juntas en la vista 3D, y render con IA: la vista 3D convertida en una foto realista con Google Gemini u OpenAI, guardada junto a la obra y en las fotos de la partida." },
       { version: "1.0.185", date: "10 dic 2026", text: "Vista 3D del plano: los muros con sus huecos, las puertas con su hoja, las ventanas con su vidrio y los forjados y zapatas a su cota; se gira, se acerca y se elige con un clic, y el corte a 1,5 m deja ver la planta por dentro. Los avisos salen centrados sobre la ventana." },
       { version: "1.0.184", date: "10 dic 2026", text: "Muros, puertas y ventanas en el CAD: la pestaña Arquitectura dibuja muros con espesor y altura, habitaciones, puertas y ventanas con un clic sobre el muro; las mediciones descuentan los huecos y las partidas de puertas o ventanas los cuentan." },
       { version: "1.0.183", date: "10 dic 2026", text: "Un CAD dentro de la obra: la pestaña Plano para dibujar y editar en 2D, abrir DXF, DWG y JSON y vincular los objetos a las mediciones de las partidas, que se ponen al día al cambiar el plano. El visor de la derecha es ahora el plano." },
@@ -490,6 +499,14 @@ const en: Content = {
       points: ["It comes from the same plan: what changes in plan changes in 3D", "The selected item is highlighted in 3D too", "Cut at 1.5 m with what is cut in grey, like a section"],
       image: "cad-3d",
       alt: "The sample typical floor in 3D, with the facades and the windows of their four floors",
+    },
+    {
+      tag: "Render",
+      title: "Materials and a photorealistic AI image",
+      text: "Give each object its material (brick, block, concrete, stone, wood, glass, roof tile…) and the 3D view shows it with its joints. AI render sends that view to Google Gemini or OpenAI, with your key, and returns a photorealistic image of the building with the same geometry and the same openings, with the light, garden, car or people you ask for.",
+      points: ["The photo is saved next to the project and goes to the item's photos", "The description names each element's material", "Each service's key is kept in the keychain"],
+      image: "cad-mat",
+      alt: "A brick facade selected in the 3D view, with its material on the right",
     },
     {
       tag: "Architecture",
@@ -685,7 +702,7 @@ const en: Content = {
     macNote: "Apple Silicon and Intel · macOS 11 or later",
     winNote: "64-bit Windows 10 and 11",
     manualTitle: "The full manual",
-    manualText: "Every tab, every panel and every format, step by step and with screenshots: 76 pages.",
+    manualText: "Every tab, every panel and every format, step by step and with screenshots: 79 pages.",
     manualEs: "Manual en español (PDF)",
     manualEn: "Manual in English (PDF)",
   },
@@ -741,6 +758,7 @@ const en: Content = {
     lead: "BIM30 gets a new version every time something improves. Here is what each one brings, newest first; the app and the manual you download are always the latest.",
     back: "Back to BIM30",
     items: [
+      { version: "1.0.186", date: "Dec 10, 2026", text: "Materials in the CAD (brick, block, concrete, stone, wood, glass, roof tile…) with their joints in the 3D view, and AI render: the 3D view turned into a photorealistic image with Google Gemini or OpenAI, saved next to the project and in the item's photos." },
       { version: "1.0.185", date: "Dec 10, 2026", text: "3D view of the plan: walls with their openings, doors with their leaf, windows with their glass and slabs and footings at their elevation; orbit, zoom and select with a click, and the cut at 1.5 m shows the floor inside. Dialogs now appear centred on the window." },
       { version: "1.0.184", date: "Dec 10, 2026", text: "Walls, doors and windows in the CAD: the Architecture tab draws walls with a thickness and a height, rooms, and doors and windows with a click on the wall; measurements subtract the openings and door or window items count them." },
       { version: "1.0.183", date: "Dec 10, 2026", text: "A CAD inside the project: the Plan tab to draw and edit in 2D, open DXF, DWG and JSON and link objects to the items' measurements, which update when the plan changes. The viewer on the right is now the plan." },
