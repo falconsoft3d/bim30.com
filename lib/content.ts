@@ -11,7 +11,7 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.181";
+export const VERSION = "1.0.182";
 /** La página de la licencia y cómo pedir la profesional. */
 export const LICENSE_PAGE: Record<Lang, string> = { es: "/licencia", en: "/en/license" };
 export const NEWS_PAGE: Record<Lang, string> = { es: "/novedades", en: "/en/news" };
@@ -88,7 +88,7 @@ const es: Content = {
   hero: {
     badge: `Versión ${VERSION} · macOS y Windows`,
     title: "El presupuesto y la programación de su obra, en una sola app",
-    lead: "Capítulos, partidas y descompuestos, mediciones con enlaces BIM, márgenes y venta, Gantt con camino crítico y el seguimiento con valor ganado. Lee y escribe BC3, Excel y Plantilla 2000, al céntimo.",
+    lead: "Capítulos, partidas y descompuestos, mediciones con enlaces BIM, márgenes y venta, Gantt con camino crítico y el seguimiento con valor ganado. Lee y escribe BC3, Excel y Plantilla 2000.",
     mac: "Descargar para macOS",
     win: "Descargar para Windows",
     manual: "Leer el manual (PDF)",
@@ -233,7 +233,7 @@ const es: Content = {
   formats: {
     tag: "Formatos",
     title: "Abre lo que ya tiene y entrega lo que le piden",
-    text: "Las obras de verdad entran y salen por cada formato con los mismos capítulos y el mismo total, al céntimo.",
+    text: "Las obras de verdad entran y salen por cada formato con los mismos capítulos y el mismo total.",
     head: ["Formato", "Importar", "Exportar", "Qué lleva"],
     rows: [
       ["BC3 (FIEBDC-3)", "Sí", "Sí", "Conceptos, descompuestos, porcentajes, mediciones y textos; también bases de precios enteras"],
@@ -283,7 +283,7 @@ const es: Content = {
     items: [
       { q: "¿Cuánto cuesta?", a: "Para aprender y para uso no comercial, nada: se descarga y se usa sin cuentas, sin suscripción y sin conexión a internet. El uso profesional necesita la licencia profesional (vea Licencia)." },
       { q: "¿En qué sistemas funciona?", a: "En macOS (Apple Silicon e Intel) y en Windows 10 y 11 de 64 bits. Es una app nativa: abre al momento y ocupa unos pocos megas." },
-      { q: "¿Puedo abrir mis presupuestos de otros programas?", a: "Sí, si los exporta en BC3 (FIEBDC-3), el formato estándar del sector, o en Excel. BIM30 recalcula todo desde los recursos con el mismo redondeo y el total sale al céntimo." },
+      { q: "¿Puedo abrir mis presupuestos de otros programas?", a: "Sí, si los exporta en BC3 (FIEBDC-3), el formato estándar del sector, o en Excel. BIM30 recalcula todo desde los recursos con el mismo redondeo, y el total sale igual." },
       { q: "¿Cómo comparto una obra con mi equipo?", a: "Guárdela: es un solo archivo .b30 con todo, también la programación y el seguimiento. Quien lo abra con BIM30 ve lo mismo." },
       { q: "¿Puedo traer partidas de una base de precios?", a: "Sí. Abra la base de precios en BC3, o use «Copiar BC3» en la web de la base y pegue la partida en un capítulo: entra con su descompuesto y su texto." },
       { q: "¿Hace análisis de precios unitarios (APU)?", a: "Sí. Cada presupuesto se calcula en estándar o en APU: rendimiento por partida, cuadrilla por línea, herramienta menor y AIU (administración, imprevistos y utilidad). Saca los informes APU y Presupuesto en formato estándar, en PDF o Excel." },
@@ -364,6 +364,7 @@ const es: Content = {
     lead: "BIM30 sale con una versión nueva cada vez que mejora algo. Aquí está lo que trae cada una, de la más reciente a la más antigua; la app y el manual de la descarga siempre son los de la última.",
     back: "Volver a BIM30",
     items: [
+      { version: "1.0.182", date: "10 dic 2026", text: "Acerca de, rehecho: una pantalla con la versión, su licencia, lo que hace la app en ocho tarjetas y enlaces a la licencia, a la web y al manual." },
       { version: "1.0.181", date: "9 dic 2026", text: "La obra se guarda en su propio archivo .b30 (por dentro, SQLite); en Mac, doble clic en el Finder para abrirla. Los .sqlite de antes se siguen abriendo." },
       { version: "1.0.180", date: "9 dic 2026", text: "Nuevo pregunta qué crear: presupuesto, documento de Word, hoja de cálculo, PDF en blanco, imagen o presentación, cada uno en su pestaña." },
       { version: "1.0.179", date: "9 dic 2026", text: "Clic derecho en el árbol con su menú (abrir, nuevo, copiar, cortar, pegar, subir, bajar, eliminar…) y sin la barra del buscador: el candado y el usuario, junto a las pestañas de la cinta." },
@@ -407,7 +408,7 @@ const en: Content = {
   hero: {
     badge: `Version ${VERSION} · macOS and Windows`,
     title: "Your construction budget and schedule, in one app",
-    lead: "Chapters, items and breakdowns, measurements with BIM links, margins and sale price, a Gantt chart with the critical path and tracking with earned value. It reads and writes BC3, Excel and Template 2000, to the cent.",
+    lead: "Chapters, items and breakdowns, measurements with BIM links, margins and sale price, a Gantt chart with the critical path and tracking with earned value. It reads and writes BC3, Excel and Template 2000.",
     mac: "Download for macOS",
     win: "Download for Windows",
     manual: "Read the manual (PDF)",
@@ -552,7 +553,7 @@ const en: Content = {
   formats: {
     tag: "Formats",
     title: "Open what you already have and deliver what you are asked for",
-    text: "Real projects go in and out of every format with the same chapters and the same total, to the cent.",
+    text: "Real projects go in and out of every format with the same chapters and the same total.",
     head: ["Format", "Import", "Export", "What it holds"],
     rows: [
       ["BC3 (FIEBDC-3)", "Yes", "Yes", "Concepts, breakdowns, percentages, measurements and texts; whole price databases too"],
@@ -602,7 +603,7 @@ const en: Content = {
     items: [
       { q: "How much does it cost?", a: "For learning and non-commercial use, nothing: download it and use it with no account, no subscription and no internet connection. Professional use needs the professional license (see License)." },
       { q: "Which systems does it run on?", a: "macOS (Apple Silicon and Intel) and 64-bit Windows 10 and 11. It is a native app: it opens at once and takes a few megabytes." },
-      { q: "Can I open my budgets from other programs?", a: "Yes, if you export them as BC3 (FIEBDC-3), the industry standard format, or as Excel. BIM30 recalculates everything from the resources with the same rounding and the total comes out to the cent." },
+      { q: "Can I open my budgets from other programs?", a: "Yes, if you export them as BC3 (FIEBDC-3), the industry standard format, or as Excel. BIM30 recalculates everything from the resources with the same rounding, and the total comes out the same." },
       { q: "How do I share a project with my team?", a: "Save it: it is a single .b30 file with everything, the schedule and tracking included. Anyone who opens it with BIM30 sees the same." },
       { q: "Can I bring in items from a price database?", a: "Yes. Open the price database as BC3, or use “Copiar BC3” on the database's website and paste the item into a chapter: it comes in with its breakdown and its text." },
       { q: "Does it do unit price analysis (APU)?", a: "Yes. Each budget is calculated as standard or APU: yield per item, crew per line, minor tools and AIU (administration, contingencies and profit). It produces the APU and Budget reports in standard format, as PDF or Excel." },
@@ -683,6 +684,7 @@ const en: Content = {
     lead: "BIM30 gets a new version every time something improves. Here is what each one brings, newest first; the app and the manual you download are always the latest.",
     back: "Back to BIM30",
     items: [
+      { version: "1.0.182", date: "Dec 10, 2026", text: "About, redone: a screen with the version, your license, what the app does in eight cards and links to the license, the website and the manual." },
       { version: "1.0.181", date: "Dec 9, 2026", text: "Projects are saved in their own .b30 file (SQLite inside); on Mac, double-click it in the Finder to open it. Older .sqlite files still open." },
       { version: "1.0.180", date: "Dec 9, 2026", text: "New asks what to create: budget, Word document, spreadsheet, blank PDF, image or presentation, each in its own tab." },
       { version: "1.0.179", date: "Dec 9, 2026", text: "Right-click menu in the tree (open, new, copy, cut, paste, move, delete…) and no search bar: the padlock and the user sit next to the ribbon tabs." },
