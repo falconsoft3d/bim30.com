@@ -11,7 +11,7 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.184";
+export const VERSION = "1.0.185";
 /** La página de la licencia y cómo pedir la profesional. */
 export const LICENSE_PAGE: Record<Lang, string> = { es: "/licencia", en: "/en/license" };
 export const NEWS_PAGE: Record<Lang, string> = { es: "/novedades", en: "/en/news" };
@@ -132,6 +132,14 @@ const es: Content = {
       points: ["El visor de la derecha es el plano, con lo de la partida resaltado", "DXF, DWG (con un conversor gratuito) y JSON; exporta DXF y JSON", "Una IA puede dibujar con el formato JSON"],
       image: "cad",
       alt: "La pestaña Plano con la planta del ejemplo y la fachada de la partida resaltada",
+    },
+    {
+      tag: "3D",
+      title: "Vea la obra en 3D, entera o cortada",
+      text: "Vista 3D enseña el mismo plano en tres dimensiones: los muros con su altura y sus huecos, las puertas con su hoja, las ventanas con su vidrio y los forjados y las zapatas a su cota. Gire, acerque y elija un objeto con un clic para vincularlo a una partida; con el corte a 1,5 m se ve la planta por dentro, como una maqueta.",
+      points: ["Sale del mismo plano: lo que cambia en planta cambia en 3D", "La partida elegida se resalta también en 3D", "Corte a 1,5 m con lo cortado en gris, como una sección"],
+      image: "cad-3d",
+      alt: "La planta tipo del ejemplo en 3D, con las fachadas y las ventanas de sus cuatro plantas",
     },
     {
       tag: "Arquitectura",
@@ -327,7 +335,7 @@ const es: Content = {
     macNote: "Apple Silicon e Intel · macOS 11 o posterior",
     winNote: "Windows 10 y 11 de 64 bits",
     manualTitle: "El manual completo",
-    manualText: "Cada pestaña, cada panel y cada formato, paso a paso y con capturas: 75 páginas.",
+    manualText: "Cada pestaña, cada panel y cada formato, paso a paso y con capturas: 76 páginas.",
     manualEs: "Manual en español (PDF)",
     manualEn: "Manual in English (PDF)",
   },
@@ -383,6 +391,7 @@ const es: Content = {
     lead: "BIM30 sale con una versión nueva cada vez que mejora algo. Aquí está lo que trae cada una, de la más reciente a la más antigua; la app y el manual de la descarga siempre son los de la última.",
     back: "Volver a BIM30",
     items: [
+      { version: "1.0.185", date: "10 dic 2026", text: "Vista 3D del plano: los muros con sus huecos, las puertas con su hoja, las ventanas con su vidrio y los forjados y zapatas a su cota; se gira, se acerca y se elige con un clic, y el corte a 1,5 m deja ver la planta por dentro. Los avisos salen centrados sobre la ventana." },
       { version: "1.0.184", date: "10 dic 2026", text: "Muros, puertas y ventanas en el CAD: la pestaña Arquitectura dibuja muros con espesor y altura, habitaciones, puertas y ventanas con un clic sobre el muro; las mediciones descuentan los huecos y las partidas de puertas o ventanas los cuentan." },
       { version: "1.0.183", date: "10 dic 2026", text: "Un CAD dentro de la obra: la pestaña Plano para dibujar y editar en 2D, abrir DXF, DWG y JSON y vincular los objetos a las mediciones de las partidas, que se ponen al día al cambiar el plano. El visor de la derecha es ahora el plano." },
       { version: "1.0.182", date: "10 dic 2026", text: "Acerca de, rehecho: una pantalla con la versión, su licencia, lo que hace la app en ocho tarjetas y enlaces a la licencia, a la web y al manual." },
@@ -473,6 +482,14 @@ const en: Content = {
       points: ["The viewer on the right is the plan, with the item highlighted", "DXF, DWG (with a free converter) and JSON; exports DXF and JSON", "An AI can draw with the JSON format"],
       image: "cad",
       alt: "The Plan tab with the sample floor and the item's facade highlighted",
+    },
+    {
+      tag: "3D",
+      title: "See the project in 3D, whole or cut",
+      text: "3D view shows the same plan in three dimensions: walls with their height and openings, doors with their leaf, windows with their glass, and slabs and footings at their elevation. Orbit, zoom and select an object with a click to link it to an item; the cut at 1.5 m shows the floor inside, like a model.",
+      points: ["It comes from the same plan: what changes in plan changes in 3D", "The selected item is highlighted in 3D too", "Cut at 1.5 m with what is cut in grey, like a section"],
+      image: "cad-3d",
+      alt: "The sample typical floor in 3D, with the facades and the windows of their four floors",
     },
     {
       tag: "Architecture",
@@ -668,7 +685,7 @@ const en: Content = {
     macNote: "Apple Silicon and Intel · macOS 11 or later",
     winNote: "64-bit Windows 10 and 11",
     manualTitle: "The full manual",
-    manualText: "Every tab, every panel and every format, step by step and with screenshots: 75 pages.",
+    manualText: "Every tab, every panel and every format, step by step and with screenshots: 76 pages.",
     manualEs: "Manual en español (PDF)",
     manualEn: "Manual in English (PDF)",
   },
@@ -724,6 +741,7 @@ const en: Content = {
     lead: "BIM30 gets a new version every time something improves. Here is what each one brings, newest first; the app and the manual you download are always the latest.",
     back: "Back to BIM30",
     items: [
+      { version: "1.0.185", date: "Dec 10, 2026", text: "3D view of the plan: walls with their openings, doors with their leaf, windows with their glass and slabs and footings at their elevation; orbit, zoom and select with a click, and the cut at 1.5 m shows the floor inside. Dialogs now appear centred on the window." },
       { version: "1.0.184", date: "Dec 10, 2026", text: "Walls, doors and windows in the CAD: the Architecture tab draws walls with a thickness and a height, rooms, and doors and windows with a click on the wall; measurements subtract the openings and door or window items count them." },
       { version: "1.0.183", date: "Dec 10, 2026", text: "A CAD inside the project: the Plan tab to draw and edit in 2D, open DXF, DWG and JSON and link objects to the items' measurements, which update when the plan changes. The viewer on the right is now the plan." },
       { version: "1.0.182", date: "Dec 10, 2026", text: "About, redone: a screen with the version, your license, what the app does in eight cards and links to the license, the website and the manual." },
