@@ -11,7 +11,7 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.182";
+export const VERSION = "1.0.183";
 /** La página de la licencia y cómo pedir la profesional. */
 export const LICENSE_PAGE: Record<Lang, string> = { es: "/licencia", en: "/en/license" };
 export const NEWS_PAGE: Record<Lang, string> = { es: "/novedades", en: "/en/news" };
@@ -108,7 +108,7 @@ const es: Content = {
     items: [
       { icon: "tree", title: "Capítulos y partidas", text: "El árbol de la obra con capítulos en verde, partidas en amarillo y cada recurso con su icono. Doble clic para entrar en una partida." },
       { icon: "layers", title: "Descompuestos", text: "Materiales, mano de obra, equipos, subcontratos y medios auxiliares en porcentaje, con su rendimiento y su precio." },
-      { icon: "ruler", title: "Mediciones BIM", text: "Unidades, largo, ancho, alto y fórmulas, con el identificador IFC de cada elemento y el edificio resaltado." },
+      { icon: "ruler", title: "Mediciones BIM y CAD", text: "Unidades, largo, ancho, alto y fórmulas, con el identificador IFC de cada elemento, o medidas directamente desde los objetos del plano." },
       { icon: "percent", title: "Estándar o APU", text: "Gastos generales, beneficio e IVA, o el análisis de precios unitarios con rendimiento, cuadrilla, herramienta menor y AIU. Margen y venta por partida." },
       { icon: "database", title: "Banco de precios", text: "Todos los recursos de la obra: cambie un precio y cambia en todas las partidas; suba o baje un tipo entero un porcentaje." },
       { icon: "copy", title: "Copiar entre presupuestos", text: "Varios presupuestos en pestañas: compare, arrastre, copie y pegue capítulos y partidas completos, también desde bases de precios de la web." },
@@ -124,6 +124,14 @@ const es: Content = {
       points: ["Los porcentajes se aplican a las líneas anteriores, como en el programa de origen", "Deshacer y rehacer para todo", "Buscador de toda la obra: código, partida o recurso"],
       image: "inside",
       alt: "Dentro de una partida: sus materiales, mano de obra y medios auxiliares",
+    },
+    {
+      tag: "Plano",
+      title: "Dibuje el plano y deje que mida las partidas",
+      text: "Un CAD dentro de la obra: dibuje y edite en 2D con línea de órdenes, forzado a puntos y capas, o abra un DXF, un DWG o un JSON. Elija una partida, elija los objetos y vincúlelos: la medición sale de su longitud, su área o la superficie de los muros, y se pone al día sola al cambiar el plano.",
+      points: ["El visor de la derecha es el plano, con lo de la partida resaltado", "DXF, DWG (con un conversor gratuito) y JSON; exporta DXF y JSON", "Una IA puede dibujar con el formato JSON"],
+      image: "cad",
+      alt: "La pestaña Plano con la planta del ejemplo y la fachada de la partida resaltada",
     },
     {
       tag: "APU",
@@ -364,6 +372,7 @@ const es: Content = {
     lead: "BIM30 sale con una versión nueva cada vez que mejora algo. Aquí está lo que trae cada una, de la más reciente a la más antigua; la app y el manual de la descarga siempre son los de la última.",
     back: "Volver a BIM30",
     items: [
+      { version: "1.0.183", date: "10 dic 2026", text: "Un CAD dentro de la obra: la pestaña Plano para dibujar y editar en 2D, abrir DXF, DWG y JSON y vincular los objetos a las mediciones de las partidas, que se ponen al día al cambiar el plano. El visor de la derecha es ahora el plano." },
       { version: "1.0.182", date: "10 dic 2026", text: "Acerca de, rehecho: una pantalla con la versión, su licencia, lo que hace la app en ocho tarjetas y enlaces a la licencia, a la web y al manual." },
       { version: "1.0.181", date: "9 dic 2026", text: "La obra se guarda en su propio archivo .b30 (por dentro, SQLite); en Mac, doble clic en el Finder para abrirla. Los .sqlite de antes se siguen abriendo." },
       { version: "1.0.180", date: "9 dic 2026", text: "Nuevo pregunta qué crear: presupuesto, documento de Word, hoja de cálculo, PDF en blanco, imagen o presentación, cada uno en su pestaña." },
@@ -428,7 +437,7 @@ const en: Content = {
     items: [
       { icon: "tree", title: "Chapters and items", text: "The project tree with chapters in green, items in yellow and each resource with its icon. Double-click to go into an item." },
       { icon: "layers", title: "Breakdowns", text: "Materials, labor, equipment, subcontracts and auxiliary means in percent, with their yield and price." },
-      { icon: "ruler", title: "BIM measurements", text: "Units, length, width, height and formulas, with the IFC identifier of each element and the building highlighted." },
+      { icon: "ruler", title: "BIM and CAD measurements", text: "Units, length, width, height and formulas, with the IFC identifier of each element, or measured straight from the objects in the plan." },
       { icon: "percent", title: "Standard or APU", text: "Overheads, profit and VAT, or unit price analysis with yield, crew, minor tools and AIU. Margin and sale per item." },
       { icon: "database", title: "Price bank", text: "Every resource in the project: change a price and it changes in every item; raise or lower a whole kind by a percentage." },
       { icon: "copy", title: "Copy between budgets", text: "Several budgets in tabs: compare, drag, copy and paste whole chapters and items, also from web price databases." },
@@ -444,6 +453,14 @@ const en: Content = {
       points: ["Percentages apply to the previous lines, as in the source program", "Undo and redo for everything", "Search the whole project: code, item or resource"],
       image: "inside",
       alt: "Inside an item: its materials, labor and auxiliary means",
+    },
+    {
+      tag: "Plan",
+      title: "Draw the plan and let it measure the items",
+      text: "A CAD inside the project: draw and edit in 2D with a command line, object snap and layers, or open a DXF, a DWG or a JSON file. Pick an item, pick the objects and link them: the measurement comes from their length, their area or the area of the walls, and it updates by itself when the plan changes.",
+      points: ["The viewer on the right is the plan, with the item highlighted", "DXF, DWG (with a free converter) and JSON; exports DXF and JSON", "An AI can draw with the JSON format"],
+      image: "cad",
+      alt: "The Plan tab with the sample floor and the item's facade highlighted",
     },
     {
       tag: "APU",
@@ -684,6 +701,7 @@ const en: Content = {
     lead: "BIM30 gets a new version every time something improves. Here is what each one brings, newest first; the app and the manual you download are always the latest.",
     back: "Back to BIM30",
     items: [
+      { version: "1.0.183", date: "Dec 10, 2026", text: "A CAD inside the project: the Plan tab to draw and edit in 2D, open DXF, DWG and JSON and link objects to the items' measurements, which update when the plan changes. The viewer on the right is now the plan." },
       { version: "1.0.182", date: "Dec 10, 2026", text: "About, redone: a screen with the version, your license, what the app does in eight cards and links to the license, the website and the manual." },
       { version: "1.0.181", date: "Dec 9, 2026", text: "Projects are saved in their own .b30 file (SQLite inside); on Mac, double-click it in the Finder to open it. Older .sqlite files still open." },
       { version: "1.0.180", date: "Dec 9, 2026", text: "New asks what to create: budget, Word document, spreadsheet, blank PDF, image or presentation, each in its own tab." },
