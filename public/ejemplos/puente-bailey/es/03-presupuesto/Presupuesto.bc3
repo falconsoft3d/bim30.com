@@ -1,0 +1,140 @@
+~V||FIEBDC-3/2020\10122026|DMarlon Studio|Puente de paneles tipo Bailey\|ANSI||2||||
+~K|\2\2\3\2\2\2\2\EUR\|0\13\6\0\21\|
+~X||MARGEN\Margen comercial\%\NATURALEZA\Naturaleza del recurso\\IFC\Identificador BIM (IFC)\\|
+~C|OBRA##||Puente de paneles tipo Bailey|235994.95|10122026|0|
+~D|OBRA##|01#\1\1\02#\1\1\03#\1\1\04#\1\1\05#\1\1\|
+~X|OBRA##|MARGEN\15\|
+~C|01#||Movimiento de tierras|2320.86|10122026|0|
+~D|01#|01.001\1\480\01.002\1\46.08\01.003\1\93.184\|
+~C|02#||Estribos|27324.39|10122026|0|
+~D|02#|02.001\1\38.4\02.002\1\30.72\02.003\1\45.76\02.004\1\8\02.005\1\64.48\02.006\1\12.8\|
+~C|03#||Puente de paneles|197307.65|10122026|0|
+~D|03#|03.001\1\80\03.002\1\160\03.003\1\160\03.004\1\8\03.013\1\80\03.005\1\21\03.006\1\182.88\03.007\1\99.9744\03.008\1\60.96\03.009\1\44\03.010\1\20\03.011\1\42\03.012\1\30.48\|
+~C|04#||Accesos|4493.05|10122026|0|
+~D|04#|04.001\1\67.68\04.002\1\112.8\04.003\1\56.4\04.004\1\2\|
+~C|05#||Prueba de carga, residuos y seguridad|4549|10122026|0|
+~D|05#|05.001\1\1\05.002\1\1\05.003\1\1\|
+~C|01.001|m2|Desbroce y limpieza de las márgenes|0.88|10122026|0|
+~D|01.001|MO.PEO\1\0.015\EQ.RET\1\0.012\|
+~C|MO.PEO|h|Peón ordinario|19.8|10122026|1|
+~C|EQ.RET|h|Retroexcavadora mixta|48|10122026|2|
+~C|01.002|m3|Excavación de los estribos|11.25|10122026|0|
+~D|01.002|MO.PEO\1\0.15\EQ.RET\1\0.12\EQ.CAM\1\0.06\|
+~C|EQ.CAM|h|Camión basculante 14 t|42|10122026|2|
+~C|01.003|m3|Relleno del trasdós con suelo seleccionado compactado|14.81|10122026|0|
+~D|01.003|MO.PEO\1\0.1\EQ.COM\1\0.05\MT.REL\1\1.15\|
+~C|EQ.COM|h|Rodillo compactador|38|10122026|2|
+~C|MT.REL|m3|Suelo seleccionado para rellenos|9.5|10122026|3|
+~C|02.001|m2|Hormigón de limpieza HL-150, 10 cm|10.41|10122026|0|
+~D|02.001|MO.OF1\1\0.05\MO.PEO\1\0.05\MT.HL15\1\0.105\|
+~C|MO.OF1|h|Oficial 1ª de construcción|24.5|10122026|1|
+~C|MT.HL15|m3|Hormigón de limpieza HL-150|78|10122026|3|
+~C|02.002|m3|Zapata de hormigón armado HA-30|193.19|10122026|0|
+~D|02.002|MO.OF1\1\0.5\MO.PEO\1\0.5\MT.HA30\1\1.05\MT.ACE\1\60\EQ.VIB\1\0.3\%MA\1\0.02\|
+~C|MT.HA30|m3|Hormigón HA-30/B/20/IIa|98|10122026|3|
+~C|MT.ACE|kg|Acero corrugado B500S|1.05|10122026|3|
+~C|EQ.VIB|h|Vibrador de aguja|4.5|10122026|2|
+~C|%MA|%|Medios auxiliares|0|10122026|0|
+~C|02.003|m3|Alzado y aletas de hormigón armado HA-30, encofrados a dos caras|334.32|10122026|0|
+~D|02.003|MO.OF1\1\1.4\MO.PEO\1\1.2\MT.HA30\1\1.05\MT.ACE\1\80\MT.ENC\1\4.5\EQ.VIB\1\0.4\%MA\1\0.02\|
+~C|MT.ENC|m2|Encofrado de madera para muros|18|10122026|3|
+~C|02.004|ud|Placa de asiento con apoyo de neopreno, nivelada y anclada|552.75|10122026|0|
+~D|02.004|MO.MON\1\1.5\MO.AYM\1\1.5\MT.APO\1\1\|
+~C|MO.MON|h|Oficial montador de estructura metálica|26.5|10122026|1|
+~C|MO.AYM|h|Ayudante montador|22|10122026|1|
+~C|MT.APO|ud|Placa de asiento con apoyo de neopreno|480|10122026|3|
+~C|02.005|m2|Impermeabilización del trasdós|14.13|10122026|0|
+~D|02.005|MO.OF1\1\0.15\MT.IMP\1\1.1\|
+~C|MT.IMP|m2|Lámina impermeabilizante con geotextil|9.5|10122026|3|
+~C|02.006|m|Dren de trasdós Ø160 con grava filtrante|27.99|10122026|0|
+~D|02.006|MO.PEO\1\0.3\MT.DRE\1\1.05\|
+~C|MT.DRE|m|Tubo dren Ø160 y grava filtrante|21|10122026|3|
+~C|03.001|ud|Panel Bailey galvanizado de 3,048 × 1,45 m, montado|1251.35|10122026|0|
+~D|03.001|MO.MON\1\1.6\MO.AYM\1\1.6\MT.PAN\1\1\EQ.GRU\1\0.25\|
+~C|MT.PAN|ud|Panel Bailey galvanizado de 3,048 × 1,45 m|1150|10122026|3|
+~C|EQ.GRU|h|Grúa autopropulsada 40 t|95|10122026|2|
+~C|03.002|ud|Pasador de panel con su pasador de seguridad|30.65|10122026|0|
+~D|03.002|MO.MON\1\0.1\MT.PAS\1\1\|
+~C|MT.PAS|ud|Pasador de panel con pasador de seguridad|28|10122026|3|
+~C|03.003|ud|Perno de cordón para el segundo piso|20.12|10122026|0|
+~D|03.003|MO.MON\1\0.08\MT.PER\1\1\|
+~C|MT.PER|ud|Perno de cordón con tuerca|18|10122026|3|
+~C|03.004|ud|Poste extremo|468.5|10122026|0|
+~D|03.004|MO.MON\1\1\MO.AYM\1\1\MT.POS\1\1\|
+~C|MT.POS|ud|Poste extremo|420|10122026|3|
+~C|03.013|ud|Cordón de refuerzo con sus tornillos|409.1|10122026|0|
+~D|03.013|MO.MON\1\0.6\MO.AYM\1\0.6\MT.REF\1\1\|
+~C|MT.REF|ud|Cordón de refuerzo galvanizado|380|10122026|3|
+~C|03.005|ud|Traviesa con sus grapas|707.8|10122026|0|
+~D|03.005|MO.MON\1\0.8\MO.AYM\1\0.8\MT.TRA\1\1\EQ.GRU\1\0.2\|
+~C|MT.TRA|ud|Traviesa con sus grapas|650|10122026|3|
+~C|03.006|m|Largueros de acero|67.82|10122026|0|
+~D|03.006|MO.MON\1\0.12\MO.AYM\1\0.12\MT.LAR\1\1\|
+~C|MT.LAR|m|Larguero de acero|62|10122026|3|
+~C|03.007|m2|Tablero de madera tratada de 10 cm|73.03|10122026|0|
+~D|03.007|MO.MON\1\0.25\MO.AYM\1\0.25\MT.TAB\1\1.05\|
+~C|MT.TAB|m2|Tablero de madera tratada de 10 cm|58|10122026|3|
+~C|03.008|m|Guardalado de madera|47.65|10122026|0|
+~D|03.008|MO.MON\1\0.1\MT.GUA\1\1\|
+~C|MT.GUA|m|Guardalado de madera con sus pernos|45|10122026|3|
+~C|03.009|ud|Bastidor de arriostramiento|155.6|10122026|0|
+~D|03.009|MO.MON\1\0.4\MT.BAS\1\1\|
+~C|MT.BAS|ud|Bastidor de arriostramiento|145|10122026|3|
+~C|03.010|ud|Tirante de arriostramiento con tensor|95.6|10122026|0|
+~D|03.010|MO.MON\1\0.4\MT.TIR\1\1\|
+~C|MT.TIR|ud|Tirante de arriostramiento con tensor|85|10122026|3|
+~C|03.011|ud|Tornapunta|72.95|10122026|0|
+~D|03.011|MO.MON\1\0.3\MT.TOR\1\1\|
+~C|MT.TOR|ud|Tornapunta|65|10122026|3|
+~C|03.012|m|Lanzamiento del puente con nariz y rodillos, y descenso a los apoyos|108.45|10122026|0|
+~D|03.012|MO.MON\1\1.2\MO.AYM\1\1.2\MO.TOP\1\0.15\EQ.ROD\1\1.2\EQ.GAT\1\0.4\EQ.GRU\1\0.15\|
+~C|MO.TOP|h|Topógrafo|32|10122026|1|
+~C|EQ.ROD|h|Rodillos y nariz de lanzamiento|22|10122026|2|
+~C|EQ.GAT|h|Gatos hidráulicos para el descenso|12|10122026|2|
+~C|04.001|m3|Terraplén de las rampas de acceso|15.95|10122026|0|
+~D|04.001|MO.PEO\1\0.08\EQ.RET\1\0.04\EQ.COM\1\0.04\MT.REL\1\1.15\|
+~C|04.002|m2|Firme de zahorra artificial de 25 cm|6.35|10122026|0|
+~D|04.002|MO.PEO\1\0.03\EQ.COM\1\0.02\MT.ZAH\1\0.27\|
+~C|MT.ZAH|m3|Zahorra artificial|18.5|10122026|3|
+~C|04.003|m|Barrera de seguridad metálica en los accesos|41.98|10122026|0|
+~D|04.003|MO.MON\1\0.15\MT.BAR\1\1\|
+~C|MT.BAR|m|Barrera de seguridad metálica|38|10122026|3|
+~C|04.004|ud|Señal de limitación de masa de 30 t|164.8|10122026|0|
+~D|04.004|MO.PEO\1\1\MT.SEN\1\1\|
+~C|MT.SEN|ud|Señal de limitación de masa con poste|145|10122026|3|
+~C|05.001|ud|Prueba de carga estática con camiones lastrados|2814.4|10122026|0|
+~D|05.001|MO.TOP\1\8\MO.PEO\1\8\MT.PRU\1\1\|
+~C|MT.PRU|ud|Camiones lastrados y medición de flechas|2400|10122026|3|
+~C|05.002|ud|Gestión de residuos de construcción|405.6|10122026|0|
+~D|05.002|MO.PEO\1\12\EQ.CAM\1\4\|
+~C|05.003|ud|Seguridad y salud, con protección para trabajos sobre el río|1329|10122026|0|
+~D|05.003|MO.OF1\1\30\MO.PEO\1\30\|
+~M|01#\01.001||480|\Las dos márgenes, en el ancho de la obra\2\20\12\\|
+~M|01#\01.002||46.08|\Zapatas × 2 estribos × 1,5 por los taludes (plano 10)\15.36\3\\\|
+~M|01#\01.003||93.184|\Trasdós de los dos estribos\2\6.4\2.8\2.6\|
+~M|02#\02.001||38.4|\Fondo de las zapatas × 2 (plano 10)\19.2\2\\\|
+~M|02#\02.002||30.72|\Zapatas × 2 estribos (plano 10)\15.36\2\\\|
+~M|02#\02.003||45.76|\Alzados × 2 (plano 10)\16.64\2\\\\Aletas × 2 (plano 10)\6.24\2\\\|
+~M|02#\02.004||8|\Bajo cada celosía, en los dos extremos (plano 01)\8\\\\|
+~M|02#\02.005||64.48|\Trasdós de los alzados y aletas\2\12.4\\2.6\|
+~M|02#\02.006||12.8|\Pie del trasdós de los dos estribos\2\6.4\\\|
+~M|03#\03.001||80|\Paneles del alzado de un lado × 2 celosías × 2 lados (plano 02)\20\4\\\|
+~M|03#\03.002||160|\Dos por panel (plano 02)\20\8\\\|
+~M|03#\03.003||160|\Cuatro por panel del segundo piso (plano 02)\20\8\\\|
+~M|03#\03.004||8|\Postes del alzado × 2 celosías × 2 lados (plano 02)\2\4\\\|
+~M|03#\03.005||21|\Traviesas cada 1,524 m (plano 01)\21\\\\|
+~M|03#\03.006||182.88|\Seis líneas de largueros (plano 01)\182.88\\\\|
+~M|03#\03.007||99.9744|\Calzada entre guardalados (plano 01)\99.9744\\\\|
+~M|03#\03.008||60.96|\Los dos bordes del tablero (plano 01)\60.96\\\\|
+~M|03#\03.009||44|\En cada unión de paneles, a cada lado × 2 pisos (plano 01)\22\2\\\|
+~M|03#\03.010||20|\En cruz en cada vano (plano 01)\20\\\\|
+~M|03#\03.011||42|\Dos por traviesa (plano 01)\21\2\\\|
+~M|03#\03.012||30.48|\Longitud del puente\1\30.48\\\|
+~M|03#\03.013||80|\Arriba y abajo en cada panel del alzado × 2 celosías × 2 lados (plano 02)\20\4\\\|
+~M|04#\04.001||67.68|\Rampas × 0,60 m de altura media (plano 01)\112.8\0.6\\\|
+~M|04#\04.002||112.8|\Rampas de acceso (plano 01)\112.8\\\\|
+~M|04#\04.003||56.4|\Bordes de las rampas (plano 01)\56.4\\\\|
+~M|04#\04.004||2|\Una en cada acceso (plano 01)\2\\\\|
+~M|05#\05.001||1|\Antes de abrir al tráfico\1\\\\|
+~M|05#\05.002||1|\Toda la obra\1\\\\|
+~M|05#\05.003||1|\Toda la obra\1\\\\|

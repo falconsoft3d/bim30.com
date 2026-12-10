@@ -7,6 +7,7 @@
 import casa from "./examples/casa-mediterranea.json";
 import nave from "./examples/nave-industrial.json";
 import electrica from "./examples/casa-electrica.json";
+import puente from "./examples/puente-bailey.json";
 import type { Lang } from "@/lib/content";
 
 type Alternates = Record<Lang, string>;
@@ -18,7 +19,9 @@ export type Analysis = {
   combos: { id: string; name: string; formula: string; classification: string; summary: CalcSummary }[];
   groups: { name: string; section: string; ratio: number; combo: string; n_max: number; n_min: number; m_max: number }[];
   deflection_limit_mm: number;
-  loads: { g: number; s: number; w: number; bay: number };
+  /** Las cargas de la nave (por m² y pórtico); otras obras dan su texto en loads_text. */
+  loads?: { g: number; s: number; w: number; bay: number };
+  loads_text?: string;
   reactions: { at: number[]; rx: number; ry: number; rm?: number }[];
   sheets: number[];
 };
@@ -186,6 +189,44 @@ export const EXAMPLES: Example[] = [
         how: "A Python script writes the calls to the app's API (about 260) and the app makes them one after another: it draws the plans with every symbol carrying its BIM name, traces the circuit runs, draws the single-line diagram, builds the budget measuring from the plans, schedules the work, saves it, exports everything and writes the report with the circuit calculations.",
         electricalText:
           "Each circuit is calculated with the ITC-BT-25 demand method (P = n · Ia · Fs · Fu) and checked for protection (I ≤ In ≤ Iz) and for voltage drop run by run along the route drawn on plan 04. Three 30 mA RCDs (GFCI), arc-fault detection (AFDD, the European AFCI) on the bedroom circuits and a surge protector.",
+      },
+    },
+  },
+  {
+    slug: puente.slug,
+    script: "puente_bailey.py",
+    data: { es: puente.es as unknown as ExampleData, en: puente.en as unknown as ExampleData },
+    featuredItem: "03.001",
+    text: {
+      es: {
+        summary: "Puente de paneles tipo Bailey de 30,48 m sobre un río: diez planos, el cálculo de la celosía (axiles, cortantes y flectores), estribos, presupuesto y programación.",
+        intro:
+          "Un puente de paneles tipo Bailey de 30,48 m de luz y 3,28 m de calzada sobre un río, con dos celosías de dos pisos a cada lado y cordones de refuerzo (doble-doble reforzado), apoyado en dos estribos de hormigón armado. Toda la obra se ha hecho con BIM30 por su API: la planta y el emplazamiento, el alzado, la sección, el cálculo de la celosía con el peso propio, la sobrecarga y un camión de 30 t en dos posiciones (los diagramas salen como láminas), los estribos, el modelo 3D, el presupuesto medido desde los planos, la programación con el lanzamiento del puente y la memoria de cálculo.",
+        source:
+          "El puente se ha diseñado para este ejemplo a partir de una imagen de referencia de un puente de paneles: los planos, el cálculo, el presupuesto y la programación son propios. El cálculo es un predimensionado; un puente real lo firma un ingeniero con las tablas del fabricante de los paneles.",
+        facts: ["30,48 m de luz", "Doble-doble reforzado", "80 paneles", "Camión de 30 t", "Hecho por la API"],
+        renderNote:
+          "La vista 3D sale del modelo de la obra: las cuatro celosías con sus diagonales, el tablero de madera, las orillas en bancales de escollera y el cauce con el agua. Con una clave de OpenAI o de Google Gemini, la app la convierte en una foto realista.",
+        what: "El puente",
+        budgetText: "Las partidas se miden desde los planos: los paneles, postes, cordones de refuerzo, traviesas, bastidores y tirantes se cuentan por su nombre BIM en la planta y el alzado; el tablero y los largueros, por su superficie y su longitud; las zapatas, los alzados y las aletas de los estribos, por su volumen.",
+        how: "Un guion en Python escribe las llamadas a la API de la app (unas 300) y la app las hace una tras otra: dibuja los planos, dibuja las barras de la celosía en capas con su sección (8UPN100 son ocho UPN juntos), pone los pasadores, los apoyos y las cargas de cada combinación, calcula, dibuja los diagramas como láminas, crea el presupuesto midiendo desde los planos, programa la obra, la guarda, exporta todo y escribe la memoria con los resultados del cálculo.",
+        analysisText:
+          "La celosía de un lado se calcula con la pestaña Estructura de la app (método de la rigidez, primer orden): cada barra representa las dos celosías del lado, los cordones son continuos dentro de cada panel y los pasadores de las uniones son rótulas. Dos combinaciones de estado límite último (el camión en el centro y junto al apoyo) y una de servicio para la flecha, todas puestas y calculadas por la API.",
+      },
+      en: {
+        summary: "30.48 m Bailey-type panel bridge over a river: ten drawings, the truss analysis (axial, shear and bending), abutments, budget and schedule.",
+        intro:
+          "A Bailey-type panel bridge with a 30.48 m span and a 3.28 m roadway over a river, with two two-storey trusses on each side and chord reinforcement (double-double reinforced), resting on two reinforced concrete abutments. The whole project was made with BIM30 through its API: the plan and site, the elevation, the cross section, the truss analysis with self-weight, live load and a 30 t truck in two positions (the diagrams come out as sheets), the abutments, the 3D model, the budget measured from the drawings, the schedule with the bridge launch and the calculation report.",
+        source:
+          "The bridge was designed for this example from a reference image of a panel bridge: the drawings, analysis, budget and schedule are our own. The analysis is a preliminary design; a real bridge is signed by an engineer using the panel manufacturer's tables.",
+        facts: ["30.48 m span", "Double-double reinforced", "80 panels", "30 t truck", "Built through the API"],
+        renderNote:
+          "The 3D view comes from the project's model: the four trusses with their diagonals, the timber deck, the banks in riprap terraces and the riverbed with the water. With an OpenAI or Google Gemini key, the app turns it into a realistic photo.",
+        what: "The bridge",
+        budgetText: "The items are measured from the drawings: panels, end posts, chord reinforcement, transoms, bracing frames and sway braces are counted by their BIM name on the plan and the elevation; the deck and stringers, by area and length; the abutment footings, walls and wing walls, by volume.",
+        how: "A Python script writes the calls to the app's API (about 300) and the app makes them one after another: it draws the plans, draws the truss bars on layers named after their section (8UPN100 is eight UPN together), sets the pins, supports and loads of each combination, analyses it, draws the diagrams as sheets, builds the budget measuring from the plans, schedules the work, saves it, exports everything and writes the report with the analysis results.",
+        analysisText:
+          "One side's truss is analysed with the app's Structure tab (stiffness method, first order): each bar stands for the side's two trusses, the chords are continuous within each panel and the pins at the joints are hinges. Two ultimate limit state combinations (the truck at midspan and near the bearing) and one serviceability one for deflection, all set and analysed through the API.",
       },
     },
   },

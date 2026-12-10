@@ -1,0 +1,140 @@
+~V||FIEBDC-3/2020\10122026|DMarlon Studio|Bailey-type panel bridge\|ANSI||2||||
+~K|\2\2\3\2\2\2\2\EUR\|0\13\6\0\21\|
+~X||MARGEN\Margen comercial\%\NATURALEZA\Naturaleza del recurso\\IFC\Identificador BIM (IFC)\\|
+~C|OBRA##||Bailey-type panel bridge|235994.95|10122026|0|
+~D|OBRA##|01#\1\1\02#\1\1\03#\1\1\04#\1\1\05#\1\1\|
+~X|OBRA##|MARGEN\15\|
+~C|01#||Earthworks|2320.86|10122026|0|
+~D|01#|01.001\1\480\01.002\1\46.08\01.003\1\93.184\|
+~C|02#||Abutments|27324.39|10122026|0|
+~D|02#|02.001\1\38.4\02.002\1\30.72\02.003\1\45.76\02.004\1\8\02.005\1\64.48\02.006\1\12.8\|
+~C|03#||Panel bridge|197307.65|10122026|0|
+~D|03#|03.001\1\80\03.002\1\160\03.003\1\160\03.004\1\8\03.013\1\80\03.005\1\21\03.006\1\182.88\03.007\1\99.9744\03.008\1\60.96\03.009\1\44\03.010\1\20\03.011\1\42\03.012\1\30.48\|
+~C|04#||Approaches|4493.05|10122026|0|
+~D|04#|04.001\1\67.68\04.002\1\112.8\04.003\1\56.4\04.004\1\2\|
+~C|05#||Load test, waste and safety|4549|10122026|0|
+~D|05#|05.001\1\1\05.002\1\1\05.003\1\1\|
+~C|01.001|m2|Clearing the banks|0.88|10122026|0|
+~D|01.001|MO.PEO\1\0.015\EQ.RET\1\0.012\|
+~C|MO.PEO|h|Laborer|19.8|10122026|1|
+~C|EQ.RET|h|Backhoe loader|48|10122026|2|
+~C|01.002|m3|Abutment excavation|11.25|10122026|0|
+~D|01.002|MO.PEO\1\0.15\EQ.RET\1\0.12\EQ.CAM\1\0.06\|
+~C|EQ.CAM|h|14 t dump truck|42|10122026|2|
+~C|01.003|m3|Compacted selected backfill|14.81|10122026|0|
+~D|01.003|MO.PEO\1\0.1\EQ.COM\1\0.05\MT.REL\1\1.15\|
+~C|EQ.COM|h|Compaction roller|38|10122026|2|
+~C|MT.REL|m3|Selected fill|9.5|10122026|3|
+~C|02.001|m2|Blinding concrete, 10 cm|10.41|10122026|0|
+~D|02.001|MO.OF1\1\0.05\MO.PEO\1\0.05\MT.HL15\1\0.105\|
+~C|MO.OF1|h|Skilled builder|24.5|10122026|1|
+~C|MT.HL15|m3|Blinding concrete|78|10122026|3|
+~C|02.002|m3|C30 reinforced footing|193.19|10122026|0|
+~D|02.002|MO.OF1\1\0.5\MO.PEO\1\0.5\MT.HA30\1\1.05\MT.ACE\1\60\EQ.VIB\1\0.3\%MA\1\0.02\|
+~C|MT.HA30|m3|C30 ready-mix concrete|98|10122026|3|
+~C|MT.ACE|kg|B500S rebar|1.05|10122026|3|
+~C|EQ.VIB|h|Poker vibrator|4.5|10122026|2|
+~C|%MA|%|Ancillary means|0|10122026|0|
+~C|02.003|m3|C30 reinforced wall and wing walls, two-face formwork|334.32|10122026|0|
+~D|02.003|MO.OF1\1\1.4\MO.PEO\1\1.2\MT.HA30\1\1.05\MT.ACE\1\80\MT.ENC\1\4.5\EQ.VIB\1\0.4\%MA\1\0.02\|
+~C|MT.ENC|m2|Timber wall formwork|18|10122026|3|
+~C|02.004|ud|Base plate with elastomeric bearing, levelled and anchored|552.75|10122026|0|
+~D|02.004|MO.MON\1\1.5\MO.AYM\1\1.5\MT.APO\1\1\|
+~C|MO.MON|h|Steel erector|26.5|10122026|1|
+~C|MO.AYM|h|Erector's helper|22|10122026|1|
+~C|MT.APO|ud|Base plate with elastomeric bearing|480|10122026|3|
+~C|02.005|m2|Waterproofing behind the walls|14.13|10122026|0|
+~D|02.005|MO.OF1\1\0.15\MT.IMP\1\1.1\|
+~C|MT.IMP|m2|Waterproofing membrane with geotextile|9.5|10122026|3|
+~C|02.006|m|Ø160 back drain with filter gravel|27.99|10122026|0|
+~D|02.006|MO.PEO\1\0.3\MT.DRE\1\1.05\|
+~C|MT.DRE|m|Ø160 drain pipe and filter gravel|21|10122026|3|
+~C|03.001|ud|Galvanised 3.048 × 1.45 m Bailey panel, erected|1251.35|10122026|0|
+~D|03.001|MO.MON\1\1.6\MO.AYM\1\1.6\MT.PAN\1\1\EQ.GRU\1\0.25\|
+~C|MT.PAN|ud|Galvanised 3.048 × 1.45 m Bailey panel|1150|10122026|3|
+~C|EQ.GRU|h|40 t mobile crane|95|10122026|2|
+~C|03.002|ud|Panel pin with safety clip|30.65|10122026|0|
+~D|03.002|MO.MON\1\0.1\MT.PAS\1\1\|
+~C|MT.PAS|ud|Panel pin with safety clip|28|10122026|3|
+~C|03.003|ud|Chord bolt for the second storey|20.12|10122026|0|
+~D|03.003|MO.MON\1\0.08\MT.PER\1\1\|
+~C|MT.PER|ud|Chord bolt with nut|18|10122026|3|
+~C|03.004|ud|End post|468.5|10122026|0|
+~D|03.004|MO.MON\1\1\MO.AYM\1\1\MT.POS\1\1\|
+~C|MT.POS|ud|End post|420|10122026|3|
+~C|03.013|ud|Chord reinforcement with bolts|409.1|10122026|0|
+~D|03.013|MO.MON\1\0.6\MO.AYM\1\0.6\MT.REF\1\1\|
+~C|MT.REF|ud|Galvanised chord reinforcement|380|10122026|3|
+~C|03.005|ud|Transom with clamps|707.8|10122026|0|
+~D|03.005|MO.MON\1\0.8\MO.AYM\1\0.8\MT.TRA\1\1\EQ.GRU\1\0.2\|
+~C|MT.TRA|ud|Transom with clamps|650|10122026|3|
+~C|03.006|m|Steel stringers|67.82|10122026|0|
+~D|03.006|MO.MON\1\0.12\MO.AYM\1\0.12\MT.LAR\1\1\|
+~C|MT.LAR|m|Steel stringer|62|10122026|3|
+~C|03.007|m2|10 cm treated timber decking|73.03|10122026|0|
+~D|03.007|MO.MON\1\0.25\MO.AYM\1\0.25\MT.TAB\1\1.05\|
+~C|MT.TAB|m2|10 cm treated timber decking|58|10122026|3|
+~C|03.008|m|Timber ribband|47.65|10122026|0|
+~D|03.008|MO.MON\1\0.1\MT.GUA\1\1\|
+~C|MT.GUA|m|Timber ribband with bolts|45|10122026|3|
+~C|03.009|ud|Bracing frame|155.6|10122026|0|
+~D|03.009|MO.MON\1\0.4\MT.BAS\1\1\|
+~C|MT.BAS|ud|Bracing frame|145|10122026|3|
+~C|03.010|ud|Sway brace with turnbuckle|95.6|10122026|0|
+~D|03.010|MO.MON\1\0.4\MT.TIR\1\1\|
+~C|MT.TIR|ud|Sway brace with turnbuckle|85|10122026|3|
+~C|03.011|ud|Raker|72.95|10122026|0|
+~D|03.011|MO.MON\1\0.3\MT.TOR\1\1\|
+~C|MT.TOR|ud|Raker|65|10122026|3|
+~C|03.012|m|Launching with nose and rollers, and lowering onto the bearings|108.45|10122026|0|
+~D|03.012|MO.MON\1\1.2\MO.AYM\1\1.2\MO.TOP\1\0.15\EQ.ROD\1\1.2\EQ.GAT\1\0.4\EQ.GRU\1\0.15\|
+~C|MO.TOP|h|Surveyor|32|10122026|1|
+~C|EQ.ROD|h|Launching rollers and nose|22|10122026|2|
+~C|EQ.GAT|h|Hydraulic jacks for lowering|12|10122026|2|
+~C|04.001|m3|Approach ramp embankment|15.95|10122026|0|
+~D|04.001|MO.PEO\1\0.08\EQ.RET\1\0.04\EQ.COM\1\0.04\MT.REL\1\1.15\|
+~C|04.002|m2|25 cm crushed aggregate pavement|6.35|10122026|0|
+~D|04.002|MO.PEO\1\0.03\EQ.COM\1\0.02\MT.ZAH\1\0.27\|
+~C|MT.ZAH|m3|Crushed aggregate base|18.5|10122026|3|
+~C|04.003|m|Steel safety barrier at the approaches|41.98|10122026|0|
+~D|04.003|MO.MON\1\0.15\MT.BAR\1\1\|
+~C|MT.BAR|m|Steel safety barrier|38|10122026|3|
+~C|04.004|ud|30 t weight limit sign|164.8|10122026|0|
+~D|04.004|MO.PEO\1\1\MT.SEN\1\1\|
+~C|MT.SEN|ud|Weight limit sign with post|145|10122026|3|
+~C|05.001|ud|Static load test with ballasted trucks|2814.4|10122026|0|
+~D|05.001|MO.TOP\1\8\MO.PEO\1\8\MT.PRU\1\1\|
+~C|MT.PRU|ud|Ballasted trucks and deflection survey|2400|10122026|3|
+~C|05.002|ud|Construction waste management|405.6|10122026|0|
+~D|05.002|MO.PEO\1\12\EQ.CAM\1\4\|
+~C|05.003|ud|Health and safety, with protection for work over the river|1329|10122026|0|
+~D|05.003|MO.OF1\1\30\MO.PEO\1\30\|
+~M|01#\01.001||480|\Both banks, across the works\2\20\12\\|
+~M|01#\01.002||46.08|\Footings × 2 abutments × 1.5 for the slopes (plan 10)\15.36\3\\\|
+~M|01#\01.003||93.184|\Behind both abutments\2\6.4\2.8\2.6\|
+~M|02#\02.001||38.4|\Footing bottoms × 2 (plan 10)\19.2\2\\\|
+~M|02#\02.002||30.72|\Footings × 2 abutments (plan 10)\15.36\2\\\|
+~M|02#\02.003||45.76|\Walls × 2 (plan 10)\16.64\2\\\\Wing walls × 2 (plan 10)\6.24\2\\\|
+~M|02#\02.004||8|\Under every truss, at both ends (plan 01)\8\\\\|
+~M|02#\02.005||64.48|\Back of walls and wing walls\2\12.4\\2.6\|
+~M|02#\02.006||12.8|\Foot of both abutment backs\2\6.4\\\|
+~M|03#\03.001||80|\Panels on one side's elevation × 2 trusses × 2 sides (plan 02)\20\4\\\|
+~M|03#\03.002||160|\Two per panel (plan 02)\20\8\\\|
+~M|03#\03.003||160|\Four per second-storey panel (plan 02)\20\8\\\|
+~M|03#\03.004||8|\Posts on the elevation × 2 trusses × 2 sides (plan 02)\2\4\\\|
+~M|03#\03.005||21|\Transoms every 1.524 m (plan 01)\21\\\\|
+~M|03#\03.006||182.88|\Six stringer lines (plan 01)\182.88\\\\|
+~M|03#\03.007||99.9744|\Roadway between ribbands (plan 01)\99.9744\\\\|
+~M|03#\03.008||60.96|\Both deck edges (plan 01)\60.96\\\\|
+~M|03#\03.009||44|\At every panel joint, each side × 2 storeys (plan 01)\22\2\\\|
+~M|03#\03.010||20|\Crossed in every bay (plan 01)\20\\\\|
+~M|03#\03.011||42|\Two per transom (plan 01)\21\2\\\|
+~M|03#\03.012||30.48|\Bridge length\1\30.48\\\|
+~M|03#\03.013||80|\Top and bottom on every panel of the elevation × 2 trusses × 2 sides (plan 02)\20\4\\\|
+~M|04#\04.001||67.68|\Ramps × 0.60 m mean height (plan 01)\112.8\0.6\\\|
+~M|04#\04.002||112.8|\Approach ramps (plan 01)\112.8\\\\|
+~M|04#\04.003||56.4|\Ramp edges (plan 01)\56.4\\\\|
+~M|04#\04.004||2|\One at each approach (plan 01)\2\\\\|
+~M|05#\05.001||1|\Before opening to traffic\1\\\\|
+~M|05#\05.002||1|\Whole works\1\\\\|
+~M|05#\05.003||1|\Whole works\1\\\\|

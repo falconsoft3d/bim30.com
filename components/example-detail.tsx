@@ -546,11 +546,14 @@ export function ExampleDetail({ lang, slug }: { lang: Lang; slug: string }) {
         {d.analysis && (
           <Section id="calculo" title={s.analysis} text={x.analysisText}>
             <p className="-mt-3 mb-6 text-sm text-muted">
-              {s.loadsLine
-                .replace("{g}", num(lang, d.analysis.loads.g))
-                .replace("{s}", num(lang, d.analysis.loads.s))
-                .replace("{w}", num(lang, d.analysis.loads.w))
-                .replace("{bay}", num(lang, d.analysis.loads.bay))}
+              {d.analysis.loads_text ??
+                (d.analysis.loads
+                  ? s.loadsLine
+                      .replace("{g}", num(lang, d.analysis.loads.g))
+                      .replace("{s}", num(lang, d.analysis.loads.s))
+                      .replace("{w}", num(lang, d.analysis.loads.w))
+                      .replace("{bay}", num(lang, d.analysis.loads.bay))
+                  : "")}
             </p>
             <AnalysisTables lang={lang} a={d.analysis} u={u} />
             <p className="mt-10 mb-3 text-xs font-medium tracking-wide text-muted uppercase">{s.diagrams}</p>

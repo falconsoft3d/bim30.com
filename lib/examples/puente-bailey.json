@@ -1,0 +1,2381 @@
+{
+ "slug": "puente-bailey",
+ "es": {
+  "name": "Puente de paneles tipo Bailey",
+  "b30": "Puente Bailey.b30",
+  "zip": {
+   "path": "puente-bailey-es.zip",
+   "size": 1910333
+  },
+  "dirs": {
+   "planos": "01-planos",
+   "render": "02-render",
+   "pres": "03-presupuesto",
+   "prog": "04-programacion",
+   "docs": "05-documentos",
+   "data": "datos"
+  },
+  "plans": [
+   {
+    "name": "01 Planta y emplazamiento",
+    "png": "01-planos/png/01.png"
+   },
+   {
+    "name": "02 Alzado",
+    "png": "01-planos/png/02.png"
+   },
+   {
+    "name": "03 Sección transversal",
+    "png": "01-planos/png/03.png"
+   },
+   {
+    "name": "04 Celosía de cálculo",
+    "png": "01-planos/png/04.png"
+   },
+   {
+    "name": "05 Cargas (ELU 1)",
+    "png": "01-planos/png/05.png"
+   },
+   {
+    "name": "06 Axiles (ELU 1)",
+    "png": "01-planos/png/06.png"
+   },
+   {
+    "name": "07 Cortantes (ELU 2)",
+    "png": "01-planos/png/07.png"
+   },
+   {
+    "name": "08 Flectores (ELU 1)",
+    "png": "01-planos/png/08.png"
+   },
+   {
+    "name": "09 Deformada y reacciones (ELS)",
+    "png": "01-planos/png/09.png"
+   },
+   {
+    "name": "10 Estribos",
+    "png": "01-planos/png/10.png"
+   }
+  ],
+  "view3d": "02-render/Vista 3D del modelo.png",
+  "rooms": null,
+  "areas": [
+   [
+    "Calzada del puente",
+    99.97
+   ],
+   [
+    "Rampas de acceso",
+    112.8
+   ],
+   [
+    "Luz entre apoyos (m)",
+    30.48
+   ]
+  ],
+  "analysis": {
+   "combos": [
+    {
+     "id": "elu1",
+     "name": "ELU 1 · camión en el centro",
+     "formula": "1,35 G + 1,50 Q",
+     "summary": {
+      "bars": 142,
+      "nodes": 63,
+      "n_max": 1295.152,
+      "n_min": -1258.621,
+      "v_max": 18.957,
+      "m_max": 8.17,
+      "deflection_max_mm": 47.56,
+      "steel_ratio_max": 0.817
+     },
+     "classification": "Hiperestática de grado 141"
+    },
+    {
+     "id": "elu2",
+     "name": "ELU 2 · camión junto al apoyo",
+     "formula": "1,35 G + 1,50 Q",
+     "summary": {
+      "bars": 142,
+      "nodes": 63,
+      "n_max": 700.144,
+      "n_min": -700.034,
+      "v_max": 20.114,
+      "m_max": 8.476,
+      "deflection_max_mm": 27.87,
+      "steel_ratio_max": 0.871
+     },
+     "classification": "Hiperestática de grado 141"
+    },
+    {
+     "id": "els",
+     "name": "ELS · flecha",
+     "formula": "G + Q",
+     "summary": {
+      "bars": 142,
+      "nodes": 63,
+      "n_max": 896.106,
+      "n_min": -871.429,
+      "v_max": 13.435,
+      "m_max": 5.707,
+      "deflection_max_mm": 32.98,
+      "steel_ratio_max": 0.571
+     },
+     "classification": "Hiperestática de grado 141"
+    }
+   ],
+   "groups": [
+    {
+     "name": "Cordones superior e inferior (reforzados)",
+     "section": "8UPN100",
+     "ratio": 0.535,
+     "combo": "elu1",
+     "n_max": 1295.152,
+     "n_min": -1258.621,
+     "m_max": 7.302
+    },
+    {
+     "name": "Cordón intermedio",
+     "section": "8UPN100",
+     "ratio": 0.188,
+     "combo": "elu2",
+     "n_max": 159.402,
+     "n_min": -230.792,
+     "m_max": 8.476
+    },
+    {
+     "name": "Montantes y diagonales",
+     "section": "2IPE120",
+     "ratio": 0.871,
+     "combo": "elu2",
+     "n_max": 313.484,
+     "n_min": -398.837,
+     "m_max": 7.302
+    }
+   ],
+   "deflection_limit_mm": 101.6,
+   "loads_text": "Cargas por lado: peso propio 8,27 kN/m (paneles, tablero y traviesas) en el cordón inferior, 2,00 kN/m² en la calzada y un camión de 30 t con impacto ×1,25, con los ejes en los nudos.",
+   "reactions": [
+    {
+     "at": [
+      0,
+      0
+     ],
+     "rx": 0,
+     "ry": 395.033
+    },
+    {
+     "at": [
+      30.48,
+      0
+     ],
+     "rx": 0,
+     "ry": 376.579
+    }
+   ],
+   "sheets": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "electrical": null,
+  "built": {
+   "ground": 99.97
+  },
+  "budget": {
+   "currency": "EUR",
+   "cost": 235994.95,
+   "sale": 271393.13,
+   "items": 29,
+   "resources": 37,
+   "chapters": [
+    {
+     "code": "01",
+     "name": "Movimiento de tierras",
+     "amount": 2320.86,
+     "items": 3
+    },
+    {
+     "code": "02",
+     "name": "Estribos",
+     "amount": 27324.39,
+     "items": 6
+    },
+    {
+     "code": "03",
+     "name": "Puente de paneles",
+     "amount": 197307.65,
+     "items": 13
+    },
+    {
+     "code": "04",
+     "name": "Accesos",
+     "amount": 4493.05,
+     "items": 4
+    },
+    {
+     "code": "05",
+     "name": "Prueba de carga, residuos y seguridad",
+     "amount": 4549,
+     "items": 3
+    }
+   ]
+  },
+  "schedule": {
+   "start": "2027-06-07",
+   "finish": "2027-07-27",
+   "days": 37,
+   "tasks": [
+    {
+     "code": "01",
+     "name": "Movimiento de tierras",
+     "level": 0,
+     "start": "2027-06-07",
+     "finish": "2027-07-13",
+     "duration": 27,
+     "critical": true
+    },
+    {
+     "code": "01.001",
+     "name": "Desbroce y limpieza de las márgenes",
+     "level": 1,
+     "start": "2027-06-07",
+     "finish": "2027-06-08",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "01.002",
+     "name": "Excavación de los estribos",
+     "level": 1,
+     "start": "2027-06-09",
+     "finish": "2027-06-14",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "01.003",
+     "name": "Relleno del trasdós con suelo seleccionado compactado",
+     "level": 1,
+     "start": "2027-07-09",
+     "finish": "2027-07-13",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "02",
+     "name": "Estribos",
+     "level": 0,
+     "start": "2027-06-15",
+     "finish": "2027-07-13",
+     "duration": 21,
+     "critical": true
+    },
+    {
+     "code": "02.001",
+     "name": "Hormigón de limpieza HL-150, 10 cm",
+     "level": 1,
+     "start": "2027-06-15",
+     "finish": "2027-06-15",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "02.002",
+     "name": "Zapata de hormigón armado HA-30",
+     "level": 1,
+     "start": "2027-06-16",
+     "finish": "2027-06-18",
+     "duration": 3,
+     "critical": true
+    },
+    {
+     "code": "02.003",
+     "name": "Alzado y aletas de hormigón armado HA-30, encofrados a dos caras",
+     "level": 1,
+     "start": "2027-06-23",
+     "finish": "2027-06-30",
+     "duration": 6,
+     "critical": true
+    },
+    {
+     "code": "02.004",
+     "name": "Placa de asiento con apoyo de neopreno, nivelada y anclada",
+     "level": 1,
+     "start": "2027-07-12",
+     "finish": "2027-07-13",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "02.005",
+     "name": "Impermeabilización del trasdós",
+     "level": 1,
+     "start": "2027-07-06",
+     "finish": "2027-07-07",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "02.006",
+     "name": "Dren de trasdós Ø160 con grava filtrante",
+     "level": 1,
+     "start": "2027-07-08",
+     "finish": "2027-07-08",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "03",
+     "name": "Puente de paneles",
+     "level": 0,
+     "start": "2027-06-16",
+     "finish": "2027-07-26",
+     "duration": 29,
+     "critical": true
+    },
+    {
+     "code": "03.001",
+     "name": "Panel Bailey galvanizado de 3,048 × 1,45 m, montado",
+     "level": 1,
+     "start": "2027-06-16",
+     "finish": "2027-06-25",
+     "duration": 8,
+     "critical": false
+    },
+    {
+     "code": "03.002",
+     "name": "Pasador de panel con su pasador de seguridad",
+     "level": 1,
+     "start": "2027-06-16",
+     "finish": "2027-06-25",
+     "duration": 8,
+     "critical": false
+    },
+    {
+     "code": "03.003",
+     "name": "Perno de cordón para el segundo piso",
+     "level": 1,
+     "start": "2027-06-22",
+     "finish": "2027-06-25",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "03.004",
+     "name": "Poste extremo",
+     "level": 1,
+     "start": "2027-06-28",
+     "finish": "2027-06-28",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "03.013",
+     "name": "Cordón de refuerzo con sus tornillos",
+     "level": 1,
+     "start": "2027-06-22",
+     "finish": "2027-06-25",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "03.005",
+     "name": "Traviesa con sus grapas",
+     "level": 1,
+     "start": "2027-06-21",
+     "finish": "2027-06-23",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "03.006",
+     "name": "Largueros de acero",
+     "level": 1,
+     "start": "2027-07-19",
+     "finish": "2027-07-20",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "03.007",
+     "name": "Tablero de madera tratada de 10 cm",
+     "level": 1,
+     "start": "2027-07-21",
+     "finish": "2027-07-23",
+     "duration": 3,
+     "critical": true
+    },
+    {
+     "code": "03.008",
+     "name": "Guardalado de madera",
+     "level": 1,
+     "start": "2027-07-26",
+     "finish": "2027-07-26",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "03.009",
+     "name": "Bastidor de arriostramiento",
+     "level": 1,
+     "start": "2027-06-22",
+     "finish": "2027-06-24",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "03.010",
+     "name": "Tirante de arriostramiento con tensor",
+     "level": 1,
+     "start": "2027-06-24",
+     "finish": "2027-06-25",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "03.011",
+     "name": "Tornapunta",
+     "level": 1,
+     "start": "2027-06-24",
+     "finish": "2027-06-24",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "03.012",
+     "name": "Lanzamiento del puente con nariz y rodillos, y descenso a los apoyos",
+     "level": 1,
+     "start": "2027-07-14",
+     "finish": "2027-07-16",
+     "duration": 3,
+     "critical": true
+    },
+    {
+     "code": "04",
+     "name": "Accesos",
+     "level": 0,
+     "start": "2027-07-14",
+     "finish": "2027-07-21",
+     "duration": 6,
+     "critical": false
+    },
+    {
+     "code": "04.001",
+     "name": "Terraplén de las rampas de acceso",
+     "level": 1,
+     "start": "2027-07-14",
+     "finish": "2027-07-16",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "04.002",
+     "name": "Firme de zahorra artificial de 25 cm",
+     "level": 1,
+     "start": "2027-07-19",
+     "finish": "2027-07-20",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "04.003",
+     "name": "Barrera de seguridad metálica en los accesos",
+     "level": 1,
+     "start": "2027-07-21",
+     "finish": "2027-07-21",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "04.004",
+     "name": "Señal de limitación de masa de 30 t",
+     "level": 1,
+     "start": "2027-07-21",
+     "finish": "2027-07-21",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "05",
+     "name": "Prueba de carga, residuos y seguridad",
+     "level": 0,
+     "start": "2027-06-07",
+     "finish": "2027-07-27",
+     "duration": 37,
+     "critical": true
+    },
+    {
+     "code": "05.001",
+     "name": "Prueba de carga estática con camiones lastrados",
+     "level": 1,
+     "start": "2027-07-27",
+     "finish": "2027-07-27",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "05.002",
+     "name": "Gestión de residuos de construcción",
+     "level": 1,
+     "start": "2027-06-07",
+     "finish": "2027-07-27",
+     "duration": 37,
+     "critical": true
+    },
+    {
+     "code": "05.003",
+     "name": "Seguridad y salud, con protección para trabajos sobre el río",
+     "level": 1,
+     "start": "2027-06-07",
+     "finish": "2027-07-27",
+     "duration": 37,
+     "critical": true
+    }
+   ]
+  },
+  "links": [
+   {
+    "code": "01.002",
+    "name": "Excavación de los estribos",
+    "unit": "m3",
+    "price": 11.25,
+    "chapter": "Movimiento de tierras",
+    "quantity": 46.08,
+    "amount": 518.4,
+    "lines": [
+     {
+      "comment": "Zapatas × 2 estribos × 1,5 por los taludes (plano 10)",
+      "partial": 46.08,
+      "plan": "10 Estribos",
+      "measure": "volume",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "10 Estribos",
+      "png": "cad/01.002-10.png"
+     }
+    ]
+   },
+   {
+    "code": "02.001",
+    "name": "Hormigón de limpieza HL-150, 10 cm",
+    "unit": "m2",
+    "price": 10.41,
+    "chapter": "Estribos",
+    "quantity": 38.4,
+    "amount": 399.74,
+    "lines": [
+     {
+      "comment": "Fondo de las zapatas × 2 (plano 10)",
+      "partial": 38.4,
+      "plan": "10 Estribos",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "10 Estribos",
+      "png": "cad/02.001-10.png"
+     }
+    ]
+   },
+   {
+    "code": "02.002",
+    "name": "Zapata de hormigón armado HA-30",
+    "unit": "m3",
+    "price": 193.19,
+    "chapter": "Estribos",
+    "quantity": 30.72,
+    "amount": 5934.8,
+    "lines": [
+     {
+      "comment": "Zapatas × 2 estribos (plano 10)",
+      "partial": 30.72,
+      "plan": "10 Estribos",
+      "measure": "volume",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "10 Estribos",
+      "png": "cad/02.002-10.png"
+     }
+    ]
+   },
+   {
+    "code": "02.003",
+    "name": "Alzado y aletas de hormigón armado HA-30, encofrados a dos caras",
+    "unit": "m3",
+    "price": 334.32,
+    "chapter": "Estribos",
+    "quantity": 45.760000000000005,
+    "amount": 15298.48,
+    "lines": [
+     {
+      "comment": "Alzados × 2 (plano 10)",
+      "partial": 33.28,
+      "plan": "10 Estribos",
+      "measure": "volume",
+      "objects": 1
+     },
+     {
+      "comment": "Aletas × 2 (plano 10)",
+      "partial": 12.48,
+      "plan": "10 Estribos",
+      "measure": "volume",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "10 Estribos",
+      "png": "cad/02.003-10.png"
+     }
+    ]
+   },
+   {
+    "code": "02.004",
+    "name": "Placa de asiento con apoyo de neopreno, nivelada y anclada",
+    "unit": "ud",
+    "price": 552.75,
+    "chapter": "Estribos",
+    "quantity": 8,
+    "amount": 4422,
+    "lines": [
+     {
+      "comment": "Bajo cada celosía, en los dos extremos (plano 01)",
+      "partial": 8,
+      "plan": "01 Planta y emplazamiento",
+      "measure": "count",
+      "objects": 8
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Planta y emplazamiento",
+      "png": "cad/02.004-01.png"
+     }
+    ]
+   },
+   {
+    "code": "03.001",
+    "name": "Panel Bailey galvanizado de 3,048 × 1,45 m, montado",
+    "unit": "ud",
+    "price": 1251.35,
+    "chapter": "Puente de paneles",
+    "quantity": 80,
+    "amount": 100108,
+    "lines": [
+     {
+      "comment": "Paneles del alzado de un lado × 2 celosías × 2 lados (plano 02)",
+      "partial": 80,
+      "plan": "02 Alzado",
+      "measure": "count",
+      "objects": 20
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Alzado",
+      "png": "cad/03.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "03.002",
+    "name": "Pasador de panel con su pasador de seguridad",
+    "unit": "ud",
+    "price": 30.65,
+    "chapter": "Puente de paneles",
+    "quantity": 160,
+    "amount": 4904,
+    "lines": [
+     {
+      "comment": "Dos por panel (plano 02)",
+      "partial": 160,
+      "plan": "02 Alzado",
+      "measure": "count",
+      "objects": 20
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Alzado",
+      "png": "cad/03.002-02.png"
+     }
+    ]
+   },
+   {
+    "code": "03.003",
+    "name": "Perno de cordón para el segundo piso",
+    "unit": "ud",
+    "price": 20.12,
+    "chapter": "Puente de paneles",
+    "quantity": 160,
+    "amount": 3219.2,
+    "lines": [
+     {
+      "comment": "Cuatro por panel del segundo piso (plano 02)",
+      "partial": 160,
+      "plan": "02 Alzado",
+      "measure": "count",
+      "objects": 20
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Alzado",
+      "png": "cad/03.003-02.png"
+     }
+    ]
+   },
+   {
+    "code": "03.004",
+    "name": "Poste extremo",
+    "unit": "ud",
+    "price": 468.5,
+    "chapter": "Puente de paneles",
+    "quantity": 8,
+    "amount": 3748,
+    "lines": [
+     {
+      "comment": "Postes del alzado × 2 celosías × 2 lados (plano 02)",
+      "partial": 8,
+      "plan": "02 Alzado",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Alzado",
+      "png": "cad/03.004-02.png"
+     }
+    ]
+   },
+   {
+    "code": "03.005",
+    "name": "Traviesa con sus grapas",
+    "unit": "ud",
+    "price": 707.8,
+    "chapter": "Puente de paneles",
+    "quantity": 21,
+    "amount": 14863.8,
+    "lines": [
+     {
+      "comment": "Traviesas cada 1,524 m (plano 01)",
+      "partial": 21,
+      "plan": "01 Planta y emplazamiento",
+      "measure": "count",
+      "objects": 21
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Planta y emplazamiento",
+      "png": "cad/03.005-01.png"
+     }
+    ]
+   },
+   {
+    "code": "03.006",
+    "name": "Largueros de acero",
+    "unit": "m",
+    "price": 67.82,
+    "chapter": "Puente de paneles",
+    "quantity": 182.88,
+    "amount": 12402.92,
+    "lines": [
+     {
+      "comment": "Seis líneas de largueros (plano 01)",
+      "partial": 182.88,
+      "plan": "01 Planta y emplazamiento",
+      "measure": "length",
+      "objects": 6
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Planta y emplazamiento",
+      "png": "cad/03.006-01.png"
+     }
+    ]
+   },
+   {
+    "code": "03.007",
+    "name": "Tablero de madera tratada de 10 cm",
+    "unit": "m2",
+    "price": 73.03,
+    "chapter": "Puente de paneles",
+    "quantity": 99.9744,
+    "amount": 7301.13,
+    "lines": [
+     {
+      "comment": "Calzada entre guardalados (plano 01)",
+      "partial": 99.9744,
+      "plan": "01 Planta y emplazamiento",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Planta y emplazamiento",
+      "png": "cad/03.007-01.png"
+     }
+    ]
+   },
+   {
+    "code": "03.008",
+    "name": "Guardalado de madera",
+    "unit": "m",
+    "price": 47.65,
+    "chapter": "Puente de paneles",
+    "quantity": 60.96,
+    "amount": 2904.74,
+    "lines": [
+     {
+      "comment": "Los dos bordes del tablero (plano 01)",
+      "partial": 60.96,
+      "plan": "01 Planta y emplazamiento",
+      "measure": "length",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Planta y emplazamiento",
+      "png": "cad/03.008-01.png"
+     }
+    ]
+   },
+   {
+    "code": "03.009",
+    "name": "Bastidor de arriostramiento",
+    "unit": "ud",
+    "price": 155.6,
+    "chapter": "Puente de paneles",
+    "quantity": 44,
+    "amount": 6846.4,
+    "lines": [
+     {
+      "comment": "En cada unión de paneles, a cada lado × 2 pisos (plano 01)",
+      "partial": 44,
+      "plan": "01 Planta y emplazamiento",
+      "measure": "count",
+      "objects": 22
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Planta y emplazamiento",
+      "png": "cad/03.009-01.png"
+     }
+    ]
+   },
+   {
+    "code": "03.010",
+    "name": "Tirante de arriostramiento con tensor",
+    "unit": "ud",
+    "price": 95.6,
+    "chapter": "Puente de paneles",
+    "quantity": 20,
+    "amount": 1912,
+    "lines": [
+     {
+      "comment": "En cruz en cada vano (plano 01)",
+      "partial": 20,
+      "plan": "01 Planta y emplazamiento",
+      "measure": "count",
+      "objects": 20
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Planta y emplazamiento",
+      "png": "cad/03.010-01.png"
+     }
+    ]
+   },
+   {
+    "code": "03.011",
+    "name": "Tornapunta",
+    "unit": "ud",
+    "price": 72.95,
+    "chapter": "Puente de paneles",
+    "quantity": 42,
+    "amount": 3063.9,
+    "lines": [
+     {
+      "comment": "Dos por traviesa (plano 01)",
+      "partial": 42,
+      "plan": "01 Planta y emplazamiento",
+      "measure": "count",
+      "objects": 21
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Planta y emplazamiento",
+      "png": "cad/03.011-01.png"
+     }
+    ]
+   },
+   {
+    "code": "03.013",
+    "name": "Cordón de refuerzo con sus tornillos",
+    "unit": "ud",
+    "price": 409.1,
+    "chapter": "Puente de paneles",
+    "quantity": 80,
+    "amount": 32728,
+    "lines": [
+     {
+      "comment": "Arriba y abajo en cada panel del alzado × 2 celosías × 2 lados (plano 02)",
+      "partial": 80,
+      "plan": "02 Alzado",
+      "measure": "count",
+      "objects": 20
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Alzado",
+      "png": "cad/03.013-02.png"
+     }
+    ]
+   },
+   {
+    "code": "04.001",
+    "name": "Terraplén de las rampas de acceso",
+    "unit": "m3",
+    "price": 15.95,
+    "chapter": "Accesos",
+    "quantity": 67.67999999999999,
+    "amount": 1079.5,
+    "lines": [
+     {
+      "comment": "Rampas × 0,60 m de altura media (plano 01)",
+      "partial": 67.67999999999999,
+      "plan": "01 Planta y emplazamiento",
+      "measure": "area",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Planta y emplazamiento",
+      "png": "cad/04.001-01.png"
+     }
+    ]
+   },
+   {
+    "code": "04.002",
+    "name": "Firme de zahorra artificial de 25 cm",
+    "unit": "m2",
+    "price": 6.35,
+    "chapter": "Accesos",
+    "quantity": 112.8,
+    "amount": 716.28,
+    "lines": [
+     {
+      "comment": "Rampas de acceso (plano 01)",
+      "partial": 112.8,
+      "plan": "01 Planta y emplazamiento",
+      "measure": "area",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Planta y emplazamiento",
+      "png": "cad/04.002-01.png"
+     }
+    ]
+   },
+   {
+    "code": "04.003",
+    "name": "Barrera de seguridad metálica en los accesos",
+    "unit": "m",
+    "price": 41.98,
+    "chapter": "Accesos",
+    "quantity": 56.4,
+    "amount": 2367.67,
+    "lines": [
+     {
+      "comment": "Bordes de las rampas (plano 01)",
+      "partial": 56.4,
+      "plan": "01 Planta y emplazamiento",
+      "measure": "length",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Planta y emplazamiento",
+      "png": "cad/04.003-01.png"
+     }
+    ]
+   },
+   {
+    "code": "04.004",
+    "name": "Señal de limitación de masa de 30 t",
+    "unit": "ud",
+    "price": 164.8,
+    "chapter": "Accesos",
+    "quantity": 2,
+    "amount": 329.6,
+    "lines": [
+     {
+      "comment": "Una en cada acceso (plano 01)",
+      "partial": 2,
+      "plan": "01 Planta y emplazamiento",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Planta y emplazamiento",
+      "png": "cad/04.004-01.png"
+     }
+    ]
+   }
+  ],
+  "files": [
+   {
+    "path": "01-planos/Planos.pdf",
+    "size": 388306
+   },
+   {
+    "path": "01-planos/dxf/01 Planta y emplazamiento.dxf",
+    "size": 20015
+   },
+   {
+    "path": "01-planos/dxf/02 Alzado.dxf",
+    "size": 28837
+   },
+   {
+    "path": "01-planos/dxf/03 Sección transversal.dxf",
+    "size": 9159
+   },
+   {
+    "path": "01-planos/dxf/04 Celosía de cálculo.dxf",
+    "size": 7117
+   },
+   {
+    "path": "01-planos/dxf/05 Cargas (ELU 1).dxf",
+    "size": 43472
+   },
+   {
+    "path": "01-planos/dxf/06 Axiles (ELU 1).dxf",
+    "size": 87564
+   },
+   {
+    "path": "01-planos/dxf/07 Cortantes (ELU 2).dxf",
+    "size": 250266
+   },
+   {
+    "path": "01-planos/dxf/08 Flectores (ELU 1).dxf",
+    "size": 282199
+   },
+   {
+    "path": "01-planos/dxf/09 Deformada y reacciones (ELS).dxf",
+    "size": 260802
+   },
+   {
+    "path": "01-planos/dxf/10 Estribos.dxf",
+    "size": 5947
+   },
+   {
+    "path": "01-planos/png/01.png",
+    "size": 79970
+   },
+   {
+    "path": "01-planos/png/02.png",
+    "size": 88260
+   },
+   {
+    "path": "01-planos/png/03.png",
+    "size": 78578
+   },
+   {
+    "path": "01-planos/png/04.png",
+    "size": 79198
+   },
+   {
+    "path": "01-planos/png/05.png",
+    "size": 119231
+   },
+   {
+    "path": "01-planos/png/06.png",
+    "size": 141966
+   },
+   {
+    "path": "01-planos/png/07.png",
+    "size": 159281
+   },
+   {
+    "path": "01-planos/png/08.png",
+    "size": 185400
+   },
+   {
+    "path": "01-planos/png/09.png",
+    "size": 182310
+   },
+   {
+    "path": "01-planos/png/10.png",
+    "size": 78565
+   },
+   {
+    "path": "02-render/Vista 3D del modelo.png",
+    "size": 331862
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (BIM30 Excel).xlsx",
+    "size": 75980
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (análisis de precios).pdf",
+    "size": 77842
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (informe).xlsx",
+    "size": 19068
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.bc3",
+    "size": 8677
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.docx",
+    "size": 21298
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.pdf",
+    "size": 13837
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.pptx",
+    "size": 40638
+   },
+   {
+    "path": "04-programacion/Programación.xlsx",
+    "size": 22605
+   },
+   {
+    "path": "04-programacion/Programación.xml",
+    "size": 29085
+   },
+   {
+    "path": "05-documentos/Cálculo de la celosía.xlsx",
+    "size": 258299
+   },
+   {
+    "path": "05-documentos/Memoria descriptiva y de cálculo.docx",
+    "size": 61762
+   },
+   {
+    "path": "Puente Bailey.b30",
+    "size": 720896
+   }
+  ]
+ },
+ "en": {
+  "name": "Bailey-type panel bridge",
+  "b30": "Bailey bridge.b30",
+  "zip": {
+   "path": "puente-bailey-en.zip",
+   "size": 1883509
+  },
+  "dirs": {
+   "planos": "01-plans",
+   "render": "02-render",
+   "pres": "03-budget",
+   "prog": "04-schedule",
+   "docs": "05-documents",
+   "data": "data"
+  },
+  "plans": [
+   {
+    "name": "01 Plan and site",
+    "png": "01-plans/png/01.png"
+   },
+   {
+    "name": "02 Elevation",
+    "png": "01-plans/png/02.png"
+   },
+   {
+    "name": "03 Cross section",
+    "png": "01-plans/png/03.png"
+   },
+   {
+    "name": "04 Analysis truss",
+    "png": "01-plans/png/04.png"
+   },
+   {
+    "name": "05 Loads (ULS 1)",
+    "png": "01-plans/png/05.png"
+   },
+   {
+    "name": "06 Axial forces (ULS 1)",
+    "png": "01-plans/png/06.png"
+   },
+   {
+    "name": "07 Shear forces (ULS 2)",
+    "png": "01-plans/png/07.png"
+   },
+   {
+    "name": "08 Bending moments (ULS 1)",
+    "png": "01-plans/png/08.png"
+   },
+   {
+    "name": "09 Deflected shape and reactions (SLS)",
+    "png": "01-plans/png/09.png"
+   },
+   {
+    "name": "10 Abutments",
+    "png": "01-plans/png/10.png"
+   }
+  ],
+  "view3d": "02-render/3D model view.png",
+  "rooms": null,
+  "areas": [
+   [
+    "Bridge roadway",
+    99.97
+   ],
+   [
+    "Approach ramps",
+    112.8
+   ],
+   [
+    "Span between bearings (m)",
+    30.48
+   ]
+  ],
+  "analysis": {
+   "combos": [
+    {
+     "id": "elu1",
+     "name": "ULS 1 · truck at midspan",
+     "formula": "1.35 G + 1.50 Q",
+     "summary": {
+      "bars": 142,
+      "nodes": 63,
+      "n_max": 1295.152,
+      "n_min": -1258.621,
+      "v_max": 18.957,
+      "m_max": 8.17,
+      "deflection_max_mm": 47.56,
+      "steel_ratio_max": 0.817
+     },
+     "classification": "Statically indeterminate, degree 141"
+    },
+    {
+     "id": "elu2",
+     "name": "ULS 2 · truck near the bearing",
+     "formula": "1.35 G + 1.50 Q",
+     "summary": {
+      "bars": 142,
+      "nodes": 63,
+      "n_max": 700.144,
+      "n_min": -700.034,
+      "v_max": 20.114,
+      "m_max": 8.476,
+      "deflection_max_mm": 27.87,
+      "steel_ratio_max": 0.871
+     },
+     "classification": "Statically indeterminate, degree 141"
+    },
+    {
+     "id": "els",
+     "name": "SLS · deflection",
+     "formula": "G + Q",
+     "summary": {
+      "bars": 142,
+      "nodes": 63,
+      "n_max": 896.106,
+      "n_min": -871.429,
+      "v_max": 13.435,
+      "m_max": 5.707,
+      "deflection_max_mm": 32.98,
+      "steel_ratio_max": 0.571
+     },
+     "classification": "Statically indeterminate, degree 141"
+    }
+   ],
+   "groups": [
+    {
+     "name": "Top and bottom chords (reinforced)",
+     "section": "8UPN100",
+     "ratio": 0.535,
+     "combo": "elu1",
+     "n_max": 1295.152,
+     "n_min": -1258.621,
+     "m_max": 7.302
+    },
+    {
+     "name": "Middle chord",
+     "section": "8UPN100",
+     "ratio": 0.188,
+     "combo": "elu2",
+     "n_max": 159.402,
+     "n_min": -230.792,
+     "m_max": 8.476
+    },
+    {
+     "name": "Verticals and diagonals",
+     "section": "2IPE120",
+     "ratio": 0.871,
+     "combo": "elu2",
+     "n_max": 313.484,
+     "n_min": -398.837,
+     "m_max": 7.302
+    }
+   ],
+   "deflection_limit_mm": 101.6,
+   "loads_text": "Loads per side: self-weight 8.27 kN/m (panels, deck and transoms) on the bottom chord, 2.00 kN/m² on the roadway and a 30 t truck with ×1.25 impact, its axles at the nodes.",
+   "reactions": [
+    {
+     "at": [
+      0,
+      0
+     ],
+     "rx": 0,
+     "ry": 395.033
+    },
+    {
+     "at": [
+      30.48,
+      0
+     ],
+     "rx": 0,
+     "ry": 376.579
+    }
+   ],
+   "sheets": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "electrical": null,
+  "built": {
+   "ground": 99.97
+  },
+  "budget": {
+   "currency": "EUR",
+   "cost": 235994.95,
+   "sale": 271393.13,
+   "items": 29,
+   "resources": 37,
+   "chapters": [
+    {
+     "code": "01",
+     "name": "Earthworks",
+     "amount": 2320.86,
+     "items": 3
+    },
+    {
+     "code": "02",
+     "name": "Abutments",
+     "amount": 27324.39,
+     "items": 6
+    },
+    {
+     "code": "03",
+     "name": "Panel bridge",
+     "amount": 197307.65,
+     "items": 13
+    },
+    {
+     "code": "04",
+     "name": "Approaches",
+     "amount": 4493.05,
+     "items": 4
+    },
+    {
+     "code": "05",
+     "name": "Load test, waste and safety",
+     "amount": 4549,
+     "items": 3
+    }
+   ]
+  },
+  "schedule": {
+   "start": "2027-06-07",
+   "finish": "2027-07-27",
+   "days": 37,
+   "tasks": [
+    {
+     "code": "01",
+     "name": "Earthworks",
+     "level": 0,
+     "start": "2027-06-07",
+     "finish": "2027-07-13",
+     "duration": 27,
+     "critical": true
+    },
+    {
+     "code": "01.001",
+     "name": "Clearing the banks",
+     "level": 1,
+     "start": "2027-06-07",
+     "finish": "2027-06-08",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "01.002",
+     "name": "Abutment excavation",
+     "level": 1,
+     "start": "2027-06-09",
+     "finish": "2027-06-14",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "01.003",
+     "name": "Compacted selected backfill",
+     "level": 1,
+     "start": "2027-07-09",
+     "finish": "2027-07-13",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "02",
+     "name": "Abutments",
+     "level": 0,
+     "start": "2027-06-15",
+     "finish": "2027-07-13",
+     "duration": 21,
+     "critical": true
+    },
+    {
+     "code": "02.001",
+     "name": "Blinding concrete, 10 cm",
+     "level": 1,
+     "start": "2027-06-15",
+     "finish": "2027-06-15",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "02.002",
+     "name": "C30 reinforced footing",
+     "level": 1,
+     "start": "2027-06-16",
+     "finish": "2027-06-18",
+     "duration": 3,
+     "critical": true
+    },
+    {
+     "code": "02.003",
+     "name": "C30 reinforced wall and wing walls, two-face formwork",
+     "level": 1,
+     "start": "2027-06-23",
+     "finish": "2027-06-30",
+     "duration": 6,
+     "critical": true
+    },
+    {
+     "code": "02.004",
+     "name": "Base plate with elastomeric bearing, levelled and anchored",
+     "level": 1,
+     "start": "2027-07-12",
+     "finish": "2027-07-13",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "02.005",
+     "name": "Waterproofing behind the walls",
+     "level": 1,
+     "start": "2027-07-06",
+     "finish": "2027-07-07",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "02.006",
+     "name": "Ø160 back drain with filter gravel",
+     "level": 1,
+     "start": "2027-07-08",
+     "finish": "2027-07-08",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "03",
+     "name": "Panel bridge",
+     "level": 0,
+     "start": "2027-06-16",
+     "finish": "2027-07-26",
+     "duration": 29,
+     "critical": true
+    },
+    {
+     "code": "03.001",
+     "name": "Galvanised 3.048 × 1.45 m Bailey panel, erected",
+     "level": 1,
+     "start": "2027-06-16",
+     "finish": "2027-06-25",
+     "duration": 8,
+     "critical": false
+    },
+    {
+     "code": "03.002",
+     "name": "Panel pin with safety clip",
+     "level": 1,
+     "start": "2027-06-16",
+     "finish": "2027-06-25",
+     "duration": 8,
+     "critical": false
+    },
+    {
+     "code": "03.003",
+     "name": "Chord bolt for the second storey",
+     "level": 1,
+     "start": "2027-06-22",
+     "finish": "2027-06-25",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "03.004",
+     "name": "End post",
+     "level": 1,
+     "start": "2027-06-28",
+     "finish": "2027-06-28",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "03.013",
+     "name": "Chord reinforcement with bolts",
+     "level": 1,
+     "start": "2027-06-22",
+     "finish": "2027-06-25",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "03.005",
+     "name": "Transom with clamps",
+     "level": 1,
+     "start": "2027-06-21",
+     "finish": "2027-06-23",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "03.006",
+     "name": "Steel stringers",
+     "level": 1,
+     "start": "2027-07-19",
+     "finish": "2027-07-20",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "03.007",
+     "name": "10 cm treated timber decking",
+     "level": 1,
+     "start": "2027-07-21",
+     "finish": "2027-07-23",
+     "duration": 3,
+     "critical": true
+    },
+    {
+     "code": "03.008",
+     "name": "Timber ribband",
+     "level": 1,
+     "start": "2027-07-26",
+     "finish": "2027-07-26",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "03.009",
+     "name": "Bracing frame",
+     "level": 1,
+     "start": "2027-06-22",
+     "finish": "2027-06-24",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "03.010",
+     "name": "Sway brace with turnbuckle",
+     "level": 1,
+     "start": "2027-06-24",
+     "finish": "2027-06-25",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "03.011",
+     "name": "Raker",
+     "level": 1,
+     "start": "2027-06-24",
+     "finish": "2027-06-24",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "03.012",
+     "name": "Launching with nose and rollers, and lowering onto the bearings",
+     "level": 1,
+     "start": "2027-07-14",
+     "finish": "2027-07-16",
+     "duration": 3,
+     "critical": true
+    },
+    {
+     "code": "04",
+     "name": "Approaches",
+     "level": 0,
+     "start": "2027-07-14",
+     "finish": "2027-07-21",
+     "duration": 6,
+     "critical": false
+    },
+    {
+     "code": "04.001",
+     "name": "Approach ramp embankment",
+     "level": 1,
+     "start": "2027-07-14",
+     "finish": "2027-07-16",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "04.002",
+     "name": "25 cm crushed aggregate pavement",
+     "level": 1,
+     "start": "2027-07-19",
+     "finish": "2027-07-20",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "04.003",
+     "name": "Steel safety barrier at the approaches",
+     "level": 1,
+     "start": "2027-07-21",
+     "finish": "2027-07-21",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "04.004",
+     "name": "30 t weight limit sign",
+     "level": 1,
+     "start": "2027-07-21",
+     "finish": "2027-07-21",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "05",
+     "name": "Load test, waste and safety",
+     "level": 0,
+     "start": "2027-06-07",
+     "finish": "2027-07-27",
+     "duration": 37,
+     "critical": true
+    },
+    {
+     "code": "05.001",
+     "name": "Static load test with ballasted trucks",
+     "level": 1,
+     "start": "2027-07-27",
+     "finish": "2027-07-27",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "05.002",
+     "name": "Construction waste management",
+     "level": 1,
+     "start": "2027-06-07",
+     "finish": "2027-07-27",
+     "duration": 37,
+     "critical": true
+    },
+    {
+     "code": "05.003",
+     "name": "Health and safety, with protection for work over the river",
+     "level": 1,
+     "start": "2027-06-07",
+     "finish": "2027-07-27",
+     "duration": 37,
+     "critical": true
+    }
+   ]
+  },
+  "links": [
+   {
+    "code": "01.002",
+    "name": "Abutment excavation",
+    "unit": "m3",
+    "price": 11.25,
+    "chapter": "Earthworks",
+    "quantity": 46.08,
+    "amount": 518.4,
+    "lines": [
+     {
+      "comment": "Footings × 2 abutments × 1.5 for the slopes (plan 10)",
+      "partial": 46.08,
+      "plan": "10 Abutments",
+      "measure": "volume",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "10 Abutments",
+      "png": "cad/01.002-10.png"
+     }
+    ]
+   },
+   {
+    "code": "02.001",
+    "name": "Blinding concrete, 10 cm",
+    "unit": "m2",
+    "price": 10.41,
+    "chapter": "Abutments",
+    "quantity": 38.4,
+    "amount": 399.74,
+    "lines": [
+     {
+      "comment": "Footing bottoms × 2 (plan 10)",
+      "partial": 38.4,
+      "plan": "10 Abutments",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "10 Abutments",
+      "png": "cad/02.001-10.png"
+     }
+    ]
+   },
+   {
+    "code": "02.002",
+    "name": "C30 reinforced footing",
+    "unit": "m3",
+    "price": 193.19,
+    "chapter": "Abutments",
+    "quantity": 30.72,
+    "amount": 5934.8,
+    "lines": [
+     {
+      "comment": "Footings × 2 abutments (plan 10)",
+      "partial": 30.72,
+      "plan": "10 Abutments",
+      "measure": "volume",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "10 Abutments",
+      "png": "cad/02.002-10.png"
+     }
+    ]
+   },
+   {
+    "code": "02.003",
+    "name": "C30 reinforced wall and wing walls, two-face formwork",
+    "unit": "m3",
+    "price": 334.32,
+    "chapter": "Abutments",
+    "quantity": 45.760000000000005,
+    "amount": 15298.48,
+    "lines": [
+     {
+      "comment": "Walls × 2 (plan 10)",
+      "partial": 33.28,
+      "plan": "10 Abutments",
+      "measure": "volume",
+      "objects": 1
+     },
+     {
+      "comment": "Wing walls × 2 (plan 10)",
+      "partial": 12.48,
+      "plan": "10 Abutments",
+      "measure": "volume",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "10 Abutments",
+      "png": "cad/02.003-10.png"
+     }
+    ]
+   },
+   {
+    "code": "02.004",
+    "name": "Base plate with elastomeric bearing, levelled and anchored",
+    "unit": "ud",
+    "price": 552.75,
+    "chapter": "Abutments",
+    "quantity": 8,
+    "amount": 4422,
+    "lines": [
+     {
+      "comment": "Under every truss, at both ends (plan 01)",
+      "partial": 8,
+      "plan": "01 Plan and site",
+      "measure": "count",
+      "objects": 8
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Plan and site",
+      "png": "cad/02.004-01.png"
+     }
+    ]
+   },
+   {
+    "code": "03.001",
+    "name": "Galvanised 3.048 × 1.45 m Bailey panel, erected",
+    "unit": "ud",
+    "price": 1251.35,
+    "chapter": "Panel bridge",
+    "quantity": 80,
+    "amount": 100108,
+    "lines": [
+     {
+      "comment": "Panels on one side's elevation × 2 trusses × 2 sides (plan 02)",
+      "partial": 80,
+      "plan": "02 Elevation",
+      "measure": "count",
+      "objects": 20
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Elevation",
+      "png": "cad/03.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "03.002",
+    "name": "Panel pin with safety clip",
+    "unit": "ud",
+    "price": 30.65,
+    "chapter": "Panel bridge",
+    "quantity": 160,
+    "amount": 4904,
+    "lines": [
+     {
+      "comment": "Two per panel (plan 02)",
+      "partial": 160,
+      "plan": "02 Elevation",
+      "measure": "count",
+      "objects": 20
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Elevation",
+      "png": "cad/03.002-02.png"
+     }
+    ]
+   },
+   {
+    "code": "03.003",
+    "name": "Chord bolt for the second storey",
+    "unit": "ud",
+    "price": 20.12,
+    "chapter": "Panel bridge",
+    "quantity": 160,
+    "amount": 3219.2,
+    "lines": [
+     {
+      "comment": "Four per second-storey panel (plan 02)",
+      "partial": 160,
+      "plan": "02 Elevation",
+      "measure": "count",
+      "objects": 20
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Elevation",
+      "png": "cad/03.003-02.png"
+     }
+    ]
+   },
+   {
+    "code": "03.004",
+    "name": "End post",
+    "unit": "ud",
+    "price": 468.5,
+    "chapter": "Panel bridge",
+    "quantity": 8,
+    "amount": 3748,
+    "lines": [
+     {
+      "comment": "Posts on the elevation × 2 trusses × 2 sides (plan 02)",
+      "partial": 8,
+      "plan": "02 Elevation",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Elevation",
+      "png": "cad/03.004-02.png"
+     }
+    ]
+   },
+   {
+    "code": "03.005",
+    "name": "Transom with clamps",
+    "unit": "ud",
+    "price": 707.8,
+    "chapter": "Panel bridge",
+    "quantity": 21,
+    "amount": 14863.8,
+    "lines": [
+     {
+      "comment": "Transoms every 1.524 m (plan 01)",
+      "partial": 21,
+      "plan": "01 Plan and site",
+      "measure": "count",
+      "objects": 21
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Plan and site",
+      "png": "cad/03.005-01.png"
+     }
+    ]
+   },
+   {
+    "code": "03.006",
+    "name": "Steel stringers",
+    "unit": "m",
+    "price": 67.82,
+    "chapter": "Panel bridge",
+    "quantity": 182.88,
+    "amount": 12402.92,
+    "lines": [
+     {
+      "comment": "Six stringer lines (plan 01)",
+      "partial": 182.88,
+      "plan": "01 Plan and site",
+      "measure": "length",
+      "objects": 6
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Plan and site",
+      "png": "cad/03.006-01.png"
+     }
+    ]
+   },
+   {
+    "code": "03.007",
+    "name": "10 cm treated timber decking",
+    "unit": "m2",
+    "price": 73.03,
+    "chapter": "Panel bridge",
+    "quantity": 99.9744,
+    "amount": 7301.13,
+    "lines": [
+     {
+      "comment": "Roadway between ribbands (plan 01)",
+      "partial": 99.9744,
+      "plan": "01 Plan and site",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Plan and site",
+      "png": "cad/03.007-01.png"
+     }
+    ]
+   },
+   {
+    "code": "03.008",
+    "name": "Timber ribband",
+    "unit": "m",
+    "price": 47.65,
+    "chapter": "Panel bridge",
+    "quantity": 60.96,
+    "amount": 2904.74,
+    "lines": [
+     {
+      "comment": "Both deck edges (plan 01)",
+      "partial": 60.96,
+      "plan": "01 Plan and site",
+      "measure": "length",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Plan and site",
+      "png": "cad/03.008-01.png"
+     }
+    ]
+   },
+   {
+    "code": "03.009",
+    "name": "Bracing frame",
+    "unit": "ud",
+    "price": 155.6,
+    "chapter": "Panel bridge",
+    "quantity": 44,
+    "amount": 6846.4,
+    "lines": [
+     {
+      "comment": "At every panel joint, each side × 2 storeys (plan 01)",
+      "partial": 44,
+      "plan": "01 Plan and site",
+      "measure": "count",
+      "objects": 22
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Plan and site",
+      "png": "cad/03.009-01.png"
+     }
+    ]
+   },
+   {
+    "code": "03.010",
+    "name": "Sway brace with turnbuckle",
+    "unit": "ud",
+    "price": 95.6,
+    "chapter": "Panel bridge",
+    "quantity": 20,
+    "amount": 1912,
+    "lines": [
+     {
+      "comment": "Crossed in every bay (plan 01)",
+      "partial": 20,
+      "plan": "01 Plan and site",
+      "measure": "count",
+      "objects": 20
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Plan and site",
+      "png": "cad/03.010-01.png"
+     }
+    ]
+   },
+   {
+    "code": "03.011",
+    "name": "Raker",
+    "unit": "ud",
+    "price": 72.95,
+    "chapter": "Panel bridge",
+    "quantity": 42,
+    "amount": 3063.9,
+    "lines": [
+     {
+      "comment": "Two per transom (plan 01)",
+      "partial": 42,
+      "plan": "01 Plan and site",
+      "measure": "count",
+      "objects": 21
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Plan and site",
+      "png": "cad/03.011-01.png"
+     }
+    ]
+   },
+   {
+    "code": "03.013",
+    "name": "Chord reinforcement with bolts",
+    "unit": "ud",
+    "price": 409.1,
+    "chapter": "Panel bridge",
+    "quantity": 80,
+    "amount": 32728,
+    "lines": [
+     {
+      "comment": "Top and bottom on every panel of the elevation × 2 trusses × 2 sides (plan 02)",
+      "partial": 80,
+      "plan": "02 Elevation",
+      "measure": "count",
+      "objects": 20
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Elevation",
+      "png": "cad/03.013-02.png"
+     }
+    ]
+   },
+   {
+    "code": "04.001",
+    "name": "Approach ramp embankment",
+    "unit": "m3",
+    "price": 15.95,
+    "chapter": "Approaches",
+    "quantity": 67.67999999999999,
+    "amount": 1079.5,
+    "lines": [
+     {
+      "comment": "Ramps × 0.60 m mean height (plan 01)",
+      "partial": 67.67999999999999,
+      "plan": "01 Plan and site",
+      "measure": "area",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Plan and site",
+      "png": "cad/04.001-01.png"
+     }
+    ]
+   },
+   {
+    "code": "04.002",
+    "name": "25 cm crushed aggregate pavement",
+    "unit": "m2",
+    "price": 6.35,
+    "chapter": "Approaches",
+    "quantity": 112.8,
+    "amount": 716.28,
+    "lines": [
+     {
+      "comment": "Approach ramps (plan 01)",
+      "partial": 112.8,
+      "plan": "01 Plan and site",
+      "measure": "area",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Plan and site",
+      "png": "cad/04.002-01.png"
+     }
+    ]
+   },
+   {
+    "code": "04.003",
+    "name": "Steel safety barrier at the approaches",
+    "unit": "m",
+    "price": 41.98,
+    "chapter": "Approaches",
+    "quantity": 56.4,
+    "amount": 2367.67,
+    "lines": [
+     {
+      "comment": "Ramp edges (plan 01)",
+      "partial": 56.4,
+      "plan": "01 Plan and site",
+      "measure": "length",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Plan and site",
+      "png": "cad/04.003-01.png"
+     }
+    ]
+   },
+   {
+    "code": "04.004",
+    "name": "30 t weight limit sign",
+    "unit": "ud",
+    "price": 164.8,
+    "chapter": "Approaches",
+    "quantity": 2,
+    "amount": 329.6,
+    "lines": [
+     {
+      "comment": "One at each approach (plan 01)",
+      "partial": 2,
+      "plan": "01 Plan and site",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Plan and site",
+      "png": "cad/04.004-01.png"
+     }
+    ]
+   }
+  ],
+  "files": [
+   {
+    "path": "01-plans/Plans.pdf",
+    "size": 385602
+   },
+   {
+    "path": "01-plans/dxf/01 Plan and site.dxf",
+    "size": 19303
+   },
+   {
+    "path": "01-plans/dxf/02 Elevation.dxf",
+    "size": 28803
+   },
+   {
+    "path": "01-plans/dxf/03 Cross section.dxf",
+    "size": 9198
+   },
+   {
+    "path": "01-plans/dxf/04 Analysis truss.dxf",
+    "size": 7163
+   },
+   {
+    "path": "01-plans/dxf/05 Loads (ULS 1).dxf",
+    "size": 45226
+   },
+   {
+    "path": "01-plans/dxf/06 Axial forces (ULS 1).dxf",
+    "size": 88391
+   },
+   {
+    "path": "01-plans/dxf/07 Shear forces (ULS 2).dxf",
+    "size": 248273
+   },
+   {
+    "path": "01-plans/dxf/08 Bending moments (ULS 1).dxf",
+    "size": 279762
+   },
+   {
+    "path": "01-plans/dxf/09 Deflected shape and reactions (SLS).dxf",
+    "size": 258717
+   },
+   {
+    "path": "01-plans/dxf/10 Abutments.dxf",
+    "size": 5994
+   },
+   {
+    "path": "01-plans/png/01.png",
+    "size": 76992
+   },
+   {
+    "path": "01-plans/png/02.png",
+    "size": 87354
+   },
+   {
+    "path": "01-plans/png/03.png",
+    "size": 71799
+   },
+   {
+    "path": "01-plans/png/04.png",
+    "size": 75370
+   },
+   {
+    "path": "01-plans/png/05.png",
+    "size": 114253
+   },
+   {
+    "path": "01-plans/png/06.png",
+    "size": 141935
+   },
+   {
+    "path": "01-plans/png/07.png",
+    "size": 158752
+   },
+   {
+    "path": "01-plans/png/08.png",
+    "size": 185328
+   },
+   {
+    "path": "01-plans/png/09.png",
+    "size": 183820
+   },
+   {
+    "path": "01-plans/png/10.png",
+    "size": 74680
+   },
+   {
+    "path": "02-render/3D model view.png",
+    "size": 331862
+   },
+   {
+    "path": "03-budget/Budget (BIM30 Excel).xlsx",
+    "size": 74304
+   },
+   {
+    "path": "03-budget/Budget (report).xlsx",
+    "size": 18764
+   },
+   {
+    "path": "03-budget/Budget (unit price analysis).pdf",
+    "size": 75683
+   },
+   {
+    "path": "03-budget/Budget.bc3",
+    "size": 8082
+   },
+   {
+    "path": "03-budget/Budget.docx",
+    "size": 21214
+   },
+   {
+    "path": "03-budget/Budget.pdf",
+    "size": 13572
+   },
+   {
+    "path": "03-budget/Budget.pptx",
+    "size": 40579
+   },
+   {
+    "path": "04-schedule/Schedule.xlsx",
+    "size": 22312
+   },
+   {
+    "path": "04-schedule/Schedule.xml",
+    "size": 28797
+   },
+   {
+    "path": "05-documents/Project description and calculations.docx",
+    "size": 61373
+   },
+   {
+    "path": "05-documents/Truss analysis.xlsx",
+    "size": 258266
+   },
+   {
+    "path": "Bailey bridge.b30",
+    "size": 712704
+   }
+  ]
+ }
+}
