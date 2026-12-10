@@ -15,6 +15,8 @@ export const VERSION = "1.0.181";
 /** La página de la licencia y cómo pedir la profesional. */
 export const LICENSE_PAGE: Record<Lang, string> = { es: "/licencia", en: "/en/license" };
 export const NEWS_PAGE: Record<Lang, string> = { es: "/novedades", en: "/en/news" };
+/** Las preguntas frecuentes, en su propia página. */
+export const FAQ_PAGE: Record<Lang, string> = { es: "/preguntas-frecuentes", en: "/en/faq" };
 export const LICENSE_TEXT = "/LICENSE.md";
 export const LICENSE_CONTACT =
   "https://github.com/falconsoft3d/bim30.com/issues/new?title=Licencia%20profesional%20BIM30&body=Titular%3A%0AEmpresa%3A%0APuestos%3A%0A";
@@ -41,7 +43,7 @@ export type Content = {
   formats: { tag: string; title: string; text: string; head: string[]; rows: string[][] };
   screens: { tag: string; title: string; text: string; items: { name: string; label: string }[] };
   steps: { tag: string; title: string; items: { title: string; text: string }[] };
-  faq: { tag: string; title: string; items: { q: string; a: string }[] };
+  faq: { tag: string; title: string; lead: string; back: string; more: string; items: { q: string; a: string }[] };
   cta: {
     title: string;
     text: string;
@@ -275,6 +277,9 @@ const es: Content = {
   faq: {
     tag: "Preguntas",
     title: "Preguntas frecuentes",
+    lead: "Lo que más se pregunta sobre BIM30: precio, sistemas, formatos, licencia y cómo empezar. Si no encuentra su respuesta, el manual en PDF lo explica todo paso a paso.",
+    back: "Volver a BIM30",
+    more: "¿Otra pregunta? El manual lo explica paso a paso.",
     items: [
       { q: "¿Cuánto cuesta?", a: "Para aprender y para uso no comercial, nada: se descarga y se usa sin cuentas, sin suscripción y sin conexión a internet. El uso profesional necesita la licencia profesional (vea Licencia)." },
       { q: "¿En qué sistemas funciona?", a: "En macOS (Apple Silicon e Intel) y en Windows 10 y 11 de 64 bits. Es una app nativa: abre al momento y ocupa unos pocos megas." },
@@ -591,6 +596,9 @@ const en: Content = {
   faq: {
     tag: "FAQ",
     title: "Frequently asked questions",
+    lead: "The most common questions about BIM30: price, systems, formats, license and how to start. If your answer is not here, the PDF manual explains everything step by step.",
+    back: "Back to BIM30",
+    more: "Another question? The manual explains it step by step.",
     items: [
       { q: "How much does it cost?", a: "For learning and non-commercial use, nothing: download it and use it with no account, no subscription and no internet connection. Professional use needs the professional license (see License)." },
       { q: "Which systems does it run on?", a: "macOS (Apple Silicon and Intel) and 64-bit Windows 10 and 11. It is a native app: it opens at once and takes a few megabytes." },

@@ -2,7 +2,7 @@ import { ArrowRight, BookOpen, ChartGantt, Check, Copy, Database, Download, File
 import type { ComponentType } from "react";
 import { OsIcon } from "@/components/os-icon";
 import { Screens } from "@/components/screens";
-import { CONTENT, DOWNLOADS, HOME, LICENSE_CONTACT, LICENSE_PAGE, NEWS_PAGE, manualPdf, shot, type Lang } from "@/lib/content";
+import { CONTENT, DOWNLOADS, HOME, LICENSE_CONTACT, LICENSE_PAGE, NEWS_PAGE, FAQ_PAGE, manualPdf, shot, type Lang } from "@/lib/content";
 
 const ICONS: Record<string, ComponentType<{ className?: string }>> = {
   tree: FolderTree,
@@ -57,7 +57,6 @@ export function Landing({ lang }: { lang: Lang }) {
     ["#formatos", t.nav.formats],
     ["#capturas", t.nav.screens],
     ["#licencia", t.nav.license],
-    ["#preguntas", t.nav.faq],
   ];
   return (
     <>
@@ -73,6 +72,9 @@ export function Landing({ lang }: { lang: Lang }) {
                 {label}
               </a>
             ))}
+            <a href={FAQ_PAGE[lang]} className="transition-colors hover:text-white">
+              {t.nav.faq}
+            </a>
             <a href={NEWS_PAGE[lang]} className="transition-colors hover:text-white">
               {t.nav.news}
             </a>
@@ -340,29 +342,6 @@ export function Landing({ lang }: { lang: Lang }) {
           </div>
         </section>
 
-        {/* Preguntas */}
-        <section id="preguntas" className="scroll-mt-10 bg-soft py-24">
-          <div className="mx-auto max-w-3xl px-5">
-            <div className="text-center">
-              <Tag>{t.faq.tag}</Tag>
-              <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">{t.faq.title}</h2>
-            </div>
-            <div className="mt-12 space-y-3">
-              {t.faq.items.map((f) => (
-                <details key={f.q} className="group rounded-xl bg-white p-5 ring-1 ring-line open:shadow-md">
-                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold">
-                    {f.q}
-                    <span className="text-xl leading-none text-brand transition-transform group-open:rotate-45" aria-hidden>
-                      +
-                    </span>
-                  </summary>
-                  <p className="mt-3 leading-relaxed text-muted">{f.a}</p>
-                </details>
-              ))}
-            </div>
-          </div>
-        </section>
-
         {/* Descargar */}
         <section id="descargar" className="relative scroll-mt-10 overflow-hidden bg-brand py-24 text-white">
           <div className="blueprint absolute inset-0" aria-hidden />
@@ -427,6 +406,10 @@ export function Landing({ lang }: { lang: Lang }) {
             ·{" "}
             <a href={NEWS_PAGE[lang]} className="hover:text-white">
               {t.nav.news}
+            </a>{" "}
+            ·{" "}
+            <a href={FAQ_PAGE[lang]} className="hover:text-white">
+              {t.nav.faq}
             </a>
           </p>
           <a href={HOME[other]} hrefLang={other} className="hover:text-white">
