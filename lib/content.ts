@@ -11,7 +11,7 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.183";
+export const VERSION = "1.0.184";
 /** La página de la licencia y cómo pedir la profesional. */
 export const LICENSE_PAGE: Record<Lang, string> = { es: "/licencia", en: "/en/license" };
 export const NEWS_PAGE: Record<Lang, string> = { es: "/novedades", en: "/en/news" };
@@ -132,6 +132,14 @@ const es: Content = {
       points: ["El visor de la derecha es el plano, con lo de la partida resaltado", "DXF, DWG (con un conversor gratuito) y JSON; exporta DXF y JSON", "Una IA puede dibujar con el formato JSON"],
       image: "cad",
       alt: "La pestaña Plano con la planta del ejemplo y la fachada de la partida resaltada",
+    },
+    {
+      tag: "Arquitectura",
+      title: "Muros, puertas y ventanas que se descuentan solos",
+      text: "La pestaña Arquitectura dibuja muros con espesor y altura, habitaciones enteras de una vez y las puertas y ventanas que van dentro de los muros, con un clic sobre el muro. Al medir, la cara del muro sale sin sus huecos y las partidas de puertas o ventanas los cuentan.",
+      points: ["Puertas de una hoja, de dos, correderas o de garaje, y ventanas con su antepecho", "Los huecos se mueven, copian y deshacen con su muro; se voltean o se quitan con un clic", "Los muros van en JSON (una IA puede dibujarlos), en DXF y en la obra"],
+      image: "arch",
+      alt: "La planta tipo de cerca: muros con espesor, las puertas de las viviendas y las ventanas de la fachada",
     },
     {
       tag: "APU",
@@ -372,6 +380,7 @@ const es: Content = {
     lead: "BIM30 sale con una versión nueva cada vez que mejora algo. Aquí está lo que trae cada una, de la más reciente a la más antigua; la app y el manual de la descarga siempre son los de la última.",
     back: "Volver a BIM30",
     items: [
+      { version: "1.0.184", date: "10 dic 2026", text: "Muros, puertas y ventanas en el CAD: la pestaña Arquitectura dibuja muros con espesor y altura, habitaciones, puertas y ventanas con un clic sobre el muro; las mediciones descuentan los huecos y las partidas de puertas o ventanas los cuentan." },
       { version: "1.0.183", date: "10 dic 2026", text: "Un CAD dentro de la obra: la pestaña Plano para dibujar y editar en 2D, abrir DXF, DWG y JSON y vincular los objetos a las mediciones de las partidas, que se ponen al día al cambiar el plano. El visor de la derecha es ahora el plano." },
       { version: "1.0.182", date: "10 dic 2026", text: "Acerca de, rehecho: una pantalla con la versión, su licencia, lo que hace la app en ocho tarjetas y enlaces a la licencia, a la web y al manual." },
       { version: "1.0.181", date: "9 dic 2026", text: "La obra se guarda en su propio archivo .b30 (por dentro, SQLite); en Mac, doble clic en el Finder para abrirla. Los .sqlite de antes se siguen abriendo." },
@@ -461,6 +470,14 @@ const en: Content = {
       points: ["The viewer on the right is the plan, with the item highlighted", "DXF, DWG (with a free converter) and JSON; exports DXF and JSON", "An AI can draw with the JSON format"],
       image: "cad",
       alt: "The Plan tab with the sample floor and the item's facade highlighted",
+    },
+    {
+      tag: "Architecture",
+      title: "Walls, doors and windows that subtract themselves",
+      text: "The Architecture tab draws walls with a thickness and a height, whole rooms at once and the doors and windows that sit inside the walls, with a click on the wall. When measuring, the wall's face comes out without its openings and door or window items count them.",
+      points: ["Single, double, sliding or garage doors, and windows with their sill", "Openings move, copy and undo with their wall; flip or remove them with a click", "Walls go into JSON (an AI can draw them), DXF and the project"],
+      image: "arch",
+      alt: "The typical floor up close: walls with a thickness, the flats' doors and the facade windows",
     },
     {
       tag: "APU",
@@ -701,6 +718,7 @@ const en: Content = {
     lead: "BIM30 gets a new version every time something improves. Here is what each one brings, newest first; the app and the manual you download are always the latest.",
     back: "Back to BIM30",
     items: [
+      { version: "1.0.184", date: "Dec 10, 2026", text: "Walls, doors and windows in the CAD: the Architecture tab draws walls with a thickness and a height, rooms, and doors and windows with a click on the wall; measurements subtract the openings and door or window items count them." },
       { version: "1.0.183", date: "Dec 10, 2026", text: "A CAD inside the project: the Plan tab to draw and edit in 2D, open DXF, DWG and JSON and link objects to the items' measurements, which update when the plan changes. The viewer on the right is now the plan." },
       { version: "1.0.182", date: "Dec 10, 2026", text: "About, redone: a screen with the version, your license, what the app does in eight cards and links to the license, the website and the manual." },
       { version: "1.0.181", date: "Dec 9, 2026", text: "Projects are saved in their own .b30 file (SQLite inside); on Mac, double-click it in the Finder to open it. Older .sqlite files still open." },
