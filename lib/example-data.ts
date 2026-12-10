@@ -6,6 +6,7 @@
  */
 import casa from "./examples/casa-mediterranea.json";
 import nave from "./examples/nave-industrial.json";
+import electrica from "./examples/casa-electrica.json";
 import type { Lang } from "@/lib/content";
 
 type Alternates = Record<Lang, string>;
@@ -21,11 +22,27 @@ export type Analysis = {
   reactions: { at: number[]; rx: number; ry: number; rm?: number }[];
   sheets: number[];
 };
+/** El cálculo eléctrico (ITC-BT-25): cada circuito con su previsión, su protección, su sección y su caída de tensión. */
+export type Electrical = {
+  power_w: number;
+  voltage: number;
+  main_breaker_a: number;
+  circuits: {
+    code: string; name: string; points: number; ia_w: number; fs: number; fu: number; power_w: number; current_a: number; breaker_a: number;
+    section_mm2: number; tube_mm: number; iz_a: number; length_m: number; far_m: number; drop_pct: number; rcd: string; afdd: boolean; ok: boolean;
+  }[];
+  rcds: { id: string; type: string; circuits: string[] }[];
+  service: { section_mm2: number; length_m: number; drop_pct: number; current_a: number };
+  earth: { rho: number; ring_m: number; rods: number; r_ring: number; r_rod: number; r_total: number };
+  counts: { lights: number; receptacles: number; switches: number };
+  sheets: number[];
+};
 export type ExampleData = Omit<Base, "rooms" | "built"> & {
   rooms?: Base["rooms"] | null;
   built: { ground: number; upper?: number };
   areas?: (string | number)[][] | null;
   analysis?: Analysis | null;
+  electrical?: Electrical | null;
 };
 
 type ExampleText = {
@@ -47,6 +64,8 @@ type ExampleText = {
   how: string;
   /** El texto de la sección del cálculo (si la obra lo tiene). */
   analysisText?: string;
+  /** El texto de la sección del cálculo eléctrico (si la obra lo tiene). */
+  electricalText?: string;
 };
 
 export type Example = {
@@ -132,6 +151,44 @@ export const EXAMPLES: Example[] = [
       },
     },
   },
+  {
+    slug: electrica.slug,
+    script: "casa_electrica.py",
+    data: { es: electrica.es as unknown as ExampleData, en: electrica.en as unknown as ExampleData },
+    featuredItem: "03.001",
+    text: {
+      es: {
+        summary: "Casa de una planta de 160 m² con su instalación eléctrica: siete planos (alumbrado, tomas, canalizaciones, unifilar y tierra), el cálculo de los circuitos, presupuesto y programación.",
+        intro:
+          "El proyecto eléctrico de una casa de una planta de 160 m², con tres dormitorios, dos baños, salón comedor, cocina, despacho y lavadero. Toda la obra se ha hecho con BIM30 por su API: los planos de alumbrado y de tomas con sus símbolos, las líneas de los once circuitos, el esquema unifilar del cuadro, la derivación individual y la puesta a tierra, el presupuesto medido desde los planos, la programación y la memoria técnica con el cálculo eléctrico.",
+        source:
+          "La casa y su instalación se han diseñado para este ejemplo a partir de un plano eléctrico de referencia (tomas, tomas protegidas de zonas húmedas, luminarias de techo, colgantes, empotradas y apliques, interruptores, cuadro, bomba de calor, termo, detectores de humo y extractor): los planos, el cálculo, el presupuesto y la programación son propios. El cálculo sigue el REBT.",
+        facts: ["160 m²", "11 circuitos", "Electrificación elevada 9.200 W", "40 puntos de luz · 35 tomas", "Hecha por la API"],
+        renderNote:
+          "La vista 3D sale del modelo de la obra: los muros con sus huecos, el tejado a cuatro aguas y la unidad exterior de la bomba de calor. Con una clave de OpenAI o de Google Gemini, la app la convierte en una foto realista.",
+        what: "La casa",
+        budgetText: "Las partidas se miden desde los planos: los mecanismos, las luminarias, los detectores y los aparatos del cuadro se cuentan por su nombre BIM en los planos de alumbrado, de tomas y en el unifilar; los cables, por la longitud de la línea de cada circuito; la tierra y la derivación individual, por la longitud de sus capas.",
+        how: "Un guion en Python escribe las llamadas a la API de la app (unas 260) y la app las hace una tras otra: dibuja los planos con cada símbolo con su nombre BIM, traza las líneas de los circuitos, dibuja el unifilar, crea el presupuesto midiendo desde los planos, programa la obra, la guarda, exporta todo y escribe la memoria con el cálculo de los circuitos.",
+        electricalText:
+          "Cada circuito se calcula con la previsión de la ITC-BT-25 (P = n · Ia · Fs · Fu) y se comprueba su protección (I ≤ In ≤ Iz) y su caída de tensión tramo a tramo por la línea dibujada en el plano 04. Tres diferenciales de 30 mA, detección de arco (AFDD) en los circuitos de los dormitorios y protector de sobretensiones.",
+      },
+      en: {
+        summary: "Single-storey 160 m² house with its electrical installation: seven drawings (lighting, receptacles, conduit runs, single-line diagram and earthing), the circuit calculations, budget and schedule.",
+        intro:
+          "The electrical design of a single-storey 160 m² house, with three bedrooms, two bathrooms, living and dining room, kitchen, study and laundry. The whole project was made with BIM30 through its API: the lighting and receptacle plans with their symbols, the runs of the eleven circuits, the single-line diagram of the board, the service cable and the earthing, the budget measured from the drawings, the schedule and the design report with the electrical calculations.",
+        source:
+          "The house and its installation were designed for this example from a reference electrical plan (receptacles, GFCI-protected wet-area receptacles, ceiling, pendant, recessed and wall lights, switches, panel, heat pump, water heater, smoke alarms and exhaust fan): the drawings, calculations, budget and schedule are our own. The calculations follow the Spanish Low Voltage Regulations (REBT).",
+        facts: ["160 m²", "11 circuits", "High electrification 9,200 W", "40 lighting points · 35 receptacles", "Built through the API"],
+        renderNote:
+          "The 3D view comes from the project's model: the walls with their openings, the hipped roof and the heat pump's outdoor unit. With an OpenAI or Google Gemini key, the app turns it into a realistic photo.",
+        what: "The house",
+        budgetText: "The items are measured from the drawings: switches, fittings, smoke alarms and board devices are counted by their BIM name on the lighting and receptacle plans and the single-line diagram; the cables, from each circuit's run length; the earthing and service cable, from their layers' lengths.",
+        how: "A Python script writes the calls to the app's API (about 260) and the app makes them one after another: it draws the plans with every symbol carrying its BIM name, traces the circuit runs, draws the single-line diagram, builds the budget measuring from the plans, schedules the work, saves it, exports everything and writes the report with the circuit calculations.",
+        electricalText:
+          "Each circuit is calculated with the ITC-BT-25 demand method (P = n · Ia · Fs · Fu) and checked for protection (I ≤ In ≤ Iz) and for voltage drop run by run along the route drawn on plan 04. Three 30 mA RCDs (GFCI), arc-fault detection (AFDD, the European AFCI) on the bedroom circuits and a surge protector.",
+      },
+    },
+  },
 ];
 
 export function exampleOf(slug: string): Example | undefined {
@@ -169,7 +226,7 @@ export const EXAMPLES_UI = {
     budget: "Presupuesto",
     sections: {
       plans: "Planos",
-      plansText: "Diez láminas A3 con su cajetín, su escala y su barra de escala, sacadas de los planos de la obra. Están en un PDF, y cada una en PNG y en DXF.",
+      plansText: "{n} láminas A3 con su cajetín, su escala y su barra de escala, sacadas de los planos de la obra. Están en un PDF, y cada una en PNG y en DXF.",
       allPdf: "Todas en PDF",
       view3d: "Vista 3D",
       budget: "Presupuesto",
@@ -226,6 +283,17 @@ export const EXAMPLES_UI = {
       diagrams: "Los diagramas, dibujados por la app",
       loadsLine: "Cargas: permanente {g} kN/m², nieve {s} kN/m², viento {w} kN/m²; pórticos cada {bay} m.",
       apiManual: "La API en el manual",
+      electrical: "Cálculo eléctrico",
+      circuit: "Circuito",
+      points: "Puntos",
+      current: "Intensidad",
+      breaker: "Protección",
+      cable: "Cable",
+      runLength: "Línea",
+      drop: "Caída de tensión",
+      rcds: "Diferenciales de 30 mA",
+      electricalLine: "Electrificación elevada: {p} W a {u} V, interruptor general de {a} A · derivación individual de {s} mm², {l} m, caída {d} % · puesta a tierra {r} Ω ({ring} m de anillo y {rods} picas).",
+      electricalSheets: "Los planos de la instalación",
     },
     slides: {
       house: "La casa",
@@ -257,7 +325,7 @@ export const EXAMPLES_UI = {
     budget: "Budget",
     sections: {
       plans: "Drawings",
-      plansText: "Ten A3 sheets with title block, scale and scale bar, made from the project's plans. They come as one PDF, and each one as PNG and DXF.",
+      plansText: "{n} A3 sheets with title block, scale and scale bar, made from the project's plans. They come as one PDF, and each one as PNG and DXF.",
       allPdf: "All as PDF",
       view3d: "3D view",
       budget: "Budget",
@@ -314,6 +382,17 @@ export const EXAMPLES_UI = {
       diagrams: "The diagrams, drawn by the app",
       loadsLine: "Loads: permanent {g} kN/m², snow {s} kN/m², wind {w} kN/m²; frames every {bay} m.",
       apiManual: "The API in the manual",
+      electrical: "Electrical calculations",
+      circuit: "Circuit",
+      points: "Points",
+      current: "Current",
+      breaker: "Protection",
+      cable: "Cable",
+      runLength: "Run",
+      drop: "Voltage drop",
+      rcds: "30 mA RCDs",
+      electricalLine: "High electrification: {p} W at {u} V, {a} A main breaker · {s} mm² service cable, {l} m, {d} % drop · earthing {r} Ω ({ring} m ring and {rods} rods).",
+      electricalSheets: "The installation drawings",
     },
     slides: {
       house: "The house",

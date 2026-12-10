@@ -198,6 +198,63 @@ function Rooms({ lang, d, u }: { lang: Lang; d: ExampleData; u: ExamplesUi }) {
 
 const pc = (lang: Lang, v: number) => `${num(lang, 100 * v, 0)} %`;
 
+/** El cálculo eléctrico: cada circuito con sus puntos, su intensidad, su protección, su cable y su caída de tensión. */
+function ElectricalTable({ lang, el, u, compact = false }: { lang: Lang; el: NonNullable<ExampleData["electrical"]>; u: ExamplesUi; compact?: boolean }) {
+  const s = u.sections;
+  const th = "py-1.5 pr-3 text-left font-medium text-muted";
+  const td = "py-1.5 pr-3 tabular-nums";
+  const worst = Math.max(...el.circuits.map((c) => c.drop_pct), 3);
+  return (
+    <div className="overflow-x-auto">
+      <table className="w-full text-sm">
+        <thead className="border-b border-line">
+          <tr>
+            <th className={th}>{s.circuit}</th>
+            <th className={th}>{s.points}</th>
+            {!compact && <th className={th}>P</th>}
+            <th className={th}>{s.current}</th>
+            <th className={th}>{s.breaker}</th>
+            <th className={th}>{s.cable}</th>
+            {!compact && <th className={th}>{s.runLength}</th>}
+            <th className={th}>{s.drop}</th>
+          </tr>
+        </thead>
+        <tbody className="divide-y divide-line/60">
+          {el.circuits.map((c) => (
+            <tr key={c.code}>
+              <td className="py-1.5 pr-3">
+                <span className="font-mono text-xs text-muted">{c.code}</span> {c.name}
+              </td>
+              <td className={td}>{c.points}</td>
+              {!compact && <td className={td}>{num(lang, c.power_w, 0)} W</td>}
+              <td className={td}>{num(lang, c.current_a, 1)} A</td>
+              <td className={td}>
+                {c.afdd ? "AFDD " : ""}
+                {c.breaker_a} A
+              </td>
+              <td className="py-1.5 pr-3 font-mono text-xs">
+                2×{num(lang, c.section_mm2, 1)}+T · Ø{c.tube_mm}
+              </td>
+              {!compact && <td className={td}>{num(lang, c.length_m, 1)} m</td>}
+              <td className={td}>
+                <span className="inline-flex items-center gap-2">
+                  <span className="h-1.5 w-16 overflow-hidden rounded bg-soft ring-1 ring-line">
+                    <span className="block h-full bg-brand" style={{ width: `${Math.min(100, (100 * c.drop_pct) / worst)}%` }} />
+                  </span>
+                  {num(lang, c.drop_pct, 2)} %
+                </span>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p className="mt-2 text-xs text-muted">
+        {s.rcds}: {el.rcds.map((r) => `${r.id} (${r.type}): ${r.circuits.join(", ")}`).join(" · ")}
+      </p>
+    </div>
+  );
+}
+
 /** El cálculo: las combinaciones con sus esfuerzos máximos y las barras por sección con su aprovechamiento. */
 function AnalysisTables({ lang, a, u, compact = false }: { lang: Lang; a: NonNullable<ExampleData["analysis"]>; u: ExamplesUi; compact?: boolean }) {
   const s = u.sections;
@@ -449,7 +506,7 @@ export function ExampleDetail({ lang, slug }: { lang: Lang; slug: string }) {
           </div>
         </section>
 
-        <Section id="planos" title={s.plans} text={s.plansText}>
+        <Section id="planos" title={s.plans} text={s.plansText.replace("{n}", String(d.plans.length))}>
           <div className="mb-5">
             <ButtonLink href={f(pdf.path)} download>
               <FileDown className="size-4" aria-hidden />
@@ -499,6 +556,34 @@ export function ExampleDetail({ lang, slug }: { lang: Lang; slug: string }) {
             <p className="mt-10 mb-3 text-xs font-medium tracking-wide text-muted uppercase">{s.diagrams}</p>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {d.analysis.sheets.map((i) => d.plans[i]).filter(Boolean).map((p) => (
+                <a key={p.png} href={f(p.png)} className="overflow-hidden rounded-lg border border-line bg-white">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={f(p.png)} alt={p.name} width={1984} height={1403} loading="lazy" className="h-auto w-full" />
+                  <span className="block border-t border-line px-3 py-2 text-sm">{p.name}</span>
+                </a>
+              ))}
+            </div>
+          </Section>
+        )}
+
+        {d.electrical && (
+          <Section id="calculo-electrico" title={s.electrical} text={x.electricalText}>
+            <p className="-mt-3 mb-6 text-sm text-muted">
+              {s.electricalLine
+                .replace("{p}", num(lang, d.electrical.power_w, 0))
+                .replace("{u}", num(lang, d.electrical.voltage, 0))
+                .replace("{a}", String(d.electrical.main_breaker_a))
+                .replace("{s}", String(d.electrical.service.section_mm2))
+                .replace("{l}", num(lang, d.electrical.service.length_m, 1))
+                .replace("{d}", num(lang, d.electrical.service.drop_pct, 2))
+                .replace("{r}", num(lang, d.electrical.earth.r_total, 2))
+                .replace("{ring}", num(lang, d.electrical.earth.ring_m, 1))
+                .replace("{rods}", String(d.electrical.earth.rods))}
+            </p>
+            <ElectricalTable lang={lang} el={d.electrical} u={u} />
+            <p className="mt-10 mb-3 text-xs font-medium tracking-wide text-muted uppercase">{s.electricalSheets}</p>
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {d.electrical.sheets.map((i) => d.plans[i]).filter(Boolean).map((p) => (
                 <a key={p.png} href={f(p.png)} className="overflow-hidden rounded-lg border border-line bg-white">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={f(p.png)} alt={p.name} width={1984} height={1403} loading="lazy" className="h-auto w-full" />
@@ -610,9 +695,9 @@ export function ExamplePresentation({ lang, slug }: { lang: Lang; slug: string }
   const d = e.data[lang];
   const x = e.text[lang];
   const f = (p: string) => exampleFile(slug, lang, p);
-  const pairs = [0, 2, 4, 6, 8].map((i) => d.plans.slice(i, i + 2));
+  const pairs = [0, 2, 4, 6, 8].map((i) => d.plans.slice(i, i + 2)).filter((pp) => pp.length > 0);
   const top = d.links.find((q) => q.code === e.featuredItem) ?? d.links[0] ?? null;
-  const total = 6 + pairs.length + (top ? 1 : 0) + (d.analysis ? 1 : 0);
+  const total = 6 + pairs.length + (top ? 1 : 0) + (d.analysis ? 1 : 0) + (d.electrical ? 1 : 0);
   let n = 0;
   return (
     <>
@@ -682,6 +767,17 @@ export function ExamplePresentation({ lang, slug }: { lang: Lang; slug: string }
           <SlideTitle eyebrow={s.analysis}>{d.analysis.combos.map((c) => c.formula).slice(0, 3).join(" · ")}</SlideTitle>
           <div className="min-h-0 flex-1 overflow-hidden text-xs sm:text-sm">
             <AnalysisTables lang={lang} a={d.analysis} u={u} compact />
+          </div>
+        </Slide>
+      )}
+
+      {d.electrical && (
+        <Slide n={++n} total={total} name={d.name}>
+          <SlideTitle eyebrow={s.electrical}>
+            {num(lang, d.electrical.power_w, 0)} W · {d.electrical.circuits.length} {s.circuit.toLowerCase()}s
+          </SlideTitle>
+          <div className="min-h-0 flex-1 overflow-hidden text-xs sm:text-sm [&_td]:py-[0.3%]">
+            <ElectricalTable lang={lang} el={d.electrical} u={u} compact />
           </div>
         </Slide>
       )}

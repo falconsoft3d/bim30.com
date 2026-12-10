@@ -1,0 +1,191 @@
+~V||FIEBDC-3/2020\10122026|DMarlon Studio|Casa de una planta: proyecto eléctrico\|ANSI||2||||
+~K|\2\2\3\2\2\2\2\EUR\|0\13\6\0\21\|
+~X||MARGEN\Margen comercial\%\NATURALEZA\Naturaleza del recurso\\IFC\Identificador BIM (IFC)\\|
+~C|OBRA##||Casa de una planta: proyecto eléctrico|15305.43|10122026|0|
+~D|OBRA##|01#\1\1\02#\1\1\03#\1\1\04#\1\1\05#\1\1\06#\1\1\07#\1\1\08#\1\1\|
+~X|OBRA##|MARGEN\15\|
+~C|01#||Acometida y derivación individual|876.03|10122026|0|
+~D|01#|01.001\1\11.575\01.002\1\1\01.003\1\15.05\|
+~C|02#||Cuadro general de mando y protección|969.02|10122026|0|
+~D|02#|02.001\1\1\02.002\1\1\02.003\1\1\02.004\1\1\02.005\1\2\02.006\1\1\02.007\1\6\02.008\1\2\02.009\1\2\|
+~C|03#||Circuitos interiores|3420.46|10122026|0|
+~D|03#|03.001\1\120.2\03.002\1\212.74\03.003\1\34.58\03.004\1\22\03.005\1\160\|
+~C|04#||Mecanismos|1055.78|10122026|0|
+~D|04#|04.001\1\16\04.002\1\4\04.003\1\28\04.004\1\5\04.005\1\2\|
+~C|05#||Alumbrado, extracción y detección|1614.73|10122026|0|
+~D|05#|05.001\1\19\05.002\1\5\05.003\1\3\05.004\1\6\05.005\1\5\05.006\1\2\|
+~C|06#||Climatización y agua caliente|5893.25|10122026|0|
+~D|06#|06.001\1\1\06.002\1\4\06.003\1\1\|
+~C|07#||Puesta a tierra|706.26|10122026|0|
+~D|07#|07.001\1\54.4\07.002\1\2\07.003\1\1\07.004\1\4.25\|
+~C|08#||Legalización, residuos y seguridad|769.9|10122026|0|
+~D|08#|08.001\1\1\08.002\1\1\08.003\1\1\08.004\1\1\|
+~C|01.001|m|Zanja de 40 × 60 cm con tubo Ø90 para la derivación individual|13.65|10122026|0|
+~D|01.001|MO.PEO\1\0.35\EQ.MIN\1\0.05\MT.T90\1\1.05\MT.ARE\1\0.08\|
+~C|MO.PEO|h|Peón ordinario|19.8|10122026|1|
+~C|EQ.MIN|h|Miniexcavadora|38|10122026|2|
+~C|MT.T90|m|Tubo corrugado de doble pared Ø90|3.1|10122026|3|
+~C|MT.ARE|m3|Arena para el asiento del tubo|19.5|10122026|3|
+~C|01.002|ud|Caja de protección y medida CPM2-D2/4 en hornacina del vallado|498|10122026|0|
+~D|01.002|MO.ELE\1\2.5\MO.AYE\1\2.5\MO.ALB\1\1.5\MT.CPM\1\1\MT.HOR\1\1\|
+~C|MO.ELE|h|Oficial 1ª electricista|25.5|10122026|1|
+~C|MO.AYE|h|Ayudante electricista|21|10122026|1|
+~C|MO.ALB|h|Oficial 1ª albañil|24.5|10122026|1|
+~C|MT.CPM|ud|Caja de protección y medida CPM2-D2/4 con fusibles|185|10122026|3|
+~C|MT.HOR|ud|Hornacina prefabricada para la CPM|160|10122026|3|
+~C|01.003|m|Derivación individual RZ1-K 2×10+T10 mm² con hilo de mando, bajo tubo|14.62|10122026|0|
+~D|01.003|MO.ELE\1\0.12\MO.AYE\1\0.12\MT.RZ10\1\3.15\MT.H15\1\1.05\MT.T32\1\0.3\|
+~C|MT.RZ10|m|Cable RZ1-K 0,6/1 kV de 10 mm²|2.65|10122026|3|
+~C|MT.H15|m|Cable H07Z1-K de 1,5 mm²|0.32|10122026|3|
+~C|MT.T32|m|Tubo corrugado Ø32|1.15|10122026|3|
+~C|02.001|ud|Caja del cuadro general de 36 módulos, empotrada, con su montaje y conexionado|169.32|10122026|0|
+~D|02.001|MO.ELE\1\3\MO.AYE\1\1.5\MT.CGMP\1\1\%MA\1\0.02\|
+~C|MT.CGMP|ud|Caja del cuadro de 36 módulos con puerta|58|10122026|3|
+~C|%MA|%|Medios auxiliares|0|10122026|0|
+~C|02.002|ud|Interruptor general automático 2P 40 A|51.65|10122026|0|
+~D|02.002|MO.ELE\1\0.3\MT.IGA\1\1\|
+~C|MT.IGA|ud|Interruptor general automático 2P 40 A|44|10122026|3|
+~C|02.003|ud|Protector de sobretensiones transitorias y permanentes|155.2|10122026|0|
+~D|02.003|MO.ELE\1\0.4\MT.SOB\1\1\|
+~C|MT.SOB|ud|Protector de sobretensiones transitorias y permanentes 2P|145|10122026|3|
+~C|02.004|ud|Interruptor diferencial 2P 40 A 30 mA clase AC|45.65|10122026|0|
+~D|02.004|MO.ELE\1\0.3\MT.IDAC\1\1\|
+~C|MT.IDAC|ud|Interruptor diferencial 2P 40 A 30 mA clase AC|38|10122026|3|
+~C|02.005|ud|Interruptor diferencial 2P 40 A 30 mA clase A|82.65|10122026|0|
+~D|02.005|MO.ELE\1\0.3\MT.IDA\1\1\|
+~C|MT.IDA|ud|Interruptor diferencial 2P 40 A 30 mA clase A|75|10122026|3|
+~C|02.006|ud|Interruptor automático 1P+N 10 A|14.6|10122026|0|
+~D|02.006|MO.ELE\1\0.2\MT.P10\1\1\|
+~C|MT.P10|ud|Interruptor automático 1P+N 10 A|9.5|10122026|3|
+~C|02.007|ud|Interruptor automático 1P+N 16 A|14.9|10122026|0|
+~D|02.007|MO.ELE\1\0.2\MT.P16\1\1\|
+~C|MT.P16|ud|Interruptor automático 1P+N 16 A|9.8|10122026|3|
+~C|02.008|ud|Interruptor automático 1P+N 25 A|16.3|10122026|0|
+~D|02.008|MO.ELE\1\0.2\MT.P25\1\1\|
+~C|MT.P25|ud|Interruptor automático 1P+N 25 A|11.2|10122026|3|
+~C|02.009|ud|Dispositivo de detección de arco (AFDD) con interruptor automático, circuitos de los dormitorios|122.65|10122026|0|
+~D|02.009|MO.ELE\1\0.3\MT.AFDD\1\1\|
+~C|MT.AFDD|ud|Dispositivo de detección de arco con interruptor automático 1P+N|115|10122026|3|
+~C|03.001|m|Circuito de 2×1,5+T mm² H07Z1-K bajo tubo corrugado Ø16 empotrado|5.6|10122026|0|
+~D|03.001|MO.ELE\1\0.09\MO.AYE\1\0.09\MT.H15\1\3.15\MT.T16\1\1.05\|
+~C|MT.T16|m|Tubo corrugado Ø16|0.38|10122026|3|
+~C|03.002|m|Circuito de 2×2,5+T mm² H07Z1-K bajo tubo corrugado Ø20 empotrado|6.63|10122026|0|
+~D|03.002|MO.ELE\1\0.1\MO.AYE\1\0.1\MT.H25\1\3.15\MT.T20\1\1.05\|
+~C|MT.H25|m|Cable H07Z1-K de 2,5 mm²|0.48|10122026|3|
+~C|MT.T20|m|Tubo corrugado Ø20|0.45|10122026|3|
+~C|03.003|m|Circuito de 2×6+T mm² H07Z1-K bajo tubo corrugado Ø25 empotrado|9.85|10122026|0|
+~D|03.003|MO.ELE\1\0.12\MO.AYE\1\0.12\MT.H6\1\3.15\MT.T25\1\1.05\|
+~C|MT.H6|m|Cable H07Z1-K de 6 mm²|1.15|10122026|3|
+~C|MT.T25|m|Tubo corrugado Ø25|0.62|10122026|3|
+~C|03.004|ud|Caja de registro empotrable de 100 × 100 con regletas|5.43|10122026|0|
+~D|03.004|MO.ELE\1\0.15\MT.CREG\1\1\|
+~C|MT.CREG|ud|Caja de registro empotrable 100 × 100|1.6|10122026|3|
+~C|03.005|m2|Ayudas de albañilería: rozas, recibido de cajas y tapado|5.48|10122026|0|
+~D|03.005|MO.ALB\1\0.12\MO.PEO\1\0.12\%MA\1\0.03\|
+~C|04.001|ud|Interruptor de gama media, con caja y marco|19.18|10122026|0|
+~D|04.001|MO.ELE\1\0.35\MT.INT\1\1\MT.CMEC\1\1\|
+~C|MT.INT|ud|Interruptor de gama media con marco|9.8|10122026|3|
+~C|MT.CMEC|ud|Caja de mecanismo universal|0.45|10122026|3|
+~C|04.002|ud|Conmutador de gama media, con caja y marco|21.85|10122026|0|
+~D|04.002|MO.ELE\1\0.4\MT.CON\1\1\MT.CMEC\1\1\|
+~C|MT.CON|ud|Conmutador de gama media con marco|11.2|10122026|3|
+~C|04.003|ud|Toma de corriente 16 A 2P+T, con caja y marco|17.78|10122026|0|
+~D|04.003|MO.ELE\1\0.35\MT.TOM\1\1\MT.CMEC\1\1\|
+~C|MT.TOM|ud|Toma de corriente 16 A 2P+T con marco|8.4|10122026|3|
+~C|04.004|ud|Toma de corriente 16 A 2P+T con tapa, en zonas húmedas|21.98|10122026|0|
+~D|04.004|MO.ELE\1\0.35\MT.TOMH\1\1\MT.CMEC\1\1\|
+~C|MT.TOMH|ud|Toma de corriente 16 A 2P+T con tapa (IP44)|12.6|10122026|3|
+~C|04.005|ud|Toma de corriente 25 A 2P+T para la cocina y el horno|26.88|10122026|0|
+~D|04.005|MO.ELE\1\0.35\MT.T25A\1\1\MT.CMEC\1\1\|
+~C|MT.T25A|ud|Toma de corriente 25 A 2P+T|17.5|10122026|3|
+~C|05.001|ud|Downlight LED de 9 W empotrado, colocado y conectado|26.15|10122026|0|
+~D|05.001|MO.ELE\1\0.3\MT.DOWN\1\1\|
+~C|MT.DOWN|ud|Downlight LED empotrable de 9 W|18.5|10122026|3|
+~C|05.002|ud|Plafón LED de techo de 24 W|41.65|10122026|0|
+~D|05.002|MO.ELE\1\0.3\MT.PLAF\1\1\|
+~C|MT.PLAF|ud|Plafón LED de techo de 24 W|34|10122026|3|
+~C|05.003|ud|Lámpara colgante LED de 15 W|72.2|10122026|0|
+~D|05.003|MO.ELE\1\0.4\MT.COLG\1\1\|
+~C|MT.COLG|ud|Lámpara colgante LED de 15 W|62|10122026|3|
+~C|05.004|ud|Aplique LED de 10 W IP44 (exterior y espejos)|47.93|10122026|0|
+~D|05.004|MO.ELE\1\0.35\MT.APL\1\1\|
+~C|MT.APL|ud|Aplique LED de 10 W IP44|39|10122026|3|
+~C|05.005|ud|Detector de humo óptico a 230 V interconectado|41.65|10122026|0|
+~D|05.005|MO.ELE\1\0.3\MT.DET\1\1\|
+~C|MT.DET|ud|Detector de humo óptico a 230 V interconectable, con batería|34|10122026|3|
+~C|05.006|ud|Extractor de baño de 100 m³/h con temporizador|98.6|10122026|0|
+~D|05.006|MO.ELE\1\1.2\MT.EXT\1\1\|
+~C|MT.EXT|ud|Extractor de baño de 100 m³/h con temporizador|68|10122026|3|
+~C|06.001|ud|Bomba de calor multi-split 1×4 de 8 kW, unidad exterior sobre soporte|3208|10122026|0|
+~D|06.001|MO.FRI\1\6\MO.ELE\1\2\MT.BDC\1\1\MT.SOP\1\1\|
+~C|MO.FRI|h|Oficial frigorista|27|10122026|1|
+~C|MT.BDC|ud|Bomba de calor multi-split 1×4 de 8 kW (unidad exterior)|2950|10122026|3|
+~C|MT.SOP|ud|Soporte antivibratorio para la unidad exterior|45|10122026|3|
+~C|06.002|ud|Unidad interior de pared de 2,5 kW con línea frigorífica de 6 m, desagüe y conexión|600.5|10122026|0|
+~D|06.002|MO.FRI\1\3.5\MT.UI\1\1\MT.LFR\1\6\|
+~C|MT.UI|ud|Unidad interior de pared de 2,5 kW|395|10122026|3|
+~C|MT.LFR|m|Línea frigorífica aislada y cable de interconexión|18.5|10122026|3|
+~C|06.003|ud|Termo eléctrico de 100 l y 1.500 W, colgado y conectado|283.25|10122026|0|
+~D|06.003|MO.ELE\1\1.5\MT.TER\1\1\|
+~C|MT.TER|ud|Termo eléctrico de 100 l y 1.500 W|245|10122026|3|
+~C|07.001|m|Anillo de puesta a tierra de cobre desnudo de 35 mm² bajo la cimentación|8.66|10122026|0|
+~D|07.001|MO.ELE\1\0.08\MO.PEO\1\0.08\MT.CU35\1\1.05\|
+~C|MT.CU35|m|Conductor de cobre desnudo de 35 mm²|4.8|10122026|3|
+~C|07.002|ud|Pica de acero cobreado de 2 m, hincada y unida al anillo|50.65|10122026|0|
+~D|07.002|MO.ELE\1\0.5\MO.PEO\1\0.5\MT.PICA\1\1\MT.SOLD\1\1\|
+~C|MT.PICA|ud|Pica de acero cobreado de 2 m|18.5|10122026|3|
+~C|MT.SOLD|ud|Soldadura aluminotérmica|9.5|10122026|3|
+~C|07.003|ud|Arqueta de puesta a tierra con puente de comprobación|107.3|10122026|0|
+~D|07.003|MO.ELE\1\1\MO.PEO\1\1\MT.ARQ\1\1\|
+~C|MT.ARQ|ud|Arqueta de puesta a tierra con puente de comprobación|62|10122026|3|
+~C|07.004|m|Línea principal de tierra de 16 mm² hasta el cuadro, bajo tubo|6.25|10122026|0|
+~D|07.004|MO.ELE\1\0.1\MT.H16\1\1.05\MT.T25\1\1.05\|
+~C|MT.H16|m|Cable H07Z1-K de 16 mm² (verde y amarillo)|2.9|10122026|3|
+~C|08.001|ud|Verificación inicial: aislamiento, continuidad, tierra y disparo de los diferenciales|153|10122026|0|
+~D|08.001|MO.ELE\1\6\|
+~C|08.002|ud|Certificado de instalación eléctrica y memoria técnica de diseño|356.5|10122026|0|
+~D|08.002|MO.ELE\1\3\MT.CIE\1\1\|
+~C|MT.CIE|ud|Certificado de instalación, memoria técnica de diseño y tasas|280|10122026|3|
+~C|08.003|ud|Gestión de los residuos de la instalación|79.2|10122026|0|
+~D|08.003|MO.PEO\1\4\|
+~C|08.004|ud|Seguridad y salud en la obra|181.2|10122026|0|
+~D|08.004|MO.ELE\1\4\MO.PEO\1\4\|
+~M|01#\01.001||11.575|\Tramo enterrado (plano 06)\11.575\\\\|
+~M|01#\01.002||1|\CPM (plano 06)\1\\\\|
+~M|01#\01.003||15.05|\Tramo enterrado (plano 06)\11.575\\\\\Tramo interior hasta el cuadro (plano 06)\1.475\\\\\Subidas en la CPM y en el cuadro\2\1\\\|
+~M|02#\02.001||1|\Cuadro (plano 02)\1\\\\|
+~M|02#\02.002||1|\Esquema unifilar (plano 05)\1\\\\|
+~M|02#\02.003||1|\Esquema unifilar (plano 05)\1\\\\|
+~M|02#\02.004||1|\Esquema unifilar (plano 05)\1\\\\|
+~M|02#\02.005||2|\Esquema unifilar (plano 05)\2\\\\|
+~M|02#\02.006||1|\Esquema unifilar (plano 05)\1\\\\|
+~M|02#\02.007||6|\Esquema unifilar (plano 05)\6\\\\|
+~M|02#\02.008||2|\Esquema unifilar (plano 05)\2\\\\|
+~M|02#\02.009||2|\C6, alumbrado (plano 05)\1\\\\\C7, tomas (plano 05)\1\\\\|
+~M|03#\03.001||120.2|\C1: línea desde el cuadro (plano 04)\48.04\\\\\C6: línea desde el cuadro (plano 04)\36.16\\\\\Bajadas a los interruptores y subidas del cuadro\1\36\\\|
+~M|03#\03.002||212.74|\C2: línea desde el cuadro (plano 04)\34.19\\\\\C7: línea desde el cuadro (plano 04)\26.61\\\\\C4.1: línea desde el cuadro (plano 04)\7.8\\\\\C4.2: línea desde el cuadro (plano 04)\11.37\\\\\C4.3: línea desde el cuadro (plano 04)\10.27\\\\\C5: línea desde el cuadro (plano 04)\20.9\\\\\C10: línea desde el cuadro (plano 04)\8.4\\\\\Bajadas a las tomas y subidas del cuadro\1\93.2\\\|
+~M|03#\03.003||34.58|\C3: línea desde el cuadro (plano 04)\8.48\\\\\C9: línea desde el cuadro (plano 04)\14.9\\\\\Bajadas a las tomas y subidas del cuadro\1\11.2\\\|
+~M|03#\03.004||22|\Una por recinto y por zona de circuitos\22\\\\|
+~M|03#\03.005||160|\Superficie útil de la casa (plano 01)\160\\\\|
+~M|04#\04.001||16|\Mecanismos de alumbrado (plano 02)\16\\\\|
+~M|04#\04.002||4|\Mecanismos de alumbrado (plano 02)\4\\\\|
+~M|04#\04.003||28|\Tomas (plano 03)\28\\\\|
+~M|04#\04.004||5|\Tomas (plano 03)\5\\\\|
+~M|04#\04.005||2|\Tomas (plano 03)\2\\\\|
+~M|05#\05.001||19|\Plano de alumbrado (plano 02)\19\\\\|
+~M|05#\05.002||5|\Plano de alumbrado (plano 02)\5\\\\|
+~M|05#\05.003||3|\Plano de alumbrado (plano 02)\3\\\\|
+~M|05#\05.004||6|\Plano de alumbrado (plano 02)\6\\\\|
+~M|05#\05.005||5|\Plano de alumbrado (plano 02)\5\\\\|
+~M|05#\05.006||2|\Plano de alumbrado (plano 02)\2\\\\|
+~M|06#\06.001||1|\Fachada este (plano 03)\1\\\\|
+~M|06#\06.002||4|\Salón y dormitorios (plano 03)\4\\\\|
+~M|06#\06.003||1|\Lavadero (plano 03)\1\\\\|
+~M|07#\07.001||54.4|\Anillo (plano 06)\54.4\\\\|
+~M|07#\07.002||2|\Picas (plano 06)\2\\\\|
+~M|07#\07.003||1|\Arqueta (plano 06)\1\\\\|
+~M|07#\07.004||4.25|\De la arqueta al cuadro (plano 06)\2.65\\\\\Subida al cuadro\1\1.6\\\|
+~M|08#\08.001||1|\Toda la instalación\1\\\\|
+~M|08#\08.002||1|\Toda la instalación\1\\\\|
+~M|08#\08.003||1|\Toda la obra\1\\\\|
+~M|08#\08.004||1|\Toda la obra\1\\\\|

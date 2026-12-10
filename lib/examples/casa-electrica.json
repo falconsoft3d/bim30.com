@@ -1,0 +1,3785 @@
+{
+ "slug": "casa-electrica",
+ "es": {
+  "name": "Casa de una planta: proyecto eléctrico",
+  "b30": "Casa proyecto eléctrico.b30",
+  "zip": {
+   "path": "casa-electrica-es.zip",
+   "size": 1056034
+  },
+  "dirs": {
+   "planos": "01-planos",
+   "render": "02-render",
+   "pres": "03-presupuesto",
+   "prog": "04-programacion",
+   "docs": "05-documentos",
+   "data": "datos"
+  },
+  "plans": [
+   {
+    "name": "01 Distribución y superficies",
+    "png": "01-planos/png/01.png"
+   },
+   {
+    "name": "02 Alumbrado",
+    "png": "01-planos/png/02.png"
+   },
+   {
+    "name": "03 Tomas de corriente y usos",
+    "png": "01-planos/png/03.png"
+   },
+   {
+    "name": "04 Canalizaciones y circuitos",
+    "png": "01-planos/png/04.png"
+   },
+   {
+    "name": "05 Esquema unifilar",
+    "png": "01-planos/png/05.png"
+   },
+   {
+    "name": "06 Acometida y puesta a tierra",
+    "png": "01-planos/png/06.png"
+   },
+   {
+    "name": "07 Leyenda y alturas",
+    "png": "01-planos/png/07.png"
+   }
+  ],
+  "view3d": "02-render/Vista 3D del modelo.png",
+  "rooms": null,
+  "areas": [
+   [
+    "Dormitorio principal",
+    18.48
+   ],
+   [
+    "Baño principal",
+    7.2
+   ],
+   [
+    "Baño",
+    6.0
+   ],
+   [
+    "Pasillo",
+    8.64
+   ],
+   [
+    "Dormitorio 2",
+    15.84
+   ],
+   [
+    "Dormitorio 3",
+    15.84
+   ],
+   [
+    "Vestíbulo",
+    13.44
+   ],
+   [
+    "Despacho",
+    10.8
+   ],
+   [
+    "Lavadero",
+    8.4
+   ],
+   [
+    "Cocina",
+    16.64
+   ],
+   [
+    "Salón comedor",
+    38.72
+   ]
+  ],
+  "analysis": null,
+  "electrical": {
+   "power_w": 9200,
+   "voltage": 230.0,
+   "main_breaker_a": 40,
+   "circuits": [
+    {
+     "code": "C1",
+     "name": "Alumbrado de la zona de día",
+     "points": 22,
+     "ia_w": 200,
+     "fs": 0.75,
+     "fu": 0.5,
+     "power_w": 1650,
+     "current_a": 7.17,
+     "breaker_a": 10,
+     "section_mm2": 1.5,
+     "tube_mm": 16,
+     "iz_a": 17.5,
+     "length_m": 67.1,
+     "far_m": 20.6,
+     "drop_pct": 0.95,
+     "rcd": "ID1",
+     "afdd": false,
+     "ok": true
+    },
+    {
+     "code": "C6",
+     "name": "Alumbrado de la zona de noche",
+     "points": 18,
+     "ia_w": 200,
+     "fs": 0.75,
+     "fu": 0.5,
+     "power_w": 1350,
+     "current_a": 5.87,
+     "breaker_a": 10,
+     "section_mm2": 1.5,
+     "tube_mm": 16,
+     "iz_a": 17.5,
+     "length_m": 52.1,
+     "far_m": 22.5,
+     "drop_pct": 0.84,
+     "rcd": "ID1",
+     "afdd": true,
+     "ok": true
+    },
+    {
+     "code": "C2",
+     "name": "Tomas de uso general (día)",
+     "points": 13,
+     "ia_w": 3450,
+     "fs": 0.2,
+     "fu": 0.25,
+     "power_w": 2242,
+     "current_a": 9.75,
+     "breaker_a": 16,
+     "section_mm2": 2.5,
+     "tube_mm": 20,
+     "iz_a": 24.0,
+     "length_m": 66.9,
+     "far_m": 27.5,
+     "drop_pct": 0.76,
+     "rcd": "ID1",
+     "afdd": false,
+     "ok": true
+    },
+    {
+     "code": "C7",
+     "name": "Tomas de uso general (noche)",
+     "points": 11,
+     "ia_w": 3450,
+     "fs": 0.2,
+     "fu": 0.25,
+     "power_w": 1898,
+     "current_a": 8.25,
+     "breaker_a": 16,
+     "section_mm2": 2.5,
+     "tube_mm": 20,
+     "iz_a": 24.0,
+     "length_m": 54.5,
+     "far_m": 25.0,
+     "drop_pct": 0.77,
+     "rcd": "ID1",
+     "afdd": true,
+     "ok": true
+    },
+    {
+     "code": "C3",
+     "name": "Cocina y horno",
+     "points": 2,
+     "ia_w": 5400,
+     "fs": 0.5,
+     "fu": 0.75,
+     "power_w": 4050,
+     "current_a": 17.61,
+     "breaker_a": 25,
+     "section_mm2": 6,
+     "tube_mm": 25,
+     "iz_a": 41.0,
+     "length_m": 14.8,
+     "far_m": 12.4,
+     "drop_pct": 0.55,
+     "rcd": "ID2",
+     "afdd": false,
+     "ok": true
+    },
+    {
+     "code": "C4.1",
+     "name": "Lavadora",
+     "points": 1,
+     "ia_w": 3450,
+     "fs": 1,
+     "fu": 0.75,
+     "power_w": 2588,
+     "current_a": 11.25,
+     "breaker_a": 16,
+     "section_mm2": 2.5,
+     "tube_mm": 20,
+     "iz_a": 24.0,
+     "length_m": 11.7,
+     "far_m": 11.7,
+     "drop_pct": 0.95,
+     "rcd": "ID2",
+     "afdd": false,
+     "ok": true
+    },
+    {
+     "code": "C4.2",
+     "name": "Lavavajillas",
+     "points": 1,
+     "ia_w": 3450,
+     "fs": 1,
+     "fu": 0.75,
+     "power_w": 2588,
+     "current_a": 11.25,
+     "breaker_a": 16,
+     "section_mm2": 2.5,
+     "tube_mm": 20,
+     "iz_a": 24.0,
+     "length_m": 15.3,
+     "far_m": 15.3,
+     "drop_pct": 1.24,
+     "rcd": "ID2",
+     "afdd": false,
+     "ok": true
+    },
+    {
+     "code": "C4.3",
+     "name": "Termo eléctrico",
+     "points": 1,
+     "ia_w": 3450,
+     "fs": 1,
+     "fu": 0.75,
+     "power_w": 2588,
+     "current_a": 11.25,
+     "breaker_a": 16,
+     "section_mm2": 2.5,
+     "tube_mm": 20,
+     "iz_a": 24.0,
+     "length_m": 14.2,
+     "far_m": 14.2,
+     "drop_pct": 1.16,
+     "rcd": "ID2",
+     "afdd": false,
+     "ok": true
+    },
+    {
+     "code": "C10",
+     "name": "Secadora",
+     "points": 1,
+     "ia_w": 3450,
+     "fs": 1,
+     "fu": 0.75,
+     "power_w": 2588,
+     "current_a": 11.25,
+     "breaker_a": 16,
+     "section_mm2": 2.5,
+     "tube_mm": 20,
+     "iz_a": 24.0,
+     "length_m": 12.3,
+     "far_m": 12.3,
+     "drop_pct": 1.0,
+     "rcd": "ID2",
+     "afdd": false,
+     "ok": true
+    },
+    {
+     "code": "C5",
+     "name": "Baños y encimera de la cocina",
+     "points": 5,
+     "ia_w": 3450,
+     "fs": 0.4,
+     "fu": 0.5,
+     "power_w": 3450,
+     "current_a": 15.0,
+     "breaker_a": 16,
+     "section_mm2": 2.5,
+     "tube_mm": 20,
+     "iz_a": 24.0,
+     "length_m": 34.4,
+     "far_m": 16.3,
+     "drop_pct": 0.8,
+     "rcd": "ID3",
+     "afdd": false,
+     "ok": true
+    },
+    {
+     "code": "C9",
+     "name": "Climatización (bomba de calor)",
+     "points": 1,
+     "ia_w": 3100,
+     "fs": 1,
+     "fu": 1,
+     "power_w": 3100,
+     "current_a": 13.48,
+     "breaker_a": 25,
+     "section_mm2": 6,
+     "tube_mm": 25,
+     "iz_a": 41.0,
+     "length_m": 18.8,
+     "far_m": 18.8,
+     "drop_pct": 0.77,
+     "rcd": "ID3",
+     "afdd": false,
+     "ok": true
+    }
+   ],
+   "rcds": [
+    {
+     "id": "ID1",
+     "type": "AC",
+     "circuits": [
+      "C1",
+      "C6",
+      "C2",
+      "C7"
+     ]
+    },
+    {
+     "id": "ID2",
+     "type": "A",
+     "circuits": [
+      "C3",
+      "C4.1",
+      "C4.2",
+      "C4.3",
+      "C10"
+     ]
+    },
+    {
+     "id": "ID3",
+     "type": "A",
+     "circuits": [
+      "C5",
+      "C9"
+     ]
+    }
+   ],
+   "service": {
+    "section_mm2": 10,
+    "length_m": 15.0,
+    "drop_pct": 1.09,
+    "current_a": 40.0
+   },
+   "earth": {
+    "rho": 150.0,
+    "ring_m": 54.4,
+    "rods": 2,
+    "r_ring": 5.51,
+    "r_rod": 75.0,
+    "r_total": 4.81
+   },
+   "counts": {
+    "lights": 40,
+    "receptacles": 35,
+    "switches": 20
+   },
+   "sheets": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "built": {
+   "ground": 160.0
+  },
+  "budget": {
+   "currency": "EUR",
+   "cost": 15305.43,
+   "sale": 17600.24,
+   "items": 39,
+   "resources": 52,
+   "chapters": [
+    {
+     "code": "01",
+     "name": "Acometida y derivación individual",
+     "amount": 876.03,
+     "items": 3
+    },
+    {
+     "code": "02",
+     "name": "Cuadro general de mando y protección",
+     "amount": 969.02,
+     "items": 9
+    },
+    {
+     "code": "03",
+     "name": "Circuitos interiores",
+     "amount": 3420.46,
+     "items": 5
+    },
+    {
+     "code": "04",
+     "name": "Mecanismos",
+     "amount": 1055.78,
+     "items": 5
+    },
+    {
+     "code": "05",
+     "name": "Alumbrado, extracción y detección",
+     "amount": 1614.73,
+     "items": 6
+    },
+    {
+     "code": "06",
+     "name": "Climatización y agua caliente",
+     "amount": 5893.25,
+     "items": 3
+    },
+    {
+     "code": "07",
+     "name": "Puesta a tierra",
+     "amount": 706.26,
+     "items": 4
+    },
+    {
+     "code": "08",
+     "name": "Legalización, residuos y seguridad",
+     "amount": 769.9,
+     "items": 4
+    }
+   ]
+  },
+  "schedule": {
+   "start": "2027-05-03",
+   "finish": "2027-07-01",
+   "days": 44,
+   "tasks": [
+    {
+     "code": "01",
+     "name": "Acometida y derivación individual",
+     "level": 0,
+     "start": "2027-05-07",
+     "finish": "2027-05-12",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "01.001",
+     "name": "Zanja de 40 × 60 cm con tubo Ø90 para la derivación individual",
+     "level": 1,
+     "start": "2027-05-07",
+     "finish": "2027-05-10",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "01.002",
+     "name": "Caja de protección y medida CPM2-D2/4 en hornacina del vallado",
+     "level": 1,
+     "start": "2027-05-11",
+     "finish": "2027-05-11",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "01.003",
+     "name": "Derivación individual RZ1-K 2×10+T10 mm² con hilo de mando, bajo tubo",
+     "level": 1,
+     "start": "2027-05-12",
+     "finish": "2027-05-12",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "02",
+     "name": "Cuadro general de mando y protección",
+     "level": 0,
+     "start": "2027-06-07",
+     "finish": "2027-06-08",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "02.001",
+     "name": "Caja del cuadro general de 36 módulos, empotrada, con su montaje y conexionado",
+     "level": 1,
+     "start": "2027-06-07",
+     "finish": "2027-06-07",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "02.002",
+     "name": "Interruptor general automático 2P 40 A",
+     "level": 1,
+     "start": "2027-06-08",
+     "finish": "2027-06-08",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "02.003",
+     "name": "Protector de sobretensiones transitorias y permanentes",
+     "level": 1,
+     "start": "2027-06-08",
+     "finish": "2027-06-08",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "02.004",
+     "name": "Interruptor diferencial 2P 40 A 30 mA clase AC",
+     "level": 1,
+     "start": "2027-06-08",
+     "finish": "2027-06-08",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "02.005",
+     "name": "Interruptor diferencial 2P 40 A 30 mA clase A",
+     "level": 1,
+     "start": "2027-06-08",
+     "finish": "2027-06-08",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "02.006",
+     "name": "Interruptor automático 1P+N 10 A",
+     "level": 1,
+     "start": "2027-06-08",
+     "finish": "2027-06-08",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "02.007",
+     "name": "Interruptor automático 1P+N 16 A",
+     "level": 1,
+     "start": "2027-06-08",
+     "finish": "2027-06-08",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "02.008",
+     "name": "Interruptor automático 1P+N 25 A",
+     "level": 1,
+     "start": "2027-06-08",
+     "finish": "2027-06-08",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "02.009",
+     "name": "Dispositivo de detección de arco (AFDD) con interruptor automático, circuitos de los dormitorios",
+     "level": 1,
+     "start": "2027-06-08",
+     "finish": "2027-06-08",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "03",
+     "name": "Circuitos interiores",
+     "level": 0,
+     "start": "2027-05-26",
+     "finish": "2027-06-04",
+     "duration": 8,
+     "critical": true
+    },
+    {
+     "code": "03.001",
+     "name": "Circuito de 2×1,5+T mm² H07Z1-K bajo tubo corrugado Ø16 empotrado",
+     "level": 1,
+     "start": "2027-05-28",
+     "finish": "2027-06-01",
+     "duration": 3,
+     "critical": true
+    },
+    {
+     "code": "03.002",
+     "name": "Circuito de 2×2,5+T mm² H07Z1-K bajo tubo corrugado Ø20 empotrado",
+     "level": 1,
+     "start": "2027-05-31",
+     "finish": "2027-06-03",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "03.003",
+     "name": "Circuito de 2×6+T mm² H07Z1-K bajo tubo corrugado Ø25 empotrado",
+     "level": 1,
+     "start": "2027-06-04",
+     "finish": "2027-06-04",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "03.004",
+     "name": "Caja de registro empotrable de 100 × 100 con regletas",
+     "level": 1,
+     "start": "2027-05-28",
+     "finish": "2027-05-31",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "03.005",
+     "name": "Ayudas de albañilería: rozas, recibido de cajas y tapado",
+     "level": 1,
+     "start": "2027-05-26",
+     "finish": "2027-06-01",
+     "duration": 5,
+     "critical": true
+    },
+    {
+     "code": "04",
+     "name": "Mecanismos",
+     "level": 0,
+     "start": "2027-06-18",
+     "finish": "2027-06-23",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "04.001",
+     "name": "Interruptor de gama media, con caja y marco",
+     "level": 1,
+     "start": "2027-06-18",
+     "finish": "2027-06-21",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "04.002",
+     "name": "Conmutador de gama media, con caja y marco",
+     "level": 1,
+     "start": "2027-06-18",
+     "finish": "2027-06-18",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "04.003",
+     "name": "Toma de corriente 16 A 2P+T, con caja y marco",
+     "level": 1,
+     "start": "2027-06-22",
+     "finish": "2027-06-23",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "04.004",
+     "name": "Toma de corriente 16 A 2P+T con tapa, en zonas húmedas",
+     "level": 1,
+     "start": "2027-06-23",
+     "finish": "2027-06-23",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "04.005",
+     "name": "Toma de corriente 25 A 2P+T para la cocina y el horno",
+     "level": 1,
+     "start": "2027-06-23",
+     "finish": "2027-06-23",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "05",
+     "name": "Alumbrado, extracción y detección",
+     "level": 0,
+     "start": "2027-06-24",
+     "finish": "2027-06-29",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "05.001",
+     "name": "Downlight LED de 9 W empotrado, colocado y conectado",
+     "level": 1,
+     "start": "2027-06-24",
+     "finish": "2027-06-25",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "05.002",
+     "name": "Plafón LED de techo de 24 W",
+     "level": 1,
+     "start": "2027-06-25",
+     "finish": "2027-06-25",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "05.003",
+     "name": "Lámpara colgante LED de 15 W",
+     "level": 1,
+     "start": "2027-06-28",
+     "finish": "2027-06-28",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "05.004",
+     "name": "Aplique LED de 10 W IP44 (exterior y espejos)",
+     "level": 1,
+     "start": "2027-06-28",
+     "finish": "2027-06-28",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "05.005",
+     "name": "Detector de humo óptico a 230 V interconectado",
+     "level": 1,
+     "start": "2027-06-29",
+     "finish": "2027-06-29",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "05.006",
+     "name": "Extractor de baño de 100 m³/h con temporizador",
+     "level": 1,
+     "start": "2027-06-29",
+     "finish": "2027-06-29",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "06",
+     "name": "Climatización y agua caliente",
+     "level": 0,
+     "start": "2027-06-04",
+     "finish": "2027-06-10",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "06.001",
+     "name": "Bomba de calor multi-split 1×4 de 8 kW, unidad exterior sobre soporte",
+     "level": 1,
+     "start": "2027-06-07",
+     "finish": "2027-06-08",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "06.002",
+     "name": "Unidad interior de pared de 2,5 kW con línea frigorífica de 6 m, desagüe y conexión",
+     "level": 1,
+     "start": "2027-06-08",
+     "finish": "2027-06-10",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "06.003",
+     "name": "Termo eléctrico de 100 l y 1.500 W, colgado y conectado",
+     "level": 1,
+     "start": "2027-06-04",
+     "finish": "2027-06-04",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "07",
+     "name": "Puesta a tierra",
+     "level": 0,
+     "start": "2027-05-03",
+     "finish": "2027-06-07",
+     "duration": 26,
+     "critical": true
+    },
+    {
+     "code": "07.001",
+     "name": "Anillo de puesta a tierra de cobre desnudo de 35 mm² bajo la cimentación",
+     "level": 1,
+     "start": "2027-05-03",
+     "finish": "2027-05-04",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "07.002",
+     "name": "Pica de acero cobreado de 2 m, hincada y unida al anillo",
+     "level": 1,
+     "start": "2027-05-05",
+     "finish": "2027-05-05",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "07.003",
+     "name": "Arqueta de puesta a tierra con puente de comprobación",
+     "level": 1,
+     "start": "2027-05-06",
+     "finish": "2027-05-06",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "07.004",
+     "name": "Línea principal de tierra de 16 mm² hasta el cuadro, bajo tubo",
+     "level": 1,
+     "start": "2027-06-07",
+     "finish": "2027-06-07",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "08",
+     "name": "Legalización, residuos y seguridad",
+     "level": 0,
+     "start": "2027-05-03",
+     "finish": "2027-07-01",
+     "duration": 44,
+     "critical": true
+    },
+    {
+     "code": "08.001",
+     "name": "Verificación inicial: aislamiento, continuidad, tierra y disparo de los diferenciales",
+     "level": 1,
+     "start": "2027-06-30",
+     "finish": "2027-06-30",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "08.002",
+     "name": "Certificado de instalación eléctrica y memoria técnica de diseño",
+     "level": 1,
+     "start": "2027-07-01",
+     "finish": "2027-07-01",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "08.003",
+     "name": "Gestión de los residuos de la instalación",
+     "level": 1,
+     "start": "2027-05-03",
+     "finish": "2027-07-01",
+     "duration": 44,
+     "critical": true
+    },
+    {
+     "code": "08.004",
+     "name": "Seguridad y salud en la obra",
+     "level": 1,
+     "start": "2027-05-03",
+     "finish": "2027-07-01",
+     "duration": 44,
+     "critical": true
+    }
+   ]
+  },
+  "links": [
+   {
+    "code": "01.001",
+    "name": "Zanja de 40 × 60 cm con tubo Ø90 para la derivación individual",
+    "unit": "m",
+    "price": 13.65,
+    "chapter": "Acometida y derivación individual",
+    "quantity": 11.575,
+    "amount": 158,
+    "lines": [
+     {
+      "comment": "Tramo enterrado (plano 06)",
+      "partial": 11.575,
+      "plan": "06 Acometida y puesta a tierra",
+      "measure": "length",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "06 Acometida y puesta a tierra",
+      "png": "cad/01.001-06.png"
+     }
+    ]
+   },
+   {
+    "code": "01.002",
+    "name": "Caja de protección y medida CPM2-D2/4 en hornacina del vallado",
+    "unit": "ud",
+    "price": 498,
+    "chapter": "Acometida y derivación individual",
+    "quantity": 1,
+    "amount": 498,
+    "lines": [
+     {
+      "comment": "CPM (plano 06)",
+      "partial": 1,
+      "plan": "06 Acometida y puesta a tierra",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "06 Acometida y puesta a tierra",
+      "png": "cad/01.002-06.png"
+     }
+    ]
+   },
+   {
+    "code": "01.003",
+    "name": "Derivación individual RZ1-K 2×10+T10 mm² con hilo de mando, bajo tubo",
+    "unit": "m",
+    "price": 14.62,
+    "chapter": "Acometida y derivación individual",
+    "quantity": 15.049999999999999,
+    "amount": 220.03,
+    "lines": [
+     {
+      "comment": "Tramo enterrado (plano 06)",
+      "partial": 11.575,
+      "plan": "06 Acometida y puesta a tierra",
+      "measure": "length",
+      "objects": 1
+     },
+     {
+      "comment": "Tramo interior hasta el cuadro (plano 06)",
+      "partial": 1.475,
+      "plan": "06 Acometida y puesta a tierra",
+      "measure": "length",
+      "objects": 1
+     },
+     {
+      "comment": "Subidas en la CPM y en el cuadro",
+      "partial": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "06 Acometida y puesta a tierra",
+      "png": "cad/01.003-06.png"
+     }
+    ]
+   },
+   {
+    "code": "02.001",
+    "name": "Caja del cuadro general de 36 módulos, empotrada, con su montaje y conexionado",
+    "unit": "ud",
+    "price": 169.32,
+    "chapter": "Cuadro general de mando y protección",
+    "quantity": 1,
+    "amount": 169.32,
+    "lines": [
+     {
+      "comment": "Cuadro (plano 02)",
+      "partial": 1,
+      "plan": "02 Alumbrado",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Alumbrado",
+      "png": "cad/02.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "02.002",
+    "name": "Interruptor general automático 2P 40 A",
+    "unit": "ud",
+    "price": 51.65,
+    "chapter": "Cuadro general de mando y protección",
+    "quantity": 1,
+    "amount": 51.65,
+    "lines": [
+     {
+      "comment": "Esquema unifilar (plano 05)",
+      "partial": 1,
+      "plan": "05 Esquema unifilar",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Esquema unifilar",
+      "png": "cad/02.002-05.png"
+     }
+    ]
+   },
+   {
+    "code": "02.003",
+    "name": "Protector de sobretensiones transitorias y permanentes",
+    "unit": "ud",
+    "price": 155.2,
+    "chapter": "Cuadro general de mando y protección",
+    "quantity": 1,
+    "amount": 155.2,
+    "lines": [
+     {
+      "comment": "Esquema unifilar (plano 05)",
+      "partial": 1,
+      "plan": "05 Esquema unifilar",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Esquema unifilar",
+      "png": "cad/02.003-05.png"
+     }
+    ]
+   },
+   {
+    "code": "02.004",
+    "name": "Interruptor diferencial 2P 40 A 30 mA clase AC",
+    "unit": "ud",
+    "price": 45.65,
+    "chapter": "Cuadro general de mando y protección",
+    "quantity": 1,
+    "amount": 45.65,
+    "lines": [
+     {
+      "comment": "Esquema unifilar (plano 05)",
+      "partial": 1,
+      "plan": "05 Esquema unifilar",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Esquema unifilar",
+      "png": "cad/02.004-05.png"
+     }
+    ]
+   },
+   {
+    "code": "02.005",
+    "name": "Interruptor diferencial 2P 40 A 30 mA clase A",
+    "unit": "ud",
+    "price": 82.65,
+    "chapter": "Cuadro general de mando y protección",
+    "quantity": 2,
+    "amount": 165.3,
+    "lines": [
+     {
+      "comment": "Esquema unifilar (plano 05)",
+      "partial": 2,
+      "plan": "05 Esquema unifilar",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Esquema unifilar",
+      "png": "cad/02.005-05.png"
+     }
+    ]
+   },
+   {
+    "code": "02.006",
+    "name": "Interruptor automático 1P+N 10 A",
+    "unit": "ud",
+    "price": 14.6,
+    "chapter": "Cuadro general de mando y protección",
+    "quantity": 1,
+    "amount": 14.6,
+    "lines": [
+     {
+      "comment": "Esquema unifilar (plano 05)",
+      "partial": 1,
+      "plan": "05 Esquema unifilar",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Esquema unifilar",
+      "png": "cad/02.006-05.png"
+     }
+    ]
+   },
+   {
+    "code": "02.007",
+    "name": "Interruptor automático 1P+N 16 A",
+    "unit": "ud",
+    "price": 14.9,
+    "chapter": "Cuadro general de mando y protección",
+    "quantity": 6,
+    "amount": 89.4,
+    "lines": [
+     {
+      "comment": "Esquema unifilar (plano 05)",
+      "partial": 6,
+      "plan": "05 Esquema unifilar",
+      "measure": "count",
+      "objects": 6
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Esquema unifilar",
+      "png": "cad/02.007-05.png"
+     }
+    ]
+   },
+   {
+    "code": "02.008",
+    "name": "Interruptor automático 1P+N 25 A",
+    "unit": "ud",
+    "price": 16.3,
+    "chapter": "Cuadro general de mando y protección",
+    "quantity": 2,
+    "amount": 32.6,
+    "lines": [
+     {
+      "comment": "Esquema unifilar (plano 05)",
+      "partial": 2,
+      "plan": "05 Esquema unifilar",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Esquema unifilar",
+      "png": "cad/02.008-05.png"
+     }
+    ]
+   },
+   {
+    "code": "02.009",
+    "name": "Dispositivo de detección de arco (AFDD) con interruptor automático, circuitos de los dormitorios",
+    "unit": "ud",
+    "price": 122.65,
+    "chapter": "Cuadro general de mando y protección",
+    "quantity": 2,
+    "amount": 245.3,
+    "lines": [
+     {
+      "comment": "C6, alumbrado (plano 05)",
+      "partial": 1,
+      "plan": "05 Esquema unifilar",
+      "measure": "count",
+      "objects": 1
+     },
+     {
+      "comment": "C7, tomas (plano 05)",
+      "partial": 1,
+      "plan": "05 Esquema unifilar",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Esquema unifilar",
+      "png": "cad/02.009-05.png"
+     }
+    ]
+   },
+   {
+    "code": "03.001",
+    "name": "Circuito de 2×1,5+T mm² H07Z1-K bajo tubo corrugado Ø16 empotrado",
+    "unit": "m",
+    "price": 5.6,
+    "chapter": "Circuitos interiores",
+    "quantity": 120.19999999999999,
+    "amount": 673.12,
+    "lines": [
+     {
+      "comment": "C1: línea desde el cuadro (plano 04)",
+      "partial": 48.04,
+      "plan": "04 Canalizaciones y circuitos",
+      "measure": "length",
+      "objects": 34
+     },
+     {
+      "comment": "C6: línea desde el cuadro (plano 04)",
+      "partial": 36.16,
+      "plan": "04 Canalizaciones y circuitos",
+      "measure": "length",
+      "objects": 28
+     },
+     {
+      "comment": "Bajadas a los interruptores y subidas del cuadro",
+      "partial": 36
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "04 Canalizaciones y circuitos",
+      "png": "cad/03.001-04.png"
+     }
+    ]
+   },
+   {
+    "code": "03.002",
+    "name": "Circuito de 2×2,5+T mm² H07Z1-K bajo tubo corrugado Ø20 empotrado",
+    "unit": "m",
+    "price": 6.63,
+    "chapter": "Circuitos interiores",
+    "quantity": 212.74,
+    "amount": 1410.47,
+    "lines": [
+     {
+      "comment": "C2: línea desde el cuadro (plano 04)",
+      "partial": 34.19,
+      "plan": "04 Canalizaciones y circuitos",
+      "measure": "length",
+      "objects": 14
+     },
+     {
+      "comment": "C7: línea desde el cuadro (plano 04)",
+      "partial": 26.61,
+      "plan": "04 Canalizaciones y circuitos",
+      "measure": "length",
+      "objects": 12
+     },
+     {
+      "comment": "C4.1: línea desde el cuadro (plano 04)",
+      "partial": 7.8,
+      "plan": "04 Canalizaciones y circuitos",
+      "measure": "length",
+      "objects": 2
+     },
+     {
+      "comment": "C4.2: línea desde el cuadro (plano 04)",
+      "partial": 11.37,
+      "plan": "04 Canalizaciones y circuitos",
+      "measure": "length",
+      "objects": 2
+     },
+     {
+      "comment": "C4.3: línea desde el cuadro (plano 04)",
+      "partial": 10.27,
+      "plan": "04 Canalizaciones y circuitos",
+      "measure": "length",
+      "objects": 2
+     },
+     {
+      "comment": "C5: línea desde el cuadro (plano 04)",
+      "partial": 20.9,
+      "plan": "04 Canalizaciones y circuitos",
+      "measure": "length",
+      "objects": 6
+     },
+     {
+      "comment": "C10: línea desde el cuadro (plano 04)",
+      "partial": 8.4,
+      "plan": "04 Canalizaciones y circuitos",
+      "measure": "length",
+      "objects": 2
+     },
+     {
+      "comment": "Bajadas a las tomas y subidas del cuadro",
+      "partial": 93.2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "04 Canalizaciones y circuitos",
+      "png": "cad/03.002-04.png"
+     }
+    ]
+   },
+   {
+    "code": "03.003",
+    "name": "Circuito de 2×6+T mm² H07Z1-K bajo tubo corrugado Ø25 empotrado",
+    "unit": "m",
+    "price": 9.85,
+    "chapter": "Circuitos interiores",
+    "quantity": 34.58,
+    "amount": 340.61,
+    "lines": [
+     {
+      "comment": "C3: línea desde el cuadro (plano 04)",
+      "partial": 8.48,
+      "plan": "04 Canalizaciones y circuitos",
+      "measure": "length",
+      "objects": 3
+     },
+     {
+      "comment": "C9: línea desde el cuadro (plano 04)",
+      "partial": 14.9,
+      "plan": "04 Canalizaciones y circuitos",
+      "measure": "length",
+      "objects": 2
+     },
+     {
+      "comment": "Bajadas a las tomas y subidas del cuadro",
+      "partial": 11.2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "04 Canalizaciones y circuitos",
+      "png": "cad/03.003-04.png"
+     }
+    ]
+   },
+   {
+    "code": "03.005",
+    "name": "Ayudas de albañilería: rozas, recibido de cajas y tapado",
+    "unit": "m2",
+    "price": 5.48,
+    "chapter": "Circuitos interiores",
+    "quantity": 160,
+    "amount": 876.8,
+    "lines": [
+     {
+      "comment": "Superficie útil de la casa (plano 01)",
+      "partial": 160,
+      "plan": "01 Distribución y superficies",
+      "measure": "area",
+      "objects": 11
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Distribución y superficies",
+      "png": "cad/03.005-01.png"
+     }
+    ]
+   },
+   {
+    "code": "04.001",
+    "name": "Interruptor de gama media, con caja y marco",
+    "unit": "ud",
+    "price": 19.18,
+    "chapter": "Mecanismos",
+    "quantity": 16,
+    "amount": 306.88,
+    "lines": [
+     {
+      "comment": "Mecanismos de alumbrado (plano 02)",
+      "partial": 16,
+      "plan": "02 Alumbrado",
+      "measure": "count",
+      "objects": 16
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Alumbrado",
+      "png": "cad/04.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "04.002",
+    "name": "Conmutador de gama media, con caja y marco",
+    "unit": "ud",
+    "price": 21.85,
+    "chapter": "Mecanismos",
+    "quantity": 4,
+    "amount": 87.4,
+    "lines": [
+     {
+      "comment": "Mecanismos de alumbrado (plano 02)",
+      "partial": 4,
+      "plan": "02 Alumbrado",
+      "measure": "count",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Alumbrado",
+      "png": "cad/04.002-02.png"
+     }
+    ]
+   },
+   {
+    "code": "04.003",
+    "name": "Toma de corriente 16 A 2P+T, con caja y marco",
+    "unit": "ud",
+    "price": 17.78,
+    "chapter": "Mecanismos",
+    "quantity": 28,
+    "amount": 497.84,
+    "lines": [
+     {
+      "comment": "Tomas (plano 03)",
+      "partial": 28,
+      "plan": "03 Tomas de corriente y usos",
+      "measure": "count",
+      "objects": 28
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 Tomas de corriente y usos",
+      "png": "cad/04.003-03.png"
+     }
+    ]
+   },
+   {
+    "code": "04.004",
+    "name": "Toma de corriente 16 A 2P+T con tapa, en zonas húmedas",
+    "unit": "ud",
+    "price": 21.98,
+    "chapter": "Mecanismos",
+    "quantity": 5,
+    "amount": 109.9,
+    "lines": [
+     {
+      "comment": "Tomas (plano 03)",
+      "partial": 5,
+      "plan": "03 Tomas de corriente y usos",
+      "measure": "count",
+      "objects": 5
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 Tomas de corriente y usos",
+      "png": "cad/04.004-03.png"
+     }
+    ]
+   },
+   {
+    "code": "04.005",
+    "name": "Toma de corriente 25 A 2P+T para la cocina y el horno",
+    "unit": "ud",
+    "price": 26.88,
+    "chapter": "Mecanismos",
+    "quantity": 2,
+    "amount": 53.76,
+    "lines": [
+     {
+      "comment": "Tomas (plano 03)",
+      "partial": 2,
+      "plan": "03 Tomas de corriente y usos",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 Tomas de corriente y usos",
+      "png": "cad/04.005-03.png"
+     }
+    ]
+   },
+   {
+    "code": "05.001",
+    "name": "Downlight LED de 9 W empotrado, colocado y conectado",
+    "unit": "ud",
+    "price": 26.15,
+    "chapter": "Alumbrado, extracción y detección",
+    "quantity": 19,
+    "amount": 496.85,
+    "lines": [
+     {
+      "comment": "Plano de alumbrado (plano 02)",
+      "partial": 19,
+      "plan": "02 Alumbrado",
+      "measure": "count",
+      "objects": 19
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Alumbrado",
+      "png": "cad/05.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "05.002",
+    "name": "Plafón LED de techo de 24 W",
+    "unit": "ud",
+    "price": 41.65,
+    "chapter": "Alumbrado, extracción y detección",
+    "quantity": 5,
+    "amount": 208.25,
+    "lines": [
+     {
+      "comment": "Plano de alumbrado (plano 02)",
+      "partial": 5,
+      "plan": "02 Alumbrado",
+      "measure": "count",
+      "objects": 5
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Alumbrado",
+      "png": "cad/05.002-02.png"
+     }
+    ]
+   },
+   {
+    "code": "05.003",
+    "name": "Lámpara colgante LED de 15 W",
+    "unit": "ud",
+    "price": 72.2,
+    "chapter": "Alumbrado, extracción y detección",
+    "quantity": 3,
+    "amount": 216.6,
+    "lines": [
+     {
+      "comment": "Plano de alumbrado (plano 02)",
+      "partial": 3,
+      "plan": "02 Alumbrado",
+      "measure": "count",
+      "objects": 3
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Alumbrado",
+      "png": "cad/05.003-02.png"
+     }
+    ]
+   },
+   {
+    "code": "05.004",
+    "name": "Aplique LED de 10 W IP44 (exterior y espejos)",
+    "unit": "ud",
+    "price": 47.93,
+    "chapter": "Alumbrado, extracción y detección",
+    "quantity": 6,
+    "amount": 287.58,
+    "lines": [
+     {
+      "comment": "Plano de alumbrado (plano 02)",
+      "partial": 6,
+      "plan": "02 Alumbrado",
+      "measure": "count",
+      "objects": 6
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Alumbrado",
+      "png": "cad/05.004-02.png"
+     }
+    ]
+   },
+   {
+    "code": "05.005",
+    "name": "Detector de humo óptico a 230 V interconectado",
+    "unit": "ud",
+    "price": 41.65,
+    "chapter": "Alumbrado, extracción y detección",
+    "quantity": 5,
+    "amount": 208.25,
+    "lines": [
+     {
+      "comment": "Plano de alumbrado (plano 02)",
+      "partial": 5,
+      "plan": "02 Alumbrado",
+      "measure": "count",
+      "objects": 5
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Alumbrado",
+      "png": "cad/05.005-02.png"
+     }
+    ]
+   },
+   {
+    "code": "05.006",
+    "name": "Extractor de baño de 100 m³/h con temporizador",
+    "unit": "ud",
+    "price": 98.6,
+    "chapter": "Alumbrado, extracción y detección",
+    "quantity": 2,
+    "amount": 197.2,
+    "lines": [
+     {
+      "comment": "Plano de alumbrado (plano 02)",
+      "partial": 2,
+      "plan": "02 Alumbrado",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Alumbrado",
+      "png": "cad/05.006-02.png"
+     }
+    ]
+   },
+   {
+    "code": "06.001",
+    "name": "Bomba de calor multi-split 1×4 de 8 kW, unidad exterior sobre soporte",
+    "unit": "ud",
+    "price": 3208,
+    "chapter": "Climatización y agua caliente",
+    "quantity": 1,
+    "amount": 3208,
+    "lines": [
+     {
+      "comment": "Fachada este (plano 03)",
+      "partial": 1,
+      "plan": "03 Tomas de corriente y usos",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 Tomas de corriente y usos",
+      "png": "cad/06.001-03.png"
+     }
+    ]
+   },
+   {
+    "code": "06.002",
+    "name": "Unidad interior de pared de 2,5 kW con línea frigorífica de 6 m, desagüe y conexión",
+    "unit": "ud",
+    "price": 600.5,
+    "chapter": "Climatización y agua caliente",
+    "quantity": 4,
+    "amount": 2402,
+    "lines": [
+     {
+      "comment": "Salón y dormitorios (plano 03)",
+      "partial": 4,
+      "plan": "03 Tomas de corriente y usos",
+      "measure": "count",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 Tomas de corriente y usos",
+      "png": "cad/06.002-03.png"
+     }
+    ]
+   },
+   {
+    "code": "06.003",
+    "name": "Termo eléctrico de 100 l y 1.500 W, colgado y conectado",
+    "unit": "ud",
+    "price": 283.25,
+    "chapter": "Climatización y agua caliente",
+    "quantity": 1,
+    "amount": 283.25,
+    "lines": [
+     {
+      "comment": "Lavadero (plano 03)",
+      "partial": 1,
+      "plan": "03 Tomas de corriente y usos",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 Tomas de corriente y usos",
+      "png": "cad/06.003-03.png"
+     }
+    ]
+   },
+   {
+    "code": "07.001",
+    "name": "Anillo de puesta a tierra de cobre desnudo de 35 mm² bajo la cimentación",
+    "unit": "m",
+    "price": 8.66,
+    "chapter": "Puesta a tierra",
+    "quantity": 54.4,
+    "amount": 471.1,
+    "lines": [
+     {
+      "comment": "Anillo (plano 06)",
+      "partial": 54.4,
+      "plan": "06 Acometida y puesta a tierra",
+      "measure": "length",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "06 Acometida y puesta a tierra",
+      "png": "cad/07.001-06.png"
+     }
+    ]
+   },
+   {
+    "code": "07.002",
+    "name": "Pica de acero cobreado de 2 m, hincada y unida al anillo",
+    "unit": "ud",
+    "price": 50.65,
+    "chapter": "Puesta a tierra",
+    "quantity": 2,
+    "amount": 101.3,
+    "lines": [
+     {
+      "comment": "Picas (plano 06)",
+      "partial": 2,
+      "plan": "06 Acometida y puesta a tierra",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "06 Acometida y puesta a tierra",
+      "png": "cad/07.002-06.png"
+     }
+    ]
+   },
+   {
+    "code": "07.003",
+    "name": "Arqueta de puesta a tierra con puente de comprobación",
+    "unit": "ud",
+    "price": 107.3,
+    "chapter": "Puesta a tierra",
+    "quantity": 1,
+    "amount": 107.3,
+    "lines": [
+     {
+      "comment": "Arqueta (plano 06)",
+      "partial": 1,
+      "plan": "06 Acometida y puesta a tierra",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "06 Acometida y puesta a tierra",
+      "png": "cad/07.003-06.png"
+     }
+    ]
+   },
+   {
+    "code": "07.004",
+    "name": "Línea principal de tierra de 16 mm² hasta el cuadro, bajo tubo",
+    "unit": "m",
+    "price": 6.25,
+    "chapter": "Puesta a tierra",
+    "quantity": 4.25,
+    "amount": 26.56,
+    "lines": [
+     {
+      "comment": "De la arqueta al cuadro (plano 06)",
+      "partial": 2.65,
+      "plan": "06 Acometida y puesta a tierra",
+      "measure": "length",
+      "objects": 1
+     },
+     {
+      "comment": "Subida al cuadro",
+      "partial": 1.6
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "06 Acometida y puesta a tierra",
+      "png": "cad/07.004-06.png"
+     }
+    ]
+   }
+  ],
+  "files": [
+   {
+    "path": "01-planos/Planos.pdf",
+    "size": 316182
+   },
+   {
+    "path": "01-planos/dxf/01 Distribución y superficies.dxf",
+    "size": 40990
+   },
+   {
+    "path": "01-planos/dxf/02 Alumbrado.dxf",
+    "size": 48093
+   },
+   {
+    "path": "01-planos/dxf/03 Tomas de corriente y usos.dxf",
+    "size": 43603
+   },
+   {
+    "path": "01-planos/dxf/04 Canalizaciones y circuitos.dxf",
+    "size": 51184
+   },
+   {
+    "path": "01-planos/dxf/05 Esquema unifilar.dxf",
+    "size": 13346
+   },
+   {
+    "path": "01-planos/dxf/06 Acometida y puesta a tierra.dxf",
+    "size": 33091
+   },
+   {
+    "path": "01-planos/dxf/07 Leyenda y alturas.dxf",
+    "size": 9204
+   },
+   {
+    "path": "01-planos/png/01.png",
+    "size": 95719
+   },
+   {
+    "path": "01-planos/png/02.png",
+    "size": 148178
+   },
+   {
+    "path": "01-planos/png/03.png",
+    "size": 113557
+   },
+   {
+    "path": "01-planos/png/04.png",
+    "size": 102995
+   },
+   {
+    "path": "01-planos/png/05.png",
+    "size": 124023
+   },
+   {
+    "path": "01-planos/png/06.png",
+    "size": 76606
+   },
+   {
+    "path": "01-planos/png/07.png",
+    "size": 133443
+   },
+   {
+    "path": "02-render/Vista 3D del modelo.png",
+    "size": 115049
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (BIM30 Excel).xlsx",
+    "size": 98281
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (análisis de precios).pdf",
+    "size": 97751
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (informe).xlsx",
+    "size": 24638
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.bc3",
+    "size": 12733
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.docx",
+    "size": 24677
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.pdf",
+    "size": 19669
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.pptx",
+    "size": 45743
+   },
+   {
+    "path": "04-programacion/Programación.xlsx",
+    "size": 29337
+   },
+   {
+    "path": "04-programacion/Programación.xml",
+    "size": 38459
+   },
+   {
+    "path": "05-documentos/Cálculo de los circuitos.xlsx",
+    "size": 16599
+   },
+   {
+    "path": "05-documentos/Memoria técnica de la instalación eléctrica.docx",
+    "size": 110333
+   },
+   {
+    "path": "Casa proyecto eléctrico.b30",
+    "size": 200704
+   }
+  ]
+ },
+ "en": {
+  "name": "Single-storey house: electrical design",
+  "b30": "House electrical design.b30",
+  "zip": {
+   "path": "casa-electrica-en.zip",
+   "size": 1037867
+  },
+  "dirs": {
+   "planos": "01-plans",
+   "render": "02-render",
+   "pres": "03-budget",
+   "prog": "04-schedule",
+   "docs": "05-documents",
+   "data": "data"
+  },
+  "plans": [
+   {
+    "name": "01 Layout and areas",
+    "png": "01-plans/png/01.png"
+   },
+   {
+    "name": "02 Lighting",
+    "png": "01-plans/png/02.png"
+   },
+   {
+    "name": "03 Receptacles and appliances",
+    "png": "01-plans/png/03.png"
+   },
+   {
+    "name": "04 Conduit runs and circuits",
+    "png": "01-plans/png/04.png"
+   },
+   {
+    "name": "05 Single-line diagram",
+    "png": "01-plans/png/05.png"
+   },
+   {
+    "name": "06 Service and earthing",
+    "png": "01-plans/png/06.png"
+   },
+   {
+    "name": "07 Legend and heights",
+    "png": "01-plans/png/07.png"
+   }
+  ],
+  "view3d": "02-render/3D model view.png",
+  "rooms": null,
+  "areas": [
+   [
+    "Main bedroom",
+    18.48
+   ],
+   [
+    "Main bathroom",
+    7.2
+   ],
+   [
+    "Bathroom",
+    6.0
+   ],
+   [
+    "Hallway",
+    8.64
+   ],
+   [
+    "Bedroom 2",
+    15.84
+   ],
+   [
+    "Bedroom 3",
+    15.84
+   ],
+   [
+    "Entrance hall",
+    13.44
+   ],
+   [
+    "Study",
+    10.8
+   ],
+   [
+    "Laundry",
+    8.4
+   ],
+   [
+    "Kitchen",
+    16.64
+   ],
+   [
+    "Living and dining",
+    38.72
+   ]
+  ],
+  "analysis": null,
+  "electrical": {
+   "power_w": 9200,
+   "voltage": 230.0,
+   "main_breaker_a": 40,
+   "circuits": [
+    {
+     "code": "C1",
+     "name": "Day-zone lighting",
+     "points": 22,
+     "ia_w": 200,
+     "fs": 0.75,
+     "fu": 0.5,
+     "power_w": 1650,
+     "current_a": 7.17,
+     "breaker_a": 10,
+     "section_mm2": 1.5,
+     "tube_mm": 16,
+     "iz_a": 17.5,
+     "length_m": 67.1,
+     "far_m": 20.6,
+     "drop_pct": 0.95,
+     "rcd": "ID1",
+     "afdd": false,
+     "ok": true
+    },
+    {
+     "code": "C6",
+     "name": "Night-zone lighting",
+     "points": 18,
+     "ia_w": 200,
+     "fs": 0.75,
+     "fu": 0.5,
+     "power_w": 1350,
+     "current_a": 5.87,
+     "breaker_a": 10,
+     "section_mm2": 1.5,
+     "tube_mm": 16,
+     "iz_a": 17.5,
+     "length_m": 52.1,
+     "far_m": 22.5,
+     "drop_pct": 0.84,
+     "rcd": "ID1",
+     "afdd": true,
+     "ok": true
+    },
+    {
+     "code": "C2",
+     "name": "General receptacles (day)",
+     "points": 13,
+     "ia_w": 3450,
+     "fs": 0.2,
+     "fu": 0.25,
+     "power_w": 2242,
+     "current_a": 9.75,
+     "breaker_a": 16,
+     "section_mm2": 2.5,
+     "tube_mm": 20,
+     "iz_a": 24.0,
+     "length_m": 66.9,
+     "far_m": 27.5,
+     "drop_pct": 0.76,
+     "rcd": "ID1",
+     "afdd": false,
+     "ok": true
+    },
+    {
+     "code": "C7",
+     "name": "General receptacles (night)",
+     "points": 11,
+     "ia_w": 3450,
+     "fs": 0.2,
+     "fu": 0.25,
+     "power_w": 1898,
+     "current_a": 8.25,
+     "breaker_a": 16,
+     "section_mm2": 2.5,
+     "tube_mm": 20,
+     "iz_a": 24.0,
+     "length_m": 54.5,
+     "far_m": 25.0,
+     "drop_pct": 0.77,
+     "rcd": "ID1",
+     "afdd": true,
+     "ok": true
+    },
+    {
+     "code": "C3",
+     "name": "Cooktop and oven",
+     "points": 2,
+     "ia_w": 5400,
+     "fs": 0.5,
+     "fu": 0.75,
+     "power_w": 4050,
+     "current_a": 17.61,
+     "breaker_a": 25,
+     "section_mm2": 6,
+     "tube_mm": 25,
+     "iz_a": 41.0,
+     "length_m": 14.8,
+     "far_m": 12.4,
+     "drop_pct": 0.55,
+     "rcd": "ID2",
+     "afdd": false,
+     "ok": true
+    },
+    {
+     "code": "C4.1",
+     "name": "Washing machine",
+     "points": 1,
+     "ia_w": 3450,
+     "fs": 1,
+     "fu": 0.75,
+     "power_w": 2588,
+     "current_a": 11.25,
+     "breaker_a": 16,
+     "section_mm2": 2.5,
+     "tube_mm": 20,
+     "iz_a": 24.0,
+     "length_m": 11.7,
+     "far_m": 11.7,
+     "drop_pct": 0.95,
+     "rcd": "ID2",
+     "afdd": false,
+     "ok": true
+    },
+    {
+     "code": "C4.2",
+     "name": "Dishwasher",
+     "points": 1,
+     "ia_w": 3450,
+     "fs": 1,
+     "fu": 0.75,
+     "power_w": 2588,
+     "current_a": 11.25,
+     "breaker_a": 16,
+     "section_mm2": 2.5,
+     "tube_mm": 20,
+     "iz_a": 24.0,
+     "length_m": 15.3,
+     "far_m": 15.3,
+     "drop_pct": 1.24,
+     "rcd": "ID2",
+     "afdd": false,
+     "ok": true
+    },
+    {
+     "code": "C4.3",
+     "name": "Water heater",
+     "points": 1,
+     "ia_w": 3450,
+     "fs": 1,
+     "fu": 0.75,
+     "power_w": 2588,
+     "current_a": 11.25,
+     "breaker_a": 16,
+     "section_mm2": 2.5,
+     "tube_mm": 20,
+     "iz_a": 24.0,
+     "length_m": 14.2,
+     "far_m": 14.2,
+     "drop_pct": 1.16,
+     "rcd": "ID2",
+     "afdd": false,
+     "ok": true
+    },
+    {
+     "code": "C10",
+     "name": "Dryer",
+     "points": 1,
+     "ia_w": 3450,
+     "fs": 1,
+     "fu": 0.75,
+     "power_w": 2588,
+     "current_a": 11.25,
+     "breaker_a": 16,
+     "section_mm2": 2.5,
+     "tube_mm": 20,
+     "iz_a": 24.0,
+     "length_m": 12.3,
+     "far_m": 12.3,
+     "drop_pct": 1.0,
+     "rcd": "ID2",
+     "afdd": false,
+     "ok": true
+    },
+    {
+     "code": "C5",
+     "name": "Bathrooms and kitchen worktop",
+     "points": 5,
+     "ia_w": 3450,
+     "fs": 0.4,
+     "fu": 0.5,
+     "power_w": 3450,
+     "current_a": 15.0,
+     "breaker_a": 16,
+     "section_mm2": 2.5,
+     "tube_mm": 20,
+     "iz_a": 24.0,
+     "length_m": 34.4,
+     "far_m": 16.3,
+     "drop_pct": 0.8,
+     "rcd": "ID3",
+     "afdd": false,
+     "ok": true
+    },
+    {
+     "code": "C9",
+     "name": "Heat pump",
+     "points": 1,
+     "ia_w": 3100,
+     "fs": 1,
+     "fu": 1,
+     "power_w": 3100,
+     "current_a": 13.48,
+     "breaker_a": 25,
+     "section_mm2": 6,
+     "tube_mm": 25,
+     "iz_a": 41.0,
+     "length_m": 18.8,
+     "far_m": 18.8,
+     "drop_pct": 0.77,
+     "rcd": "ID3",
+     "afdd": false,
+     "ok": true
+    }
+   ],
+   "rcds": [
+    {
+     "id": "ID1",
+     "type": "AC",
+     "circuits": [
+      "C1",
+      "C6",
+      "C2",
+      "C7"
+     ]
+    },
+    {
+     "id": "ID2",
+     "type": "A",
+     "circuits": [
+      "C3",
+      "C4.1",
+      "C4.2",
+      "C4.3",
+      "C10"
+     ]
+    },
+    {
+     "id": "ID3",
+     "type": "A",
+     "circuits": [
+      "C5",
+      "C9"
+     ]
+    }
+   ],
+   "service": {
+    "section_mm2": 10,
+    "length_m": 15.0,
+    "drop_pct": 1.09,
+    "current_a": 40.0
+   },
+   "earth": {
+    "rho": 150.0,
+    "ring_m": 54.4,
+    "rods": 2,
+    "r_ring": 5.51,
+    "r_rod": 75.0,
+    "r_total": 4.81
+   },
+   "counts": {
+    "lights": 40,
+    "receptacles": 35,
+    "switches": 20
+   },
+   "sheets": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "built": {
+   "ground": 160.0
+  },
+  "budget": {
+   "currency": "EUR",
+   "cost": 15305.43,
+   "sale": 17600.24,
+   "items": 39,
+   "resources": 52,
+   "chapters": [
+    {
+     "code": "01",
+     "name": "Service and service cable",
+     "amount": 876.03,
+     "items": 3
+    },
+    {
+     "code": "02",
+     "name": "Main distribution board",
+     "amount": 969.02,
+     "items": 9
+    },
+    {
+     "code": "03",
+     "name": "Final circuits",
+     "amount": 3420.46,
+     "items": 5
+    },
+    {
+     "code": "04",
+     "name": "Switches and receptacles",
+     "amount": 1055.78,
+     "items": 5
+    },
+    {
+     "code": "05",
+     "name": "Lighting, extraction and smoke alarms",
+     "amount": 1614.73,
+     "items": 6
+    },
+    {
+     "code": "06",
+     "name": "Heat pump and hot water",
+     "amount": 5893.25,
+     "items": 3
+    },
+    {
+     "code": "07",
+     "name": "Earthing",
+     "amount": 706.26,
+     "items": 4
+    },
+    {
+     "code": "08",
+     "name": "Certification, waste and safety",
+     "amount": 769.9,
+     "items": 4
+    }
+   ]
+  },
+  "schedule": {
+   "start": "2027-05-03",
+   "finish": "2027-07-01",
+   "days": 44,
+   "tasks": [
+    {
+     "code": "01",
+     "name": "Service and service cable",
+     "level": 0,
+     "start": "2027-05-07",
+     "finish": "2027-05-12",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "01.001",
+     "name": "40 × 60 cm trench with Ø90 duct for the service cable",
+     "level": 1,
+     "start": "2027-05-07",
+     "finish": "2027-05-10",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "01.002",
+     "name": "CPM2-D2/4 meter and service box in a fence niche",
+     "level": 1,
+     "start": "2027-05-11",
+     "finish": "2027-05-11",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "01.003",
+     "name": "RZ1-K 2×10+E10 mm² service cable with control wire, in conduit",
+     "level": 1,
+     "start": "2027-05-12",
+     "finish": "2027-05-12",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "02",
+     "name": "Main distribution board",
+     "level": 0,
+     "start": "2027-06-07",
+     "finish": "2027-06-08",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "02.001",
+     "name": "36-module flush board enclosure, installed and wired",
+     "level": 1,
+     "start": "2027-06-07",
+     "finish": "2027-06-07",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "02.002",
+     "name": "40 A 2P main breaker",
+     "level": 1,
+     "start": "2027-06-08",
+     "finish": "2027-06-08",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "02.003",
+     "name": "Transient and permanent surge protector",
+     "level": 1,
+     "start": "2027-06-08",
+     "finish": "2027-06-08",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "02.004",
+     "name": "40 A 30 mA type AC RCD",
+     "level": 1,
+     "start": "2027-06-08",
+     "finish": "2027-06-08",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "02.005",
+     "name": "40 A 30 mA type A RCD",
+     "level": 1,
+     "start": "2027-06-08",
+     "finish": "2027-06-08",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "02.006",
+     "name": "10 A 1P+N MCB",
+     "level": 1,
+     "start": "2027-06-08",
+     "finish": "2027-06-08",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "02.007",
+     "name": "16 A 1P+N MCB",
+     "level": 1,
+     "start": "2027-06-08",
+     "finish": "2027-06-08",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "02.008",
+     "name": "25 A 1P+N MCB",
+     "level": 1,
+     "start": "2027-06-08",
+     "finish": "2027-06-08",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "02.009",
+     "name": "Arc-fault detection device (AFDD) with MCB, bedroom circuits",
+     "level": 1,
+     "start": "2027-06-08",
+     "finish": "2027-06-08",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "03",
+     "name": "Final circuits",
+     "level": 0,
+     "start": "2027-05-26",
+     "finish": "2027-06-04",
+     "duration": 8,
+     "critical": true
+    },
+    {
+     "code": "03.001",
+     "name": "2×1.5+E mm² H07Z1-K circuit in Ø16 embedded conduit",
+     "level": 1,
+     "start": "2027-05-28",
+     "finish": "2027-06-01",
+     "duration": 3,
+     "critical": true
+    },
+    {
+     "code": "03.002",
+     "name": "2×2.5+E mm² H07Z1-K circuit in Ø20 embedded conduit",
+     "level": 1,
+     "start": "2027-05-31",
+     "finish": "2027-06-03",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "03.003",
+     "name": "2×6+E mm² H07Z1-K circuit in Ø25 embedded conduit",
+     "level": 1,
+     "start": "2027-06-04",
+     "finish": "2027-06-04",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "03.004",
+     "name": "100 × 100 flush junction box with terminals",
+     "level": 1,
+     "start": "2027-05-28",
+     "finish": "2027-05-31",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "03.005",
+     "name": "Builder's work: chases, fixing boxes and making good",
+     "level": 1,
+     "start": "2027-05-26",
+     "finish": "2027-06-01",
+     "duration": 5,
+     "critical": true
+    },
+    {
+     "code": "04",
+     "name": "Switches and receptacles",
+     "level": 0,
+     "start": "2027-06-18",
+     "finish": "2027-06-23",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "04.001",
+     "name": "Mid-range switch, with box and plate",
+     "level": 1,
+     "start": "2027-06-18",
+     "finish": "2027-06-21",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "04.002",
+     "name": "Mid-range two-way switch, with box and plate",
+     "level": 1,
+     "start": "2027-06-18",
+     "finish": "2027-06-18",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "04.003",
+     "name": "16 A 2P+E receptacle, with box and plate",
+     "level": 1,
+     "start": "2027-06-22",
+     "finish": "2027-06-23",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "04.004",
+     "name": "16 A 2P+E receptacle with lid, wet areas",
+     "level": 1,
+     "start": "2027-06-23",
+     "finish": "2027-06-23",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "04.005",
+     "name": "25 A 2P+E receptacle for the cooktop and oven",
+     "level": 1,
+     "start": "2027-06-23",
+     "finish": "2027-06-23",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "05",
+     "name": "Lighting, extraction and smoke alarms",
+     "level": 0,
+     "start": "2027-06-24",
+     "finish": "2027-06-29",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "05.001",
+     "name": "9 W recessed LED downlight, installed and connected",
+     "level": 1,
+     "start": "2027-06-24",
+     "finish": "2027-06-25",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "05.002",
+     "name": "24 W LED ceiling light",
+     "level": 1,
+     "start": "2027-06-25",
+     "finish": "2027-06-25",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "05.003",
+     "name": "15 W LED pendant light",
+     "level": 1,
+     "start": "2027-06-28",
+     "finish": "2027-06-28",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "05.004",
+     "name": "10 W IP44 LED wall light (outdoor and mirrors)",
+     "level": 1,
+     "start": "2027-06-28",
+     "finish": "2027-06-28",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "05.005",
+     "name": "Interconnected 230 V optical smoke alarm",
+     "level": 1,
+     "start": "2027-06-29",
+     "finish": "2027-06-29",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "05.006",
+     "name": "100 m³/h bathroom fan with timer",
+     "level": 1,
+     "start": "2027-06-29",
+     "finish": "2027-06-29",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "06",
+     "name": "Heat pump and hot water",
+     "level": 0,
+     "start": "2027-06-04",
+     "finish": "2027-06-10",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "06.001",
+     "name": "8 kW 1×4 multi-split heat pump, outdoor unit on bracket",
+     "level": 1,
+     "start": "2027-06-07",
+     "finish": "2027-06-08",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "06.002",
+     "name": "2.5 kW wall indoor unit with 6 m refrigerant line, drain and connection",
+     "level": 1,
+     "start": "2027-06-08",
+     "finish": "2027-06-10",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "06.003",
+     "name": "100 l 1,500 W electric water heater, hung and connected",
+     "level": 1,
+     "start": "2027-06-04",
+     "finish": "2027-06-04",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "07",
+     "name": "Earthing",
+     "level": 0,
+     "start": "2027-05-03",
+     "finish": "2027-06-07",
+     "duration": 26,
+     "critical": true
+    },
+    {
+     "code": "07.001",
+     "name": "35 mm² bare copper earthing ring under the foundations",
+     "level": 1,
+     "start": "2027-05-03",
+     "finish": "2027-05-04",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "07.002",
+     "name": "2 m copper-bonded earth rod, driven and bonded to the ring",
+     "level": 1,
+     "start": "2027-05-05",
+     "finish": "2027-05-05",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "07.003",
+     "name": "Earthing pit with test link",
+     "level": 1,
+     "start": "2027-05-06",
+     "finish": "2027-05-06",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "07.004",
+     "name": "16 mm² main earthing conductor to the board, in conduit",
+     "level": 1,
+     "start": "2027-06-07",
+     "finish": "2027-06-07",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "08",
+     "name": "Certification, waste and safety",
+     "level": 0,
+     "start": "2027-05-03",
+     "finish": "2027-07-01",
+     "duration": 44,
+     "critical": true
+    },
+    {
+     "code": "08.001",
+     "name": "Initial verification: insulation, continuity, earth and RCD tripping",
+     "level": 1,
+     "start": "2027-06-30",
+     "finish": "2027-06-30",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "08.002",
+     "name": "Electrical installation certificate and design report",
+     "level": 1,
+     "start": "2027-07-01",
+     "finish": "2027-07-01",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "08.003",
+     "name": "Waste management",
+     "level": 1,
+     "start": "2027-05-03",
+     "finish": "2027-07-01",
+     "duration": 44,
+     "critical": true
+    },
+    {
+     "code": "08.004",
+     "name": "Site health and safety",
+     "level": 1,
+     "start": "2027-05-03",
+     "finish": "2027-07-01",
+     "duration": 44,
+     "critical": true
+    }
+   ]
+  },
+  "links": [
+   {
+    "code": "01.001",
+    "name": "40 × 60 cm trench with Ø90 duct for the service cable",
+    "unit": "m",
+    "price": 13.65,
+    "chapter": "Service and service cable",
+    "quantity": 11.575,
+    "amount": 158,
+    "lines": [
+     {
+      "comment": "Buried run (plan 06)",
+      "partial": 11.575,
+      "plan": "06 Service and earthing",
+      "measure": "length",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "06 Service and earthing",
+      "png": "cad/01.001-06.png"
+     }
+    ]
+   },
+   {
+    "code": "01.002",
+    "name": "CPM2-D2/4 meter and service box in a fence niche",
+    "unit": "ud",
+    "price": 498,
+    "chapter": "Service and service cable",
+    "quantity": 1,
+    "amount": 498,
+    "lines": [
+     {
+      "comment": "Meter box (plan 06)",
+      "partial": 1,
+      "plan": "06 Service and earthing",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "06 Service and earthing",
+      "png": "cad/01.002-06.png"
+     }
+    ]
+   },
+   {
+    "code": "01.003",
+    "name": "RZ1-K 2×10+E10 mm² service cable with control wire, in conduit",
+    "unit": "m",
+    "price": 14.62,
+    "chapter": "Service and service cable",
+    "quantity": 15.049999999999999,
+    "amount": 220.03,
+    "lines": [
+     {
+      "comment": "Buried run (plan 06)",
+      "partial": 11.575,
+      "plan": "06 Service and earthing",
+      "measure": "length",
+      "objects": 1
+     },
+     {
+      "comment": "Indoor run to the board (plan 06)",
+      "partial": 1.475,
+      "plan": "06 Service and earthing",
+      "measure": "length",
+      "objects": 1
+     },
+     {
+      "comment": "Rises at the meter box and the board",
+      "partial": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "06 Service and earthing",
+      "png": "cad/01.003-06.png"
+     }
+    ]
+   },
+   {
+    "code": "02.001",
+    "name": "36-module flush board enclosure, installed and wired",
+    "unit": "ud",
+    "price": 169.32,
+    "chapter": "Main distribution board",
+    "quantity": 1,
+    "amount": 169.32,
+    "lines": [
+     {
+      "comment": "Board (plan 02)",
+      "partial": 1,
+      "plan": "02 Lighting",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Lighting",
+      "png": "cad/02.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "02.002",
+    "name": "40 A 2P main breaker",
+    "unit": "ud",
+    "price": 51.65,
+    "chapter": "Main distribution board",
+    "quantity": 1,
+    "amount": 51.65,
+    "lines": [
+     {
+      "comment": "Single-line diagram (plan 05)",
+      "partial": 1,
+      "plan": "05 Single-line diagram",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Single-line diagram",
+      "png": "cad/02.002-05.png"
+     }
+    ]
+   },
+   {
+    "code": "02.003",
+    "name": "Transient and permanent surge protector",
+    "unit": "ud",
+    "price": 155.2,
+    "chapter": "Main distribution board",
+    "quantity": 1,
+    "amount": 155.2,
+    "lines": [
+     {
+      "comment": "Single-line diagram (plan 05)",
+      "partial": 1,
+      "plan": "05 Single-line diagram",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Single-line diagram",
+      "png": "cad/02.003-05.png"
+     }
+    ]
+   },
+   {
+    "code": "02.004",
+    "name": "40 A 30 mA type AC RCD",
+    "unit": "ud",
+    "price": 45.65,
+    "chapter": "Main distribution board",
+    "quantity": 1,
+    "amount": 45.65,
+    "lines": [
+     {
+      "comment": "Single-line diagram (plan 05)",
+      "partial": 1,
+      "plan": "05 Single-line diagram",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Single-line diagram",
+      "png": "cad/02.004-05.png"
+     }
+    ]
+   },
+   {
+    "code": "02.005",
+    "name": "40 A 30 mA type A RCD",
+    "unit": "ud",
+    "price": 82.65,
+    "chapter": "Main distribution board",
+    "quantity": 2,
+    "amount": 165.3,
+    "lines": [
+     {
+      "comment": "Single-line diagram (plan 05)",
+      "partial": 2,
+      "plan": "05 Single-line diagram",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Single-line diagram",
+      "png": "cad/02.005-05.png"
+     }
+    ]
+   },
+   {
+    "code": "02.006",
+    "name": "10 A 1P+N MCB",
+    "unit": "ud",
+    "price": 14.6,
+    "chapter": "Main distribution board",
+    "quantity": 1,
+    "amount": 14.6,
+    "lines": [
+     {
+      "comment": "Single-line diagram (plan 05)",
+      "partial": 1,
+      "plan": "05 Single-line diagram",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Single-line diagram",
+      "png": "cad/02.006-05.png"
+     }
+    ]
+   },
+   {
+    "code": "02.007",
+    "name": "16 A 1P+N MCB",
+    "unit": "ud",
+    "price": 14.9,
+    "chapter": "Main distribution board",
+    "quantity": 6,
+    "amount": 89.4,
+    "lines": [
+     {
+      "comment": "Single-line diagram (plan 05)",
+      "partial": 6,
+      "plan": "05 Single-line diagram",
+      "measure": "count",
+      "objects": 6
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Single-line diagram",
+      "png": "cad/02.007-05.png"
+     }
+    ]
+   },
+   {
+    "code": "02.008",
+    "name": "25 A 1P+N MCB",
+    "unit": "ud",
+    "price": 16.3,
+    "chapter": "Main distribution board",
+    "quantity": 2,
+    "amount": 32.6,
+    "lines": [
+     {
+      "comment": "Single-line diagram (plan 05)",
+      "partial": 2,
+      "plan": "05 Single-line diagram",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Single-line diagram",
+      "png": "cad/02.008-05.png"
+     }
+    ]
+   },
+   {
+    "code": "02.009",
+    "name": "Arc-fault detection device (AFDD) with MCB, bedroom circuits",
+    "unit": "ud",
+    "price": 122.65,
+    "chapter": "Main distribution board",
+    "quantity": 2,
+    "amount": 245.3,
+    "lines": [
+     {
+      "comment": "C6, lighting (plan 05)",
+      "partial": 1,
+      "plan": "05 Single-line diagram",
+      "measure": "count",
+      "objects": 1
+     },
+     {
+      "comment": "C7, receptacles (plan 05)",
+      "partial": 1,
+      "plan": "05 Single-line diagram",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Single-line diagram",
+      "png": "cad/02.009-05.png"
+     }
+    ]
+   },
+   {
+    "code": "03.001",
+    "name": "2×1.5+E mm² H07Z1-K circuit in Ø16 embedded conduit",
+    "unit": "m",
+    "price": 5.6,
+    "chapter": "Final circuits",
+    "quantity": 120.19999999999999,
+    "amount": 673.12,
+    "lines": [
+     {
+      "comment": "C1: run from the board (plan 04)",
+      "partial": 48.04,
+      "plan": "04 Conduit runs and circuits",
+      "measure": "length",
+      "objects": 34
+     },
+     {
+      "comment": "C6: run from the board (plan 04)",
+      "partial": 36.16,
+      "plan": "04 Conduit runs and circuits",
+      "measure": "length",
+      "objects": 28
+     },
+     {
+      "comment": "Drops to the switches and rises at the board",
+      "partial": 36
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "04 Conduit runs and circuits",
+      "png": "cad/03.001-04.png"
+     }
+    ]
+   },
+   {
+    "code": "03.002",
+    "name": "2×2.5+E mm² H07Z1-K circuit in Ø20 embedded conduit",
+    "unit": "m",
+    "price": 6.63,
+    "chapter": "Final circuits",
+    "quantity": 212.74,
+    "amount": 1410.47,
+    "lines": [
+     {
+      "comment": "C2: run from the board (plan 04)",
+      "partial": 34.19,
+      "plan": "04 Conduit runs and circuits",
+      "measure": "length",
+      "objects": 14
+     },
+     {
+      "comment": "C7: run from the board (plan 04)",
+      "partial": 26.61,
+      "plan": "04 Conduit runs and circuits",
+      "measure": "length",
+      "objects": 12
+     },
+     {
+      "comment": "C4.1: run from the board (plan 04)",
+      "partial": 7.8,
+      "plan": "04 Conduit runs and circuits",
+      "measure": "length",
+      "objects": 2
+     },
+     {
+      "comment": "C4.2: run from the board (plan 04)",
+      "partial": 11.37,
+      "plan": "04 Conduit runs and circuits",
+      "measure": "length",
+      "objects": 2
+     },
+     {
+      "comment": "C4.3: run from the board (plan 04)",
+      "partial": 10.27,
+      "plan": "04 Conduit runs and circuits",
+      "measure": "length",
+      "objects": 2
+     },
+     {
+      "comment": "C5: run from the board (plan 04)",
+      "partial": 20.9,
+      "plan": "04 Conduit runs and circuits",
+      "measure": "length",
+      "objects": 6
+     },
+     {
+      "comment": "C10: run from the board (plan 04)",
+      "partial": 8.4,
+      "plan": "04 Conduit runs and circuits",
+      "measure": "length",
+      "objects": 2
+     },
+     {
+      "comment": "Drops to the receptacles and rises at the board",
+      "partial": 93.2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "04 Conduit runs and circuits",
+      "png": "cad/03.002-04.png"
+     }
+    ]
+   },
+   {
+    "code": "03.003",
+    "name": "2×6+E mm² H07Z1-K circuit in Ø25 embedded conduit",
+    "unit": "m",
+    "price": 9.85,
+    "chapter": "Final circuits",
+    "quantity": 34.58,
+    "amount": 340.61,
+    "lines": [
+     {
+      "comment": "C3: run from the board (plan 04)",
+      "partial": 8.48,
+      "plan": "04 Conduit runs and circuits",
+      "measure": "length",
+      "objects": 3
+     },
+     {
+      "comment": "C9: run from the board (plan 04)",
+      "partial": 14.9,
+      "plan": "04 Conduit runs and circuits",
+      "measure": "length",
+      "objects": 2
+     },
+     {
+      "comment": "Drops to the receptacles and rises at the board",
+      "partial": 11.2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "04 Conduit runs and circuits",
+      "png": "cad/03.003-04.png"
+     }
+    ]
+   },
+   {
+    "code": "03.005",
+    "name": "Builder's work: chases, fixing boxes and making good",
+    "unit": "m2",
+    "price": 5.48,
+    "chapter": "Final circuits",
+    "quantity": 160,
+    "amount": 876.8,
+    "lines": [
+     {
+      "comment": "House floor area (plan 01)",
+      "partial": 160,
+      "plan": "01 Layout and areas",
+      "measure": "area",
+      "objects": 11
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Layout and areas",
+      "png": "cad/03.005-01.png"
+     }
+    ]
+   },
+   {
+    "code": "04.001",
+    "name": "Mid-range switch, with box and plate",
+    "unit": "ud",
+    "price": 19.18,
+    "chapter": "Switches and receptacles",
+    "quantity": 16,
+    "amount": 306.88,
+    "lines": [
+     {
+      "comment": "Lighting switches (plan 02)",
+      "partial": 16,
+      "plan": "02 Lighting",
+      "measure": "count",
+      "objects": 16
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Lighting",
+      "png": "cad/04.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "04.002",
+    "name": "Mid-range two-way switch, with box and plate",
+    "unit": "ud",
+    "price": 21.85,
+    "chapter": "Switches and receptacles",
+    "quantity": 4,
+    "amount": 87.4,
+    "lines": [
+     {
+      "comment": "Lighting switches (plan 02)",
+      "partial": 4,
+      "plan": "02 Lighting",
+      "measure": "count",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Lighting",
+      "png": "cad/04.002-02.png"
+     }
+    ]
+   },
+   {
+    "code": "04.003",
+    "name": "16 A 2P+E receptacle, with box and plate",
+    "unit": "ud",
+    "price": 17.78,
+    "chapter": "Switches and receptacles",
+    "quantity": 28,
+    "amount": 497.84,
+    "lines": [
+     {
+      "comment": "Receptacles (plan 03)",
+      "partial": 28,
+      "plan": "03 Receptacles and appliances",
+      "measure": "count",
+      "objects": 28
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 Receptacles and appliances",
+      "png": "cad/04.003-03.png"
+     }
+    ]
+   },
+   {
+    "code": "04.004",
+    "name": "16 A 2P+E receptacle with lid, wet areas",
+    "unit": "ud",
+    "price": 21.98,
+    "chapter": "Switches and receptacles",
+    "quantity": 5,
+    "amount": 109.9,
+    "lines": [
+     {
+      "comment": "Receptacles (plan 03)",
+      "partial": 5,
+      "plan": "03 Receptacles and appliances",
+      "measure": "count",
+      "objects": 5
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 Receptacles and appliances",
+      "png": "cad/04.004-03.png"
+     }
+    ]
+   },
+   {
+    "code": "04.005",
+    "name": "25 A 2P+E receptacle for the cooktop and oven",
+    "unit": "ud",
+    "price": 26.88,
+    "chapter": "Switches and receptacles",
+    "quantity": 2,
+    "amount": 53.76,
+    "lines": [
+     {
+      "comment": "Receptacles (plan 03)",
+      "partial": 2,
+      "plan": "03 Receptacles and appliances",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 Receptacles and appliances",
+      "png": "cad/04.005-03.png"
+     }
+    ]
+   },
+   {
+    "code": "05.001",
+    "name": "9 W recessed LED downlight, installed and connected",
+    "unit": "ud",
+    "price": 26.15,
+    "chapter": "Lighting, extraction and smoke alarms",
+    "quantity": 19,
+    "amount": 496.85,
+    "lines": [
+     {
+      "comment": "Lighting plan (plan 02)",
+      "partial": 19,
+      "plan": "02 Lighting",
+      "measure": "count",
+      "objects": 19
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Lighting",
+      "png": "cad/05.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "05.002",
+    "name": "24 W LED ceiling light",
+    "unit": "ud",
+    "price": 41.65,
+    "chapter": "Lighting, extraction and smoke alarms",
+    "quantity": 5,
+    "amount": 208.25,
+    "lines": [
+     {
+      "comment": "Lighting plan (plan 02)",
+      "partial": 5,
+      "plan": "02 Lighting",
+      "measure": "count",
+      "objects": 5
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Lighting",
+      "png": "cad/05.002-02.png"
+     }
+    ]
+   },
+   {
+    "code": "05.003",
+    "name": "15 W LED pendant light",
+    "unit": "ud",
+    "price": 72.2,
+    "chapter": "Lighting, extraction and smoke alarms",
+    "quantity": 3,
+    "amount": 216.6,
+    "lines": [
+     {
+      "comment": "Lighting plan (plan 02)",
+      "partial": 3,
+      "plan": "02 Lighting",
+      "measure": "count",
+      "objects": 3
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Lighting",
+      "png": "cad/05.003-02.png"
+     }
+    ]
+   },
+   {
+    "code": "05.004",
+    "name": "10 W IP44 LED wall light (outdoor and mirrors)",
+    "unit": "ud",
+    "price": 47.93,
+    "chapter": "Lighting, extraction and smoke alarms",
+    "quantity": 6,
+    "amount": 287.58,
+    "lines": [
+     {
+      "comment": "Lighting plan (plan 02)",
+      "partial": 6,
+      "plan": "02 Lighting",
+      "measure": "count",
+      "objects": 6
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Lighting",
+      "png": "cad/05.004-02.png"
+     }
+    ]
+   },
+   {
+    "code": "05.005",
+    "name": "Interconnected 230 V optical smoke alarm",
+    "unit": "ud",
+    "price": 41.65,
+    "chapter": "Lighting, extraction and smoke alarms",
+    "quantity": 5,
+    "amount": 208.25,
+    "lines": [
+     {
+      "comment": "Lighting plan (plan 02)",
+      "partial": 5,
+      "plan": "02 Lighting",
+      "measure": "count",
+      "objects": 5
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Lighting",
+      "png": "cad/05.005-02.png"
+     }
+    ]
+   },
+   {
+    "code": "05.006",
+    "name": "100 m³/h bathroom fan with timer",
+    "unit": "ud",
+    "price": 98.6,
+    "chapter": "Lighting, extraction and smoke alarms",
+    "quantity": 2,
+    "amount": 197.2,
+    "lines": [
+     {
+      "comment": "Lighting plan (plan 02)",
+      "partial": 2,
+      "plan": "02 Lighting",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Lighting",
+      "png": "cad/05.006-02.png"
+     }
+    ]
+   },
+   {
+    "code": "06.001",
+    "name": "8 kW 1×4 multi-split heat pump, outdoor unit on bracket",
+    "unit": "ud",
+    "price": 3208,
+    "chapter": "Heat pump and hot water",
+    "quantity": 1,
+    "amount": 3208,
+    "lines": [
+     {
+      "comment": "East wall (plan 03)",
+      "partial": 1,
+      "plan": "03 Receptacles and appliances",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 Receptacles and appliances",
+      "png": "cad/06.001-03.png"
+     }
+    ]
+   },
+   {
+    "code": "06.002",
+    "name": "2.5 kW wall indoor unit with 6 m refrigerant line, drain and connection",
+    "unit": "ud",
+    "price": 600.5,
+    "chapter": "Heat pump and hot water",
+    "quantity": 4,
+    "amount": 2402,
+    "lines": [
+     {
+      "comment": "Living room and bedrooms (plan 03)",
+      "partial": 4,
+      "plan": "03 Receptacles and appliances",
+      "measure": "count",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 Receptacles and appliances",
+      "png": "cad/06.002-03.png"
+     }
+    ]
+   },
+   {
+    "code": "06.003",
+    "name": "100 l 1,500 W electric water heater, hung and connected",
+    "unit": "ud",
+    "price": 283.25,
+    "chapter": "Heat pump and hot water",
+    "quantity": 1,
+    "amount": 283.25,
+    "lines": [
+     {
+      "comment": "Laundry (plan 03)",
+      "partial": 1,
+      "plan": "03 Receptacles and appliances",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 Receptacles and appliances",
+      "png": "cad/06.003-03.png"
+     }
+    ]
+   },
+   {
+    "code": "07.001",
+    "name": "35 mm² bare copper earthing ring under the foundations",
+    "unit": "m",
+    "price": 8.66,
+    "chapter": "Earthing",
+    "quantity": 54.4,
+    "amount": 471.1,
+    "lines": [
+     {
+      "comment": "Ring (plan 06)",
+      "partial": 54.4,
+      "plan": "06 Service and earthing",
+      "measure": "length",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "06 Service and earthing",
+      "png": "cad/07.001-06.png"
+     }
+    ]
+   },
+   {
+    "code": "07.002",
+    "name": "2 m copper-bonded earth rod, driven and bonded to the ring",
+    "unit": "ud",
+    "price": 50.65,
+    "chapter": "Earthing",
+    "quantity": 2,
+    "amount": 101.3,
+    "lines": [
+     {
+      "comment": "Rods (plan 06)",
+      "partial": 2,
+      "plan": "06 Service and earthing",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "06 Service and earthing",
+      "png": "cad/07.002-06.png"
+     }
+    ]
+   },
+   {
+    "code": "07.003",
+    "name": "Earthing pit with test link",
+    "unit": "ud",
+    "price": 107.3,
+    "chapter": "Earthing",
+    "quantity": 1,
+    "amount": 107.3,
+    "lines": [
+     {
+      "comment": "Pit (plan 06)",
+      "partial": 1,
+      "plan": "06 Service and earthing",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "06 Service and earthing",
+      "png": "cad/07.003-06.png"
+     }
+    ]
+   },
+   {
+    "code": "07.004",
+    "name": "16 mm² main earthing conductor to the board, in conduit",
+    "unit": "m",
+    "price": 6.25,
+    "chapter": "Earthing",
+    "quantity": 4.25,
+    "amount": 26.56,
+    "lines": [
+     {
+      "comment": "From the pit to the board (plan 06)",
+      "partial": 2.65,
+      "plan": "06 Service and earthing",
+      "measure": "length",
+      "objects": 1
+     },
+     {
+      "comment": "Rise to the board",
+      "partial": 1.6
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "06 Service and earthing",
+      "png": "cad/07.004-06.png"
+     }
+    ]
+   }
+  ],
+  "files": [
+   {
+    "path": "01-plans/Plans.pdf",
+    "size": 315995
+   },
+   {
+    "path": "01-plans/dxf/01 Layout and areas.dxf",
+    "size": 41052
+   },
+   {
+    "path": "01-plans/dxf/02 Lighting.dxf",
+    "size": 47873
+   },
+   {
+    "path": "01-plans/dxf/03 Receptacles and appliances.dxf",
+    "size": 43390
+   },
+   {
+    "path": "01-plans/dxf/04 Conduit runs and circuits.dxf",
+    "size": 51223
+   },
+   {
+    "path": "01-plans/dxf/05 Single-line diagram.dxf",
+    "size": 13204
+   },
+   {
+    "path": "01-plans/dxf/06 Service and earthing.dxf",
+    "size": 33048
+   },
+   {
+    "path": "01-plans/dxf/07 Legend and heights.dxf",
+    "size": 9110
+   },
+   {
+    "path": "01-plans/png/01.png",
+    "size": 93107
+   },
+   {
+    "path": "01-plans/png/02.png",
+    "size": 146123
+   },
+   {
+    "path": "01-plans/png/03.png",
+    "size": 113019
+   },
+   {
+    "path": "01-plans/png/04.png",
+    "size": 101054
+   },
+   {
+    "path": "01-plans/png/05.png",
+    "size": 123941
+   },
+   {
+    "path": "01-plans/png/06.png",
+    "size": 72522
+   },
+   {
+    "path": "01-plans/png/07.png",
+    "size": 128336
+   },
+   {
+    "path": "02-render/3D model view.png",
+    "size": 115049
+   },
+   {
+    "path": "03-budget/Budget (BIM30 Excel).xlsx",
+    "size": 96183
+   },
+   {
+    "path": "03-budget/Budget (report).xlsx",
+    "size": 24060
+   },
+   {
+    "path": "03-budget/Budget (unit price analysis).pdf",
+    "size": 95001
+   },
+   {
+    "path": "03-budget/Budget.bc3",
+    "size": 11757
+   },
+   {
+    "path": "03-budget/Budget.docx",
+    "size": 24588
+   },
+   {
+    "path": "03-budget/Budget.pdf",
+    "size": 19250
+   },
+   {
+    "path": "03-budget/Budget.pptx",
+    "size": 45679
+   },
+   {
+    "path": "04-schedule/Schedule.xlsx",
+    "size": 28770
+   },
+   {
+    "path": "04-schedule/Schedule.xml",
+    "size": 37909
+   },
+   {
+    "path": "05-documents/Circuit calculations.xlsx",
+    "size": 16517
+   },
+   {
+    "path": "05-documents/Electrical design report.docx",
+    "size": 109264
+   },
+   {
+    "path": "House electrical design.b30",
+    "size": 200704
+   }
+  ]
+ }
+}

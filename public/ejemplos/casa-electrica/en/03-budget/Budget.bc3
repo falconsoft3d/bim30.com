@@ -1,0 +1,191 @@
+~V||FIEBDC-3/2020\10122026|DMarlon Studio|Single-storey house: electrical design\|ANSI||2||||
+~K|\2\2\3\2\2\2\2\EUR\|0\13\6\0\21\|
+~X||MARGEN\Margen comercial\%\NATURALEZA\Naturaleza del recurso\\IFC\Identificador BIM (IFC)\\|
+~C|OBRA##||Single-storey house: electrical design|15305.43|10122026|0|
+~D|OBRA##|01#\1\1\02#\1\1\03#\1\1\04#\1\1\05#\1\1\06#\1\1\07#\1\1\08#\1\1\|
+~X|OBRA##|MARGEN\15\|
+~C|01#||Service and service cable|876.03|10122026|0|
+~D|01#|01.001\1\11.575\01.002\1\1\01.003\1\15.05\|
+~C|02#||Main distribution board|969.02|10122026|0|
+~D|02#|02.001\1\1\02.002\1\1\02.003\1\1\02.004\1\1\02.005\1\2\02.006\1\1\02.007\1\6\02.008\1\2\02.009\1\2\|
+~C|03#||Final circuits|3420.46|10122026|0|
+~D|03#|03.001\1\120.2\03.002\1\212.74\03.003\1\34.58\03.004\1\22\03.005\1\160\|
+~C|04#||Switches and receptacles|1055.78|10122026|0|
+~D|04#|04.001\1\16\04.002\1\4\04.003\1\28\04.004\1\5\04.005\1\2\|
+~C|05#||Lighting, extraction and smoke alarms|1614.73|10122026|0|
+~D|05#|05.001\1\19\05.002\1\5\05.003\1\3\05.004\1\6\05.005\1\5\05.006\1\2\|
+~C|06#||Heat pump and hot water|5893.25|10122026|0|
+~D|06#|06.001\1\1\06.002\1\4\06.003\1\1\|
+~C|07#||Earthing|706.26|10122026|0|
+~D|07#|07.001\1\54.4\07.002\1\2\07.003\1\1\07.004\1\4.25\|
+~C|08#||Certification, waste and safety|769.9|10122026|0|
+~D|08#|08.001\1\1\08.002\1\1\08.003\1\1\08.004\1\1\|
+~C|01.001|m|40 × 60 cm trench with Ø90 duct for the service cable|13.65|10122026|0|
+~D|01.001|MO.PEO\1\0.35\EQ.MIN\1\0.05\MT.T90\1\1.05\MT.ARE\1\0.08\|
+~C|MO.PEO|h|Laborer|19.8|10122026|1|
+~C|EQ.MIN|h|Mini excavator|38|10122026|2|
+~C|MT.T90|m|Ø90 twin-wall corrugated duct|3.1|10122026|3|
+~C|MT.ARE|m3|Sand bedding|19.5|10122026|3|
+~C|01.002|ud|CPM2-D2/4 meter and service box in a fence niche|498|10122026|0|
+~D|01.002|MO.ELE\1\2.5\MO.AYE\1\2.5\MO.ALB\1\1.5\MT.CPM\1\1\MT.HOR\1\1\|
+~C|MO.ELE|h|Electrician|25.5|10122026|1|
+~C|MO.AYE|h|Electrician's helper|21|10122026|1|
+~C|MO.ALB|h|Bricklayer|24.5|10122026|1|
+~C|MT.CPM|ud|CPM2-D2/4 meter and service box with fuses|185|10122026|3|
+~C|MT.HOR|ud|Precast niche for the meter box|160|10122026|3|
+~C|01.003|m|RZ1-K 2×10+E10 mm² service cable with control wire, in conduit|14.62|10122026|0|
+~D|01.003|MO.ELE\1\0.12\MO.AYE\1\0.12\MT.RZ10\1\3.15\MT.H15\1\1.05\MT.T32\1\0.3\|
+~C|MT.RZ10|m|RZ1-K 0.6/1 kV 10 mm² cable|2.65|10122026|3|
+~C|MT.H15|m|H07Z1-K 1.5 mm² cable|0.32|10122026|3|
+~C|MT.T32|m|Ø32 corrugated conduit|1.15|10122026|3|
+~C|02.001|ud|36-module flush board enclosure, installed and wired|169.32|10122026|0|
+~D|02.001|MO.ELE\1\3\MO.AYE\1\1.5\MT.CGMP\1\1\%MA\1\0.02\|
+~C|MT.CGMP|ud|36-module board enclosure with door|58|10122026|3|
+~C|%MA|%|Ancillary means|0|10122026|0|
+~C|02.002|ud|40 A 2P main breaker|51.65|10122026|0|
+~D|02.002|MO.ELE\1\0.3\MT.IGA\1\1\|
+~C|MT.IGA|ud|40 A 2P main breaker|44|10122026|3|
+~C|02.003|ud|Transient and permanent surge protector|155.2|10122026|0|
+~D|02.003|MO.ELE\1\0.4\MT.SOB\1\1\|
+~C|MT.SOB|ud|Transient and permanent surge protector 2P|145|10122026|3|
+~C|02.004|ud|40 A 30 mA type AC RCD|45.65|10122026|0|
+~D|02.004|MO.ELE\1\0.3\MT.IDAC\1\1\|
+~C|MT.IDAC|ud|40 A 30 mA type AC RCD 2P|38|10122026|3|
+~C|02.005|ud|40 A 30 mA type A RCD|82.65|10122026|0|
+~D|02.005|MO.ELE\1\0.3\MT.IDA\1\1\|
+~C|MT.IDA|ud|40 A 30 mA type A RCD 2P|75|10122026|3|
+~C|02.006|ud|10 A 1P+N MCB|14.6|10122026|0|
+~D|02.006|MO.ELE\1\0.2\MT.P10\1\1\|
+~C|MT.P10|ud|10 A 1P+N MCB|9.5|10122026|3|
+~C|02.007|ud|16 A 1P+N MCB|14.9|10122026|0|
+~D|02.007|MO.ELE\1\0.2\MT.P16\1\1\|
+~C|MT.P16|ud|16 A 1P+N MCB|9.8|10122026|3|
+~C|02.008|ud|25 A 1P+N MCB|16.3|10122026|0|
+~D|02.008|MO.ELE\1\0.2\MT.P25\1\1\|
+~C|MT.P25|ud|25 A 1P+N MCB|11.2|10122026|3|
+~C|02.009|ud|Arc-fault detection device (AFDD) with MCB, bedroom circuits|122.65|10122026|0|
+~D|02.009|MO.ELE\1\0.3\MT.AFDD\1\1\|
+~C|MT.AFDD|ud|Arc-fault detection device with 1P+N MCB|115|10122026|3|
+~C|03.001|m|2×1.5+E mm² H07Z1-K circuit in Ø16 embedded conduit|5.6|10122026|0|
+~D|03.001|MO.ELE\1\0.09\MO.AYE\1\0.09\MT.H15\1\3.15\MT.T16\1\1.05\|
+~C|MT.T16|m|Ø16 corrugated conduit|0.38|10122026|3|
+~C|03.002|m|2×2.5+E mm² H07Z1-K circuit in Ø20 embedded conduit|6.63|10122026|0|
+~D|03.002|MO.ELE\1\0.1\MO.AYE\1\0.1\MT.H25\1\3.15\MT.T20\1\1.05\|
+~C|MT.H25|m|H07Z1-K 2.5 mm² cable|0.48|10122026|3|
+~C|MT.T20|m|Ø20 corrugated conduit|0.45|10122026|3|
+~C|03.003|m|2×6+E mm² H07Z1-K circuit in Ø25 embedded conduit|9.85|10122026|0|
+~D|03.003|MO.ELE\1\0.12\MO.AYE\1\0.12\MT.H6\1\3.15\MT.T25\1\1.05\|
+~C|MT.H6|m|H07Z1-K 6 mm² cable|1.15|10122026|3|
+~C|MT.T25|m|Ø25 corrugated conduit|0.62|10122026|3|
+~C|03.004|ud|100 × 100 flush junction box with terminals|5.43|10122026|0|
+~D|03.004|MO.ELE\1\0.15\MT.CREG\1\1\|
+~C|MT.CREG|ud|100 × 100 flush junction box|1.6|10122026|3|
+~C|03.005|m2|Builder's work: chases, fixing boxes and making good|5.48|10122026|0|
+~D|03.005|MO.ALB\1\0.12\MO.PEO\1\0.12\%MA\1\0.03\|
+~C|04.001|ud|Mid-range switch, with box and plate|19.18|10122026|0|
+~D|04.001|MO.ELE\1\0.35\MT.INT\1\1\MT.CMEC\1\1\|
+~C|MT.INT|ud|Mid-range switch with plate|9.8|10122026|3|
+~C|MT.CMEC|ud|Universal flush box|0.45|10122026|3|
+~C|04.002|ud|Mid-range two-way switch, with box and plate|21.85|10122026|0|
+~D|04.002|MO.ELE\1\0.4\MT.CON\1\1\MT.CMEC\1\1\|
+~C|MT.CON|ud|Mid-range two-way switch with plate|11.2|10122026|3|
+~C|04.003|ud|16 A 2P+E receptacle, with box and plate|17.78|10122026|0|
+~D|04.003|MO.ELE\1\0.35\MT.TOM\1\1\MT.CMEC\1\1\|
+~C|MT.TOM|ud|16 A 2P+E receptacle with plate|8.4|10122026|3|
+~C|04.004|ud|16 A 2P+E receptacle with lid, wet areas|21.98|10122026|0|
+~D|04.004|MO.ELE\1\0.35\MT.TOMH\1\1\MT.CMEC\1\1\|
+~C|MT.TOMH|ud|16 A 2P+E receptacle with lid (IP44)|12.6|10122026|3|
+~C|04.005|ud|25 A 2P+E receptacle for the cooktop and oven|26.88|10122026|0|
+~D|04.005|MO.ELE\1\0.35\MT.T25A\1\1\MT.CMEC\1\1\|
+~C|MT.T25A|ud|25 A 2P+E receptacle|17.5|10122026|3|
+~C|05.001|ud|9 W recessed LED downlight, installed and connected|26.15|10122026|0|
+~D|05.001|MO.ELE\1\0.3\MT.DOWN\1\1\|
+~C|MT.DOWN|ud|9 W recessed LED downlight|18.5|10122026|3|
+~C|05.002|ud|24 W LED ceiling light|41.65|10122026|0|
+~D|05.002|MO.ELE\1\0.3\MT.PLAF\1\1\|
+~C|MT.PLAF|ud|24 W LED ceiling light|34|10122026|3|
+~C|05.003|ud|15 W LED pendant light|72.2|10122026|0|
+~D|05.003|MO.ELE\1\0.4\MT.COLG\1\1\|
+~C|MT.COLG|ud|15 W LED pendant light|62|10122026|3|
+~C|05.004|ud|10 W IP44 LED wall light (outdoor and mirrors)|47.93|10122026|0|
+~D|05.004|MO.ELE\1\0.35\MT.APL\1\1\|
+~C|MT.APL|ud|10 W IP44 LED wall light|39|10122026|3|
+~C|05.005|ud|Interconnected 230 V optical smoke alarm|41.65|10122026|0|
+~D|05.005|MO.ELE\1\0.3\MT.DET\1\1\|
+~C|MT.DET|ud|230 V interconnectable optical smoke alarm with battery|34|10122026|3|
+~C|05.006|ud|100 m³/h bathroom fan with timer|98.6|10122026|0|
+~D|05.006|MO.ELE\1\1.2\MT.EXT\1\1\|
+~C|MT.EXT|ud|100 m³/h bathroom fan with timer|68|10122026|3|
+~C|06.001|ud|8 kW 1×4 multi-split heat pump, outdoor unit on bracket|3208|10122026|0|
+~D|06.001|MO.FRI\1\6\MO.ELE\1\2\MT.BDC\1\1\MT.SOP\1\1\|
+~C|MO.FRI|h|Refrigeration technician|27|10122026|1|
+~C|MT.BDC|ud|8 kW 1×4 multi-split heat pump (outdoor unit)|2950|10122026|3|
+~C|MT.SOP|ud|Anti-vibration bracket for the outdoor unit|45|10122026|3|
+~C|06.002|ud|2.5 kW wall indoor unit with 6 m refrigerant line, drain and connection|600.5|10122026|0|
+~D|06.002|MO.FRI\1\3.5\MT.UI\1\1\MT.LFR\1\6\|
+~C|MT.UI|ud|2.5 kW wall-mounted indoor unit|395|10122026|3|
+~C|MT.LFR|m|Insulated refrigerant line and interconnection cable|18.5|10122026|3|
+~C|06.003|ud|100 l 1,500 W electric water heater, hung and connected|283.25|10122026|0|
+~D|06.003|MO.ELE\1\1.5\MT.TER\1\1\|
+~C|MT.TER|ud|100 l 1,500 W electric water heater|245|10122026|3|
+~C|07.001|m|35 mm² bare copper earthing ring under the foundations|8.66|10122026|0|
+~D|07.001|MO.ELE\1\0.08\MO.PEO\1\0.08\MT.CU35\1\1.05\|
+~C|MT.CU35|m|35 mm² bare copper conductor|4.8|10122026|3|
+~C|07.002|ud|2 m copper-bonded earth rod, driven and bonded to the ring|50.65|10122026|0|
+~D|07.002|MO.ELE\1\0.5\MO.PEO\1\0.5\MT.PICA\1\1\MT.SOLD\1\1\|
+~C|MT.PICA|ud|2 m copper-bonded earth rod|18.5|10122026|3|
+~C|MT.SOLD|ud|Exothermic weld|9.5|10122026|3|
+~C|07.003|ud|Earthing pit with test link|107.3|10122026|0|
+~D|07.003|MO.ELE\1\1\MO.PEO\1\1\MT.ARQ\1\1\|
+~C|MT.ARQ|ud|Earthing pit with test link|62|10122026|3|
+~C|07.004|m|16 mm² main earthing conductor to the board, in conduit|6.25|10122026|0|
+~D|07.004|MO.ELE\1\0.1\MT.H16\1\1.05\MT.T25\1\1.05\|
+~C|MT.H16|m|H07Z1-K 16 mm² cable (green and yellow)|2.9|10122026|3|
+~C|08.001|ud|Initial verification: insulation, continuity, earth and RCD tripping|153|10122026|0|
+~D|08.001|MO.ELE\1\6\|
+~C|08.002|ud|Electrical installation certificate and design report|356.5|10122026|0|
+~D|08.002|MO.ELE\1\3\MT.CIE\1\1\|
+~C|MT.CIE|ud|Installation certificate, design report and fees|280|10122026|3|
+~C|08.003|ud|Waste management|79.2|10122026|0|
+~D|08.003|MO.PEO\1\4\|
+~C|08.004|ud|Site health and safety|181.2|10122026|0|
+~D|08.004|MO.ELE\1\4\MO.PEO\1\4\|
+~M|01#\01.001||11.575|\Buried run (plan 06)\11.575\\\\|
+~M|01#\01.002||1|\Meter box (plan 06)\1\\\\|
+~M|01#\01.003||15.05|\Buried run (plan 06)\11.575\\\\\Indoor run to the board (plan 06)\1.475\\\\\Rises at the meter box and the board\2\1\\\|
+~M|02#\02.001||1|\Board (plan 02)\1\\\\|
+~M|02#\02.002||1|\Single-line diagram (plan 05)\1\\\\|
+~M|02#\02.003||1|\Single-line diagram (plan 05)\1\\\\|
+~M|02#\02.004||1|\Single-line diagram (plan 05)\1\\\\|
+~M|02#\02.005||2|\Single-line diagram (plan 05)\2\\\\|
+~M|02#\02.006||1|\Single-line diagram (plan 05)\1\\\\|
+~M|02#\02.007||6|\Single-line diagram (plan 05)\6\\\\|
+~M|02#\02.008||2|\Single-line diagram (plan 05)\2\\\\|
+~M|02#\02.009||2|\C6, lighting (plan 05)\1\\\\\C7, receptacles (plan 05)\1\\\\|
+~M|03#\03.001||120.2|\C1: run from the board (plan 04)\48.04\\\\\C6: run from the board (plan 04)\36.16\\\\\Drops to the switches and rises at the board\1\36\\\|
+~M|03#\03.002||212.74|\C2: run from the board (plan 04)\34.19\\\\\C7: run from the board (plan 04)\26.61\\\\\C4.1: run from the board (plan 04)\7.8\\\\\C4.2: run from the board (plan 04)\11.37\\\\\C4.3: run from the board (plan 04)\10.27\\\\\C5: run from the board (plan 04)\20.9\\\\\C10: run from the board (plan 04)\8.4\\\\\Drops to the receptacles and rises at the board\1\93.2\\\|
+~M|03#\03.003||34.58|\C3: run from the board (plan 04)\8.48\\\\\C9: run from the board (plan 04)\14.9\\\\\Drops to the receptacles and rises at the board\1\11.2\\\|
+~M|03#\03.004||22|\One per room and circuit zone\22\\\\|
+~M|03#\03.005||160|\House floor area (plan 01)\160\\\\|
+~M|04#\04.001||16|\Lighting switches (plan 02)\16\\\\|
+~M|04#\04.002||4|\Lighting switches (plan 02)\4\\\\|
+~M|04#\04.003||28|\Receptacles (plan 03)\28\\\\|
+~M|04#\04.004||5|\Receptacles (plan 03)\5\\\\|
+~M|04#\04.005||2|\Receptacles (plan 03)\2\\\\|
+~M|05#\05.001||19|\Lighting plan (plan 02)\19\\\\|
+~M|05#\05.002||5|\Lighting plan (plan 02)\5\\\\|
+~M|05#\05.003||3|\Lighting plan (plan 02)\3\\\\|
+~M|05#\05.004||6|\Lighting plan (plan 02)\6\\\\|
+~M|05#\05.005||5|\Lighting plan (plan 02)\5\\\\|
+~M|05#\05.006||2|\Lighting plan (plan 02)\2\\\\|
+~M|06#\06.001||1|\East wall (plan 03)\1\\\\|
+~M|06#\06.002||4|\Living room and bedrooms (plan 03)\4\\\\|
+~M|06#\06.003||1|\Laundry (plan 03)\1\\\\|
+~M|07#\07.001||54.4|\Ring (plan 06)\54.4\\\\|
+~M|07#\07.002||2|\Rods (plan 06)\2\\\\|
+~M|07#\07.003||1|\Pit (plan 06)\1\\\\|
+~M|07#\07.004||4.25|\From the pit to the board (plan 06)\2.65\\\\\Rise to the board\1\1.6\\\|
+~M|08#\08.001||1|\Whole installation\1\\\\|
+~M|08#\08.002||1|\Whole installation\1\\\\|
+~M|08#\08.003||1|\Whole works\1\\\\|
+~M|08#\08.004||1|\Whole works\1\\\\|
