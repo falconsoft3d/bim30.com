@@ -11,7 +11,7 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.192";
+export const VERSION = "1.0.193";
 /** La página de la licencia y cómo pedir la profesional. */
 export const LICENSE_PAGE: Record<Lang, string> = { es: "/licencia", en: "/en/license" };
 export const NEWS_PAGE: Record<Lang, string> = { es: "/novedades", en: "/en/news" };
@@ -429,6 +429,7 @@ const es: Content = {
     lead: "BIM30 sale con una versión nueva cada vez que mejora algo. Aquí está lo que trae cada una, de la más reciente a la más antigua; la app y el manual de la descarga siempre son los de la última.",
     back: "Volver a BIM30",
     items: [
+      { version: "1.0.193", date: "10 dic 2026", text: "Tejados a dos aguas en el CAD (pendiente negativa) y el material panel metálico. Y una segunda obra de ejemplo en Ejemplos: una nave industrial de 720 m² con cerchas Pratt, con el cálculo de la estructura en sus láminas y en la memoria, hecha entera por la API." },
       { version: "1.0.192", date: "10 dic 2026", text: "Cálculo de estructuras en el CAD (pestaña Estructura): barras con su perfil o su sección, apoyos, rótulas y cargas puntuales o repartidas; Calcular da axiles, cortantes, flectores, deformada y reacciones, y comprueba el acero. También por la API, con los diagramas dibujados como planos para las láminas." },
       { version: "1.0.191", date: "10 dic 2026", text: "Láminas PDF: todos los planos en A3 con cajetín y barra de escala, en un solo PDF. Tejados a cuatro aguas en el CAD (PEND), medidos en verdadera magnitud. La ruta de la app, a la derecha de la barra de estado, se copia con un clic. Y una obra de ejemplo completa en Ejemplos: diez planos, presupuesto enlazado con ellos, programación y todo para descargar." },
       { version: "1.0.190", date: "10 dic 2026", text: "API para una IA: Claude, ChatGPT u otro asistente se conecta a la app con un token y dibuja los planos, crea el presupuesto, lo programa y escribe la documentación en Word y Excel. Copie la guía y péguela en el chat de su IA." },
@@ -824,6 +825,7 @@ const en: Content = {
     lead: "BIM30 gets a new version every time something improves. Here is what each one brings, newest first; the app and the manual you download are always the latest.",
     back: "Back to BIM30",
     items: [
+      { version: "1.0.193", date: "Dec 10, 2026", text: "Gable roofs in the CAD (negative pitch) and a metal panel material. And a second sample project under Examples: a 720 m² industrial shed with Pratt trusses, with the structural analysis on its sheets and in the report, built entirely through the API." },
       { version: "1.0.192", date: "Dec 10, 2026", text: "Structural analysis in the CAD (Structure tab): bars with their profile or section, supports, hinges and point or line loads; Analyse gives axial forces, shear, bending moments, the deflected shape and reactions, and checks the steel. Also through the API, with the diagrams drawn as plans for the sheets." },
       { version: "1.0.191", date: "Dec 10, 2026", text: "PDF sheets: every plan on A3 with a title block and scale bar, in a single PDF. Hipped roofs in the CAD (PITCH), measured in true magnitude. The app's path, at the right of the status bar, copies with one click. And a complete sample project under Examples: ten drawings, a budget linked to them, a schedule and everything to download." },
       { version: "1.0.190", date: "Dec 10, 2026", text: "API for AI: Claude, ChatGPT or another assistant connects to the app with a token and draws the plans, builds the budget, schedules it and writes the documents in Word and Excel. Copy the guide and paste it into your AI's chat." },
