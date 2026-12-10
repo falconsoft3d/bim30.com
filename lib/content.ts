@@ -11,7 +11,7 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.188";
+export const VERSION = "1.0.189";
 /** La página de la licencia y cómo pedir la profesional. */
 export const LICENSE_PAGE: Record<Lang, string> = { es: "/licencia", en: "/en/license" };
 export const NEWS_PAGE: Record<Lang, string> = { es: "/novedades", en: "/en/news" };
@@ -129,7 +129,7 @@ const es: Content = {
       tag: "Base de precios",
       title: "Una base de conceptos para copiar al presupuesto",
       text: "Abra una obra o un BC3 como base de precios, busque por código o descripción y vea la ficha de cada partida: su precio por unidad, la mano de obra por unidad, lo que rinde en una jornada y su descompuesto por grupos. Copiar al presupuesto la lleva al capítulo que tenga a la vista, con todos sus recursos.",
-      points: ["Varias bases a la vez, que se vuelven a abrir solas", "Los recursos que ya están iguales se usan, no se repiten", "Funciona sin obra abierta: al copiar se crea una"],
+      points: ["Al lado del presupuesto: arrastre las partidas a cualquier capítulo", "Varias bases a la vez, que se vuelven a abrir solas", "Los recursos que ya están iguales se usan, no se repiten"],
       image: "pdb",
       alt: "La pestaña Base de precios con la ficha de una zapata de hormigón y su descompuesto",
     },
@@ -326,6 +326,7 @@ const es: Content = {
       { q: "¿Puedo abrir mis presupuestos de otros programas?", a: "Sí, si los exporta en BC3 (FIEBDC-3), el formato estándar del sector, o en Excel. BIM30 recalcula todo desde los recursos con el mismo redondeo, y el total sale igual." },
       { q: "¿Cómo comparto una obra con mi equipo?", a: "Guárdela: es un solo archivo .b30 con todo, también la programación y el seguimiento. Quien lo abra con BIM30 ve lo mismo." },
       { q: "¿Puedo traer partidas de una base de precios?", a: "Sí. En la pestaña Base de precios abra la base (un BC3, una obra .b30 o un Excel), busque la partida, vea su ficha con el precio, la mano de obra y el descompuesto, y pulse Copiar al presupuesto: entra en el capítulo que tenga a la vista con su descompuesto y su texto. También puede usar «Copiar BC3» en la web de una base y pegar la partida en un capítulo." },
+      { q: "¿Puedo arrastrar partidas de la base al presupuesto?", a: "Sí. Pulse Base al lado (en Presupuesto o Vista): la base sale a la derecha del presupuesto. Arrastre una partida a un capítulo del árbol (entra al final), sobre otra partida (entra detrás) o a la tabla; un recurso, sobre una partida. El destino se marca mientras arrastra y Deshacer lo quita." },
       { q: "¿Qué dice la ficha de una partida en la base de precios?", a: "Su código, su descripción y su precio por unidad; las horas de mano de obra por unidad; lo que hace el oficio principal en una jornada de 8 horas (8 ÷ horas por unidad, por ejemplo 20 m³/jornada con 0,4 h/m³); y el descompuesto por grupos (mano de obra, equipo, materiales, otros) con sus subtotales y el coste directo." },
       { q: "¿Hace análisis de precios unitarios (APU)?", a: "Sí. Cada presupuesto se calcula en estándar o en APU: rendimiento por partida, cuadrilla por línea, herramienta menor y AIU (administración, imprevistos y utilidad). Saca los informes APU y Presupuesto en formato estándar, en PDF o Excel." },
       { q: "¿Puedo certificar la obra?", a: "Sí. En la pestaña Certificación, cada certificación guarda lo ejecutado en su periodo (a mano, según el avance de la programación o todo lo pendiente) y calcula anterior, actual y a origen, con la retención de garantía y el líquido a percibir. Se imprime en PDF o Excel." },
@@ -352,7 +353,7 @@ const es: Content = {
     macNote: "Apple Silicon e Intel · macOS 11 o posterior",
     winNote: "Windows 10 y 11 de 64 bits",
     manualTitle: "El manual completo",
-    manualText: "Cada pestaña, cada panel y cada formato, paso a paso y con capturas: 83 páginas.",
+    manualText: "Cada pestaña, cada panel y cada formato, paso a paso y con capturas: 85 páginas.",
     manualEs: "Manual en español (PDF)",
     manualEn: "Manual in English (PDF)",
   },
@@ -408,6 +409,7 @@ const es: Content = {
     lead: "BIM30 sale con una versión nueva cada vez que mejora algo. Aquí está lo que trae cada una, de la más reciente a la más antigua; la app y el manual de la descarga siempre son los de la última.",
     back: "Volver a BIM30",
     items: [
+      { version: "1.0.189", date: "10 dic 2026", text: "La base de precios al lado del presupuesto: muéstrela u ocúltela con un botón y arrastre sus partidas a cualquier capítulo del árbol (o detrás de otra partida), y sus recursos a una partida." },
       { version: "1.0.188", date: "10 dic 2026", text: "Nueva pestaña Base de precios: abra una obra o un BC3 como base de conceptos, busque, vea la ficha de cada partida (precio por unidad, mano de obra, rendimiento por jornada y descompuesto) y cópiela al presupuesto con un clic." },
       { version: "1.0.187", date: "10 dic 2026", text: "El asistente IA con cualquier servicio: Claude, OpenAI, Gemini, OpenRouter, DeepSeek, Mistral, Groq u Ollama y LM Studio en su equipo, cada uno con su clave y su modelo, con herramientas MCP. Importar de Claude lee también los servidores de Claude Code." },
       { version: "1.0.186", date: "10 dic 2026", text: "Materiales en el CAD (ladrillo, bloque, hormigón, piedra, madera, vidrio, teja…) con sus juntas en la vista 3D, y render con IA: la vista 3D convertida en una foto realista con Google Gemini u OpenAI, guardada junto a la obra y en las fotos de la partida." },
@@ -499,7 +501,7 @@ const en: Content = {
       tag: "Price database",
       title: "A concept database to copy into the budget",
       text: "Open a project or a BC3 file as a price database, search by code or description and see each item's card: its unit price, the labor per unit, what it yields in a day and its breakdown by group. Copy to budget brings it into the chapter you are looking at, with all its resources.",
-      points: ["Several databases at once, which open again by themselves", "Resources already there with the same price are reused, not repeated", "It works with no project open: copying creates one"],
+      points: ["Alongside the budget: drag items onto any chapter", "Several databases at once, which open again by themselves", "Resources already there with the same price are reused, not repeated"],
       image: "pdb",
       alt: "The Price database tab with the card of a concrete footing and its breakdown",
     },
@@ -696,6 +698,7 @@ const en: Content = {
       { q: "Can I open my budgets from other programs?", a: "Yes, if you export them as BC3 (FIEBDC-3), the industry standard format, or as Excel. BIM30 recalculates everything from the resources with the same rounding, and the total comes out the same." },
       { q: "How do I share a project with my team?", a: "Save it: it is a single .b30 file with everything, the schedule and tracking included. Anyone who opens it with BIM30 sees the same." },
       { q: "Can I bring in items from a price database?", a: "Yes. On the Price database tab open the database (a BC3 file, a .b30 project or an Excel workbook), find the item, see its card with the price, the labor and the breakdown, and click Copy to budget: it goes into the chapter you are looking at with its breakdown and its text. You can also use “Copiar BC3” on a database's website and paste the item into a chapter." },
+      { q: "Can I drag items from the database into the budget?", a: "Yes. Click Database alongside (on Budget or View): the database shows on the right of the budget. Drag an item onto a chapter of the tree (it goes at the end), onto another item (it goes after it) or onto the table; a resource, onto an item. The target is highlighted while you drag and Undo removes it." },
       { q: "What does an item's card in the price database show?", a: "Its code, description and unit price; the labor hours per unit; what the main trade does in an 8-hour day (8 ÷ hours per unit, for example 20 m³/day with 0.4 h/m³); and the breakdown by group (labor, equipment, materials, others) with subtotals and the direct cost." },
       { q: "Does it do unit price analysis (APU)?", a: "Yes. Each budget is calculated as standard or APU: yield per item, crew per line, minor tools and AIU (administration, contingencies and profit). It produces the APU and Budget reports in standard format, as PDF or Excel." },
       { q: "Can I certify the work?", a: "Yes. On the Certification tab, each certification stores what was done in its period (by hand, from the schedule progress or all that remains) and works out previous, current and to date, with the retention and the net amount payable. It prints to PDF or Excel." },
@@ -722,7 +725,7 @@ const en: Content = {
     macNote: "Apple Silicon and Intel · macOS 11 or later",
     winNote: "64-bit Windows 10 and 11",
     manualTitle: "The full manual",
-    manualText: "Every tab, every panel and every format, step by step and with screenshots: 83 pages.",
+    manualText: "Every tab, every panel and every format, step by step and with screenshots: 85 pages.",
     manualEs: "Manual en español (PDF)",
     manualEn: "Manual in English (PDF)",
   },
@@ -778,6 +781,7 @@ const en: Content = {
     lead: "BIM30 gets a new version every time something improves. Here is what each one brings, newest first; the app and the manual you download are always the latest.",
     back: "Back to BIM30",
     items: [
+      { version: "1.0.189", date: "Dec 10, 2026", text: "The price database alongside the budget: show or hide it with one button and drag its items onto any chapter of the tree (or after another item), and its resources onto an item." },
       { version: "1.0.188", date: "Dec 10, 2026", text: "New Price database tab: open a project or a BC3 file as a concept database, search it, see each item's card (unit price, labor, output per day and breakdown) and copy it into the budget with one click." },
       { version: "1.0.187", date: "Dec 10, 2026", text: "The AI assistant with any service: Claude, OpenAI, Gemini, OpenRouter, DeepSeek, Mistral, Groq or Ollama and LM Studio on your computer, each with its key and model, with MCP tools. Import from Claude also reads Claude Code's servers." },
       { version: "1.0.186", date: "Dec 10, 2026", text: "Materials in the CAD (brick, block, concrete, stone, wood, glass, roof tile…) with their joints in the 3D view, and AI render: the 3D view turned into a photorealistic image with Google Gemini or OpenAI, saved next to the project and in the item's photos." },
