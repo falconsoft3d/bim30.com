@@ -11,7 +11,7 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.191";
+export const VERSION = "1.0.192";
 /** La página de la licencia y cómo pedir la profesional. */
 export const LICENSE_PAGE: Record<Lang, string> = { es: "/licencia", en: "/en/license" };
 export const NEWS_PAGE: Record<Lang, string> = { es: "/novedades", en: "/en/news" };
@@ -164,6 +164,14 @@ const es: Content = {
       points: ["Puertas de una hoja, de dos, correderas o de garaje, y ventanas con su antepecho", "Los huecos se mueven, copian y deshacen con su muro; se voltean o se quitan con un clic", "Los muros van en JSON (una IA puede dibujarlos), en DXF y en la obra"],
       image: "arch",
       alt: "La planta tipo de cerca: muros con espesor, las puertas de las viviendas y las ventanas de la fachada",
+    },
+    {
+      tag: "Estructura",
+      title: "Calcule pórticos y cerchas en el mismo plano",
+      text: "La pestaña Estructura calcula la estructura que dibuja: barras con su perfil o su sección, apoyos, rótulas y cargas. Calcular dice si es isostática, hiperestática o inestable y dibuja los axiles, los cortantes, los flectores, la deformada y las reacciones.",
+      points: ["Tracción en rojo y compresión en azul; flectores del lado traccionado", "Perfiles IPE, HEB, UPN, tubos y angulares, o b × h en hormigón o madera, con la comprobación del acero", "Por la API, los diagramas salen como planos para imprimirlos en láminas"],
+      image: "cad-struct",
+      alt: "El pórtico de una nave con cercha Pratt calculado: axiles en rojo y azul",
     },
     {
       tag: "APU",
@@ -335,7 +343,7 @@ const es: Content = {
       { q: "¿Cómo comparto una obra con mi equipo?", a: "Guárdela: es un solo archivo .b30 con todo, también la programación y el seguimiento. Quien lo abra con BIM30 ve lo mismo." },
       { q: "¿Puedo conectar BIM30 a Claude, ChatGPT u otra IA?", a: "Sí. En la pestaña IA pulse API para una IA, actívela y pulse Copiar la guía para la IA: lleva un token y todo lo que la IA necesita saber. Péguela en su chat (o use la línea de Claude Code) y la IA podrá dibujar los planos, crear el presupuesto, programarlo, escribir la documentación en Word y Excel y exportar. La API solo escucha en su equipo; para ChatGPT en la web hace falta un túnel HTTPS. Revoque el token cuando quiera." },
       { q: "¿Puedo imprimir los planos?", a: "Sí. En la pestaña Plano pulse Láminas PDF: todos los planos de la obra salen en láminas A3 apaisadas en un solo PDF vectorial, cada uno a la mayor escala normal que cabe (1:50, 1:75, 1:100…), con su cajetín y su barra de escala. Desde la API también se sacan en PNG, y con una partida la lámina resalta en naranja lo que la mide." },
-      { q: "¿Hay una obra de ejemplo completa?", a: "Sí, en dmarlonstudio.com/ejemplos: una casa de dos plantas con diez planos, la vista 3D, el presupuesto medido desde los planos (cada partida con su lámina resaltada), la programación, la memoria en Word y todo para descargar en una carpeta, con la obra .b30 para abrir en BIM30. Se hizo entera con la API de la app." },
+      { q: "¿Hay una obra de ejemplo completa?", a: "Sí, en Ejemplos (bim30.com/ejemplos): una casa de dos plantas con diez planos, la vista 3D, el presupuesto medido desde los planos (cada partida con su lámina resaltada), la programación, la memoria en Word y todo para descargar en una carpeta, con la obra .b30 para abrir en BIM30. Se hizo entera con la API de la app." },
       { q: "¿Puedo traer partidas de una base de precios?", a: "Sí. En la pestaña Base de precios abra la base (un BC3, una obra .b30 o un Excel), busque la partida, vea su ficha con el precio, la mano de obra y el descompuesto, y pulse Copiar al presupuesto: entra en el capítulo que tenga a la vista con su descompuesto y su texto. También puede usar «Copiar BC3» en la web de una base y pegar la partida en un capítulo." },
       { q: "¿Puedo arrastrar partidas de la base al presupuesto?", a: "Sí. Pulse Base al lado (en Presupuesto o Vista): la base sale a la derecha del presupuesto. Arrastre una partida a un capítulo del árbol (entra al final), sobre otra partida (entra detrás) o a la tabla; un recurso, sobre una partida. El destino se marca mientras arrastra y Deshacer lo quita." },
       { q: "¿Qué dice la ficha de una partida en la base de precios?", a: "Su código, su descripción y su precio por unidad; las horas de mano de obra por unidad; lo que hace el oficio principal en una jornada de 8 horas (8 ÷ horas por unidad, por ejemplo 20 m³/jornada con 0,4 h/m³); y el descompuesto por grupos (mano de obra, equipo, materiales, otros) con sus subtotales y el coste directo." },
@@ -347,6 +355,7 @@ const es: Content = {
       { q: "¿Puedo enlazar una partida con una carpeta de mi equipo?", a: "Sí. Elija la partida y pulse Documentos → Enlazar carpeta (o Enlazar archivo). La carpeta no se copia: se abre en su pestaña con lo que dice cada archivo (PDF, Word, PowerPoint, Excel, fotos), se busca en todos sin tildes y, con «Preguntar a la IA», lo que dicen va con su pregunta. El enlace se guarda en la obra y en el BC3." },
       { q: "¿Puedo usar mis Excel?", a: "Sí. En la pestaña Documentos se abren libros xlsx, xls y CSV en su propia pestaña, para editarlos o crear otros. Elija unas celdas y pulse Mediciones → Desde Excel: su suma pasa a la medición de la partida y se pone al día si el libro cambia." },
       { q: "¿Tiene CAD?", a: "Sí. La obra lleva sus planos dentro, en el mismo archivo .b30. En las pestañas Plano y Arquitectura se dibuja como en un CAD (línea de órdenes, forzado a puntos, ORTO, rejilla y capas) con líneas, polilíneas, círculos, cotas y también muros con su espesor y su altura, puertas y ventanas. El visor de la derecha del presupuesto es ese plano." },
+      { q: "¿Calcula estructuras?", a: "Sí, pórticos y cerchas planas. En la pestaña Estructura dibuje las barras con su sección (un perfil IPE, HEB, UPN, tubo, angular o doble angular, o b × h en hormigón o madera), ponga los apoyos (empotrado, articulado o deslizante), las rótulas y las cargas puntuales o repartidas, y pulse Calcular: dice si la estructura es isostática, hiperestática o inestable y dibuja los axiles (tracción en rojo, compresión en azul), los cortantes, los flectores, la deformada y las reacciones, con el aprovechamiento de las barras de acero. Es un cálculo elástico para predimensionar y para la memoria; por la API, una IA puede montar el modelo y sacar los diagramas en láminas." },
       { q: "¿Las mediciones pueden salir del plano?", a: "Sí. Elija la partida en el árbol, elija los objetos en el plano y pulse Vincular a la partida: se añade una línea de medición con su longitud (m), su área o la cara de los muros sin puertas ni ventanas (m²), su volumen (m³) o cuántos hay (ud). Si el plano cambia, la medición y el importe cambian con él." },
       { q: "¿Abre planos DWG y DXF?", a: "Sí. Abre DXF con sus capas, bloques, colores y unidades, y exporta DXF que lee cualquier programa de CAD. El DWG es un formato cerrado: se abre con un conversor gratuito instalado, ODA File Converter o LibreDWG, y si no hay ninguno la app dice cuál instalar. También lee y escribe JSON, el formato con el que puede dibujar una IA." },
       { q: "¿Abre PDF?", a: "Sí. Documentos → Abrir documento abre un PDF en su pestaña para leerlo con zoom, buscar en él, copiar el texto de una página y añadirlo a una partida. No hace falta tener instalado ningún lector de PDF." },
@@ -364,7 +373,7 @@ const es: Content = {
     macNote: "Apple Silicon e Intel · macOS 11 o posterior",
     winNote: "Windows 10 y 11 de 64 bits",
     manualTitle: "El manual completo",
-    manualText: "Cada pestaña, cada panel y cada formato, paso a paso y con capturas: 89 páginas.",
+    manualText: "Cada pestaña, cada panel y cada formato, paso a paso y con capturas: 91 páginas.",
     manualEs: "Manual en español (PDF)",
     manualEn: "Manual in English (PDF)",
   },
@@ -420,7 +429,8 @@ const es: Content = {
     lead: "BIM30 sale con una versión nueva cada vez que mejora algo. Aquí está lo que trae cada una, de la más reciente a la más antigua; la app y el manual de la descarga siempre son los de la última.",
     back: "Volver a BIM30",
     items: [
-      { version: "1.0.191", date: "10 dic 2026", text: "Láminas PDF: todos los planos en A3 con cajetín y barra de escala, en un solo PDF. Tejados a cuatro aguas en el CAD (PEND), medidos en verdadera magnitud. La ruta de la app, a la derecha de la barra de estado, se copia con un clic. Y una obra de ejemplo completa en dmarlonstudio.com/ejemplos: diez planos, presupuesto enlazado con ellos, programación y todo para descargar." },
+      { version: "1.0.192", date: "10 dic 2026", text: "Cálculo de estructuras en el CAD (pestaña Estructura): barras con su perfil o su sección, apoyos, rótulas y cargas puntuales o repartidas; Calcular da axiles, cortantes, flectores, deformada y reacciones, y comprueba el acero. También por la API, con los diagramas dibujados como planos para las láminas." },
+      { version: "1.0.191", date: "10 dic 2026", text: "Láminas PDF: todos los planos en A3 con cajetín y barra de escala, en un solo PDF. Tejados a cuatro aguas en el CAD (PEND), medidos en verdadera magnitud. La ruta de la app, a la derecha de la barra de estado, se copia con un clic. Y una obra de ejemplo completa en Ejemplos: diez planos, presupuesto enlazado con ellos, programación y todo para descargar." },
       { version: "1.0.190", date: "10 dic 2026", text: "API para una IA: Claude, ChatGPT u otro asistente se conecta a la app con un token y dibuja los planos, crea el presupuesto, lo programa y escribe la documentación en Word y Excel. Copie la guía y péguela en el chat de su IA." },
       { version: "1.0.189", date: "10 dic 2026", text: "La base de precios al lado del presupuesto: muéstrela u ocúltela con un botón y arrastre sus partidas a cualquier capítulo del árbol (o detrás de otra partida), y sus recursos a una partida." },
       { version: "1.0.188", date: "10 dic 2026", text: "Nueva pestaña Base de precios: abra una obra o un BC3 como base de conceptos, busque, vea la ficha de cada partida (precio por unidad, mano de obra, rendimiento por jornada y descompuesto) y cópiela al presupuesto con un clic." },
@@ -549,6 +559,14 @@ const en: Content = {
       points: ["Single, double, sliding or garage doors, and windows with their sill", "Openings move, copy and undo with their wall; flip or remove them with a click", "Walls go into JSON (an AI can draw them), DXF and the project"],
       image: "arch",
       alt: "The typical floor up close: walls with a thickness, the flats' doors and the facade windows",
+    },
+    {
+      tag: "Structure",
+      title: "Analyse frames and trusses on the same plan",
+      text: "The Structure tab analyses the structure you draw: bars with their profile or section, supports, hinges and loads. Analyse says whether it is statically determinate, indeterminate or unstable and draws the axial forces, shear, bending moments, the deflected shape and the reactions.",
+      points: ["Tension in red and compression in blue; moments on the tension side", "IPE, HEB, UPN, hollow sections and angles, or b × h in concrete or timber, with the steel check", "Through the API, the diagrams come out as plans to print on sheets"],
+      image: "cad-struct",
+      alt: "A shed frame with a Pratt truss, analysed: axial forces in red and blue",
     },
     {
       tag: "APU",
@@ -720,7 +738,7 @@ const en: Content = {
       { q: "How do I share a project with my team?", a: "Save it: it is a single .b30 file with everything, the schedule and tracking included. Anyone who opens it with BIM30 sees the same." },
       { q: "Can I connect BIM30 to Claude, ChatGPT or another AI?", a: "Yes. On the AI tab click API for AI, turn it on and click Copy the guide for the AI: it carries a token and everything the AI needs to know. Paste it into its chat (or use the Claude Code line) and the AI can draw the plans, build the budget, schedule it, write the documents in Word and Excel and export. The API only listens on your computer; ChatGPT on the web needs an HTTPS tunnel. Revoke the token whenever you want." },
       { q: "Can I print the drawings?", a: "Yes. On the Plan tab click PDF sheets: every plan in the project comes out on landscape A3 sheets in a single vector PDF, each at the largest standard scale that fits (1:50, 1:75, 1:100…), with its title block and scale bar. The API also exports them as PNG, and with an item the sheet shows what measures it in orange." },
-      { q: "Is there a complete sample project?", a: "Yes, at dmarlonstudio.com/en/examples: a two-storey house with ten drawings, the 3D view, the budget measured from the drawings (each item with its highlighted sheet), the schedule, the project description in Word and everything to download in one folder, with the .b30 project to open in BIM30. It was built entirely through the app's API." },
+      { q: "Is there a complete sample project?", a: "Yes, under Examples (bim30.com/en/examples): a two-storey house with ten drawings, the 3D view, the budget measured from the drawings (each item with its highlighted sheet), the schedule, the project description in Word and everything to download in one folder, with the .b30 project to open in BIM30. It was built entirely through the app's API." },
       { q: "Can I bring in items from a price database?", a: "Yes. On the Price database tab open the database (a BC3 file, a .b30 project or an Excel workbook), find the item, see its card with the price, the labor and the breakdown, and click Copy to budget: it goes into the chapter you are looking at with its breakdown and its text. You can also use “Copiar BC3” on a database's website and paste the item into a chapter." },
       { q: "Can I drag items from the database into the budget?", a: "Yes. Click Database alongside (on Budget or View): the database shows on the right of the budget. Drag an item onto a chapter of the tree (it goes at the end), onto another item (it goes after it) or onto the table; a resource, onto an item. The target is highlighted while you drag and Undo removes it." },
       { q: "What does an item's card in the price database show?", a: "Its code, description and unit price; the labor hours per unit; what the main trade does in an 8-hour day (8 ÷ hours per unit, for example 20 m³/day with 0.4 h/m³); and the breakdown by group (labor, equipment, materials, others) with subtotals and the direct cost." },
@@ -732,6 +750,7 @@ const en: Content = {
       { q: "Can I link an item to a folder on my computer?", a: "Yes. Select the item and press Documents → Link folder (or Link file). The folder is not copied: it opens in its tab with what each file says (PDF, Word, PowerPoint, Excel, photos), you can search them all ignoring accents and, with «Ask the AI», what they say goes with your question. The link is saved in the project and in BC3." },
       { q: "Can I use my Excel files?", a: "Yes. The Documents tab opens xlsx, xls and CSV workbooks in their own tab, to edit them or create new ones. Select some cells and press Measurements → From Excel: their sum goes to the item's measurement and updates if the workbook changes." },
       { q: "Does it have a CAD?", a: "Yes. The project carries its plans inside, in the same .b30 file. On the Plan and Architecture tabs you draw as in a CAD (command line, object snap, ORTHO, grid and layers) with lines, polylines, circles, dimensions and also walls with their thickness and height, doors and windows. The viewer on the right of the budget is that plan." },
+      { q: "Does it analyse structures?", a: "Yes, plane frames and trusses. On the Structure tab draw the bars with their section (an IPE, HEB or UPN profile, a hollow section, an angle or a double angle, or b × h in concrete or timber), add the supports (fixed, pinned or roller), the hinges and point or line loads, and press Analyse: it says whether the structure is statically determinate, indeterminate or unstable and draws the axial forces (tension in red, compression in blue), shear, bending moments, the deflected shape and the reactions, with the utilisation of the steel bars. It is an elastic analysis for preliminary sizing and for the report; through the API, an AI can build the model and print the diagrams on sheets." },
       { q: "Can the measurements come from the plan?", a: "Yes. Choose the item in the tree, choose the objects on the plan and press Link to item: a measurement line is added with their length (m), their area or the wall face without doors and windows (m²), their volume (m³) or how many there are (u). If the plan changes, the measurement and the amount change with it." },
       { q: "Does it open DWG and DXF drawings?", a: "Yes. It opens DXF with its layers, blocks, colours and units, and exports DXF that any CAD program reads. DWG is a closed format: it opens with a free converter installed, ODA File Converter or LibreDWG, and if there is none the app says which one to install. It also reads and writes JSON, the format an AI can draw with." },
       { q: "Does it open PDFs?", a: "Yes. Documents → Open document opens a PDF in its tab to read it with zoom, search it, copy a page's text and add it to an item. No PDF reader needs to be installed." },
@@ -749,7 +768,7 @@ const en: Content = {
     macNote: "Apple Silicon and Intel · macOS 11 or later",
     winNote: "64-bit Windows 10 and 11",
     manualTitle: "The full manual",
-    manualText: "Every tab, every panel and every format, step by step and with screenshots: 89 pages.",
+    manualText: "Every tab, every panel and every format, step by step and with screenshots: 91 pages.",
     manualEs: "Manual en español (PDF)",
     manualEn: "Manual in English (PDF)",
   },
@@ -805,7 +824,8 @@ const en: Content = {
     lead: "BIM30 gets a new version every time something improves. Here is what each one brings, newest first; the app and the manual you download are always the latest.",
     back: "Back to BIM30",
     items: [
-      { version: "1.0.191", date: "Dec 10, 2026", text: "PDF sheets: every plan on A3 with a title block and scale bar, in a single PDF. Hipped roofs in the CAD (PITCH), measured in true magnitude. The app's path, at the right of the status bar, copies with one click. And a complete sample project at dmarlonstudio.com/en/examples: ten drawings, a budget linked to them, a schedule and everything to download." },
+      { version: "1.0.192", date: "Dec 10, 2026", text: "Structural analysis in the CAD (Structure tab): bars with their profile or section, supports, hinges and point or line loads; Analyse gives axial forces, shear, bending moments, the deflected shape and reactions, and checks the steel. Also through the API, with the diagrams drawn as plans for the sheets." },
+      { version: "1.0.191", date: "Dec 10, 2026", text: "PDF sheets: every plan on A3 with a title block and scale bar, in a single PDF. Hipped roofs in the CAD (PITCH), measured in true magnitude. The app's path, at the right of the status bar, copies with one click. And a complete sample project under Examples: ten drawings, a budget linked to them, a schedule and everything to download." },
       { version: "1.0.190", date: "Dec 10, 2026", text: "API for AI: Claude, ChatGPT or another assistant connects to the app with a token and draws the plans, builds the budget, schedules it and writes the documents in Word and Excel. Copy the guide and paste it into your AI's chat." },
       { version: "1.0.189", date: "Dec 10, 2026", text: "The price database alongside the budget: show or hide it with one button and drag its items onto any chapter of the tree (or after another item), and its resources onto an item." },
       { version: "1.0.188", date: "Dec 10, 2026", text: "New Price database tab: open a project or a BC3 file as a concept database, search it, see each item's card (unit price, labor, output per day and breakdown) and copy it into the budget with one click." },
