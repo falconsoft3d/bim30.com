@@ -11,7 +11,7 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.190";
+export const VERSION = "1.0.191";
 /** La página de la licencia y cómo pedir la profesional. */
 export const LICENSE_PAGE: Record<Lang, string> = { es: "/licencia", en: "/en/license" };
 export const NEWS_PAGE: Record<Lang, string> = { es: "/novedades", en: "/en/news" };
@@ -217,7 +217,7 @@ const es: Content = {
       tag: "API para una IA",
       title: "Claude, ChatGPT u otra IA trabajando en su obra",
       text: "Active la API y copie la guía: péguela en el chat de su IA y desde ahí dibuja los planos, crea el presupuesto, lo programa y escribe la documentación en Word y Excel. Cada cambio sale al momento en la app y se deshace como lo suyo.",
-      points: ["API REST y servidor MCP con 29 herramientas, solo en su equipo", "Tokens con nombre, caducidad y solo lectura", "Claude Code, Claude Desktop, ChatGPT y otros"],
+      points: ["API REST y servidor MCP con 31 herramientas, solo en su equipo", "Tokens con nombre, caducidad y solo lectura", "Claude Code, Claude Desktop, ChatGPT y otros"],
       image: "api",
       alt: "La pestaña IA con una partida que acaba de añadir un asistente por la API",
     },
@@ -334,6 +334,8 @@ const es: Content = {
       { q: "¿Puedo abrir mis presupuestos de otros programas?", a: "Sí, si los exporta en BC3 (FIEBDC-3), el formato estándar del sector, o en Excel. BIM30 recalcula todo desde los recursos con el mismo redondeo, y el total sale igual." },
       { q: "¿Cómo comparto una obra con mi equipo?", a: "Guárdela: es un solo archivo .b30 con todo, también la programación y el seguimiento. Quien lo abra con BIM30 ve lo mismo." },
       { q: "¿Puedo conectar BIM30 a Claude, ChatGPT u otra IA?", a: "Sí. En la pestaña IA pulse API para una IA, actívela y pulse Copiar la guía para la IA: lleva un token y todo lo que la IA necesita saber. Péguela en su chat (o use la línea de Claude Code) y la IA podrá dibujar los planos, crear el presupuesto, programarlo, escribir la documentación en Word y Excel y exportar. La API solo escucha en su equipo; para ChatGPT en la web hace falta un túnel HTTPS. Revoque el token cuando quiera." },
+      { q: "¿Puedo imprimir los planos?", a: "Sí. En la pestaña Plano pulse Láminas PDF: todos los planos de la obra salen en láminas A3 apaisadas en un solo PDF vectorial, cada uno a la mayor escala normal que cabe (1:50, 1:75, 1:100…), con su cajetín y su barra de escala. Desde la API también se sacan en PNG, y con una partida la lámina resalta en naranja lo que la mide." },
+      { q: "¿Hay una obra de ejemplo completa?", a: "Sí, en dmarlonstudio.com/ejemplos: una casa de dos plantas con diez planos, la vista 3D, el presupuesto medido desde los planos (cada partida con su lámina resaltada), la programación, la memoria en Word y todo para descargar en una carpeta, con la obra .b30 para abrir en BIM30. Se hizo entera con la API de la app." },
       { q: "¿Puedo traer partidas de una base de precios?", a: "Sí. En la pestaña Base de precios abra la base (un BC3, una obra .b30 o un Excel), busque la partida, vea su ficha con el precio, la mano de obra y el descompuesto, y pulse Copiar al presupuesto: entra en el capítulo que tenga a la vista con su descompuesto y su texto. También puede usar «Copiar BC3» en la web de una base y pegar la partida en un capítulo." },
       { q: "¿Puedo arrastrar partidas de la base al presupuesto?", a: "Sí. Pulse Base al lado (en Presupuesto o Vista): la base sale a la derecha del presupuesto. Arrastre una partida a un capítulo del árbol (entra al final), sobre otra partida (entra detrás) o a la tabla; un recurso, sobre una partida. El destino se marca mientras arrastra y Deshacer lo quita." },
       { q: "¿Qué dice la ficha de una partida en la base de precios?", a: "Su código, su descripción y su precio por unidad; las horas de mano de obra por unidad; lo que hace el oficio principal en una jornada de 8 horas (8 ÷ horas por unidad, por ejemplo 20 m³/jornada con 0,4 h/m³); y el descompuesto por grupos (mano de obra, equipo, materiales, otros) con sus subtotales y el coste directo." },
@@ -362,7 +364,7 @@ const es: Content = {
     macNote: "Apple Silicon e Intel · macOS 11 o posterior",
     winNote: "Windows 10 y 11 de 64 bits",
     manualTitle: "El manual completo",
-    manualText: "Cada pestaña, cada panel y cada formato, paso a paso y con capturas: 87 páginas.",
+    manualText: "Cada pestaña, cada panel y cada formato, paso a paso y con capturas: 89 páginas.",
     manualEs: "Manual en español (PDF)",
     manualEn: "Manual in English (PDF)",
   },
@@ -418,6 +420,7 @@ const es: Content = {
     lead: "BIM30 sale con una versión nueva cada vez que mejora algo. Aquí está lo que trae cada una, de la más reciente a la más antigua; la app y el manual de la descarga siempre son los de la última.",
     back: "Volver a BIM30",
     items: [
+      { version: "1.0.191", date: "10 dic 2026", text: "Láminas PDF: todos los planos en A3 con cajetín y barra de escala, en un solo PDF. Tejados a cuatro aguas en el CAD (PEND), medidos en verdadera magnitud. La ruta de la app, a la derecha de la barra de estado, se copia con un clic. Y una obra de ejemplo completa en dmarlonstudio.com/ejemplos: diez planos, presupuesto enlazado con ellos, programación y todo para descargar." },
       { version: "1.0.190", date: "10 dic 2026", text: "API para una IA: Claude, ChatGPT u otro asistente se conecta a la app con un token y dibuja los planos, crea el presupuesto, lo programa y escribe la documentación en Word y Excel. Copie la guía y péguela en el chat de su IA." },
       { version: "1.0.189", date: "10 dic 2026", text: "La base de precios al lado del presupuesto: muéstrela u ocúltela con un botón y arrastre sus partidas a cualquier capítulo del árbol (o detrás de otra partida), y sus recursos a una partida." },
       { version: "1.0.188", date: "10 dic 2026", text: "Nueva pestaña Base de precios: abra una obra o un BC3 como base de conceptos, busque, vea la ficha de cada partida (precio por unidad, mano de obra, rendimiento por jornada y descompuesto) y cópiela al presupuesto con un clic." },
@@ -599,7 +602,7 @@ const en: Content = {
       tag: "API for AI",
       title: "Claude, ChatGPT or another AI working on your project",
       text: "Turn on the API and copy the guide: paste it into your AI's chat and from there it draws the plans, builds the budget, schedules it and writes the documents in Word and Excel. Every change shows up in the app at once and undoes like your own.",
-      points: ["REST API and MCP server with 29 tools, on your computer only", "Tokens with a name, an expiry and read-only", "Claude Code, Claude Desktop, ChatGPT and others"],
+      points: ["REST API and MCP server with 31 tools, on your computer only", "Tokens with a name, an expiry and read-only", "Claude Code, Claude Desktop, ChatGPT and others"],
       image: "api",
       alt: "The AI tab with an item an assistant just added through the API",
     },
@@ -716,6 +719,8 @@ const en: Content = {
       { q: "Can I open my budgets from other programs?", a: "Yes, if you export them as BC3 (FIEBDC-3), the industry standard format, or as Excel. BIM30 recalculates everything from the resources with the same rounding, and the total comes out the same." },
       { q: "How do I share a project with my team?", a: "Save it: it is a single .b30 file with everything, the schedule and tracking included. Anyone who opens it with BIM30 sees the same." },
       { q: "Can I connect BIM30 to Claude, ChatGPT or another AI?", a: "Yes. On the AI tab click API for AI, turn it on and click Copy the guide for the AI: it carries a token and everything the AI needs to know. Paste it into its chat (or use the Claude Code line) and the AI can draw the plans, build the budget, schedule it, write the documents in Word and Excel and export. The API only listens on your computer; ChatGPT on the web needs an HTTPS tunnel. Revoke the token whenever you want." },
+      { q: "Can I print the drawings?", a: "Yes. On the Plan tab click PDF sheets: every plan in the project comes out on landscape A3 sheets in a single vector PDF, each at the largest standard scale that fits (1:50, 1:75, 1:100…), with its title block and scale bar. The API also exports them as PNG, and with an item the sheet shows what measures it in orange." },
+      { q: "Is there a complete sample project?", a: "Yes, at dmarlonstudio.com/en/examples: a two-storey house with ten drawings, the 3D view, the budget measured from the drawings (each item with its highlighted sheet), the schedule, the project description in Word and everything to download in one folder, with the .b30 project to open in BIM30. It was built entirely through the app's API." },
       { q: "Can I bring in items from a price database?", a: "Yes. On the Price database tab open the database (a BC3 file, a .b30 project or an Excel workbook), find the item, see its card with the price, the labor and the breakdown, and click Copy to budget: it goes into the chapter you are looking at with its breakdown and its text. You can also use “Copiar BC3” on a database's website and paste the item into a chapter." },
       { q: "Can I drag items from the database into the budget?", a: "Yes. Click Database alongside (on Budget or View): the database shows on the right of the budget. Drag an item onto a chapter of the tree (it goes at the end), onto another item (it goes after it) or onto the table; a resource, onto an item. The target is highlighted while you drag and Undo removes it." },
       { q: "What does an item's card in the price database show?", a: "Its code, description and unit price; the labor hours per unit; what the main trade does in an 8-hour day (8 ÷ hours per unit, for example 20 m³/day with 0.4 h/m³); and the breakdown by group (labor, equipment, materials, others) with subtotals and the direct cost." },
@@ -744,7 +749,7 @@ const en: Content = {
     macNote: "Apple Silicon and Intel · macOS 11 or later",
     winNote: "64-bit Windows 10 and 11",
     manualTitle: "The full manual",
-    manualText: "Every tab, every panel and every format, step by step and with screenshots: 87 pages.",
+    manualText: "Every tab, every panel and every format, step by step and with screenshots: 89 pages.",
     manualEs: "Manual en español (PDF)",
     manualEn: "Manual in English (PDF)",
   },
@@ -800,6 +805,7 @@ const en: Content = {
     lead: "BIM30 gets a new version every time something improves. Here is what each one brings, newest first; the app and the manual you download are always the latest.",
     back: "Back to BIM30",
     items: [
+      { version: "1.0.191", date: "Dec 10, 2026", text: "PDF sheets: every plan on A3 with a title block and scale bar, in a single PDF. Hipped roofs in the CAD (PITCH), measured in true magnitude. The app's path, at the right of the status bar, copies with one click. And a complete sample project at dmarlonstudio.com/en/examples: ten drawings, a budget linked to them, a schedule and everything to download." },
       { version: "1.0.190", date: "Dec 10, 2026", text: "API for AI: Claude, ChatGPT or another assistant connects to the app with a token and draws the plans, builds the budget, schedules it and writes the documents in Word and Excel. Copy the guide and paste it into your AI's chat." },
       { version: "1.0.189", date: "Dec 10, 2026", text: "The price database alongside the budget: show or hide it with one button and drag its items onto any chapter of the tree (or after another item), and its resources onto an item." },
       { version: "1.0.188", date: "Dec 10, 2026", text: "New Price database tab: open a project or a BC3 file as a concept database, search it, see each item's card (unit price, labor, output per day and breakdown) and copy it into the budget with one click." },
