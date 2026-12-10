@@ -1,3 +1,4 @@
+import { SiteHeader } from "@/components/site-header";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { ArrowLeft, ArrowRight, Check, FileText } from "lucide-react";
@@ -51,8 +52,10 @@ export function LicensePage({ lang }: { lang: Lang }) {
   const t = CONTENT[lang].license;
   const p = t.page;
   return (
+    <>
+      <SiteHeader lang={lang} alt={LICENSE_PAGE} />
     <main className="bg-white">
-      <section className="bg-night pt-16 pb-14 text-white">
+      <section className="bg-night pt-6 pb-14 text-white">
         <div className="mx-auto max-w-3xl px-5">
           <a href={HOME[lang]} className="inline-flex items-center gap-2 text-sm text-white/70 hover:text-white">
             <ArrowLeft className="size-4" aria-hidden />
@@ -110,5 +113,6 @@ export function LicensePage({ lang }: { lang: Lang }) {
         </div>
       </section>
     </main>
+    </>
   );
 }

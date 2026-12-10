@@ -1,3 +1,4 @@
+import { SiteHeader } from "@/components/site-header";
 import { ArrowLeft, BookOpen } from "lucide-react";
 import type { Metadata } from "next";
 import { CONTENT, HOME, NEWS_PAGE, manualPdf, type Lang } from "@/lib/content";
@@ -18,8 +19,10 @@ export function NewsPage({ lang }: { lang: Lang }) {
   const t = c.news;
   const other: Lang = lang === "es" ? "en" : "es";
   return (
+    <>
+      <SiteHeader lang={lang} alt={NEWS_PAGE} />
     <main className="bg-white">
-      <section className="bg-night pt-16 pb-14 text-white">
+      <section className="bg-night pt-6 pb-14 text-white">
         <div className="mx-auto max-w-4xl px-5">
           <div className="flex items-center justify-between gap-4">
             <a href={HOME[lang]} className="inline-flex items-center gap-2 text-sm text-white/70 hover:text-white">
@@ -61,5 +64,6 @@ export function NewsPage({ lang }: { lang: Lang }) {
         </a>
       </section>
     </main>
+    </>
   );
 }

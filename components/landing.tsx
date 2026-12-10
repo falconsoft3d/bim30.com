@@ -1,6 +1,7 @@
 import { ArrowRight, BookOpen, ChartGantt, Check, Copy, Database, Download, FileText, FolderTree, Layers, Lock, Percent, Ruler } from "lucide-react";
 import type { ComponentType } from "react";
 import { OsIcon } from "@/components/os-icon";
+import { Logo, SiteHeader } from "@/components/site-header";
 import { Screens } from "@/components/screens";
 import { EXAMPLES_PAGE, EXAMPLES_TEXT } from "@/lib/examples";
 import { CONTENT, DOWNLOADS, HOME, LICENSE_CONTACT, LICENSE_PAGE, NEWS_PAGE, FAQ_PAGE, manualPdf, shot, type Lang } from "@/lib/content";
@@ -22,15 +23,6 @@ function Tag({ children, light = false }: { children: React.ReactNode; light?: b
   );
 }
 
-function Logo({ light = false }: { light?: boolean }) {
-  return (
-    <span className="flex items-center gap-2.5">
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src="/bim30.png" alt="" width={36} height={36} className="size-9" />
-      <span className={`text-xl font-bold tracking-tight ${light ? "text-white" : "text-ink"}`}>BIM30</span>
-    </span>
-  );
-}
 
 function DownloadButton({ os, label, primary = false }: { os: "macos" | "windows"; label: string; primary?: boolean }) {
   return (
@@ -52,53 +44,9 @@ function DownloadButton({ os, label, primary = false }: { os: "macos" | "windows
 export function Landing({ lang }: { lang: Lang }) {
   const t = CONTENT[lang];
   const other: Lang = lang === "es" ? "en" : "es";
-  const nav = [
-    ["#funciones", t.nav.features],
-    ["#programacion", t.nav.schedule],
-    ["#formatos", t.nav.formats],
-    ["#capturas", t.nav.screens],
-    ["#licencia", t.nav.license],
-  ];
   return (
     <>
-      {/* Cabecera */}
-      <header className="absolute inset-x-0 top-0 z-20">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-5 py-5">
-          <a href={HOME[lang]} aria-label="BIM30">
-            <Logo light />
-          </a>
-          <nav className="hidden items-center gap-7 text-sm font-medium text-white/80 lg:flex">
-            {nav.map(([href, label]) => (
-              <a key={href} href={href} className="transition-colors hover:text-white">
-                {label}
-              </a>
-            ))}
-            <a href={EXAMPLES_PAGE[lang]} className="transition-colors hover:text-white">
-              {EXAMPLES_TEXT[lang].nav}
-            </a>
-            <a href={FAQ_PAGE[lang]} className="transition-colors hover:text-white">
-              {t.nav.faq}
-            </a>
-            <a href={NEWS_PAGE[lang]} className="transition-colors hover:text-white">
-              {t.nav.news}
-            </a>
-            <a href={manualPdf(lang)} className="transition-colors hover:text-white">
-              {t.nav.manual}
-            </a>
-          </nav>
-          <div className="flex items-center gap-3">
-            <a href={HOME[other]} hrefLang={other} className="text-sm font-medium text-white/80 hover:text-white">
-              {t.footer.lang}
-            </a>
-            <a
-              href="#descargar"
-              className="hidden rounded-lg bg-amber px-4 py-2 text-sm font-semibold text-night transition-colors hover:bg-yellow-300 sm:inline-flex"
-            >
-              {t.nav.download}
-            </a>
-          </div>
-        </div>
-      </header>
+      <SiteHeader lang={lang} alt={HOME} overlay />
 
       <main>
         {/* Héroe */}

@@ -1,3 +1,4 @@
+import { SiteHeader } from "@/components/site-header";
 import { ArrowLeft, BookOpen } from "lucide-react";
 import type { Metadata } from "next";
 import { CONTENT, FAQ_PAGE, HOME, manualPdf, type Lang } from "@/lib/content";
@@ -24,9 +25,11 @@ export function FaqPage({ lang }: { lang: Lang }) {
     mainEntity: t.items.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
   };
   return (
+    <>
+      <SiteHeader lang={lang} alt={FAQ_PAGE} />
     <main className="bg-white">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
-      <section className="bg-night pt-16 pb-14 text-white">
+      <section className="bg-night pt-6 pb-14 text-white">
         <div className="mx-auto max-w-3xl px-5">
           <div className="flex items-center justify-between gap-4">
             <a href={HOME[lang]} className="inline-flex items-center gap-2 text-sm text-white/70 hover:text-white">
@@ -69,5 +72,6 @@ export function FaqPage({ lang }: { lang: Lang }) {
         </div>
       </section>
     </main>
+    </>
   );
 }

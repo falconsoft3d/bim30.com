@@ -29,3 +29,39 @@ body {
     linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
   background-size: 32px 32px;
 }
+
+/* Las diapositivas de las obras de ejemplo: A4 apaisado, una por página. */
+@page slides {
+  size: A4 landscape;
+  margin: 0;
+}
+@media print {
+  body {
+    background: #ffffff;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .print-hide {
+    display: none;
+  }
+  .example-deck {
+    overflow: visible;
+    min-height: 0;
+    background: #ffffff;
+  }
+  .example-slide {
+    page: slides;
+    break-after: page;
+    width: 297mm;
+    max-width: none;
+    height: 210mm;
+    aspect-ratio: auto;
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
+    background: #ffffff;
+  }
+  .example-slide:last-child {
+    break-after: auto;
+  }
+}
