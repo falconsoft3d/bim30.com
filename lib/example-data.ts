@@ -5,11 +5,28 @@
  * y los datos que enseña la página, en content/examples/<slug>.json (scripts/examples/publish_example.py).
  */
 import casa from "./examples/casa-mediterranea.json";
+import nave from "./examples/nave-industrial.json";
 import type { Lang } from "@/lib/content";
 
 type Alternates = Record<Lang, string>;
 
-export type ExampleData = (typeof casa)["es"];
+type Base = (typeof casa)["es"];
+type CalcSummary = { bars: number; nodes: number; n_max: number; n_min: number; v_max: number; m_max: number; deflection_max_mm: number; steel_ratio_max?: number };
+/** El cálculo de la estructura (pestaña Estructura, por la API): combinaciones, barras por sección y las láminas de los diagramas. */
+export type Analysis = {
+  combos: { id: string; name: string; formula: string; classification: string; summary: CalcSummary }[];
+  groups: { name: string; section: string; ratio: number; combo: string; n_max: number; n_min: number; m_max: number }[];
+  deflection_limit_mm: number;
+  loads: { g: number; s: number; w: number; bay: number };
+  reactions: { at: number[]; rx: number; ry: number; rm?: number }[];
+  sheets: number[];
+};
+export type ExampleData = Omit<Base, "rooms" | "built"> & {
+  rooms?: Base["rooms"] | null;
+  built: { ground: number; upper?: number };
+  areas?: (string | number)[][] | null;
+  analysis?: Analysis | null;
+};
 
 type ExampleText = {
   /** Una línea, para la lista y las metas. */
@@ -22,10 +39,20 @@ type ExampleText = {
   facts: string[];
   /** El texto para el render con IA. */
   renderNote: string;
+  /** Qué es la obra, para la diapositiva de las superficies («La casa»). */
+  what: string;
+  /** El presupuesto: de dónde salen las mediciones. */
+  budgetText: string;
+  /** Cómo se hizo: el guion y sus llamadas. */
+  how: string;
+  /** El texto de la sección del cálculo (si la obra lo tiene). */
+  analysisText?: string;
 };
 
 export type Example = {
   slug: string;
+  /** El guion de scripts/examples que construye la obra. */
+  script: string;
   data: Record<Lang, ExampleData>;
   text: Record<Lang, ExampleText>;
   /** La partida medida en los planos que se enseña primero (y en la presentación). */
@@ -35,6 +62,7 @@ export type Example = {
 export const EXAMPLES: Example[] = [
   {
     slug: casa.slug,
+    script: "casa_mediterranea.py",
     data: { es: casa.es, en: casa.en },
     featuredItem: "04.001",
     text: {
@@ -47,6 +75,9 @@ export const EXAMPLES: Example[] = [
         facts: ["2 plantas", "3 dormitorios", "3 baños", "Porche, terraza y galería de servicio"],
         renderNote:
           "La vista 3D sale del modelo de la obra, sin retocar. Con una clave de OpenAI o de Google Gemini, la app la convierte en una foto realista (Plano › Render con IA, o POST /api/v1/render).",
+        what: "La casa",
+        budgetText: "Las partidas se miden desde los planos: los muros, los suelos, las puertas y las ventanas, con su vínculo al plano.",
+        how: "Un guion en Python escribe las llamadas a la API de la app (unas 290) y la app las hace una tras otra: crea la obra, dibuja los once planos, crea los capítulos, las partidas y sus recursos, mide desde los planos, programa la obra, la guarda y exporta todo. Una IA conectada a la app puede hacer lo mismo con las mismas llamadas.",
       },
       en: {
         summary: "Two-storey house with three bedrooms and three bathrooms: ten drawings, 3D view, budget, schedule and project description.",
@@ -57,6 +88,47 @@ export const EXAMPLES: Example[] = [
         facts: ["2 storeys", "3 bedrooms", "3 bathrooms", "Porch, terrace and service yard"],
         renderNote:
           "The 3D view comes straight from the project's model. With an OpenAI or Google Gemini key, the app turns it into a realistic photo (Plan › Render with AI, or POST /api/v1/render).",
+        what: "The house",
+        budgetText: "The items are measured from the drawings: walls, floors, doors and windows, each linked to its plan.",
+        how: "A Python script writes the calls to the app's API (about 290) and the app makes them one after another: it creates the project, draws the eleven plans, creates the chapters, the items and their resources, measures from the plans, schedules the work, saves it and exports everything. An AI connected to the app can do the same with the same calls.",
+      },
+    },
+  },
+  {
+    slug: nave.slug,
+    script: "nave_industrial.py",
+    data: { es: nave.es as unknown as ExampleData, en: nave.en as unknown as ExampleData },
+    featuredItem: "03.001",
+    text: {
+      es: {
+        summary: "Nave de 20 × 36 m con pórticos de cerchas Pratt: diez planos, el cálculo de la estructura (axiles, cortantes y flectores), presupuesto, programación y memoria.",
+        intro:
+          "Una nave industrial diáfana de 720 m² con siete pórticos de acero de cerchas Pratt, cerramiento y cubierta de panel sándwich y solera de hormigón. Toda la obra se ha hecho con BIM30 por su API: los planos, el cálculo del pórtico tipo con sus cargas y combinaciones (los diagramas de axiles, cortantes y flectores salen como láminas), el modelo 3D, el presupuesto medido desde los planos, la programación y la memoria de cálculo.",
+        source:
+          "La nave se ha diseñado para este ejemplo a partir de una imagen de referencia de una nave con cerchas Pratt: los planos, el cálculo, el presupuesto y la programación son propios. El cálculo es un predimensionado.",
+        facts: ["720 m²", "7 pórticos cada 6 m", "Cercha Pratt de 20 m", "Acero S275", "Cálculo por la API"],
+        renderNote:
+          "La vista 3D sale del modelo de la obra: el panel sándwich de fachada y la cubierta a dos aguas, con la puerta seccional y las ventanas. Con una clave de OpenAI o de Google Gemini, la app la convierte en una foto realista.",
+        what: "La nave",
+        budgetText: "Las partidas se miden desde los planos: el acero, por la longitud de las barras de cada sección en el pórtico tipo por su peso y por los siete pórticos; la cubierta, en verdadera magnitud; las fachadas, sin sus huecos; las zapatas y vigas de atado, por su volumen.",
+        how: "Un guion en Python escribe las llamadas a la API de la app (unas 300) y la app las hace una tras otra: dibuja los planos, dibuja las barras del pórtico en capas con su sección, pone los apoyos y las cargas de cada combinación, calcula, dibuja los diagramas como láminas, crea el presupuesto midiendo desde los planos, programa la obra, la guarda, exporta todo y escribe la memoria con los resultados del cálculo.",
+        analysisText:
+          "El pórtico tipo se calcula con la pestaña Estructura de la app (método de la rigidez, primer orden): pilares HEB 240 empotrados, cercha Pratt de angulares dobles con los nudos articulados, las correas cargando en los nudos. Tres combinaciones de estado límite último y una de servicio, todas puestas y calculadas por la API.",
+      },
+      en: {
+        summary: "20 × 36 m shed with Pratt truss frames: ten drawings, the structural analysis (axial, shear and bending), budget, schedule and report.",
+        intro:
+          "An open-plan 720 m² industrial shed with seven steel frames with Pratt trusses, sandwich panel walls and roof and a concrete slab. The whole project was made with BIM30 through its API: the drawings, the analysis of the typical frame with its loads and combinations (the axial, shear and bending diagrams come out as sheets), the 3D model, the budget measured from the drawings, the schedule and the calculation report.",
+        source:
+          "The shed was designed for this example from a reference image of a shed with Pratt trusses: the drawings, analysis, budget and schedule are our own. The analysis is a preliminary design.",
+        facts: ["720 m²", "7 frames every 6 m", "20 m Pratt truss", "S275 steel", "Analysed through the API"],
+        renderNote:
+          "The 3D view comes from the project's model: the wall sandwich panels and the gabled roof, with the sectional door and the windows. With an OpenAI or Google Gemini key, the app turns it into a realistic photo.",
+        what: "The shed",
+        budgetText: "The items are measured from the drawings: the steel, from the length of each section's bars in the typical frame times its weight and the seven frames; the roof, in true area; the walls, less their openings; footings and tie beams, by volume.",
+        how: "A Python script writes the calls to the app's API (about 300) and the app makes them one after another: it draws the plans, draws the frame's bars on layers named after their section, sets the supports and loads of each combination, analyses it, draws the diagrams as sheets, builds the budget measuring from the plans, schedules the work, saves it, exports everything and writes the report with the analysis results.",
+        analysisText:
+          "The typical frame is analysed with the app's Structure tab (stiffness method, first order): HEB 240 columns fixed at the base, a Pratt truss of double angles with pinned joints, the purlins loading the nodes. Three ultimate limit state combinations and one serviceability one, all set and analysed through the API.",
       },
     },
   },
@@ -138,6 +210,21 @@ export const EXAMPLES_UI = {
       howText:
         "Un guion en Python escribe las llamadas a la API de la app (unas 290) y la app las hace una tras otra: crea la obra, dibuja los once planos, crea los capítulos, las partidas y sus recursos, mide desde los planos, programa la obra, la guarda y exporta todo. Una IA conectada a la app puede hacer lo mismo con las mismas llamadas.",
       script: "El guion, en GitHub",
+      analysis: "Cálculo de la estructura",
+      combos: "Combinaciones",
+      combo: "Combinación",
+      tension: "Tracción máx.",
+      compression: "Compresión máx.",
+      shear: "Cortante máx.",
+      moment: "Flector máx.",
+      deflection: "Flecha",
+      utilisation: "Aprovechamiento",
+      members: "Barras",
+      section: "Sección",
+      governing: "Manda",
+      allowable: "admisible",
+      diagrams: "Los diagramas, dibujados por la app",
+      loadsLine: "Cargas: permanente {g} kN/m², nieve {s} kN/m², viento {w} kN/m²; pórticos cada {bay} m.",
       apiManual: "La API en el manual",
     },
     slides: {
@@ -211,6 +298,21 @@ export const EXAMPLES_UI = {
       howText:
         "A Python script writes the calls to the app's API (about 290) and the app makes them one after another: it creates the project, draws the eleven plans, creates the chapters, the items and their resources, measures from the plans, schedules the work, saves it and exports everything. An AI connected to the app can do the same with the same calls.",
       script: "The script, on GitHub",
+      analysis: "Structural analysis",
+      combos: "Combinations",
+      combo: "Combination",
+      tension: "Max. tension",
+      compression: "Max. compression",
+      shear: "Max. shear",
+      moment: "Max. moment",
+      deflection: "Deflection",
+      utilisation: "Utilisation",
+      members: "Members",
+      section: "Section",
+      governing: "Governing",
+      allowable: "allowable",
+      diagrams: "The diagrams, drawn by the app",
+      loadsLine: "Loads: permanent {g} kN/m², snow {s} kN/m², wind {w} kN/m²; frames every {bay} m.",
       apiManual: "The API in the manual",
     },
     slides: {

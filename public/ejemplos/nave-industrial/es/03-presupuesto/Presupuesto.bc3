@@ -1,0 +1,138 @@
+~V||FIEBDC-3/2020\10122026|DMarlon Studio|Nave industrial con cerchas Pratt\|ANSI||2||||
+~K|\2\2\3\2\2\2\2\EUR\|0\13\6\0\21\|
+~X||MARGEN\Margen comercial\%\NATURALEZA\Naturaleza del recurso\\IFC\Identificador BIM (IFC)\\|
+~C|OBRA##||Nave industrial con cerchas Pratt|194496.87|10122026|0|
+~D|OBRA##|01#\1\1\02#\1\1\03#\1\1\04#\1\1\05#\1\1\06#\1\1\07#\1\1\08#\1\1\09#\1\1\|
+~X|OBRA##|MARGEN\15\|
+~C|01#||Movimiento de tierras|1500.4|10122026|0|
+~D|01#|01.001\1\1092\01.002\1\49.672\|
+~C|02#||Cimentación|11901.32|10122026|0|
+~D|02#|02.001\1\85.84\02.002\1\36.936\02.003\1\12.736\02.004\1\20\|
+~C|03#||Estructura metálica|60913.56|10122026|0|
+~D|03#|03.001\1\16413.615484\03.002\1\1336.2\03.003\1\4249.26\03.004\1\230.439144\|
+~C|04#||Cubierta|32556.44|10122026|0|
+~D|04#|04.001\1\721.721\04.002\1\36\04.003\1\73.2\04.004\1\48\|
+~C|05#||Cerramientos|36549.42|10122026|0|
+~D|05#|05.001\1\866.1\|
+~C|06#||Solera|27639.68|10122026|0|
+~D|06#|06.001\1\720\06.002\1\720\06.003\1\208\|
+~C|07#||Carpintería|9597.5|10122026|0|
+~D|07#|07.001\1\1\07.002\1\2\07.003\1\12\|
+~C|08#||Instalaciones|12206.55|10122026|0|
+~D|08#|08.001\1\19\08.002\1\1\08.003\1\110.085\08.004\1\4\|
+~C|09#||Gestión de residuos y seguridad|1632|10122026|0|
+~D|09#|09.001\1\1\09.002\1\1\|
+~C|01.001|m2|Desbroce y limpieza del terreno|0.88|10122026|0|
+~D|01.001|MO.PEO\1\0.015\EQ.RET\1\0.012\|
+~C|MO.PEO|h|Peón ordinario|19.8|10122026|1|
+~C|EQ.RET|h|Retroexcavadora mixta|48|10122026|2|
+~C|01.002|m3|Excavación de pozos y zanjas de cimentación|10.86|10122026|0|
+~D|01.002|MO.PEO\1\0.2\EQ.RET\1\0.1\EQ.CAM\1\0.05\|
+~C|EQ.CAM|h|Camión basculante 14 t|42|10122026|2|
+~C|02.001|m2|Hormigón de limpieza HL-150, 10 cm|10.41|10122026|0|
+~D|02.001|MO.OF1\1\0.05\MO.PEO\1\0.05\MT.HL15\1\0.105\|
+~C|MO.OF1|h|Oficial 1ª de construcción|24.5|10122026|1|
+~C|MT.HL15|m3|Hormigón de limpieza HL-150|78|10122026|3|
+~C|02.002|m3|Zapata aislada de hormigón armado HA-25|169.86|10122026|0|
+~D|02.002|MO.OF1\1\0.6\MO.PEO\1\0.6\MT.HA25\1\1.05\MT.ACE\1\40\EQ.VIB\1\0.3\%MA\1\0.02\|
+~C|MT.HA25|m3|Hormigón HA-25/B/20/IIa|92|10122026|3|
+~C|MT.ACE|kg|Acero corrugado B500S|1.05|10122026|3|
+~C|EQ.VIB|h|Vibrador de aguja|4.5|10122026|2|
+~C|%MA|%|Medios auxiliares|0|10122026|0|
+~C|02.003|m3|Viga de atado de hormigón armado HA-25, 40 × 40|231.61|10122026|0|
+~D|02.003|MO.OF1\1\0.9\MO.PEO\1\0.9\MT.HA25\1\1.05\MT.ACE\1\85\EQ.VIB\1\0.3\%MA\1\0.02\|
+~C|02.004|ud|Placa de anclaje de acero S275 con pernos|89.2|10122026|0|
+~D|02.004|MO.MON\1\0.8\MT.PLA\1\1\|
+~C|MO.MON|h|Oficial montador de estructura metálica|26.5|10122026|1|
+~C|MT.PLA|ud|Placa de anclaje con pernos|68|10122026|3|
+~C|03.001|kg|Acero S275JR en pórticos (pilares HEB y cerchas de angulares), montado|2.89|10122026|0|
+~D|03.001|MO.MON\1\0.022\MO.AYM\1\0.022\MT.S275\1\1.05\EQ.GRU\1\0.004\%MA\1\0.02\|
+~C|MO.AYM|h|Ayudante montador|22|10122026|1|
+~C|MT.S275|kg|Acero S275JR en perfiles, con imprimación|1.32|10122026|3|
+~C|EQ.GRU|h|Grúa autopropulsada 40 t|95|10122026|2|
+~C|03.002|kg|Acero S275JR en pilares de hastial IPE 220|2.65|10122026|0|
+~D|03.002|MO.MON\1\0.02\MO.AYM\1\0.02\MT.S275\1\1.05\EQ.GRU\1\0.003\|
+~C|03.003|kg|Correas de cubierta IPE 140|2.19|10122026|0|
+~D|03.003|MO.MON\1\0.015\MO.AYM\1\0.015\MT.S275\1\1.05\EQ.PLA\1\0.004\|
+~C|EQ.PLA|h|Plataforma elevadora de tijera 12 m|18|10122026|2|
+~C|03.004|kg|Arriostramiento de cubierta con redondo Ø20 y tensores|2.74|10122026|0|
+~D|03.004|MO.MON\1\0.04\MT.RED\1\1.05\|
+~C|MT.RED|kg|Redondo de acero S275 con tensores|1.6|10122026|3|
+~C|04.001|m2|Cubierta de panel sándwich de 40 mm|38.51|10122026|0|
+~D|04.001|MO.MON\1\0.18\MO.AYM\1\0.18\MT.PSC\1\1.05\EQ.PLA\1\0.05\|
+~C|MT.PSC|m2|Panel sándwich de cubierta 40 mm|27.5|10122026|3|
+~C|04.002|m2|Lucernario de policarbonato celular 16 mm|48|10122026|0|
+~D|04.002|MO.MON\1\0.4\MT.POL\1\1.1\|
+~C|MT.POL|m2|Placa de policarbonato celular 16 mm|34|10122026|3|
+~C|04.003|m|Canalón de chapa prelacada|30.53|10122026|0|
+~D|04.003|MO.MON\1\0.3\MT.CAN\1\1.05\|
+~C|MT.CAN|m|Canalón de chapa prelacada|21.5|10122026|3|
+~C|04.004|m|Bajante de PVC Ø110|16.67|10122026|0|
+~D|04.004|MO.FON\1\0.25\MT.BAJ\1\1.05\|
+~C|MO.FON|h|Oficial fontanero|25.5|10122026|1|
+~C|MT.BAJ|m|Bajante de PVC Ø110|9.8|10122026|3|
+~C|05.001|m2|Cerramiento de panel sándwich de fachada de 40 mm|42.2|10122026|0|
+~D|05.001|MO.MON\1\0.22\MO.AYM\1\0.22\MT.PSF\1\1.05\EQ.PLA\1\0.06\|
+~C|MT.PSF|m2|Panel sándwich de fachada 40 mm|29|10122026|3|
+~C|06.001|m2|Encachado de grava 40/80 de 20 cm|6.31|10122026|0|
+~D|06.001|MO.PEO\1\0.05\EQ.RET\1\0.01\MT.GRA\1\0.22\|
+~C|MT.GRA|m3|Grava 40/80|22|10122026|3|
+~C|06.002|m2|Solera de hormigón HA-25 de 20 cm con fibras, fratasada|31.31|10122026|0|
+~D|06.002|MO.OF1\1\0.12\MO.PEO\1\0.12\MT.HA25\1\0.21\MT.FIB\1\0.9\EQ.FRA\1\0.05\%MA\1\0.02\|
+~C|MT.FIB|kg|Fibras de polipropileno|6.2|10122026|3|
+~C|EQ.FRA|h|Fratasadora mecánica|9.5|10122026|2|
+~C|06.003|m|Corte y sellado de juntas de retracción|2.66|10122026|0|
+~D|06.003|MO.OF1\1\0.06\MO.PEO\1\0.06\|
+~C|07.001|ud|Puerta seccional industrial motorizada de 4,5 × 5 m|4968|10122026|0|
+~D|07.001|MO.MON\1\12\MT.PSE\1\1\|
+~C|MT.PSE|ud|Puerta seccional industrial motorizada 4,5 × 5 m|4650|10122026|3|
+~C|07.002|ud|Puerta peatonal de acero con barra antipánico|486.25|10122026|0|
+~D|07.002|MO.MON\1\2.5\MT.PPE\1\1\|
+~C|MT.PPE|ud|Puerta peatonal de acero con barra antipánico|420|10122026|3|
+~C|07.003|ud|Ventana fija de aluminio con policarbonato de 3 × 1 m|304.75|10122026|0|
+~D|07.003|MO.MON\1\1.5\MT.VEN\1\1\|
+~C|MT.VEN|ud|Ventana fija de aluminio con policarbonato 3 × 1 m|265|10122026|3|
+~C|08.001|ud|Luminaria LED industrial de 150 W a 7 m|187.6|10122026|0|
+~D|08.001|MO.ELE\1\1.2\MT.LUM\1\1\EQ.PLA\1\0.5\|
+~C|MO.ELE|h|Oficial electricista|25.5|10122026|1|
+~C|MT.LUM|ud|Luminaria LED industrial 150 W|148|10122026|3|
+~C|08.002|ud|Instalación eléctrica de la nave: cuadro, líneas y tomas|4828|10122026|0|
+~D|08.002|MO.ELE\1\56\MT.ELE\1\1\|
+~C|MT.ELE|ud|Cuadro, líneas y tomas de la nave|3400|10122026|3|
+~C|08.003|m|Red de pluviales enterrada de PVC Ø160 con arquetas|32.36|10122026|0|
+~D|08.003|MO.FON\1\0.3\MO.PEO\1\0.3\EQ.RET\1\0.03\MT.PVC\1\1.05\|
+~C|MT.PVC|m|Tubo de PVC Ø160 y arquetas|16.5|10122026|3|
+~C|08.004|ud|Extintor de polvo ABC de 6 kg con su señal|62.95|10122026|0|
+~D|08.004|MO.PEO\1\0.25\MT.EXT\1\1\|
+~C|MT.EXT|ud|Extintor de polvo ABC 6 kg con señal|58|10122026|3|
+~C|09.001|ud|Gestión de residuos de construcción|568.8|10122026|0|
+~D|09.001|MO.PEO\1\16\EQ.CAM\1\6\|
+~C|09.002|ud|Seguridad y salud en la obra|1063.2|10122026|0|
+~D|09.002|MO.OF1\1\24\MO.PEO\1\24\|
+~M|01#\01.001||1092|\Huella de la nave y un margen de 3 m\1\26\42\\|
+~M|01#\01.002||49.672|\Zapatas Z1 y Z2 (plano 05)\36.936\\\\\Vigas de atado (plano 05)\12.736\\\\|
+~M|02#\02.001||85.84|\Fondo de las zapatas (plano 05)\54\\\\\Fondo de las vigas de atado (plano 05)\31.84\\\\|
+~M|02#\02.002||36.936|\Zapatas Z1 y Z2 (plano 05)\36.936\\\\|
+~M|02#\02.003||12.736|\Vigas de atado (plano 05)\12.736\\\\|
+~M|02#\02.004||20|\Pilares y pilares de hastial (plano 05)\20\\\\|
+~M|03#\03.001||16413.615484|\Pilares HEB240: longitud × 83,20 kg/m × 7 pórticos (plano 04)\16\582.4\\\\Cordón superior 2L80x8: longitud × 19,26 kg/m × 7 pórticos (plano 04)\20.0998\134.82\\\\Cordón inferior 2L70x7: longitud × 14,76 kg/m × 7 pórticos (plano 04)\20\103.32\\\\Diagonales 2L60x6: longitud × 10,84 kg/m × 7 pórticos (plano 04)\22.9096\75.88\\\\Montantes 2L50x5: longitud × 7,54 kg/m × 7 pórticos (plano 04)\11\52.78\\\|
+~M|03#\03.002||1336.2|\6 pilares de hastial de 8,5 m × 26,2 kg/m\6\8.5\26.2\\|
+~M|03#\03.003||4249.26|\Correas: longitud × 12,90 kg/m (plano 02)\329.4\12.9\\\|
+~M|03#\03.004||230.439144|\Cruces de San Andrés: longitud × 2,47 kg/m (plano 02)\93.2952\2.47\\\|
+~M|04#\04.001||721.721|\Faldones en verdadera magnitud (plano 02)\757.721\\\\\A deducir: lucernarios (plano 02)\36\-1\\\|
+~M|04#\04.002||36|\Lucernarios (plano 02)\36\\\\|
+~M|04#\04.003||73.2|\Canalones (plano 02)\73.2\\\\|
+~M|04#\04.004||48|\Bajantes (plano 02) × 8 m\6\8\\\|
+~M|05#\05.001||866.1|\Fachadas hasta 8 m, sin huecos (plano 01)\846.1\\\\\Piñones de los dos hastiales\2\20\0.5\\|
+~M|06#\06.001||720|\Superficie de la nave (plano 01)\720\\\\|
+~M|06#\06.002||720|\Superficie de la nave (plano 01)\720\\\\|
+~M|06#\06.003||208|\Juntas de la solera (plano 01)\208\\\\|
+~M|07#\07.001||1|\Fachada principal (plano 01)\1\\\\|
+~M|07#\07.002||2|\Entrada y salida de emergencia (plano 01)\2\\\\|
+~M|07#\07.003||12|\Ventanas de las fachadas laterales (plano 01)\12\\\\|
+~M|08#\08.001||19|\Luminarias (plano 01)\19\\\\|
+~M|08#\08.002||1|\Toda la nave\1\\\\|
+~M|08#\08.003||110.085|\Red de pluviales (plano 05)\110.085\\\\|
+~M|08#\08.004||4|\Junto a las puertas y en el centro de la nave\4\\\\|
+~M|09#\09.001||1|\Toda la obra\1\\\\|
+~M|09#\09.002||1|\Toda la obra\1\\\\|

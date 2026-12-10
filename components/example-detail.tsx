@@ -22,7 +22,7 @@ import { EXAMPLES_PAGE } from "@/lib/examples";
 const SCRIPT_URL = "https://github.com/falconsoft3d/dmarlonstudio.com/blob/main/scripts/examples";
 
 function builtArea(d: ExampleData) {
-  return d.built.ground + d.built.upper;
+  return d.built.ground + (d.built.upper ?? 0);
 }
 
 /** Las cifras de la obra, en una fila. */
@@ -157,6 +157,19 @@ function Chapters({ lang, d, u }: { lang: Lang; d: ExampleData; u: ExamplesUi })
 
 function Rooms({ lang, d, u }: { lang: Lang; d: ExampleData; u: ExamplesUi }) {
   const s = u.sections;
+  if (!d.rooms)
+    return (
+      <ul className="max-w-xl divide-y divide-line/60 text-sm">
+        {(d.areas ?? []).map((r) => (
+          <li key={String(r[0])} className="flex justify-between py-1.5">
+            <span>{String(r[0])}</span>
+            <span className="tabular-nums text-muted">
+              {num(lang, Number(r[1]))} {s.area}
+            </span>
+          </li>
+        ))}
+      </ul>
+    );
   const groups: [string, [string, number][]][] = [
     [s.ground, d.rooms.ground.map((r) => [String(r[0]), Number(r[1])])],
     [s.upper, d.rooms.upper.map((r) => [String(r[0]), Number(r[1])])],
@@ -179,6 +192,91 @@ function Rooms({ lang, d, u }: { lang: Lang; d: ExampleData; u: ExamplesUi }) {
           </ul>
         </div>
       ))}
+    </div>
+  );
+}
+
+const pc = (lang: Lang, v: number) => `${num(lang, 100 * v, 0)} %`;
+
+/** El cálculo: las combinaciones con sus esfuerzos máximos y las barras por sección con su aprovechamiento. */
+function AnalysisTables({ lang, a, u, compact = false }: { lang: Lang; a: NonNullable<ExampleData["analysis"]>; u: ExamplesUi; compact?: boolean }) {
+  const s = u.sections;
+  const nm = Object.fromEntries(a.combos.map((c) => [c.id, c.name]));
+  const th = "py-1.5 pr-3 text-left font-medium text-muted";
+  const td = "py-1.5 pr-3 tabular-nums";
+  return (
+    <div className={compact ? "grid gap-4 md:grid-cols-2" : "space-y-8"}>
+      <div className="overflow-x-auto">
+        <p className="mb-2 text-xs font-medium tracking-wide text-muted uppercase">{s.combos}</p>
+        <table className="w-full text-sm">
+          <thead className="border-b border-line">
+            <tr>
+              <th className={th}>{s.combo}</th>
+              {!compact && <th className={th}>{s.tension}</th>}
+              <th className={th}>{s.compression}</th>
+              {!compact && <th className={th}>{s.shear}</th>}
+              <th className={th}>{s.moment}</th>
+              <th className={th}>{s.deflection}</th>
+              <th className={th}>{s.utilisation}</th>
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-line/60">
+            {a.combos.map((c) => (
+              <tr key={c.id}>
+                <td className="py-1.5 pr-3">
+                  {c.name}
+                  <span className="block text-xs text-muted">{c.formula}</span>
+                </td>
+                {!compact && <td className={td}>{num(lang, c.summary.n_max, 1)} kN</td>}
+                <td className={td}>{num(lang, c.summary.n_min, 1)} kN</td>
+                {!compact && <td className={td}>{num(lang, c.summary.v_max, 1)} kN</td>}
+                <td className={td}>{num(lang, c.summary.m_max, 1)} kN·m</td>
+                <td className={td}>
+                  {num(lang, c.summary.deflection_max_mm, 1)} mm
+                </td>
+                <td className={td}>{pc(lang, c.summary.steel_ratio_max ?? 0)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p className="mt-2 text-xs text-muted">
+          {s.deflection} {s.allowable}: L/300 = {num(lang, a.deflection_limit_mm, 1)} mm · {a.combos[0]?.classification}
+        </p>
+      </div>
+      <div className="overflow-x-auto">
+        <p className="mb-2 text-xs font-medium tracking-wide text-muted uppercase">{s.members}</p>
+        <table className="w-full text-sm">
+          <thead className="border-b border-line">
+            <tr>
+              <th className={th}>{s.members}</th>
+              <th className={th}>{s.section}</th>
+              {!compact && <th className={th}>{s.tension}</th>}
+              {!compact && <th className={th}>{s.compression}</th>}
+              <th className={th}>{s.utilisation}</th>
+              <th className={th}>{s.governing}</th>
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-line/60">
+            {a.groups.map((g) => (
+              <tr key={g.section}>
+                <td className="py-1.5 pr-3">{g.name}</td>
+                <td className="py-1.5 pr-3 font-mono text-xs">{g.section}</td>
+                {!compact && <td className={td}>{num(lang, g.n_max, 1)} kN</td>}
+                {!compact && <td className={td}>{num(lang, g.n_min, 1)} kN</td>}
+                <td className={td}>
+                  <span className="inline-flex items-center gap-2">
+                    <span className="h-1.5 w-16 overflow-hidden rounded bg-soft ring-1 ring-line">
+                      <span className="block h-full bg-brand" style={{ width: `${Math.min(100, 100 * g.ratio)}%` }} />
+                    </span>
+                    {pc(lang, g.ratio)}
+                  </span>
+                </td>
+                <td className="py-1.5 pr-3 text-xs text-muted">{nm[g.combo] ?? "—"}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </div>
   );
 }
@@ -388,11 +486,34 @@ export function ExampleDetail({ lang, slug }: { lang: Lang; slug: string }) {
           <img src={f(d.view3d)} alt={`${s.view3d} · ${d.name}`} width={1536} height={1024} loading="lazy" className="h-auto w-full max-w-4xl rounded-xl border border-line" />
         </Section>
 
+        {d.analysis && (
+          <Section id="calculo" title={s.analysis} text={x.analysisText}>
+            <p className="-mt-3 mb-6 text-sm text-muted">
+              {s.loadsLine
+                .replace("{g}", num(lang, d.analysis.loads.g))
+                .replace("{s}", num(lang, d.analysis.loads.s))
+                .replace("{w}", num(lang, d.analysis.loads.w))
+                .replace("{bay}", num(lang, d.analysis.loads.bay))}
+            </p>
+            <AnalysisTables lang={lang} a={d.analysis} u={u} />
+            <p className="mt-10 mb-3 text-xs font-medium tracking-wide text-muted uppercase">{s.diagrams}</p>
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {d.analysis.sheets.map((i) => d.plans[i]).filter(Boolean).map((p) => (
+                <a key={p.png} href={f(p.png)} className="overflow-hidden rounded-lg border border-line bg-white">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={f(p.png)} alt={p.name} width={1984} height={1403} loading="lazy" className="h-auto w-full" />
+                  <span className="block border-t border-line px-3 py-2 text-sm">{p.name}</span>
+                </a>
+              ))}
+            </div>
+          </Section>
+        )}
+
         <Section id="superficies" title={s.rooms}>
           <Rooms lang={lang} d={d} u={u} />
         </Section>
 
-        <Section id="presupuesto" title={s.budget} text={s.budgetText}>
+        <Section id="presupuesto" title={s.budget} text={x.budgetText}>
           <div className="max-w-4xl">
             <Chapters lang={lang} d={d} u={u} />
           </div>
@@ -445,9 +566,9 @@ export function ExampleDetail({ lang, slug }: { lang: Lang; slug: string }) {
           </div>
         </Section>
 
-        <Section id="como-se-hizo" title={s.how} text={s.howText}>
+        <Section id="como-se-hizo" title={s.how} text={x.how}>
           <div className="flex flex-wrap gap-2">
-            <ButtonLink href={`${SCRIPT_URL}/casa_mediterranea.py`}>{s.script}</ButtonLink>
+            <ButtonLink href={`${SCRIPT_URL}/${e.script}`}>{s.script}</ButtonLink>
             <ButtonLink href={manualPdf(lang)}>{s.apiManual}</ButtonLink>
           </div>
         </Section>
@@ -491,7 +612,7 @@ export function ExamplePresentation({ lang, slug }: { lang: Lang; slug: string }
   const f = (p: string) => exampleFile(slug, lang, p);
   const pairs = [0, 2, 4, 6, 8].map((i) => d.plans.slice(i, i + 2));
   const top = d.links.find((q) => q.code === e.featuredItem) ?? d.links[0] ?? null;
-  const total = 6 + pairs.length + (top ? 1 : 0);
+  const total = 6 + pairs.length + (top ? 1 : 0) + (d.analysis ? 1 : 0);
   let n = 0;
   return (
     <>
@@ -527,7 +648,7 @@ export function ExamplePresentation({ lang, slug }: { lang: Lang; slug: string }
       </Slide>
 
       <Slide n={++n} total={total} name={d.name}>
-        <SlideTitle eyebrow={sl.house}>
+        <SlideTitle eyebrow={x.what}>
           {num(lang, builtArea(d), 0)} m² {u.built}
         </SlideTitle>
         <div className="min-h-0 flex-1 overflow-hidden text-xs sm:text-sm">
@@ -555,6 +676,15 @@ export function ExamplePresentation({ lang, slug }: { lang: Lang; slug: string }
           <img src={f(d.view3d)} alt={d.name} width={1536} height={1024} className="h-auto max-h-full w-auto max-w-full rounded-lg object-contain" />
         </div>
       </Slide>
+
+      {d.analysis && (
+        <Slide n={++n} total={total} name={d.name}>
+          <SlideTitle eyebrow={s.analysis}>{d.analysis.combos.map((c) => c.formula).slice(0, 3).join(" · ")}</SlideTitle>
+          <div className="min-h-0 flex-1 overflow-hidden text-xs sm:text-sm">
+            <AnalysisTables lang={lang} a={d.analysis} u={u} compact />
+          </div>
+        </Slide>
+      )}
 
       <Slide n={++n} total={total} name={d.name}>
         <SlideTitle eyebrow={sl.budget}>{money(lang, d.budget.cost, d.budget.currency)}</SlideTitle>

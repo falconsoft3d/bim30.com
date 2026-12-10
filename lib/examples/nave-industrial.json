@@ -1,0 +1,2541 @@
+{
+ "slug": "nave-industrial",
+ "es": {
+  "name": "Nave industrial con cerchas Pratt",
+  "b30": "Nave industrial.b30",
+  "zip": {
+   "path": "nave-industrial-es.zip",
+   "size": 1120083
+  },
+  "dirs": {
+   "planos": "01-planos",
+   "render": "02-render",
+   "pres": "03-presupuesto",
+   "prog": "04-programacion",
+   "docs": "05-documentos",
+   "data": "datos"
+  },
+  "plans": [
+   {
+    "name": "01 Planta general",
+    "png": "01-planos/png/01.png"
+   },
+   {
+    "name": "02 Planta de cubierta",
+    "png": "01-planos/png/02.png"
+   },
+   {
+    "name": "03 Alzados",
+    "png": "01-planos/png/03.png"
+   },
+   {
+    "name": "04 Pórtico tipo: cercha Pratt",
+    "png": "01-planos/png/04.png"
+   },
+   {
+    "name": "05 Cimentación y pluviales",
+    "png": "01-planos/png/05.png"
+   },
+   {
+    "name": "06 Cargas del pórtico (ELU 1)",
+    "png": "01-planos/png/06.png"
+   },
+   {
+    "name": "07 Axiles (ELU 1)",
+    "png": "01-planos/png/07.png"
+   },
+   {
+    "name": "08 Cortantes (ELU 1)",
+    "png": "01-planos/png/08.png"
+   },
+   {
+    "name": "09 Flectores (ELU 1)",
+    "png": "01-planos/png/09.png"
+   },
+   {
+    "name": "10 Deformada y reacciones (ELS)",
+    "png": "01-planos/png/10.png"
+   }
+  ],
+  "view3d": "02-render/Vista 3D del modelo.png",
+  "rooms": null,
+  "areas": [
+   [
+    "Nave diáfana",
+    720.0
+   ],
+   [
+    "Cubierta (en verdadera magnitud)",
+    757.72
+   ],
+   [
+    "Fachadas (hasta 8 m)",
+    908.8
+   ]
+  ],
+  "analysis": {
+   "combos": [
+    {
+     "id": "elu3",
+     "name": "ELU 3 · viento con succión",
+     "formula": "0,80 G + 1,50 V",
+     "summary": {
+      "bars": 35,
+      "nodes": 20,
+      "n_max": 55.545,
+      "n_min": -58.152,
+      "v_max": 49.032,
+      "m_max": 91.486,
+      "deflection_max_mm": 26.44,
+      "steel_ratio_max": 0.549
+     },
+     "classification": "Hiperestática de grado 9"
+    },
+    {
+     "id": "elu2",
+     "name": "ELU 2 · viento dominante",
+     "formula": "1,35 G + 1,50 V + 0,75 N",
+     "summary": {
+      "bars": 35,
+      "nodes": 20,
+      "n_max": 60.748,
+      "n_min": -61.456,
+      "v_max": 53.911,
+      "m_max": 79.387,
+      "deflection_max_mm": 26.48,
+      "steel_ratio_max": 0.392
+     },
+     "classification": "Hiperestática de grado 9"
+    },
+    {
+     "id": "elu1",
+     "name": "ELU 1 · nieve dominante",
+     "formula": "1,35 G + 1,50 N",
+     "summary": {
+      "bars": 35,
+      "nodes": 20,
+      "n_max": 196.196,
+      "n_min": -207.243,
+      "v_max": 42.678,
+      "m_max": 44.125,
+      "deflection_max_mm": 29.61,
+      "steel_ratio_max": 0.662
+     },
+     "classification": "Hiperestática de grado 9"
+    },
+    {
+     "id": "els",
+     "name": "ELS · flecha",
+     "formula": "G + N",
+     "summary": {
+      "bars": 35,
+      "nodes": 20,
+      "n_max": 136.247,
+      "n_min": -143.919,
+      "v_max": 29.638,
+      "m_max": 30.642,
+      "deflection_max_mm": 20.56,
+      "steel_ratio_max": 0.46
+     },
+     "classification": "Hiperestática de grado 9"
+    }
+   ],
+   "groups": [
+    {
+     "name": "Pilares",
+     "section": "HEB240",
+     "ratio": 0.381,
+     "combo": "elu3",
+     "n_max": 22.784,
+     "n_min": -86.4,
+     "m_max": 91.486
+    },
+    {
+     "name": "Cordón superior",
+     "section": "2L80x8",
+     "ratio": 0.662,
+     "combo": "elu1",
+     "n_max": 55.545,
+     "n_min": -207.243,
+     "m_max": 0.695
+    },
+    {
+     "name": "Cordón inferior",
+     "section": "2L70x7",
+     "ratio": 0.402,
+     "combo": "elu1",
+     "n_max": 196.196,
+     "n_min": -61.456,
+     "m_max": 0.587
+    },
+    {
+     "name": "Diagonales",
+     "section": "2L60x6",
+     "ratio": 0.549,
+     "combo": "elu3",
+     "n_max": 170.819,
+     "n_min": -54.14,
+     "m_max": 0.164
+    },
+    {
+     "name": "Montantes",
+     "section": "2L50x5",
+     "ratio": 0.401,
+     "combo": "elu1",
+     "n_max": 20.255,
+     "n_min": -63.732,
+     "m_max": 0
+    }
+   ],
+   "deflection_limit_mm": 66.7,
+   "loads": {
+    "g": 0.4,
+    "s": 0.6,
+    "w": 0.7,
+    "bay": 6.0
+   },
+   "reactions": [
+    {
+     "at": [
+      0,
+      0
+     ],
+     "rx": 10.018,
+     "ry": 86.4,
+     "rm": -26.005
+    },
+    {
+     "at": [
+      20,
+      0
+     ],
+     "rx": -10.018,
+     "ry": 86.4,
+     "rm": 26.005
+    }
+   ],
+   "sheets": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "built": {
+   "ground": 720.0
+  },
+  "budget": {
+   "currency": "EUR",
+   "cost": 194496.87,
+   "sale": 223628.48,
+   "items": 27,
+   "resources": 33,
+   "chapters": [
+    {
+     "code": "01",
+     "name": "Movimiento de tierras",
+     "amount": 1500.4,
+     "items": 2
+    },
+    {
+     "code": "02",
+     "name": "Cimentación",
+     "amount": 11901.32,
+     "items": 4
+    },
+    {
+     "code": "03",
+     "name": "Estructura metálica",
+     "amount": 60913.56,
+     "items": 4
+    },
+    {
+     "code": "04",
+     "name": "Cubierta",
+     "amount": 32556.44,
+     "items": 4
+    },
+    {
+     "code": "05",
+     "name": "Cerramientos",
+     "amount": 36549.42,
+     "items": 1
+    },
+    {
+     "code": "06",
+     "name": "Solera",
+     "amount": 27639.68,
+     "items": 3
+    },
+    {
+     "code": "07",
+     "name": "Carpintería",
+     "amount": 9597.5,
+     "items": 3
+    },
+    {
+     "code": "08",
+     "name": "Instalaciones",
+     "amount": 12206.55,
+     "items": 4
+    },
+    {
+     "code": "09",
+     "name": "Gestión de residuos y seguridad",
+     "amount": 1632,
+     "items": 2
+    }
+   ]
+  },
+  "schedule": {
+   "start": "2027-04-05",
+   "finish": "2027-06-23",
+   "days": 58,
+   "tasks": [
+    {
+     "code": "01",
+     "name": "Movimiento de tierras",
+     "level": 0,
+     "start": "2027-04-05",
+     "finish": "2027-04-12",
+     "duration": 6,
+     "critical": true
+    },
+    {
+     "code": "01.001",
+     "name": "Desbroce y limpieza del terreno",
+     "level": 1,
+     "start": "2027-04-05",
+     "finish": "2027-04-06",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "01.002",
+     "name": "Excavación de pozos y zanjas de cimentación",
+     "level": 1,
+     "start": "2027-04-07",
+     "finish": "2027-04-12",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "02",
+     "name": "Cimentación",
+     "level": 0,
+     "start": "2027-04-09",
+     "finish": "2027-04-22",
+     "duration": 10,
+     "critical": true
+    },
+    {
+     "code": "02.001",
+     "name": "Hormigón de limpieza HL-150, 10 cm",
+     "level": 1,
+     "start": "2027-04-09",
+     "finish": "2027-04-12",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "02.002",
+     "name": "Zapata aislada de hormigón armado HA-25",
+     "level": 1,
+     "start": "2027-04-12",
+     "finish": "2027-04-16",
+     "duration": 5,
+     "critical": true
+    },
+    {
+     "code": "02.003",
+     "name": "Viga de atado de hormigón armado HA-25, 40 × 40",
+     "level": 1,
+     "start": "2027-04-19",
+     "finish": "2027-04-22",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "02.004",
+     "name": "Placa de anclaje de acero S275 con pernos",
+     "level": 1,
+     "start": "2027-04-14",
+     "finish": "2027-04-15",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "03",
+     "name": "Estructura metálica",
+     "level": 0,
+     "start": "2027-05-04",
+     "finish": "2027-05-19",
+     "duration": 12,
+     "critical": true
+    },
+    {
+     "code": "03.001",
+     "name": "Acero S275JR en pórticos (pilares HEB y cerchas de angulares), montado",
+     "level": 1,
+     "start": "2027-05-04",
+     "finish": "2027-05-17",
+     "duration": 10,
+     "critical": true
+    },
+    {
+     "code": "03.002",
+     "name": "Acero S275JR en pilares de hastial IPE 220",
+     "level": 1,
+     "start": "2027-05-18",
+     "finish": "2027-05-19",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "03.003",
+     "name": "Correas de cubierta IPE 140",
+     "level": 1,
+     "start": "2027-05-12",
+     "finish": "2027-05-17",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "03.004",
+     "name": "Arriostramiento de cubierta con redondo Ø20 y tensores",
+     "level": 1,
+     "start": "2027-05-18",
+     "finish": "2027-05-19",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "04",
+     "name": "Cubierta",
+     "level": 0,
+     "start": "2027-05-20",
+     "finish": "2027-06-07",
+     "duration": 13,
+     "critical": true
+    },
+    {
+     "code": "04.001",
+     "name": "Cubierta de panel sándwich de 40 mm",
+     "level": 1,
+     "start": "2027-05-20",
+     "finish": "2027-05-31",
+     "duration": 8,
+     "critical": true
+    },
+    {
+     "code": "04.002",
+     "name": "Lucernario de policarbonato celular 16 mm",
+     "level": 1,
+     "start": "2027-05-26",
+     "finish": "2027-05-27",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "04.003",
+     "name": "Canalón de chapa prelacada",
+     "level": 1,
+     "start": "2027-06-01",
+     "finish": "2027-06-03",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "04.004",
+     "name": "Bajante de PVC Ø110",
+     "level": 1,
+     "start": "2027-06-04",
+     "finish": "2027-06-07",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "05",
+     "name": "Cerramientos",
+     "level": 0,
+     "start": "2027-05-25",
+     "finish": "2027-06-07",
+     "duration": 10,
+     "critical": true
+    },
+    {
+     "code": "05.001",
+     "name": "Cerramiento de panel sándwich de fachada de 40 mm",
+     "level": 1,
+     "start": "2027-05-25",
+     "finish": "2027-06-07",
+     "duration": 10,
+     "critical": true
+    },
+    {
+     "code": "06",
+     "name": "Solera",
+     "level": 0,
+     "start": "2027-05-31",
+     "finish": "2027-06-16",
+     "duration": 13,
+     "critical": true
+    },
+    {
+     "code": "06.001",
+     "name": "Encachado de grava 40/80 de 20 cm",
+     "level": 1,
+     "start": "2027-05-31",
+     "finish": "2027-06-02",
+     "duration": 3,
+     "critical": true
+    },
+    {
+     "code": "06.002",
+     "name": "Solera de hormigón HA-25 de 20 cm con fibras, fratasada",
+     "level": 1,
+     "start": "2027-06-03",
+     "finish": "2027-06-09",
+     "duration": 5,
+     "critical": true
+    },
+    {
+     "code": "06.003",
+     "name": "Corte y sellado de juntas de retracción",
+     "level": 1,
+     "start": "2027-06-15",
+     "finish": "2027-06-16",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "07",
+     "name": "Carpintería",
+     "level": 0,
+     "start": "2027-06-01",
+     "finish": "2027-06-09",
+     "duration": 7,
+     "critical": false
+    },
+    {
+     "code": "07.001",
+     "name": "Puerta seccional industrial motorizada de 4,5 × 5 m",
+     "level": 1,
+     "start": "2027-06-08",
+     "finish": "2027-06-09",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "07.002",
+     "name": "Puerta peatonal de acero con barra antipánico",
+     "level": 1,
+     "start": "2027-06-08",
+     "finish": "2027-06-08",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "07.003",
+     "name": "Ventana fija de aluminio con policarbonato de 3 × 1 m",
+     "level": 1,
+     "start": "2027-06-01",
+     "finish": "2027-06-02",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "08",
+     "name": "Instalaciones",
+     "level": 0,
+     "start": "2027-04-20",
+     "finish": "2027-06-23",
+     "duration": 47,
+     "critical": true
+    },
+    {
+     "code": "08.001",
+     "name": "Luminaria LED industrial de 150 W a 7 m",
+     "level": 1,
+     "start": "2027-06-17",
+     "finish": "2027-06-22",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "08.002",
+     "name": "Instalación eléctrica de la nave: cuadro, líneas y tomas",
+     "level": 1,
+     "start": "2027-06-01",
+     "finish": "2027-06-10",
+     "duration": 8,
+     "critical": false
+    },
+    {
+     "code": "08.003",
+     "name": "Red de pluviales enterrada de PVC Ø160 con arquetas",
+     "level": 1,
+     "start": "2027-04-20",
+     "finish": "2027-04-23",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "08.004",
+     "name": "Extintor de polvo ABC de 6 kg con su señal",
+     "level": 1,
+     "start": "2027-06-23",
+     "finish": "2027-06-23",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "09",
+     "name": "Gestión de residuos y seguridad",
+     "level": 0,
+     "start": "2027-04-05",
+     "finish": "2027-06-23",
+     "duration": 58,
+     "critical": true
+    },
+    {
+     "code": "09.001",
+     "name": "Gestión de residuos de construcción",
+     "level": 1,
+     "start": "2027-04-05",
+     "finish": "2027-06-23",
+     "duration": 58,
+     "critical": true
+    },
+    {
+     "code": "09.002",
+     "name": "Seguridad y salud en la obra",
+     "level": 1,
+     "start": "2027-04-05",
+     "finish": "2027-06-23",
+     "duration": 58,
+     "critical": true
+    }
+   ]
+  },
+  "links": [
+   {
+    "code": "01.002",
+    "name": "Excavación de pozos y zanjas de cimentación",
+    "unit": "m3",
+    "price": 10.86,
+    "chapter": "Movimiento de tierras",
+    "quantity": 49.672,
+    "amount": 539.44,
+    "lines": [
+     {
+      "comment": "Zapatas Z1 y Z2 (plano 05)",
+      "partial": 36.936,
+      "plan": "05 Cimentación y pluviales",
+      "measure": "volume",
+      "objects": 20
+     },
+     {
+      "comment": "Vigas de atado (plano 05)",
+      "partial": 12.736,
+      "plan": "05 Cimentación y pluviales",
+      "measure": "volume",
+      "objects": 20
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Cimentación y pluviales",
+      "png": "cad/01.002-05.png"
+     }
+    ]
+   },
+   {
+    "code": "02.001",
+    "name": "Hormigón de limpieza HL-150, 10 cm",
+    "unit": "m2",
+    "price": 10.41,
+    "chapter": "Cimentación",
+    "quantity": 85.84,
+    "amount": 893.59,
+    "lines": [
+     {
+      "comment": "Fondo de las zapatas (plano 05)",
+      "partial": 54,
+      "plan": "05 Cimentación y pluviales",
+      "measure": "area",
+      "objects": 20
+     },
+     {
+      "comment": "Fondo de las vigas de atado (plano 05)",
+      "partial": 31.84,
+      "plan": "05 Cimentación y pluviales",
+      "measure": "area",
+      "objects": 20
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Cimentación y pluviales",
+      "png": "cad/02.001-05.png"
+     }
+    ]
+   },
+   {
+    "code": "02.002",
+    "name": "Zapata aislada de hormigón armado HA-25",
+    "unit": "m3",
+    "price": 169.86,
+    "chapter": "Cimentación",
+    "quantity": 36.936,
+    "amount": 6273.95,
+    "lines": [
+     {
+      "comment": "Zapatas Z1 y Z2 (plano 05)",
+      "partial": 36.936,
+      "plan": "05 Cimentación y pluviales",
+      "measure": "volume",
+      "objects": 20
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Cimentación y pluviales",
+      "png": "cad/02.002-05.png"
+     }
+    ]
+   },
+   {
+    "code": "02.003",
+    "name": "Viga de atado de hormigón armado HA-25, 40 × 40",
+    "unit": "m3",
+    "price": 231.61,
+    "chapter": "Cimentación",
+    "quantity": 12.736,
+    "amount": 2949.78,
+    "lines": [
+     {
+      "comment": "Vigas de atado (plano 05)",
+      "partial": 12.736,
+      "plan": "05 Cimentación y pluviales",
+      "measure": "volume",
+      "objects": 20
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Cimentación y pluviales",
+      "png": "cad/02.003-05.png"
+     }
+    ]
+   },
+   {
+    "code": "02.004",
+    "name": "Placa de anclaje de acero S275 con pernos",
+    "unit": "ud",
+    "price": 89.2,
+    "chapter": "Cimentación",
+    "quantity": 20,
+    "amount": 1784,
+    "lines": [
+     {
+      "comment": "Pilares y pilares de hastial (plano 05)",
+      "partial": 20,
+      "plan": "05 Cimentación y pluviales",
+      "measure": "count",
+      "objects": 20
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Cimentación y pluviales",
+      "png": "cad/02.004-05.png"
+     }
+    ]
+   },
+   {
+    "code": "03.001",
+    "name": "Acero S275JR en pórticos (pilares HEB y cerchas de angulares), montado",
+    "unit": "kg",
+    "price": 2.89,
+    "chapter": "Estructura metálica",
+    "quantity": 16413.615483999998,
+    "amount": 47435.35,
+    "lines": [
+     {
+      "comment": "Pilares HEB240: longitud × 83,20 kg/m × 7 pórticos (plano 04)",
+      "partial": 9318.4,
+      "plan": "04 Pórtico tipo: cercha Pratt",
+      "measure": "length",
+      "objects": 2
+     },
+     {
+      "comment": "Cordón superior 2L80x8: longitud × 19,26 kg/m × 7 pórticos (plano 04)",
+      "partial": 2709.8550359999995,
+      "plan": "04 Pórtico tipo: cercha Pratt",
+      "measure": "length",
+      "objects": 1
+     },
+     {
+      "comment": "Cordón inferior 2L70x7: longitud × 14,76 kg/m × 7 pórticos (plano 04)",
+      "partial": 2066.3999999999996,
+      "plan": "04 Pórtico tipo: cercha Pratt",
+      "measure": "length",
+      "objects": 1
+     },
+     {
+      "comment": "Diagonales 2L60x6: longitud × 10,84 kg/m × 7 pórticos (plano 04)",
+      "partial": 1738.380448,
+      "plan": "04 Pórtico tipo: cercha Pratt",
+      "measure": "length",
+      "objects": 8
+     },
+     {
+      "comment": "Montantes 2L50x5: longitud × 7,54 kg/m × 7 pórticos (plano 04)",
+      "partial": 580.58,
+      "plan": "04 Pórtico tipo: cercha Pratt",
+      "measure": "length",
+      "objects": 7
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "04 Pórtico tipo: cercha Pratt",
+      "png": "cad/03.001-04.png"
+     }
+    ]
+   },
+   {
+    "code": "03.003",
+    "name": "Correas de cubierta IPE 140",
+    "unit": "kg",
+    "price": 2.19,
+    "chapter": "Estructura metálica",
+    "quantity": 4249.26,
+    "amount": 9305.88,
+    "lines": [
+     {
+      "comment": "Correas: longitud × 12,90 kg/m (plano 02)",
+      "partial": 4249.26,
+      "plan": "02 Planta de cubierta",
+      "measure": "length",
+      "objects": 9
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Planta de cubierta",
+      "png": "cad/03.003-02.png"
+     }
+    ]
+   },
+   {
+    "code": "03.004",
+    "name": "Arriostramiento de cubierta con redondo Ø20 y tensores",
+    "unit": "kg",
+    "price": 2.74,
+    "chapter": "Estructura metálica",
+    "quantity": 230.439144,
+    "amount": 631.4,
+    "lines": [
+     {
+      "comment": "Cruces de San Andrés: longitud × 2,47 kg/m (plano 02)",
+      "partial": 230.439144,
+      "plan": "02 Planta de cubierta",
+      "measure": "length",
+      "objects": 8
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Planta de cubierta",
+      "png": "cad/03.004-02.png"
+     }
+    ]
+   },
+   {
+    "code": "04.001",
+    "name": "Cubierta de panel sándwich de 40 mm",
+    "unit": "m2",
+    "price": 38.51,
+    "chapter": "Cubierta",
+    "quantity": 721.721,
+    "amount": 27793.48,
+    "lines": [
+     {
+      "comment": "Faldones en verdadera magnitud (plano 02)",
+      "partial": 757.721,
+      "plan": "02 Planta de cubierta",
+      "measure": "area",
+      "objects": 1
+     },
+     {
+      "comment": "A deducir: lucernarios (plano 02)",
+      "partial": -36,
+      "plan": "02 Planta de cubierta",
+      "measure": "area",
+      "objects": 12
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Planta de cubierta",
+      "png": "cad/04.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "04.002",
+    "name": "Lucernario de policarbonato celular 16 mm",
+    "unit": "m2",
+    "price": 48,
+    "chapter": "Cubierta",
+    "quantity": 36,
+    "amount": 1728,
+    "lines": [
+     {
+      "comment": "Lucernarios (plano 02)",
+      "partial": 36,
+      "plan": "02 Planta de cubierta",
+      "measure": "area",
+      "objects": 12
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Planta de cubierta",
+      "png": "cad/04.002-02.png"
+     }
+    ]
+   },
+   {
+    "code": "04.003",
+    "name": "Canalón de chapa prelacada",
+    "unit": "m",
+    "price": 30.53,
+    "chapter": "Cubierta",
+    "quantity": 73.2,
+    "amount": 2234.8,
+    "lines": [
+     {
+      "comment": "Canalones (plano 02)",
+      "partial": 73.2,
+      "plan": "02 Planta de cubierta",
+      "measure": "length",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Planta de cubierta",
+      "png": "cad/04.003-02.png"
+     }
+    ]
+   },
+   {
+    "code": "04.004",
+    "name": "Bajante de PVC Ø110",
+    "unit": "m",
+    "price": 16.67,
+    "chapter": "Cubierta",
+    "quantity": 48,
+    "amount": 800.16,
+    "lines": [
+     {
+      "comment": "Bajantes (plano 02) × 8 m",
+      "partial": 48,
+      "plan": "02 Planta de cubierta",
+      "measure": "count",
+      "objects": 6
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Planta de cubierta",
+      "png": "cad/04.004-02.png"
+     }
+    ]
+   },
+   {
+    "code": "05.001",
+    "name": "Cerramiento de panel sándwich de fachada de 40 mm",
+    "unit": "m2",
+    "price": 42.2,
+    "chapter": "Cerramientos",
+    "quantity": 866.1,
+    "amount": 36549.42,
+    "lines": [
+     {
+      "comment": "Fachadas hasta 8 m, sin huecos (plano 01)",
+      "partial": 846.1,
+      "plan": "01 Planta general",
+      "measure": "side",
+      "objects": 1
+     },
+     {
+      "comment": "Piñones de los dos hastiales",
+      "partial": 20
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Planta general",
+      "png": "cad/05.001-01.png"
+     }
+    ]
+   },
+   {
+    "code": "06.001",
+    "name": "Encachado de grava 40/80 de 20 cm",
+    "unit": "m2",
+    "price": 6.31,
+    "chapter": "Solera",
+    "quantity": 720,
+    "amount": 4543.2,
+    "lines": [
+     {
+      "comment": "Superficie de la nave (plano 01)",
+      "partial": 720,
+      "plan": "01 Planta general",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Planta general",
+      "png": "cad/06.001-01.png"
+     }
+    ]
+   },
+   {
+    "code": "06.002",
+    "name": "Solera de hormigón HA-25 de 20 cm con fibras, fratasada",
+    "unit": "m2",
+    "price": 31.31,
+    "chapter": "Solera",
+    "quantity": 720,
+    "amount": 22543.2,
+    "lines": [
+     {
+      "comment": "Superficie de la nave (plano 01)",
+      "partial": 720,
+      "plan": "01 Planta general",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Planta general",
+      "png": "cad/06.002-01.png"
+     }
+    ]
+   },
+   {
+    "code": "06.003",
+    "name": "Corte y sellado de juntas de retracción",
+    "unit": "m",
+    "price": 2.66,
+    "chapter": "Solera",
+    "quantity": 208,
+    "amount": 553.28,
+    "lines": [
+     {
+      "comment": "Juntas de la solera (plano 01)",
+      "partial": 208,
+      "plan": "01 Planta general",
+      "measure": "length",
+      "objects": 8
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Planta general",
+      "png": "cad/06.003-01.png"
+     }
+    ]
+   },
+   {
+    "code": "07.003",
+    "name": "Ventana fija de aluminio con policarbonato de 3 × 1 m",
+    "unit": "ud",
+    "price": 304.75,
+    "chapter": "Carpintería",
+    "quantity": 12,
+    "amount": 3657,
+    "lines": [
+     {
+      "comment": "Ventanas de las fachadas laterales (plano 01)",
+      "partial": 12,
+      "plan": "01 Planta general",
+      "measure": "windows",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Planta general",
+      "png": "cad/07.003-01.png"
+     }
+    ]
+   },
+   {
+    "code": "08.001",
+    "name": "Luminaria LED industrial de 150 W a 7 m",
+    "unit": "ud",
+    "price": 187.6,
+    "chapter": "Instalaciones",
+    "quantity": 19,
+    "amount": 3564.4,
+    "lines": [
+     {
+      "comment": "Luminarias (plano 01)",
+      "partial": 19,
+      "plan": "01 Planta general",
+      "measure": "count",
+      "objects": 19
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Planta general",
+      "png": "cad/08.001-01.png"
+     }
+    ]
+   },
+   {
+    "code": "08.003",
+    "name": "Red de pluviales enterrada de PVC Ø160 con arquetas",
+    "unit": "m",
+    "price": 32.36,
+    "chapter": "Instalaciones",
+    "quantity": 110.085,
+    "amount": 3562.35,
+    "lines": [
+     {
+      "comment": "Red de pluviales (plano 05)",
+      "partial": 110.085,
+      "plan": "05 Cimentación y pluviales",
+      "measure": "length",
+      "objects": 10
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Cimentación y pluviales",
+      "png": "cad/08.003-05.png"
+     }
+    ]
+   }
+  ],
+  "files": [
+   {
+    "path": "01-planos/Planos.pdf",
+    "size": 183847
+   },
+   {
+    "path": "01-planos/dxf/01 Planta general.dxf",
+    "size": 24294
+   },
+   {
+    "path": "01-planos/dxf/02 Planta de cubierta.dxf",
+    "size": 7271
+   },
+   {
+    "path": "01-planos/dxf/03 Alzados.dxf",
+    "size": 6591
+   },
+   {
+    "path": "01-planos/dxf/04 Pórtico tipo: cercha Pratt.dxf",
+    "size": 5184
+   },
+   {
+    "path": "01-planos/dxf/05 Cimentación y pluviales.dxf",
+    "size": 20550
+   },
+   {
+    "path": "01-planos/dxf/06 Cargas del pórtico (ELU 1).dxf",
+    "size": 21255
+   },
+   {
+    "path": "01-planos/dxf/07 Axiles (ELU 1).dxf",
+    "size": 33483
+   },
+   {
+    "path": "01-planos/dxf/08 Cortantes (ELU 1).dxf",
+    "size": 36805
+   },
+   {
+    "path": "01-planos/dxf/09 Flectores (ELU 1).dxf",
+    "size": 37067
+   },
+   {
+    "path": "01-planos/dxf/10 Deformada y reacciones (ELS).dxf",
+    "size": 75414
+   },
+   {
+    "path": "01-planos/png/01.png",
+    "size": 78928
+   },
+   {
+    "path": "01-planos/png/02.png",
+    "size": 58510
+   },
+   {
+    "path": "01-planos/png/03.png",
+    "size": 55700
+   },
+   {
+    "path": "01-planos/png/04.png",
+    "size": 99769
+   },
+   {
+    "path": "01-planos/png/05.png",
+    "size": 70394
+   },
+   {
+    "path": "01-planos/png/06.png",
+    "size": 94649
+   },
+   {
+    "path": "01-planos/png/07.png",
+    "size": 132918
+   },
+   {
+    "path": "01-planos/png/08.png",
+    "size": 94265
+   },
+   {
+    "path": "01-planos/png/09.png",
+    "size": 103144
+   },
+   {
+    "path": "01-planos/png/10.png",
+    "size": 153449
+   },
+   {
+    "path": "02-render/Vista 3D del modelo.png",
+    "size": 96042
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (BIM30 Excel).xlsx",
+    "size": 76024
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (análisis de precios).pdf",
+    "size": 75469
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (informe).xlsx",
+    "size": 19976
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.bc3",
+    "size": 8907
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.docx",
+    "size": 25705
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.pdf",
+    "size": 14563
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.pptx",
+    "size": 47345
+   },
+   {
+    "path": "04-programacion/Programación.xlsx",
+    "size": 23779
+   },
+   {
+    "path": "04-programacion/Programación.xml",
+    "size": 28429
+   },
+   {
+    "path": "05-documentos/Cálculo de la estructura.xlsx",
+    "size": 86991
+   },
+   {
+    "path": "05-documentos/Memoria descriptiva y de cálculo.docx",
+    "size": 79685
+   },
+   {
+    "path": "Nave industrial.b30",
+    "size": 253952
+   }
+  ]
+ },
+ "en": {
+  "name": "Industrial shed with Pratt trusses",
+  "b30": "Industrial shed.b30",
+  "zip": {
+   "path": "nave-industrial-en.zip",
+   "size": 1124258
+  },
+  "dirs": {
+   "planos": "01-plans",
+   "render": "02-render",
+   "pres": "03-budget",
+   "prog": "04-schedule",
+   "docs": "05-documents",
+   "data": "data"
+  },
+  "plans": [
+   {
+    "name": "01 General plan",
+    "png": "01-plans/png/01.png"
+   },
+   {
+    "name": "02 Roof plan",
+    "png": "01-plans/png/02.png"
+   },
+   {
+    "name": "03 Elevations",
+    "png": "01-plans/png/03.png"
+   },
+   {
+    "name": "04 Typical frame: Pratt truss",
+    "png": "01-plans/png/04.png"
+   },
+   {
+    "name": "05 Foundations and storm drainage",
+    "png": "01-plans/png/05.png"
+   },
+   {
+    "name": "06 Frame loads (ULS 1)",
+    "png": "01-plans/png/06.png"
+   },
+   {
+    "name": "07 Axial forces (ULS 1)",
+    "png": "01-plans/png/07.png"
+   },
+   {
+    "name": "08 Shear forces (ULS 1)",
+    "png": "01-plans/png/08.png"
+   },
+   {
+    "name": "09 Bending moments (ULS 1)",
+    "png": "01-plans/png/09.png"
+   },
+   {
+    "name": "10 Deflected shape and reactions (SLS)",
+    "png": "01-plans/png/10.png"
+   }
+  ],
+  "view3d": "02-render/3D model view.png",
+  "rooms": null,
+  "areas": [
+   [
+    "Open-plan shed",
+    720.0
+   ],
+   [
+    "Roof (true area)",
+    757.72
+   ],
+   [
+    "Walls (up to 8 m)",
+    908.8
+   ]
+  ],
+  "analysis": {
+   "combos": [
+    {
+     "id": "elu3",
+     "name": "ULS 3 · wind uplift",
+     "formula": "0.80 G + 1.50 W",
+     "summary": {
+      "bars": 35,
+      "nodes": 20,
+      "n_max": 55.545,
+      "n_min": -58.152,
+      "v_max": 49.032,
+      "m_max": 91.486,
+      "deflection_max_mm": 26.44,
+      "steel_ratio_max": 0.549
+     },
+     "classification": "Statically indeterminate, degree 9"
+    },
+    {
+     "id": "elu2",
+     "name": "ULS 2 · wind leading",
+     "formula": "1.35 G + 1.50 W + 0.75 S",
+     "summary": {
+      "bars": 35,
+      "nodes": 20,
+      "n_max": 60.748,
+      "n_min": -61.456,
+      "v_max": 53.911,
+      "m_max": 79.387,
+      "deflection_max_mm": 26.48,
+      "steel_ratio_max": 0.392
+     },
+     "classification": "Statically indeterminate, degree 9"
+    },
+    {
+     "id": "elu1",
+     "name": "ULS 1 · snow leading",
+     "formula": "1.35 G + 1.50 S",
+     "summary": {
+      "bars": 35,
+      "nodes": 20,
+      "n_max": 196.196,
+      "n_min": -207.243,
+      "v_max": 42.678,
+      "m_max": 44.125,
+      "deflection_max_mm": 29.61,
+      "steel_ratio_max": 0.662
+     },
+     "classification": "Statically indeterminate, degree 9"
+    },
+    {
+     "id": "els",
+     "name": "SLS · deflection",
+     "formula": "G + S",
+     "summary": {
+      "bars": 35,
+      "nodes": 20,
+      "n_max": 136.247,
+      "n_min": -143.919,
+      "v_max": 29.638,
+      "m_max": 30.642,
+      "deflection_max_mm": 20.56,
+      "steel_ratio_max": 0.46
+     },
+     "classification": "Statically indeterminate, degree 9"
+    }
+   ],
+   "groups": [
+    {
+     "name": "Columns",
+     "section": "HEB240",
+     "ratio": 0.381,
+     "combo": "elu3",
+     "n_max": 22.784,
+     "n_min": -86.4,
+     "m_max": 91.486
+    },
+    {
+     "name": "Top chord",
+     "section": "2L80x8",
+     "ratio": 0.662,
+     "combo": "elu1",
+     "n_max": 55.545,
+     "n_min": -207.243,
+     "m_max": 0.695
+    },
+    {
+     "name": "Bottom chord",
+     "section": "2L70x7",
+     "ratio": 0.402,
+     "combo": "elu1",
+     "n_max": 196.196,
+     "n_min": -61.456,
+     "m_max": 0.587
+    },
+    {
+     "name": "Diagonals",
+     "section": "2L60x6",
+     "ratio": 0.549,
+     "combo": "elu3",
+     "n_max": 170.819,
+     "n_min": -54.14,
+     "m_max": 0.164
+    },
+    {
+     "name": "Verticals",
+     "section": "2L50x5",
+     "ratio": 0.401,
+     "combo": "elu1",
+     "n_max": 20.255,
+     "n_min": -63.732,
+     "m_max": 0
+    }
+   ],
+   "deflection_limit_mm": 66.7,
+   "loads": {
+    "g": 0.4,
+    "s": 0.6,
+    "w": 0.7,
+    "bay": 6.0
+   },
+   "reactions": [
+    {
+     "at": [
+      0,
+      0
+     ],
+     "rx": 10.018,
+     "ry": 86.4,
+     "rm": -26.005
+    },
+    {
+     "at": [
+      20,
+      0
+     ],
+     "rx": -10.018,
+     "ry": 86.4,
+     "rm": 26.005
+    }
+   ],
+   "sheets": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "built": {
+   "ground": 720.0
+  },
+  "budget": {
+   "currency": "EUR",
+   "cost": 194496.87,
+   "sale": 223628.48,
+   "items": 27,
+   "resources": 33,
+   "chapters": [
+    {
+     "code": "01",
+     "name": "Earthworks",
+     "amount": 1500.4,
+     "items": 2
+    },
+    {
+     "code": "02",
+     "name": "Foundations",
+     "amount": 11901.32,
+     "items": 4
+    },
+    {
+     "code": "03",
+     "name": "Steel structure",
+     "amount": 60913.56,
+     "items": 4
+    },
+    {
+     "code": "04",
+     "name": "Roof",
+     "amount": 32556.44,
+     "items": 4
+    },
+    {
+     "code": "05",
+     "name": "Cladding",
+     "amount": 36549.42,
+     "items": 1
+    },
+    {
+     "code": "06",
+     "name": "Ground slab",
+     "amount": 27639.68,
+     "items": 3
+    },
+    {
+     "code": "07",
+     "name": "Doors and windows",
+     "amount": 9597.5,
+     "items": 3
+    },
+    {
+     "code": "08",
+     "name": "Building services",
+     "amount": 12206.55,
+     "items": 4
+    },
+    {
+     "code": "09",
+     "name": "Waste and site safety",
+     "amount": 1632,
+     "items": 2
+    }
+   ]
+  },
+  "schedule": {
+   "start": "2027-04-05",
+   "finish": "2027-06-23",
+   "days": 58,
+   "tasks": [
+    {
+     "code": "01",
+     "name": "Earthworks",
+     "level": 0,
+     "start": "2027-04-05",
+     "finish": "2027-04-12",
+     "duration": 6,
+     "critical": true
+    },
+    {
+     "code": "01.001",
+     "name": "Site clearing",
+     "level": 1,
+     "start": "2027-04-05",
+     "finish": "2027-04-06",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "01.002",
+     "name": "Excavation of footing pits and trenches",
+     "level": 1,
+     "start": "2027-04-07",
+     "finish": "2027-04-12",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "02",
+     "name": "Foundations",
+     "level": 0,
+     "start": "2027-04-09",
+     "finish": "2027-04-22",
+     "duration": 10,
+     "critical": true
+    },
+    {
+     "code": "02.001",
+     "name": "Blinding concrete, 10 cm",
+     "level": 1,
+     "start": "2027-04-09",
+     "finish": "2027-04-12",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "02.002",
+     "name": "C25 reinforced pad footing",
+     "level": 1,
+     "start": "2027-04-12",
+     "finish": "2027-04-16",
+     "duration": 5,
+     "critical": true
+    },
+    {
+     "code": "02.003",
+     "name": "C25 reinforced tie beam, 40 × 40",
+     "level": 1,
+     "start": "2027-04-19",
+     "finish": "2027-04-22",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "02.004",
+     "name": "S275 base plate with anchor bolts",
+     "level": 1,
+     "start": "2027-04-14",
+     "finish": "2027-04-15",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "03",
+     "name": "Steel structure",
+     "level": 0,
+     "start": "2027-05-04",
+     "finish": "2027-05-19",
+     "duration": 12,
+     "critical": true
+    },
+    {
+     "code": "03.001",
+     "name": "S275JR steel in frames (HEB columns and angle trusses), erected",
+     "level": 1,
+     "start": "2027-05-04",
+     "finish": "2027-05-17",
+     "duration": 10,
+     "critical": true
+    },
+    {
+     "code": "03.002",
+     "name": "S275JR steel in IPE 220 gable posts",
+     "level": 1,
+     "start": "2027-05-18",
+     "finish": "2027-05-19",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "03.003",
+     "name": "IPE 140 roof purlins",
+     "level": 1,
+     "start": "2027-05-12",
+     "finish": "2027-05-17",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "03.004",
+     "name": "Ø20 round bar roof bracing with turnbuckles",
+     "level": 1,
+     "start": "2027-05-18",
+     "finish": "2027-05-19",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "04",
+     "name": "Roof",
+     "level": 0,
+     "start": "2027-05-20",
+     "finish": "2027-06-07",
+     "duration": 13,
+     "critical": true
+    },
+    {
+     "code": "04.001",
+     "name": "40 mm sandwich panel roof",
+     "level": 1,
+     "start": "2027-05-20",
+     "finish": "2027-05-31",
+     "duration": 8,
+     "critical": true
+    },
+    {
+     "code": "04.002",
+     "name": "16 mm multiwall polycarbonate rooflight",
+     "level": 1,
+     "start": "2027-05-26",
+     "finish": "2027-05-27",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "04.003",
+     "name": "Pre-painted steel gutter",
+     "level": 1,
+     "start": "2027-06-01",
+     "finish": "2027-06-03",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "04.004",
+     "name": "Ø110 PVC downpipe",
+     "level": 1,
+     "start": "2027-06-04",
+     "finish": "2027-06-07",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "05",
+     "name": "Cladding",
+     "level": 0,
+     "start": "2027-05-25",
+     "finish": "2027-06-07",
+     "duration": 10,
+     "critical": true
+    },
+    {
+     "code": "05.001",
+     "name": "40 mm wall sandwich panel cladding",
+     "level": 1,
+     "start": "2027-05-25",
+     "finish": "2027-06-07",
+     "duration": 10,
+     "critical": true
+    },
+    {
+     "code": "06",
+     "name": "Ground slab",
+     "level": 0,
+     "start": "2027-05-31",
+     "finish": "2027-06-16",
+     "duration": 13,
+     "critical": true
+    },
+    {
+     "code": "06.001",
+     "name": "20 cm 40/80 gravel sub-base",
+     "level": 1,
+     "start": "2027-05-31",
+     "finish": "2027-06-02",
+     "duration": 3,
+     "critical": true
+    },
+    {
+     "code": "06.002",
+     "name": "20 cm C25 fibre-reinforced slab, power-floated",
+     "level": 1,
+     "start": "2027-06-03",
+     "finish": "2027-06-09",
+     "duration": 5,
+     "critical": true
+    },
+    {
+     "code": "06.003",
+     "name": "Sawn and sealed contraction joints",
+     "level": 1,
+     "start": "2027-06-15",
+     "finish": "2027-06-16",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "07",
+     "name": "Doors and windows",
+     "level": 0,
+     "start": "2027-06-01",
+     "finish": "2027-06-09",
+     "duration": 7,
+     "critical": false
+    },
+    {
+     "code": "07.001",
+     "name": "Motorised 4.5 × 5 m industrial sectional door",
+     "level": 1,
+     "start": "2027-06-08",
+     "finish": "2027-06-09",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "07.002",
+     "name": "Steel pedestrian door with panic bar",
+     "level": 1,
+     "start": "2027-06-08",
+     "finish": "2027-06-08",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "07.003",
+     "name": "Fixed 3 × 1 m aluminium window with polycarbonate",
+     "level": 1,
+     "start": "2027-06-01",
+     "finish": "2027-06-02",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "08",
+     "name": "Building services",
+     "level": 0,
+     "start": "2027-04-20",
+     "finish": "2027-06-23",
+     "duration": 47,
+     "critical": true
+    },
+    {
+     "code": "08.001",
+     "name": "150 W LED high-bay light at 7 m",
+     "level": 1,
+     "start": "2027-06-17",
+     "finish": "2027-06-22",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "08.002",
+     "name": "Shed electrical installation: board, circuits and sockets",
+     "level": 1,
+     "start": "2027-06-01",
+     "finish": "2027-06-10",
+     "duration": 8,
+     "critical": false
+    },
+    {
+     "code": "08.003",
+     "name": "Buried Ø160 PVC storm drain with pits",
+     "level": 1,
+     "start": "2027-04-20",
+     "finish": "2027-04-23",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "08.004",
+     "name": "6 kg ABC extinguisher with sign",
+     "level": 1,
+     "start": "2027-06-23",
+     "finish": "2027-06-23",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "09",
+     "name": "Waste and site safety",
+     "level": 0,
+     "start": "2027-04-05",
+     "finish": "2027-06-23",
+     "duration": 58,
+     "critical": true
+    },
+    {
+     "code": "09.001",
+     "name": "Construction waste management",
+     "level": 1,
+     "start": "2027-04-05",
+     "finish": "2027-06-23",
+     "duration": 58,
+     "critical": true
+    },
+    {
+     "code": "09.002",
+     "name": "Site health and safety",
+     "level": 1,
+     "start": "2027-04-05",
+     "finish": "2027-06-23",
+     "duration": 58,
+     "critical": true
+    }
+   ]
+  },
+  "links": [
+   {
+    "code": "01.002",
+    "name": "Excavation of footing pits and trenches",
+    "unit": "m3",
+    "price": 10.86,
+    "chapter": "Earthworks",
+    "quantity": 49.672,
+    "amount": 539.44,
+    "lines": [
+     {
+      "comment": "Footings Z1 and Z2 (plan 05)",
+      "partial": 36.936,
+      "plan": "05 Foundations and storm drainage",
+      "measure": "volume",
+      "objects": 20
+     },
+     {
+      "comment": "Tie beams (plan 05)",
+      "partial": 12.736,
+      "plan": "05 Foundations and storm drainage",
+      "measure": "volume",
+      "objects": 20
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Foundations and storm drainage",
+      "png": "cad/01.002-05.png"
+     }
+    ]
+   },
+   {
+    "code": "02.001",
+    "name": "Blinding concrete, 10 cm",
+    "unit": "m2",
+    "price": 10.41,
+    "chapter": "Foundations",
+    "quantity": 85.84,
+    "amount": 893.59,
+    "lines": [
+     {
+      "comment": "Footing bottoms (plan 05)",
+      "partial": 54,
+      "plan": "05 Foundations and storm drainage",
+      "measure": "area",
+      "objects": 20
+     },
+     {
+      "comment": "Tie beam bottoms (plan 05)",
+      "partial": 31.84,
+      "plan": "05 Foundations and storm drainage",
+      "measure": "area",
+      "objects": 20
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Foundations and storm drainage",
+      "png": "cad/02.001-05.png"
+     }
+    ]
+   },
+   {
+    "code": "02.002",
+    "name": "C25 reinforced pad footing",
+    "unit": "m3",
+    "price": 169.86,
+    "chapter": "Foundations",
+    "quantity": 36.936,
+    "amount": 6273.95,
+    "lines": [
+     {
+      "comment": "Footings Z1 and Z2 (plan 05)",
+      "partial": 36.936,
+      "plan": "05 Foundations and storm drainage",
+      "measure": "volume",
+      "objects": 20
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Foundations and storm drainage",
+      "png": "cad/02.002-05.png"
+     }
+    ]
+   },
+   {
+    "code": "02.003",
+    "name": "C25 reinforced tie beam, 40 × 40",
+    "unit": "m3",
+    "price": 231.61,
+    "chapter": "Foundations",
+    "quantity": 12.736,
+    "amount": 2949.78,
+    "lines": [
+     {
+      "comment": "Tie beams (plan 05)",
+      "partial": 12.736,
+      "plan": "05 Foundations and storm drainage",
+      "measure": "volume",
+      "objects": 20
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Foundations and storm drainage",
+      "png": "cad/02.003-05.png"
+     }
+    ]
+   },
+   {
+    "code": "02.004",
+    "name": "S275 base plate with anchor bolts",
+    "unit": "ud",
+    "price": 89.2,
+    "chapter": "Foundations",
+    "quantity": 20,
+    "amount": 1784,
+    "lines": [
+     {
+      "comment": "Columns and gable posts (plan 05)",
+      "partial": 20,
+      "plan": "05 Foundations and storm drainage",
+      "measure": "count",
+      "objects": 20
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Foundations and storm drainage",
+      "png": "cad/02.004-05.png"
+     }
+    ]
+   },
+   {
+    "code": "03.001",
+    "name": "S275JR steel in frames (HEB columns and angle trusses), erected",
+    "unit": "kg",
+    "price": 2.89,
+    "chapter": "Steel structure",
+    "quantity": 16413.615483999998,
+    "amount": 47435.35,
+    "lines": [
+     {
+      "comment": "Columns HEB240: length × 83.20 kg/m × 7 frames (plan 04)",
+      "partial": 9318.4,
+      "plan": "04 Typical frame: Pratt truss",
+      "measure": "length",
+      "objects": 2
+     },
+     {
+      "comment": "Top chord 2L80x8: length × 19.26 kg/m × 7 frames (plan 04)",
+      "partial": 2709.8550359999995,
+      "plan": "04 Typical frame: Pratt truss",
+      "measure": "length",
+      "objects": 1
+     },
+     {
+      "comment": "Bottom chord 2L70x7: length × 14.76 kg/m × 7 frames (plan 04)",
+      "partial": 2066.3999999999996,
+      "plan": "04 Typical frame: Pratt truss",
+      "measure": "length",
+      "objects": 1
+     },
+     {
+      "comment": "Diagonals 2L60x6: length × 10.84 kg/m × 7 frames (plan 04)",
+      "partial": 1738.380448,
+      "plan": "04 Typical frame: Pratt truss",
+      "measure": "length",
+      "objects": 8
+     },
+     {
+      "comment": "Verticals 2L50x5: length × 7.54 kg/m × 7 frames (plan 04)",
+      "partial": 580.58,
+      "plan": "04 Typical frame: Pratt truss",
+      "measure": "length",
+      "objects": 7
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "04 Typical frame: Pratt truss",
+      "png": "cad/03.001-04.png"
+     }
+    ]
+   },
+   {
+    "code": "03.003",
+    "name": "IPE 140 roof purlins",
+    "unit": "kg",
+    "price": 2.19,
+    "chapter": "Steel structure",
+    "quantity": 4249.26,
+    "amount": 9305.88,
+    "lines": [
+     {
+      "comment": "Purlins: length × 12.90 kg/m (plan 02)",
+      "partial": 4249.26,
+      "plan": "02 Roof plan",
+      "measure": "length",
+      "objects": 9
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Roof plan",
+      "png": "cad/03.003-02.png"
+     }
+    ]
+   },
+   {
+    "code": "03.004",
+    "name": "Ø20 round bar roof bracing with turnbuckles",
+    "unit": "kg",
+    "price": 2.74,
+    "chapter": "Steel structure",
+    "quantity": 230.439144,
+    "amount": 631.4,
+    "lines": [
+     {
+      "comment": "Cross bracing: length × 2.47 kg/m (plan 02)",
+      "partial": 230.439144,
+      "plan": "02 Roof plan",
+      "measure": "length",
+      "objects": 8
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Roof plan",
+      "png": "cad/03.004-02.png"
+     }
+    ]
+   },
+   {
+    "code": "04.001",
+    "name": "40 mm sandwich panel roof",
+    "unit": "m2",
+    "price": 38.51,
+    "chapter": "Roof",
+    "quantity": 721.721,
+    "amount": 27793.48,
+    "lines": [
+     {
+      "comment": "Roof slopes, true area (plan 02)",
+      "partial": 757.721,
+      "plan": "02 Roof plan",
+      "measure": "area",
+      "objects": 1
+     },
+     {
+      "comment": "Less: rooflights (plan 02)",
+      "partial": -36,
+      "plan": "02 Roof plan",
+      "measure": "area",
+      "objects": 12
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Roof plan",
+      "png": "cad/04.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "04.002",
+    "name": "16 mm multiwall polycarbonate rooflight",
+    "unit": "m2",
+    "price": 48,
+    "chapter": "Roof",
+    "quantity": 36,
+    "amount": 1728,
+    "lines": [
+     {
+      "comment": "Rooflights (plan 02)",
+      "partial": 36,
+      "plan": "02 Roof plan",
+      "measure": "area",
+      "objects": 12
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Roof plan",
+      "png": "cad/04.002-02.png"
+     }
+    ]
+   },
+   {
+    "code": "04.003",
+    "name": "Pre-painted steel gutter",
+    "unit": "m",
+    "price": 30.53,
+    "chapter": "Roof",
+    "quantity": 73.2,
+    "amount": 2234.8,
+    "lines": [
+     {
+      "comment": "Gutters (plan 02)",
+      "partial": 73.2,
+      "plan": "02 Roof plan",
+      "measure": "length",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Roof plan",
+      "png": "cad/04.003-02.png"
+     }
+    ]
+   },
+   {
+    "code": "04.004",
+    "name": "Ø110 PVC downpipe",
+    "unit": "m",
+    "price": 16.67,
+    "chapter": "Roof",
+    "quantity": 48,
+    "amount": 800.16,
+    "lines": [
+     {
+      "comment": "Downpipes (plan 02) × 8 m",
+      "partial": 48,
+      "plan": "02 Roof plan",
+      "measure": "count",
+      "objects": 6
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Roof plan",
+      "png": "cad/04.004-02.png"
+     }
+    ]
+   },
+   {
+    "code": "05.001",
+    "name": "40 mm wall sandwich panel cladding",
+    "unit": "m2",
+    "price": 42.2,
+    "chapter": "Cladding",
+    "quantity": 866.1,
+    "amount": 36549.42,
+    "lines": [
+     {
+      "comment": "Walls up to 8 m, less openings (plan 01)",
+      "partial": 846.1,
+      "plan": "01 General plan",
+      "measure": "side",
+      "objects": 1
+     },
+     {
+      "comment": "Gable triangles, both ends",
+      "partial": 20
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 General plan",
+      "png": "cad/05.001-01.png"
+     }
+    ]
+   },
+   {
+    "code": "06.001",
+    "name": "20 cm 40/80 gravel sub-base",
+    "unit": "m2",
+    "price": 6.31,
+    "chapter": "Ground slab",
+    "quantity": 720,
+    "amount": 4543.2,
+    "lines": [
+     {
+      "comment": "Shed floor area (plan 01)",
+      "partial": 720,
+      "plan": "01 General plan",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 General plan",
+      "png": "cad/06.001-01.png"
+     }
+    ]
+   },
+   {
+    "code": "06.002",
+    "name": "20 cm C25 fibre-reinforced slab, power-floated",
+    "unit": "m2",
+    "price": 31.31,
+    "chapter": "Ground slab",
+    "quantity": 720,
+    "amount": 22543.2,
+    "lines": [
+     {
+      "comment": "Shed floor area (plan 01)",
+      "partial": 720,
+      "plan": "01 General plan",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 General plan",
+      "png": "cad/06.002-01.png"
+     }
+    ]
+   },
+   {
+    "code": "06.003",
+    "name": "Sawn and sealed contraction joints",
+    "unit": "m",
+    "price": 2.66,
+    "chapter": "Ground slab",
+    "quantity": 208,
+    "amount": 553.28,
+    "lines": [
+     {
+      "comment": "Slab joints (plan 01)",
+      "partial": 208,
+      "plan": "01 General plan",
+      "measure": "length",
+      "objects": 8
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 General plan",
+      "png": "cad/06.003-01.png"
+     }
+    ]
+   },
+   {
+    "code": "07.003",
+    "name": "Fixed 3 × 1 m aluminium window with polycarbonate",
+    "unit": "ud",
+    "price": 304.75,
+    "chapter": "Doors and windows",
+    "quantity": 12,
+    "amount": 3657,
+    "lines": [
+     {
+      "comment": "Side wall windows (plan 01)",
+      "partial": 12,
+      "plan": "01 General plan",
+      "measure": "windows",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 General plan",
+      "png": "cad/07.003-01.png"
+     }
+    ]
+   },
+   {
+    "code": "08.001",
+    "name": "150 W LED high-bay light at 7 m",
+    "unit": "ud",
+    "price": 187.6,
+    "chapter": "Building services",
+    "quantity": 19,
+    "amount": 3564.4,
+    "lines": [
+     {
+      "comment": "Lights (plan 01)",
+      "partial": 19,
+      "plan": "01 General plan",
+      "measure": "count",
+      "objects": 19
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 General plan",
+      "png": "cad/08.001-01.png"
+     }
+    ]
+   },
+   {
+    "code": "08.003",
+    "name": "Buried Ø160 PVC storm drain with pits",
+    "unit": "m",
+    "price": 32.36,
+    "chapter": "Building services",
+    "quantity": 110.085,
+    "amount": 3562.35,
+    "lines": [
+     {
+      "comment": "Storm drainage (plan 05)",
+      "partial": 110.085,
+      "plan": "05 Foundations and storm drainage",
+      "measure": "length",
+      "objects": 10
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Foundations and storm drainage",
+      "png": "cad/08.003-05.png"
+     }
+    ]
+   }
+  ],
+  "files": [
+   {
+    "path": "01-plans/Plans.pdf",
+    "size": 183635
+   },
+   {
+    "path": "01-plans/dxf/01 General plan.dxf",
+    "size": 24332
+   },
+   {
+    "path": "01-plans/dxf/02 Roof plan.dxf",
+    "size": 7280
+   },
+   {
+    "path": "01-plans/dxf/03 Elevations.dxf",
+    "size": 6661
+   },
+   {
+    "path": "01-plans/dxf/04 Typical frame: Pratt truss.dxf",
+    "size": 5230
+   },
+   {
+    "path": "01-plans/dxf/05 Foundations and storm drainage.dxf",
+    "size": 20511
+   },
+   {
+    "path": "01-plans/dxf/06 Frame loads (ULS 1).dxf",
+    "size": 21995
+   },
+   {
+    "path": "01-plans/dxf/07 Axial forces (ULS 1).dxf",
+    "size": 33914
+   },
+   {
+    "path": "01-plans/dxf/08 Shear forces (ULS 1).dxf",
+    "size": 37285
+   },
+   {
+    "path": "01-plans/dxf/09 Bending moments (ULS 1).dxf",
+    "size": 37614
+   },
+   {
+    "path": "01-plans/dxf/10 Deflected shape and reactions (SLS).dxf",
+    "size": 75191
+   },
+   {
+    "path": "01-plans/png/01.png",
+    "size": 77024
+   },
+   {
+    "path": "01-plans/png/02.png",
+    "size": 54878
+   },
+   {
+    "path": "01-plans/png/03.png",
+    "size": 54949
+   },
+   {
+    "path": "01-plans/png/04.png",
+    "size": 100481
+   },
+   {
+    "path": "01-plans/png/05.png",
+    "size": 69033
+   },
+   {
+    "path": "01-plans/png/06.png",
+    "size": 106218
+   },
+   {
+    "path": "01-plans/png/07.png",
+    "size": 133228
+   },
+   {
+    "path": "01-plans/png/08.png",
+    "size": 94304
+   },
+   {
+    "path": "01-plans/png/09.png",
+    "size": 106467
+   },
+   {
+    "path": "01-plans/png/10.png",
+    "size": 153501
+   },
+   {
+    "path": "02-render/3D model view.png",
+    "size": 96042
+   },
+   {
+    "path": "03-budget/Budget (BIM30 Excel).xlsx",
+    "size": 74349
+   },
+   {
+    "path": "03-budget/Budget (report).xlsx",
+    "size": 19692
+   },
+   {
+    "path": "03-budget/Budget (unit price analysis).pdf",
+    "size": 73467
+   },
+   {
+    "path": "03-budget/Budget.bc3",
+    "size": 8292
+   },
+   {
+    "path": "03-budget/Budget.docx",
+    "size": 25627
+   },
+   {
+    "path": "03-budget/Budget.pdf",
+    "size": 14321
+   },
+   {
+    "path": "03-budget/Budget.pptx",
+    "size": 47292
+   },
+   {
+    "path": "04-schedule/Schedule.xlsx",
+    "size": 23506
+   },
+   {
+    "path": "04-schedule/Schedule.xml",
+    "size": 28179
+   },
+   {
+    "path": "05-documents/Project description and calculations.docx",
+    "size": 79248
+   },
+   {
+    "path": "05-documents/Structural analysis.xlsx",
+    "size": 86584
+   },
+   {
+    "path": "Industrial shed.b30",
+    "size": 241664
+   }
+  ]
+ }
+}

@@ -47,7 +47,7 @@ export function ExamplesPage({ lang }: { lang: Lang }) {
           const u = EXAMPLES_UI[lang];
           const href = exampleAlternates(e.slug)[lang];
           const f = (p: string) => exampleFile(e.slug, lang, p);
-          const built = d.built.ground + d.built.upper;
+          const built = d.built.ground + (d.built.upper ?? 0);
           const weeks = Math.round(d.schedule.days / 5);
           const stats: [string, string][] = [
             [`${num(lang, built, 0)} m²`, u.built],

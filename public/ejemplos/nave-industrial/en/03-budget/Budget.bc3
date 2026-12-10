@@ -1,0 +1,138 @@
+~V||FIEBDC-3/2020\10122026|DMarlon Studio|Industrial shed with Pratt trusses\|ANSI||2||||
+~K|\2\2\3\2\2\2\2\EUR\|0\13\6\0\21\|
+~X||MARGEN\Margen comercial\%\NATURALEZA\Naturaleza del recurso\\IFC\Identificador BIM (IFC)\\|
+~C|OBRA##||Industrial shed with Pratt trusses|194496.87|10122026|0|
+~D|OBRA##|01#\1\1\02#\1\1\03#\1\1\04#\1\1\05#\1\1\06#\1\1\07#\1\1\08#\1\1\09#\1\1\|
+~X|OBRA##|MARGEN\15\|
+~C|01#||Earthworks|1500.4|10122026|0|
+~D|01#|01.001\1\1092\01.002\1\49.672\|
+~C|02#||Foundations|11901.32|10122026|0|
+~D|02#|02.001\1\85.84\02.002\1\36.936\02.003\1\12.736\02.004\1\20\|
+~C|03#||Steel structure|60913.56|10122026|0|
+~D|03#|03.001\1\16413.615484\03.002\1\1336.2\03.003\1\4249.26\03.004\1\230.439144\|
+~C|04#||Roof|32556.44|10122026|0|
+~D|04#|04.001\1\721.721\04.002\1\36\04.003\1\73.2\04.004\1\48\|
+~C|05#||Cladding|36549.42|10122026|0|
+~D|05#|05.001\1\866.1\|
+~C|06#||Ground slab|27639.68|10122026|0|
+~D|06#|06.001\1\720\06.002\1\720\06.003\1\208\|
+~C|07#||Doors and windows|9597.5|10122026|0|
+~D|07#|07.001\1\1\07.002\1\2\07.003\1\12\|
+~C|08#||Building services|12206.55|10122026|0|
+~D|08#|08.001\1\19\08.002\1\1\08.003\1\110.085\08.004\1\4\|
+~C|09#||Waste and site safety|1632|10122026|0|
+~D|09#|09.001\1\1\09.002\1\1\|
+~C|01.001|m2|Site clearing|0.88|10122026|0|
+~D|01.001|MO.PEO\1\0.015\EQ.RET\1\0.012\|
+~C|MO.PEO|h|Laborer|19.8|10122026|1|
+~C|EQ.RET|h|Backhoe loader|48|10122026|2|
+~C|01.002|m3|Excavation of footing pits and trenches|10.86|10122026|0|
+~D|01.002|MO.PEO\1\0.2\EQ.RET\1\0.1\EQ.CAM\1\0.05\|
+~C|EQ.CAM|h|14 t dump truck|42|10122026|2|
+~C|02.001|m2|Blinding concrete, 10 cm|10.41|10122026|0|
+~D|02.001|MO.OF1\1\0.05\MO.PEO\1\0.05\MT.HL15\1\0.105\|
+~C|MO.OF1|h|Skilled builder|24.5|10122026|1|
+~C|MT.HL15|m3|Blinding concrete|78|10122026|3|
+~C|02.002|m3|C25 reinforced pad footing|169.86|10122026|0|
+~D|02.002|MO.OF1\1\0.6\MO.PEO\1\0.6\MT.HA25\1\1.05\MT.ACE\1\40\EQ.VIB\1\0.3\%MA\1\0.02\|
+~C|MT.HA25|m3|C25 ready-mix concrete|92|10122026|3|
+~C|MT.ACE|kg|B500S rebar|1.05|10122026|3|
+~C|EQ.VIB|h|Poker vibrator|4.5|10122026|2|
+~C|%MA|%|Ancillary means|0|10122026|0|
+~C|02.003|m3|C25 reinforced tie beam, 40 × 40|231.61|10122026|0|
+~D|02.003|MO.OF1\1\0.9\MO.PEO\1\0.9\MT.HA25\1\1.05\MT.ACE\1\85\EQ.VIB\1\0.3\%MA\1\0.02\|
+~C|02.004|ud|S275 base plate with anchor bolts|89.2|10122026|0|
+~D|02.004|MO.MON\1\0.8\MT.PLA\1\1\|
+~C|MO.MON|h|Steel erector|26.5|10122026|1|
+~C|MT.PLA|ud|Base plate with anchor bolts|68|10122026|3|
+~C|03.001|kg|S275JR steel in frames (HEB columns and angle trusses), erected|2.89|10122026|0|
+~D|03.001|MO.MON\1\0.022\MO.AYM\1\0.022\MT.S275\1\1.05\EQ.GRU\1\0.004\%MA\1\0.02\|
+~C|MO.AYM|h|Erector's helper|22|10122026|1|
+~C|MT.S275|kg|S275JR steel sections, primed|1.32|10122026|3|
+~C|EQ.GRU|h|40 t mobile crane|95|10122026|2|
+~C|03.002|kg|S275JR steel in IPE 220 gable posts|2.65|10122026|0|
+~D|03.002|MO.MON\1\0.02\MO.AYM\1\0.02\MT.S275\1\1.05\EQ.GRU\1\0.003\|
+~C|03.003|kg|IPE 140 roof purlins|2.19|10122026|0|
+~D|03.003|MO.MON\1\0.015\MO.AYM\1\0.015\MT.S275\1\1.05\EQ.PLA\1\0.004\|
+~C|EQ.PLA|h|12 m scissor lift|18|10122026|2|
+~C|03.004|kg|Ø20 round bar roof bracing with turnbuckles|2.74|10122026|0|
+~D|03.004|MO.MON\1\0.04\MT.RED\1\1.05\|
+~C|MT.RED|kg|S275 round bar with turnbuckles|1.6|10122026|3|
+~C|04.001|m2|40 mm sandwich panel roof|38.51|10122026|0|
+~D|04.001|MO.MON\1\0.18\MO.AYM\1\0.18\MT.PSC\1\1.05\EQ.PLA\1\0.05\|
+~C|MT.PSC|m2|40 mm roof sandwich panel|27.5|10122026|3|
+~C|04.002|m2|16 mm multiwall polycarbonate rooflight|48|10122026|0|
+~D|04.002|MO.MON\1\0.4\MT.POL\1\1.1\|
+~C|MT.POL|m2|16 mm multiwall polycarbonate|34|10122026|3|
+~C|04.003|m|Pre-painted steel gutter|30.53|10122026|0|
+~D|04.003|MO.MON\1\0.3\MT.CAN\1\1.05\|
+~C|MT.CAN|m|Pre-painted steel gutter|21.5|10122026|3|
+~C|04.004|m|Ø110 PVC downpipe|16.67|10122026|0|
+~D|04.004|MO.FON\1\0.25\MT.BAJ\1\1.05\|
+~C|MO.FON|h|Plumber|25.5|10122026|1|
+~C|MT.BAJ|m|Ø110 PVC downpipe|9.8|10122026|3|
+~C|05.001|m2|40 mm wall sandwich panel cladding|42.2|10122026|0|
+~D|05.001|MO.MON\1\0.22\MO.AYM\1\0.22\MT.PSF\1\1.05\EQ.PLA\1\0.06\|
+~C|MT.PSF|m2|40 mm wall sandwich panel|29|10122026|3|
+~C|06.001|m2|20 cm 40/80 gravel sub-base|6.31|10122026|0|
+~D|06.001|MO.PEO\1\0.05\EQ.RET\1\0.01\MT.GRA\1\0.22\|
+~C|MT.GRA|m3|40/80 gravel|22|10122026|3|
+~C|06.002|m2|20 cm C25 fibre-reinforced slab, power-floated|31.31|10122026|0|
+~D|06.002|MO.OF1\1\0.12\MO.PEO\1\0.12\MT.HA25\1\0.21\MT.FIB\1\0.9\EQ.FRA\1\0.05\%MA\1\0.02\|
+~C|MT.FIB|kg|Polypropylene fibres|6.2|10122026|3|
+~C|EQ.FRA|h|Power trowel|9.5|10122026|2|
+~C|06.003|m|Sawn and sealed contraction joints|2.66|10122026|0|
+~D|06.003|MO.OF1\1\0.06\MO.PEO\1\0.06\|
+~C|07.001|ud|Motorised 4.5 × 5 m industrial sectional door|4968|10122026|0|
+~D|07.001|MO.MON\1\12\MT.PSE\1\1\|
+~C|MT.PSE|ud|Motorised industrial sectional door 4.5 × 5 m|4650|10122026|3|
+~C|07.002|ud|Steel pedestrian door with panic bar|486.25|10122026|0|
+~D|07.002|MO.MON\1\2.5\MT.PPE\1\1\|
+~C|MT.PPE|ud|Steel pedestrian door with panic bar|420|10122026|3|
+~C|07.003|ud|Fixed 3 × 1 m aluminium window with polycarbonate|304.75|10122026|0|
+~D|07.003|MO.MON\1\1.5\MT.VEN\1\1\|
+~C|MT.VEN|ud|Fixed aluminium window, polycarbonate, 3 × 1 m|265|10122026|3|
+~C|08.001|ud|150 W LED high-bay light at 7 m|187.6|10122026|0|
+~D|08.001|MO.ELE\1\1.2\MT.LUM\1\1\EQ.PLA\1\0.5\|
+~C|MO.ELE|h|Electrician|25.5|10122026|1|
+~C|MT.LUM|ud|150 W industrial LED high-bay|148|10122026|3|
+~C|08.002|ud|Shed electrical installation: board, circuits and sockets|4828|10122026|0|
+~D|08.002|MO.ELE\1\56\MT.ELE\1\1\|
+~C|MT.ELE|ud|Distribution board, circuits and sockets|3400|10122026|3|
+~C|08.003|m|Buried Ø160 PVC storm drain with pits|32.36|10122026|0|
+~D|08.003|MO.FON\1\0.3\MO.PEO\1\0.3\EQ.RET\1\0.03\MT.PVC\1\1.05\|
+~C|MT.PVC|m|Ø160 PVC pipe and pits|16.5|10122026|3|
+~C|08.004|ud|6 kg ABC extinguisher with sign|62.95|10122026|0|
+~D|08.004|MO.PEO\1\0.25\MT.EXT\1\1\|
+~C|MT.EXT|ud|6 kg ABC powder extinguisher with sign|58|10122026|3|
+~C|09.001|ud|Construction waste management|568.8|10122026|0|
+~D|09.001|MO.PEO\1\16\EQ.CAM\1\6\|
+~C|09.002|ud|Site health and safety|1063.2|10122026|0|
+~D|09.002|MO.OF1\1\24\MO.PEO\1\24\|
+~M|01#\01.001||1092|\Shed footprint plus a 3 m margin\1\26\42\\|
+~M|01#\01.002||49.672|\Footings Z1 and Z2 (plan 05)\36.936\\\\\Tie beams (plan 05)\12.736\\\\|
+~M|02#\02.001||85.84|\Footing bottoms (plan 05)\54\\\\\Tie beam bottoms (plan 05)\31.84\\\\|
+~M|02#\02.002||36.936|\Footings Z1 and Z2 (plan 05)\36.936\\\\|
+~M|02#\02.003||12.736|\Tie beams (plan 05)\12.736\\\\|
+~M|02#\02.004||20|\Columns and gable posts (plan 05)\20\\\\|
+~M|03#\03.001||16413.615484|\Columns HEB240: length × 83.20 kg/m × 7 frames (plan 04)\16\582.4\\\\Top chord 2L80x8: length × 19.26 kg/m × 7 frames (plan 04)\20.0998\134.82\\\\Bottom chord 2L70x7: length × 14.76 kg/m × 7 frames (plan 04)\20\103.32\\\\Diagonals 2L60x6: length × 10.84 kg/m × 7 frames (plan 04)\22.9096\75.88\\\\Verticals 2L50x5: length × 7.54 kg/m × 7 frames (plan 04)\11\52.78\\\|
+~M|03#\03.002||1336.2|\6 gable posts of 8.5 m × 26.2 kg/m\6\8.5\26.2\\|
+~M|03#\03.003||4249.26|\Purlins: length × 12.90 kg/m (plan 02)\329.4\12.9\\\|
+~M|03#\03.004||230.439144|\Cross bracing: length × 2.47 kg/m (plan 02)\93.2952\2.47\\\|
+~M|04#\04.001||721.721|\Roof slopes, true area (plan 02)\757.721\\\\\Less: rooflights (plan 02)\36\-1\\\|
+~M|04#\04.002||36|\Rooflights (plan 02)\36\\\\|
+~M|04#\04.003||73.2|\Gutters (plan 02)\73.2\\\\|
+~M|04#\04.004||48|\Downpipes (plan 02) × 8 m\6\8\\\|
+~M|05#\05.001||866.1|\Walls up to 8 m, less openings (plan 01)\846.1\\\\\Gable triangles, both ends\2\20\0.5\\|
+~M|06#\06.001||720|\Shed floor area (plan 01)\720\\\\|
+~M|06#\06.002||720|\Shed floor area (plan 01)\720\\\\|
+~M|06#\06.003||208|\Slab joints (plan 01)\208\\\\|
+~M|07#\07.001||1|\Front elevation (plan 01)\1\\\\|
+~M|07#\07.002||2|\Entrance and emergency exit (plan 01)\2\\\\|
+~M|07#\07.003||12|\Side wall windows (plan 01)\12\\\\|
+~M|08#\08.001||19|\Lights (plan 01)\19\\\\|
+~M|08#\08.002||1|\Whole shed\1\\\\|
+~M|08#\08.003||110.085|\Storm drainage (plan 05)\110.085\\\\|
+~M|08#\08.004||4|\By the doors and mid-shed\4\\\\|
+~M|09#\09.001||1|\Whole works\1\\\\|
+~M|09#\09.002||1|\Whole works\1\\\\|
