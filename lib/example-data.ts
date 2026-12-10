@@ -8,6 +8,7 @@ import casa from "./examples/casa-mediterranea.json";
 import nave from "./examples/nave-industrial.json";
 import electrica from "./examples/casa-electrica.json";
 import puente from "./examples/puente-bailey.json";
+import lancha from "./examples/lancha-flybridge.json";
 import type { Lang } from "@/lib/content";
 
 type Alternates = Record<Lang, string>;
@@ -48,6 +49,9 @@ export type ExampleData = Omit<Base, "rooms" | "built"> & {
   electrical?: Electrical | null;
 };
 
+/** La cifra de cabecera cuando no son metros construidos (la eslora de una lancha). */
+export type Headline = { value: string; label: string };
+
 type ExampleText = {
   /** Una línea, para la lista y las metas. */
   summary: string;
@@ -69,6 +73,8 @@ type ExampleText = {
   analysisText?: string;
   /** El texto de la sección del cálculo eléctrico (si la obra lo tiene). */
   electricalText?: string;
+  /** La primera cifra de la obra en vez de los m² construidos (y sin el precio por m²). */
+  headline?: Headline;
 };
 
 export type Example = {
@@ -227,6 +233,42 @@ export const EXAMPLES: Example[] = [
         how: "A Python script writes the calls to the app's API (about 300) and the app makes them one after another: it draws the plans, draws the truss bars on layers named after their section (8UPN100 is eight UPN together), sets the pins, supports and loads of each combination, analyses it, draws the diagrams as sheets, builds the budget measuring from the plans, schedules the work, saves it, exports everything and writes the report with the analysis results.",
         analysisText:
           "One side's truss is analysed with the app's Structure tab (stiffness method, first order): each bar stands for the side's two trusses, the chords are continuous within each panel and the pins at the joints are hinges. Two ultimate limit state combinations (the truck at midspan and near the bearing) and one serviceability one for deflection, all set and analysed through the API.",
+      },
+    },
+  },
+  {
+    slug: lancha.slug,
+    script: "lancha_flybridge.py",
+    data: { es: lancha.es as unknown as ExampleData, en: lancha.en as unknown as ExampleData },
+    featuredItem: "01.002",
+    text: {
+      es: {
+        summary: "Lancha de 12,40 m con flybridge y dos motores de 370 kW: diez planos (perfil, cubiertas, distribución, formas, estructura, máquinas e instalaciones), pesos y velocidad, presupuesto y programación de la construcción.",
+        intro:
+          "Una lancha de recreo de 12,40 m de casco con flybridge, casco planeador en V de fibra de vidrio y dos motores diésel de 370 kW con línea de ejes: salón con cocina y gobierno interior, dos camarotes y aseo en la cubierta inferior, bañera de popa con plataforma de baño y flybridge con puesto de gobierno, solárium y hardtop. Toda la obra se ha hecho con BIM30 por su API: el perfil, las cubiertas y la distribución interior, el plano de formas, la sección maestra y la estructura, la cámara de máquinas, las instalaciones, el cuadro de pesos con la estabilidad y la curva de velocidad, el modelo 3D, el presupuesto medido desde los planos, la programación de la construcción y la memoria.",
+        source:
+          "La lancha se ha diseñado para este ejemplo a partir de una imagen de referencia de una lancha con flybridge, redibujada con dibujos propios: las formas, los planos, los cálculos, el presupuesto y la programación son propios. Los cálculos de arquitectura naval (carena, estabilidad inicial y velocidad por la fórmula de Crouch) son un predimensionado.",
+        facts: ["12,40 m de casco", "Manga 4,05 m", "2 × 370 kW", "29,6 nudos", "Hecha por la API"],
+        renderNote:
+          "La vista 3D sale del modelo de la obra: el casco con sus formas curvas, la obra viva y la línea de flotación, la superestructura con sus ventanas, el flybridge con el hardtop y la tarima de teca de la bañera. Con una clave de OpenAI o de Google Gemini, la app la convierte en una foto realista.",
+        what: "La lancha",
+        budgetText: "Las partidas se miden desde los planos: el gelcoat y el laminado del casco, por la planta del casco medida en el plano de la cubierta por el factor que sale de las formas (1,70 m² de casco por m² de planta); la cubierta, la superestructura y el flybridge, por su superficie en planta; los motores, las hélices, los timones, los depósitos, los puntos de luz y los equipos, por su nombre BIM en los planos; los largueros, el cableado y las tuberías, por la longitud de sus capas.",
+        how: "Un guion en Python calcula las formas del casco (la carena, el centro de carena, la estabilidad inicial y la superficie mojada salen de integrar sus secciones) y escribe las llamadas a la API de la app (unas 310): la app dibuja los once planos y el modelo 3D, crea el presupuesto midiendo desde los planos, programa la construcción, la guarda, exporta todo y escribe la memoria con el cuadro de pesos y las prestaciones.",
+        headline: { value: "12,40 m", label: "de eslora de casco" },
+      },
+      en: {
+        summary: "12.40 m flybridge motor yacht with two 370 kW engines: ten drawings (profile, decks, layout, lines, structure, engine room and systems), weights and speed, budget and build schedule.",
+        intro:
+          "A 12.40 m (hull) flybridge motor yacht with a planing GRP deep-V hull and two 370 kW diesel engines on shafts: a saloon with galley and lower helm, two cabins and a head on the lower deck, an aft cockpit with a swim platform and a flybridge with helm, sunpad and hardtop. The whole project was made with BIM30 through its API: the profile, the decks and the interior layout, the lines plan, the midship section and structure, the engine room, the systems, the weight schedule with stability and the speed curve, the 3D model, the budget measured from the drawings, the build schedule and the report.",
+        source:
+          "The boat was designed for this example from a reference image of a flybridge motor yacht, redrawn with our own drawings: the hull lines, drawings, calculations, budget and schedule are our own. The naval architecture calculations (displacement, initial stability and speed by Crouch's formula) are a preliminary design.",
+        facts: ["12.40 m hull", "4.05 m beam", "2 × 370 kW", "29.6 knots", "Built through the API"],
+        renderNote:
+          "The 3D view comes from the project's model: the hull with its curved lines, the antifouling and boot top, the deckhouse with its windows, the flybridge with the hardtop and the teak cockpit sole. With an OpenAI or Google Gemini key, the app turns it into a realistic photo.",
+        what: "The boat",
+        budgetText: "The items are measured from the drawings: the hull gelcoat and lamination, from the hull's plan area on the deck plan times a factor worked out from the hull lines (1.70 m² of hull per m² of plan); the deck, deckhouse and flybridge, from their plan area; engines, propellers, rudders, tanks, lights and equipment, by their BIM name on the drawings; stringers, cable runs and pipes, from their layers' lengths.",
+        how: "A Python script works out the hull lines (displacement, centre of buoyancy, initial stability and wetted surface come from integrating its sections) and writes the calls to the app's API (about 310): the app draws the eleven plans and the 3D model, builds the budget measuring from the plans, schedules the build, saves it, exports everything and writes the report with the weight schedule and the performance.",
+        headline: { value: "12.40 m", label: "hull length" },
       },
     },
   },

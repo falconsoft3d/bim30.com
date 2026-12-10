@@ -1,0 +1,3853 @@
+{
+ "slug": "lancha-flybridge",
+ "es": {
+  "name": "Lancha de 12,40 m con flybridge",
+  "b30": "Lancha con flybridge.b30",
+  "zip": {
+   "path": "lancha-flybridge-es.zip",
+   "size": 1108225
+  },
+  "dirs": {
+   "planos": "01-planos",
+   "render": "02-render",
+   "pres": "03-presupuesto",
+   "prog": "04-programacion",
+   "docs": "05-documentos",
+   "data": "datos"
+  },
+  "plans": [
+   {
+    "name": "01 Perfil exterior",
+    "png": "01-planos/png/01.png"
+   },
+   {
+    "name": "02 Planta de cubierta",
+    "png": "01-planos/png/02.png"
+   },
+   {
+    "name": "03 Flybridge",
+    "png": "01-planos/png/03.png"
+   },
+   {
+    "name": "04 Cubierta principal",
+    "png": "01-planos/png/04.png"
+   },
+   {
+    "name": "05 Cubierta inferior",
+    "png": "01-planos/png/05.png"
+   },
+   {
+    "name": "06 Plano de formas",
+    "png": "01-planos/png/06.png"
+   },
+   {
+    "name": "07 Sección maestra y estructura",
+    "png": "01-planos/png/07.png"
+   },
+   {
+    "name": "08 Cámara de máquinas y propulsión",
+    "png": "01-planos/png/08.png"
+   },
+   {
+    "name": "09 Instalaciones",
+    "png": "01-planos/png/09.png"
+   },
+   {
+    "name": "10 Pesos y prestaciones",
+    "png": "01-planos/png/10.png"
+   }
+  ],
+  "view3d": "02-render/Vista 3D del modelo.png",
+  "rooms": null,
+  "areas": [
+   [
+    "Salón (cubierta principal)",
+    17.26
+   ],
+   [
+    "Bañera",
+    11.62
+   ],
+   [
+    "Flybridge",
+    26.64
+   ],
+   [
+    "Eslora total",
+    13.3,
+    "m"
+   ],
+   [
+    "Manga",
+    4.05,
+    "m"
+   ],
+   [
+    "Desplazamiento a plena carga",
+    13.1,
+    "t"
+   ],
+   [
+    "Velocidad máxima",
+    29.6,
+    "nudos"
+   ],
+   [
+    "Velocidad de crucero",
+    25.6,
+    "nudos"
+   ]
+  ],
+  "analysis": null,
+  "electrical": null,
+  "built": {
+   "ground": 28.88,
+   "upper": 26.64
+  },
+  "budget": {
+   "currency": "EUR",
+   "cost": 442260.2,
+   "sale": 508599.41,
+   "items": 49,
+   "resources": 54,
+   "chapters": [
+    {
+     "code": "01",
+     "name": "Casco",
+     "amount": 46659.34,
+     "items": 6
+    },
+    {
+     "code": "02",
+     "name": "Cubierta, superestructura y flybridge",
+     "amount": 33178.12,
+     "items": 5
+    },
+    {
+     "code": "03",
+     "name": "Propulsión y gobierno",
+     "amount": 213731.87,
+     "items": 8
+    },
+    {
+     "code": "04",
+     "name": "Instalaciones",
+     "amount": 22813.83,
+     "items": 10
+    },
+    {
+     "code": "05",
+     "name": "Interiores",
+     "amount": 44009.37,
+     "items": 7
+    },
+    {
+     "code": "06",
+     "name": "Cristales, equipo de cubierta y electrónica",
+     "amount": 68003.6,
+     "items": 8
+    },
+    {
+     "code": "07",
+     "name": "Botadura, pruebas y certificación",
+     "amount": 13864.07,
+     "items": 5
+    }
+   ]
+  },
+  "schedule": {
+   "start": "2027-01-11",
+   "finish": "2027-04-12",
+   "days": 66,
+   "tasks": [
+    {
+     "code": "01",
+     "name": "Casco",
+     "level": 0,
+     "start": "2027-01-11",
+     "finish": "2027-02-12",
+     "duration": 25,
+     "critical": true
+    },
+    {
+     "code": "01.001",
+     "name": "Preparación del molde y gelcoat del casco",
+     "level": 1,
+     "start": "2027-01-12",
+     "finish": "2027-01-14",
+     "duration": 3,
+     "critical": true
+    },
+    {
+     "code": "01.002",
+     "name": "Laminado del casco: fondo macizo y costados en sándwich",
+     "level": 1,
+     "start": "2027-01-15",
+     "finish": "2027-02-01",
+     "duration": 12,
+     "critical": true
+    },
+    {
+     "code": "01.003",
+     "name": "Largueros en sombrero de copa rellenos de espuma",
+     "level": 1,
+     "start": "2027-02-02",
+     "finish": "2027-02-08",
+     "duration": 5,
+     "critical": true
+    },
+    {
+     "code": "01.004",
+     "name": "Varengas y bancadas de los motores",
+     "level": 1,
+     "start": "2027-02-04",
+     "finish": "2027-02-10",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "01.005",
+     "name": "Mamparos estructurales laminados al casco",
+     "level": 1,
+     "start": "2027-02-09",
+     "finish": "2027-02-12",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "01.006",
+     "name": "Amortización del juego de moldes",
+     "level": 1,
+     "start": "2027-01-11",
+     "finish": "2027-01-11",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "02",
+     "name": "Cubierta, superestructura y flybridge",
+     "level": 0,
+     "start": "2027-01-15",
+     "finish": "2027-03-09",
+     "duration": 38,
+     "critical": true
+    },
+    {
+     "code": "02.001",
+     "name": "Cubierta y superestructura laminadas en sándwich",
+     "level": 1,
+     "start": "2027-01-15",
+     "finish": "2027-02-05",
+     "duration": 16,
+     "critical": false
+    },
+    {
+     "code": "02.002",
+     "name": "Flybridge y hardtop laminados",
+     "level": 1,
+     "start": "2027-01-27",
+     "finish": "2027-02-05",
+     "duration": 8,
+     "critical": false
+    },
+    {
+     "code": "02.003",
+     "name": "Unión casco-cubierta pegada y atornillada, con regala de inoxidable",
+     "level": 1,
+     "start": "2027-02-19",
+     "finish": "2027-02-24",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "02.004",
+     "name": "Plataforma de baño con escalera telescópica",
+     "level": 1,
+     "start": "2027-02-25",
+     "finish": "2027-03-01",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "02.005",
+     "name": "Tarima de teca en la bañera, los pasillos y la plataforma",
+     "level": 1,
+     "start": "2027-03-02",
+     "finish": "2027-03-09",
+     "duration": 6,
+     "critical": false
+    },
+    {
+     "code": "03",
+     "name": "Propulsión y gobierno",
+     "level": 0,
+     "start": "2027-02-11",
+     "finish": "2027-02-22",
+     "duration": 8,
+     "critical": false
+    },
+    {
+     "code": "03.001",
+     "name": "Motor diésel de 370 kW con inversor, alineado sobre su bancada",
+     "level": 1,
+     "start": "2027-02-11",
+     "finish": "2027-02-16",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "03.002",
+     "name": "Línea de ejes: eje, bocina, prensaestopas y acoplamiento",
+     "level": 1,
+     "start": "2027-02-17",
+     "finish": "2027-02-19",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "03.003",
+     "name": "Hélice de bronce de 4 palas",
+     "level": 1,
+     "start": "2027-02-22",
+     "finish": "2027-02-22",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "03.004",
+     "name": "Arbotante de bronce",
+     "level": 1,
+     "start": "2027-02-18",
+     "finish": "2027-02-19",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "03.005",
+     "name": "Timón con mecha y gobierno hidráulico",
+     "level": 1,
+     "start": "2027-02-11",
+     "finish": "2027-02-15",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "03.006",
+     "name": "Depósito de combustible de inoxidable de 600 L",
+     "level": 1,
+     "start": "2027-02-11",
+     "finish": "2027-02-12",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "03.007",
+     "name": "Ventilador de la cámara de máquinas con su toma",
+     "level": 1,
+     "start": "2027-02-17",
+     "finish": "2027-02-17",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "03.008",
+     "name": "Grupo electrógeno de 9 kW insonorizado",
+     "level": 1,
+     "start": "2027-02-17",
+     "finish": "2027-02-18",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "04",
+     "name": "Instalaciones",
+     "level": 0,
+     "start": "2027-02-02",
+     "finish": "2027-03-03",
+     "duration": 22,
+     "critical": true
+    },
+    {
+     "code": "04.001",
+     "name": "Cuadro eléctrico con toma de puerto, cargador e inversor",
+     "level": 1,
+     "start": "2027-02-15",
+     "finish": "2027-02-19",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "04.002",
+     "name": "Batería AGM de 200 Ah",
+     "level": 1,
+     "start": "2027-02-22",
+     "finish": "2027-02-22",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "04.003",
+     "name": "Líneas de cable marino estañado",
+     "level": 1,
+     "start": "2027-02-16",
+     "finish": "2027-03-03",
+     "duration": 12,
+     "critical": false
+    },
+    {
+     "code": "04.004",
+     "name": "Punto de luz LED",
+     "level": 1,
+     "start": "2027-02-24",
+     "finish": "2027-03-01",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "04.005",
+     "name": "Fontanería de agua dulce, caliente, negras y achique",
+     "level": 1,
+     "start": "2027-02-15",
+     "finish": "2027-02-24",
+     "duration": 8,
+     "critical": true
+    },
+    {
+     "code": "04.006",
+     "name": "Depósito de agua de 400 L con bomba a presión y calentador",
+     "level": 1,
+     "start": "2027-02-18",
+     "finish": "2027-02-19",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "04.007",
+     "name": "Depósito de aguas negras de 100 L",
+     "level": 1,
+     "start": "2027-02-18",
+     "finish": "2027-02-18",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "04.008",
+     "name": "Bomba de achique automática con alarma",
+     "level": 1,
+     "start": "2027-02-25",
+     "finish": "2027-02-25",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "04.009",
+     "name": "Grifo de fondo con pasacascos",
+     "level": 1,
+     "start": "2027-02-02",
+     "finish": "2027-02-03",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "04.010",
+     "name": "Extinción automática de la cámara de máquinas",
+     "level": 1,
+     "start": "2027-02-19",
+     "finish": "2027-02-19",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "05",
+     "name": "Interiores",
+     "level": 0,
+     "start": "2027-02-25",
+     "finish": "2027-03-30",
+     "duration": 24,
+     "critical": true
+    },
+    {
+     "code": "05.001",
+     "name": "Carpintería interior: forros, muebles y suelos en contrachapado chapado",
+     "level": 1,
+     "start": "2027-02-25",
+     "finish": "2027-03-26",
+     "duration": 22,
+     "critical": true
+    },
+    {
+     "code": "05.002",
+     "name": "Cama con somier, colchón y lencería",
+     "level": 1,
+     "start": "2027-03-29",
+     "finish": "2027-03-30",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "05.003",
+     "name": "Tapicería de sofás, asientos y solárium",
+     "level": 1,
+     "start": "2027-03-17",
+     "finish": "2027-03-24",
+     "duration": 6,
+     "critical": false
+    },
+    {
+     "code": "05.004",
+     "name": "Módulo de cocina con placa, horno, fregadero y nevera",
+     "level": 1,
+     "start": "2027-03-15",
+     "finish": "2027-03-18",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "05.005",
+     "name": "Inodoro eléctrico marino",
+     "level": 1,
+     "start": "2027-03-17",
+     "finish": "2027-03-17",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "05.006",
+     "name": "Ducha con plato, grifería y mampara",
+     "level": 1,
+     "start": "2027-03-17",
+     "finish": "2027-03-17",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "05.007",
+     "name": "Lavabo con grifería y mueble",
+     "level": 1,
+     "start": "2027-03-17",
+     "finish": "2027-03-17",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "06",
+     "name": "Cristales, equipo de cubierta y electrónica",
+     "level": 0,
+     "start": "2027-02-25",
+     "finish": "2027-03-15",
+     "duration": 13,
+     "critical": false
+    },
+    {
+     "code": "06.001",
+     "name": "Ventana de la superestructura de vidrio templado tintado",
+     "level": 1,
+     "start": "2027-02-25",
+     "finish": "2027-03-02",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "06.002",
+     "name": "Parabrisas de vidrio laminado con limpiaparabrisas",
+     "level": 1,
+     "start": "2027-03-03",
+     "finish": "2027-03-04",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "06.003",
+     "name": "Portillo del casco practicable",
+     "level": 1,
+     "start": "2027-02-25",
+     "finish": "2027-02-26",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "06.004",
+     "name": "Escotilla de cubierta de aluminio",
+     "level": 1,
+     "start": "2027-02-25",
+     "finish": "2027-02-25",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "06.005",
+     "name": "Barandilla de acero inoxidable",
+     "level": 1,
+     "start": "2027-03-10",
+     "finish": "2027-03-15",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "06.006",
+     "name": "Cornamusa de acero inoxidable",
+     "level": 1,
+     "start": "2027-02-25",
+     "finish": "2027-02-25",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "06.007",
+     "name": "Molinete con ancla de 25 kg y 60 m de cadena",
+     "level": 1,
+     "start": "2027-02-25",
+     "finish": "2027-02-26",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "06.008",
+     "name": "Puesto de gobierno con electrónica de navegación",
+     "level": 1,
+     "start": "2027-03-05",
+     "finish": "2027-03-12",
+     "duration": 6,
+     "critical": false
+    },
+    {
+     "code": "07",
+     "name": "Botadura, pruebas y certificación",
+     "level": 0,
+     "start": "2027-01-11",
+     "finish": "2027-04-12",
+     "duration": 66,
+     "critical": true
+    },
+    {
+     "code": "07.001",
+     "name": "Imprimación epoxi y antiincrustante de la obra viva",
+     "level": 1,
+     "start": "2027-03-29",
+     "finish": "2027-03-31",
+     "duration": 3,
+     "critical": true
+    },
+    {
+     "code": "07.002",
+     "name": "Botadura con travel lift y puesta a flote",
+     "level": 1,
+     "start": "2027-04-01",
+     "finish": "2027-04-01",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "07.003",
+     "name": "Pruebas de mar, ajuste de motores y prueba de estabilidad",
+     "level": 1,
+     "start": "2027-04-02",
+     "finish": "2027-04-07",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "07.004",
+     "name": "Certificación CE de categoría B y documentación del barco",
+     "level": 1,
+     "start": "2027-04-08",
+     "finish": "2027-04-12",
+     "duration": 3,
+     "critical": true
+    },
+    {
+     "code": "07.005",
+     "name": "Seguridad y salud, y gestión de residuos del astillero",
+     "level": 1,
+     "start": "2027-01-11",
+     "finish": "2027-04-12",
+     "duration": 66,
+     "critical": true
+    }
+   ]
+  },
+  "links": [
+   {
+    "code": "01.001",
+    "name": "Preparación del molde y gelcoat del casco",
+    "unit": "m2",
+    "price": 19,
+    "chapter": "Casco",
+    "quantity": 75.84792410000001,
+    "amount": 1441.11,
+    "lines": [
+     {
+      "comment": "Planta del casco × 1,697: fondo y costados (plano 02)",
+      "partial": 75.84792410000001,
+      "plan": "02 Planta de cubierta",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Planta de cubierta",
+      "png": "cad/01.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "01.002",
+    "name": "Laminado del casco: fondo macizo y costados en sándwich",
+    "unit": "m2",
+    "price": 195.41,
+    "chapter": "Casco",
+    "quantity": 75.84792410000001,
+    "amount": 14821.44,
+    "lines": [
+     {
+      "comment": "Planta del casco × 1,697 (plano 02)",
+      "partial": 75.84792410000001,
+      "plan": "02 Planta de cubierta",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Planta de cubierta",
+      "png": "cad/01.002-02.png"
+     }
+    ]
+   },
+   {
+    "code": "01.003",
+    "name": "Largueros en sombrero de copa rellenos de espuma",
+    "unit": "m",
+    "price": 80.66,
+    "chapter": "Casco",
+    "quantity": 29.2,
+    "amount": 2355.27,
+    "lines": [
+     {
+      "comment": "Los cuatro largueros (plano 07)",
+      "partial": 29.2,
+      "plan": "07 Sección maestra y estructura",
+      "measure": "length",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "07 Sección maestra y estructura",
+      "png": "cad/01.003-07.png"
+     }
+    ]
+   },
+   {
+    "code": "01.004",
+    "name": "Varengas y bancadas de los motores",
+    "unit": "ud",
+    "price": 190.36,
+    "chapter": "Casco",
+    "quantity": 14,
+    "amount": 2665.04,
+    "lines": [
+     {
+      "comment": "Varengas cada 0,60 m (plano 07)",
+      "partial": 14,
+      "plan": "07 Sección maestra y estructura",
+      "measure": "count",
+      "objects": 14
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "07 Sección maestra y estructura",
+      "png": "cad/01.004-07.png"
+     }
+    ]
+   },
+   {
+    "code": "01.005",
+    "name": "Mamparos estructurales laminados al casco",
+    "unit": "ud",
+    "price": 1094.12,
+    "chapter": "Casco",
+    "quantity": 4,
+    "amount": 4376.48,
+    "lines": [
+     {
+      "comment": "Pañol, cámara de máquinas, camarote y colisión (plano 07)",
+      "partial": 4,
+      "plan": "07 Sección maestra y estructura",
+      "measure": "count",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "07 Sección maestra y estructura",
+      "png": "cad/01.005-07.png"
+     }
+    ]
+   },
+   {
+    "code": "02.001",
+    "name": "Cubierta y superestructura laminadas en sándwich",
+    "unit": "m2",
+    "price": 195.84,
+    "chapter": "Cubierta, superestructura y flybridge",
+    "quantity": 62.57342,
+    "amount": 12254.38,
+    "lines": [
+     {
+      "comment": "Planta de la cubierta × 1,40: costados y techo de la superestructura (plano 02)",
+      "partial": 62.57342,
+      "plan": "02 Planta de cubierta",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Planta de cubierta",
+      "png": "cad/02.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "02.002",
+    "name": "Flybridge y hardtop laminados",
+    "unit": "m2",
+    "price": 206.8,
+    "chapter": "Cubierta, superestructura y flybridge",
+    "quantity": 46.102000000000004,
+    "amount": 9533.89,
+    "lines": [
+     {
+      "comment": "Suelo del flybridge × 1,30 con su borda (plano 03)",
+      "partial": 34.632000000000005,
+      "plan": "03 Flybridge",
+      "measure": "area",
+      "objects": 1
+     },
+     {
+      "comment": "Hardtop (plano 03)",
+      "partial": 11.47,
+      "plan": "03 Flybridge",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 Flybridge",
+      "png": "cad/02.002-03.png"
+     }
+    ]
+   },
+   {
+    "code": "02.003",
+    "name": "Unión casco-cubierta pegada y atornillada, con regala de inoxidable",
+    "unit": "m",
+    "price": 95.6,
+    "chapter": "Cubierta, superestructura y flybridge",
+    "quantity": 30.0843,
+    "amount": 2876.06,
+    "lines": [
+     {
+      "comment": "El canto de la cubierta, de popa a proa por los dos costados (plano 02)",
+      "partial": 30.0843,
+      "plan": "02 Planta de cubierta",
+      "measure": "length",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Planta de cubierta",
+      "png": "cad/02.003-02.png"
+     }
+    ]
+   },
+   {
+    "code": "02.004",
+    "name": "Plataforma de baño con escalera telescópica",
+    "unit": "m2",
+    "price": 490.5,
+    "chapter": "Cubierta, superestructura y flybridge",
+    "quantity": 3.15,
+    "amount": 1545.08,
+    "lines": [
+     {
+      "comment": "Plataforma (plano 02)",
+      "partial": 3.15,
+      "plan": "02 Planta de cubierta",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Planta de cubierta",
+      "png": "cad/02.004-02.png"
+     }
+    ]
+   },
+   {
+    "code": "02.005",
+    "name": "Tarima de teca en la bañera, los pasillos y la plataforma",
+    "unit": "m2",
+    "price": 391.8,
+    "chapter": "Cubierta, superestructura y flybridge",
+    "quantity": 17.7864,
+    "amount": 6968.71,
+    "lines": [
+     {
+      "comment": "Bañera, pasillos y plataforma (plano 02)",
+      "partial": 17.7864,
+      "plan": "02 Planta de cubierta",
+      "measure": "area",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Planta de cubierta",
+      "png": "cad/02.005-02.png"
+     }
+    ]
+   },
+   {
+    "code": "03.001",
+    "name": "Motor diésel de 370 kW con inversor, alineado sobre su bancada",
+    "unit": "ud",
+    "price": 80400,
+    "chapter": "Propulsión y gobierno",
+    "quantity": 2,
+    "amount": 160800,
+    "lines": [
+     {
+      "comment": "Babor y estribor (plano 08)",
+      "partial": 2,
+      "plan": "08 Cámara de máquinas y propulsión",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "08 Cámara de máquinas y propulsión",
+      "png": "cad/03.001-08.png"
+     }
+    ]
+   },
+   {
+    "code": "03.002",
+    "name": "Línea de ejes: eje, bocina, prensaestopas y acoplamiento",
+    "unit": "m",
+    "price": 1654,
+    "chapter": "Propulsión y gobierno",
+    "quantity": 6.8657,
+    "amount": 11355.87,
+    "lines": [
+     {
+      "comment": "Las dos líneas, del inversor a la hélice (plano 08)",
+      "partial": 6.8657,
+      "plan": "08 Cámara de máquinas y propulsión",
+      "measure": "length",
+      "objects": 3
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "08 Cámara de máquinas y propulsión",
+      "png": "cad/03.002-08.png"
+     }
+    ]
+   },
+   {
+    "code": "03.003",
+    "name": "Hélice de bronce de 4 palas",
+    "unit": "ud",
+    "price": 3018,
+    "chapter": "Propulsión y gobierno",
+    "quantity": 2,
+    "amount": 6036,
+    "lines": [
+     {
+      "comment": "Dos hélices (plano 08)",
+      "partial": 2,
+      "plan": "08 Cámara de máquinas y propulsión",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "08 Cámara de máquinas y propulsión",
+      "png": "cad/03.003-08.png"
+     }
+    ]
+   },
+   {
+    "code": "03.004",
+    "name": "Arbotante de bronce",
+    "unit": "ud",
+    "price": 1340,
+    "chapter": "Propulsión y gobierno",
+    "quantity": 2,
+    "amount": 2680,
+    "lines": [
+     {
+      "comment": "Uno por eje (plano 08)",
+      "partial": 2,
+      "plan": "08 Cámara de máquinas y propulsión",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "08 Cámara de máquinas y propulsión",
+      "png": "cad/03.004-08.png"
+     }
+    ]
+   },
+   {
+    "code": "03.005",
+    "name": "Timón con mecha y gobierno hidráulico",
+    "unit": "ud",
+    "price": 3672,
+    "chapter": "Propulsión y gobierno",
+    "quantity": 2,
+    "amount": 7344,
+    "lines": [
+     {
+      "comment": "Dos timones (plano 08)",
+      "partial": 2,
+      "plan": "08 Cámara de máquinas y propulsión",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "08 Cámara de máquinas y propulsión",
+      "png": "cad/03.005-08.png"
+     }
+    ]
+   },
+   {
+    "code": "03.006",
+    "name": "Depósito de combustible de inoxidable de 600 L",
+    "unit": "ud",
+    "price": 3580,
+    "chapter": "Propulsión y gobierno",
+    "quantity": 2,
+    "amount": 7160,
+    "lines": [
+     {
+      "comment": "A los costados de la cámara de máquinas (plano 08)",
+      "partial": 2,
+      "plan": "08 Cámara de máquinas y propulsión",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "08 Cámara de máquinas y propulsión",
+      "png": "cad/03.006-08.png"
+     }
+    ]
+   },
+   {
+    "code": "03.007",
+    "name": "Ventilador de la cámara de máquinas con su toma",
+    "unit": "ud",
+    "price": 444,
+    "chapter": "Propulsión y gobierno",
+    "quantity": 2,
+    "amount": 888,
+    "lines": [
+     {
+      "comment": "(plano 08)",
+      "partial": 2,
+      "plan": "08 Cámara de máquinas y propulsión",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "08 Cámara de máquinas y propulsión",
+      "png": "cad/03.007-08.png"
+     }
+    ]
+   },
+   {
+    "code": "03.008",
+    "name": "Grupo electrógeno de 9 kW insonorizado",
+    "unit": "ud",
+    "price": 17468,
+    "chapter": "Propulsión y gobierno",
+    "quantity": 1,
+    "amount": 17468,
+    "lines": [
+     {
+      "comment": "(plano 08)",
+      "partial": 1,
+      "plan": "08 Cámara de máquinas y propulsión",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "08 Cámara de máquinas y propulsión",
+      "png": "cad/03.008-08.png"
+     }
+    ]
+   },
+   {
+    "code": "04.001",
+    "name": "Cuadro eléctrico con toma de puerto, cargador e inversor",
+    "unit": "ud",
+    "price": 8496,
+    "chapter": "Instalaciones",
+    "quantity": 1,
+    "amount": 8496,
+    "lines": [
+     {
+      "comment": "(plano 09)",
+      "partial": 1,
+      "plan": "09 Instalaciones",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "09 Instalaciones",
+      "png": "cad/04.001-09.png"
+     }
+    ]
+   },
+   {
+    "code": "04.002",
+    "name": "Batería AGM de 200 Ah",
+    "unit": "ud",
+    "price": 478,
+    "chapter": "Instalaciones",
+    "quantity": 4,
+    "amount": 1912,
+    "lines": [
+     {
+      "comment": "Dos de arranque y dos de servicio (plano 09)",
+      "partial": 4,
+      "plan": "09 Instalaciones",
+      "measure": "count",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "09 Instalaciones",
+      "png": "cad/04.002-09.png"
+     }
+    ]
+   },
+   {
+    "code": "04.003",
+    "name": "Líneas de cable marino estañado",
+    "unit": "m",
+    "price": 47.45,
+    "chapter": "Instalaciones",
+    "quantity": 24.8,
+    "amount": 1176.76,
+    "lines": [
+     {
+      "comment": "Recorridos × 2,5 cables por recorrido (plano 09)",
+      "partial": 24.8,
+      "plan": "09 Instalaciones",
+      "measure": "length",
+      "objects": 9
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "09 Instalaciones",
+      "png": "cad/04.003-09.png"
+     }
+    ]
+   },
+   {
+    "code": "04.004",
+    "name": "Punto de luz LED",
+    "unit": "ud",
+    "price": 120.6,
+    "chapter": "Instalaciones",
+    "quantity": 21,
+    "amount": 2532.6,
+    "lines": [
+     {
+      "comment": "Camarotes, salón, bañera y cámara (plano 09)",
+      "partial": 21,
+      "plan": "09 Instalaciones",
+      "measure": "count",
+      "objects": 21
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "09 Instalaciones",
+      "png": "cad/04.004-09.png"
+     }
+    ]
+   },
+   {
+    "code": "04.005",
+    "name": "Fontanería de agua dulce, caliente, negras y achique",
+    "unit": "m",
+    "price": 34.4,
+    "chapter": "Instalaciones",
+    "quantity": 15.13,
+    "amount": 520.47,
+    "lines": [
+     {
+      "comment": "Recorridos de tubería (plano 09)",
+      "partial": 15.13,
+      "plan": "09 Instalaciones",
+      "measure": "length",
+      "objects": 9
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "09 Instalaciones",
+      "png": "cad/04.005-09.png"
+     }
+    ]
+   },
+   {
+    "code": "04.006",
+    "name": "Depósito de agua de 400 L con bomba a presión y calentador",
+    "unit": "ud",
+    "price": 2630,
+    "chapter": "Instalaciones",
+    "quantity": 1,
+    "amount": 2630,
+    "lines": [
+     {
+      "comment": "(plano 09)",
+      "partial": 1,
+      "plan": "09 Instalaciones",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "09 Instalaciones",
+      "png": "cad/04.006-09.png"
+     }
+    ]
+   },
+   {
+    "code": "04.007",
+    "name": "Depósito de aguas negras de 100 L",
+    "unit": "ud",
+    "price": 1318,
+    "chapter": "Instalaciones",
+    "quantity": 1,
+    "amount": 1318,
+    "lines": [
+     {
+      "comment": "(plano 09)",
+      "partial": 1,
+      "plan": "09 Instalaciones",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "09 Instalaciones",
+      "png": "cad/04.007-09.png"
+     }
+    ]
+   },
+   {
+    "code": "04.008",
+    "name": "Bomba de achique automática con alarma",
+    "unit": "ud",
+    "price": 378,
+    "chapter": "Instalaciones",
+    "quantity": 3,
+    "amount": 1134,
+    "lines": [
+     {
+      "comment": "Pañol, cámara de máquinas y proa (plano 09)",
+      "partial": 3,
+      "plan": "09 Instalaciones",
+      "measure": "count",
+      "objects": 3
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "09 Instalaciones",
+      "png": "cad/04.008-09.png"
+     }
+    ]
+   },
+   {
+    "code": "04.009",
+    "name": "Grifo de fondo con pasacascos",
+    "unit": "ud",
+    "price": 252,
+    "chapter": "Instalaciones",
+    "quantity": 4,
+    "amount": 1008,
+    "lines": [
+     {
+      "comment": "(plano 08)",
+      "partial": 4,
+      "plan": "08 Cámara de máquinas y propulsión",
+      "measure": "count",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "08 Cámara de máquinas y propulsión",
+      "png": "cad/04.009-08.png"
+     }
+    ]
+   },
+   {
+    "code": "04.010",
+    "name": "Extinción automática de la cámara de máquinas",
+    "unit": "ud",
+    "price": 2086,
+    "chapter": "Instalaciones",
+    "quantity": 1,
+    "amount": 2086,
+    "lines": [
+     {
+      "comment": "(plano 08)",
+      "partial": 1,
+      "plan": "08 Cámara de máquinas y propulsión",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "08 Cámara de máquinas y propulsión",
+      "png": "cad/04.010-08.png"
+     }
+    ]
+   },
+   {
+    "code": "05.001",
+    "name": "Carpintería interior: forros, muebles y suelos en contrachapado chapado",
+    "unit": "m2",
+    "price": 694.62,
+    "chapter": "Interiores",
+    "quantity": 34.7076,
+    "amount": 24108.59,
+    "lines": [
+     {
+      "comment": "Suelos de la cubierta principal (plano 04)",
+      "partial": 27.4832,
+      "plan": "04 Cubierta principal",
+      "measure": "area",
+      "objects": 2
+     },
+     {
+      "comment": "Suelos de la cubierta inferior (plano 05)",
+      "partial": 7.2244,
+      "plan": "05 Cubierta inferior",
+      "measure": "area",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "04 Cubierta principal",
+      "png": "cad/05.001-04.png"
+     },
+     {
+      "plan": "05 Cubierta inferior",
+      "png": "cad/05.001-05.png"
+     }
+    ]
+   },
+   {
+    "code": "05.002",
+    "name": "Cama con somier, colchón y lencería",
+    "unit": "ud",
+    "price": 1470,
+    "chapter": "Interiores",
+    "quantity": 3,
+    "amount": 4410,
+    "lines": [
+     {
+      "comment": "La doble de proa y las dos de invitados (plano 05)",
+      "partial": 3,
+      "plan": "05 Cubierta inferior",
+      "measure": "count",
+      "objects": 3
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Cubierta inferior",
+      "png": "cad/05.002-05.png"
+     }
+    ]
+   },
+   {
+    "code": "05.003",
+    "name": "Tapicería de sofás, asientos y solárium",
+    "unit": "m2",
+    "price": 246.5,
+    "chapter": "Interiores",
+    "quantity": 12.92,
+    "amount": 3184.78,
+    "lines": [
+     {
+      "comment": "Salón y bañera (plano 04)",
+      "partial": 3.66,
+      "plan": "04 Cubierta principal",
+      "measure": "area",
+      "objects": 4
+     },
+     {
+      "comment": "Flybridge (plano 03)",
+      "partial": 6.74,
+      "plan": "03 Flybridge",
+      "measure": "area",
+      "objects": 3
+     },
+     {
+      "comment": "Solárium de proa (plano 02)",
+      "partial": 2.52,
+      "plan": "02 Planta de cubierta",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "04 Cubierta principal",
+      "png": "cad/05.003-04.png"
+     },
+     {
+      "plan": "03 Flybridge",
+      "png": "cad/05.003-03.png"
+     },
+     {
+      "plan": "02 Planta de cubierta",
+      "png": "cad/05.003-02.png"
+     }
+    ]
+   },
+   {
+    "code": "05.004",
+    "name": "Módulo de cocina con placa, horno, fregadero y nevera",
+    "unit": "ud",
+    "price": 8920,
+    "chapter": "Interiores",
+    "quantity": 1,
+    "amount": 8920,
+    "lines": [
+     {
+      "comment": "(plano 04)",
+      "partial": 1,
+      "plan": "04 Cubierta principal",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "04 Cubierta principal",
+      "png": "cad/05.004-04.png"
+     }
+    ]
+   },
+   {
+    "code": "05.005",
+    "name": "Inodoro eléctrico marino",
+    "unit": "ud",
+    "price": 1462,
+    "chapter": "Interiores",
+    "quantity": 1,
+    "amount": 1462,
+    "lines": [
+     {
+      "comment": "(plano 05)",
+      "partial": 1,
+      "plan": "05 Cubierta inferior",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Cubierta inferior",
+      "png": "cad/05.005-05.png"
+     }
+    ]
+   },
+   {
+    "code": "05.006",
+    "name": "Ducha con plato, grifería y mampara",
+    "unit": "ud",
+    "price": 1120,
+    "chapter": "Interiores",
+    "quantity": 1,
+    "amount": 1120,
+    "lines": [
+     {
+      "comment": "(plano 05)",
+      "partial": 1,
+      "plan": "05 Cubierta inferior",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Cubierta inferior",
+      "png": "cad/05.006-05.png"
+     }
+    ]
+   },
+   {
+    "code": "05.007",
+    "name": "Lavabo con grifería y mueble",
+    "unit": "ud",
+    "price": 804,
+    "chapter": "Interiores",
+    "quantity": 1,
+    "amount": 804,
+    "lines": [
+     {
+      "comment": "(plano 05)",
+      "partial": 1,
+      "plan": "05 Cubierta inferior",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Cubierta inferior",
+      "png": "cad/05.007-05.png"
+     }
+    ]
+   },
+   {
+    "code": "06.001",
+    "name": "Ventana de la superestructura de vidrio templado tintado",
+    "unit": "ud",
+    "price": 1800,
+    "chapter": "Cristales, equipo de cubierta y electrónica",
+    "quantity": 4,
+    "amount": 7200,
+    "lines": [
+     {
+      "comment": "Las del perfil × 2 costados (plano 01)",
+      "partial": 4,
+      "plan": "01 Perfil exterior",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Perfil exterior",
+      "png": "cad/06.001-01.png"
+     }
+    ]
+   },
+   {
+    "code": "06.002",
+    "name": "Parabrisas de vidrio laminado con limpiaparabrisas",
+    "unit": "ud",
+    "price": 5500,
+    "chapter": "Cristales, equipo de cubierta y electrónica",
+    "quantity": 1,
+    "amount": 5500,
+    "lines": [
+     {
+      "comment": "(plano 01)",
+      "partial": 1,
+      "plan": "01 Perfil exterior",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Perfil exterior",
+      "png": "cad/06.002-01.png"
+     }
+    ]
+   },
+   {
+    "code": "06.003",
+    "name": "Portillo del casco practicable",
+    "unit": "ud",
+    "price": 650,
+    "chapter": "Cristales, equipo de cubierta y electrónica",
+    "quantity": 8,
+    "amount": 5200,
+    "lines": [
+     {
+      "comment": "Los del perfil × 2 costados (plano 01)",
+      "partial": 8,
+      "plan": "01 Perfil exterior",
+      "measure": "count",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Perfil exterior",
+      "png": "cad/06.003-01.png"
+     }
+    ]
+   },
+   {
+    "code": "06.004",
+    "name": "Escotilla de cubierta de aluminio",
+    "unit": "ud",
+    "price": 910,
+    "chapter": "Cristales, equipo de cubierta y electrónica",
+    "quantity": 2,
+    "amount": 1820,
+    "lines": [
+     {
+      "comment": "(plano 02)",
+      "partial": 2,
+      "plan": "02 Planta de cubierta",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Planta de cubierta",
+      "png": "cad/06.004-02.png"
+     }
+    ]
+   },
+   {
+    "code": "06.005",
+    "name": "Barandilla de acero inoxidable",
+    "unit": "m",
+    "price": 215.8,
+    "chapter": "Cristales, equipo de cubierta y electrónica",
+    "quantity": 29.5162,
+    "amount": 6369.6,
+    "lines": [
+     {
+      "comment": "Proa y pasillos (plano 02)",
+      "partial": 11.7162,
+      "plan": "02 Planta de cubierta",
+      "measure": "length",
+      "objects": 2
+     },
+     {
+      "comment": "Flybridge (plano 03)",
+      "partial": 17.8,
+      "plan": "03 Flybridge",
+      "measure": "length",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Planta de cubierta",
+      "png": "cad/06.005-02.png"
+     },
+     {
+      "plan": "03 Flybridge",
+      "png": "cad/06.005-03.png"
+     }
+    ]
+   },
+   {
+    "code": "06.006",
+    "name": "Cornamusa de acero inoxidable",
+    "unit": "ud",
+    "price": 149,
+    "chapter": "Cristales, equipo de cubierta y electrónica",
+    "quantity": 6,
+    "amount": 894,
+    "lines": [
+     {
+      "comment": "Proa, través y popa (plano 02)",
+      "partial": 6,
+      "plan": "02 Planta de cubierta",
+      "measure": "count",
+      "objects": 6
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Planta de cubierta",
+      "png": "cad/06.006-02.png"
+     }
+    ]
+   },
+   {
+    "code": "06.007",
+    "name": "Molinete con ancla de 25 kg y 60 m de cadena",
+    "unit": "ud",
+    "price": 5668,
+    "chapter": "Cristales, equipo de cubierta y electrónica",
+    "quantity": 1,
+    "amount": 5668,
+    "lines": [
+     {
+      "comment": "(plano 02)",
+      "partial": 1,
+      "plan": "02 Planta de cubierta",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Planta de cubierta",
+      "png": "cad/06.007-02.png"
+     }
+    ]
+   },
+   {
+    "code": "06.008",
+    "name": "Puesto de gobierno con electrónica de navegación",
+    "unit": "ud",
+    "price": 17676,
+    "chapter": "Cristales, equipo de cubierta y electrónica",
+    "quantity": 2,
+    "amount": 35352,
+    "lines": [
+     {
+      "comment": "El interior (plano 04)",
+      "partial": 1,
+      "plan": "04 Cubierta principal",
+      "measure": "count",
+      "objects": 1
+     },
+     {
+      "comment": "El del flybridge (plano 03)",
+      "partial": 1,
+      "plan": "03 Flybridge",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "04 Cubierta principal",
+      "png": "cad/06.008-04.png"
+     },
+     {
+      "plan": "03 Flybridge",
+      "png": "cad/06.008-03.png"
+     }
+    ]
+   },
+   {
+    "code": "07.001",
+    "name": "Imprimación epoxi y antiincrustante de la obra viva",
+    "unit": "m2",
+    "price": 53.6,
+    "chapter": "Botadura, pruebas y certificación",
+    "quantity": 36.3819742,
+    "amount": 1950.07,
+    "lines": [
+     {
+      "comment": "Planta del casco × 0,814: la superficie mojada (plano 02)",
+      "partial": 36.3819742,
+      "plan": "02 Planta de cubierta",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Planta de cubierta",
+      "png": "cad/07.001-02.png"
+     }
+    ]
+   }
+  ],
+  "files": [
+   {
+    "path": "01-planos/Planos.pdf",
+    "size": 181509
+   },
+   {
+    "path": "01-planos/dxf/01 Perfil exterior.dxf",
+    "size": 26228
+   },
+   {
+    "path": "01-planos/dxf/02 Planta de cubierta.dxf",
+    "size": 45831
+   },
+   {
+    "path": "01-planos/dxf/03 Flybridge.dxf",
+    "size": 4922
+   },
+   {
+    "path": "01-planos/dxf/04 Cubierta principal.dxf",
+    "size": 18979
+   },
+   {
+    "path": "01-planos/dxf/05 Cubierta inferior.dxf",
+    "size": 16462
+   },
+   {
+    "path": "01-planos/dxf/06 Plano de formas.dxf",
+    "size": 96969
+   },
+   {
+    "path": "01-planos/dxf/07 Sección maestra y estructura.dxf",
+    "size": 30413
+   },
+   {
+    "path": "01-planos/dxf/08 Cámara de máquinas y propulsión.dxf",
+    "size": 14185
+   },
+   {
+    "path": "01-planos/dxf/09 Instalaciones.dxf",
+    "size": 18187
+   },
+   {
+    "path": "01-planos/dxf/10 Pesos y prestaciones.dxf",
+    "size": 12783
+   },
+   {
+    "path": "01-planos/png/01.png",
+    "size": 100227
+   },
+   {
+    "path": "01-planos/png/02.png",
+    "size": 87906
+   },
+   {
+    "path": "01-planos/png/03.png",
+    "size": 60667
+   },
+   {
+    "path": "01-planos/png/04.png",
+    "size": 85386
+   },
+   {
+    "path": "01-planos/png/05.png",
+    "size": 83618
+   },
+   {
+    "path": "01-planos/png/06.png",
+    "size": 111607
+   },
+   {
+    "path": "01-planos/png/07.png",
+    "size": 91617
+   },
+   {
+    "path": "01-planos/png/08.png",
+    "size": 86424
+   },
+   {
+    "path": "01-planos/png/09.png",
+    "size": 80653
+   },
+   {
+    "path": "01-planos/png/10.png",
+    "size": 116378
+   },
+   {
+    "path": "02-render/Vista 3D del modelo.png",
+    "size": 70676
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (BIM30 Excel).xlsx",
+    "size": 117859
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (análisis de precios).pdf",
+    "size": 123165
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (informe).xlsx",
+    "size": 27603
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.bc3",
+    "size": 13954
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.docx",
+    "size": 23558
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.pdf",
+    "size": 22567
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.pptx",
+    "size": 44048
+   },
+   {
+    "path": "04-programacion/Programación.xlsx",
+    "size": 33435
+   },
+   {
+    "path": "04-programacion/Programación.xml",
+    "size": 46644
+   },
+   {
+    "path": "05-documentos/Cuadro de pesos.xlsx",
+    "size": 8691
+   },
+   {
+    "path": "05-documentos/Memoria descriptiva y de cálculo.docx",
+    "size": 58462
+   },
+   {
+    "path": "Lancha con flybridge.b30",
+    "size": 278528
+   }
+  ]
+ },
+ "en": {
+  "name": "12.40 m flybridge motor yacht",
+  "b30": "Flybridge motor yacht.b30",
+  "zip": {
+   "path": "lancha-flybridge-en.zip",
+   "size": 1066080
+  },
+  "dirs": {
+   "planos": "01-plans",
+   "render": "02-render",
+   "pres": "03-budget",
+   "prog": "04-schedule",
+   "docs": "05-documents",
+   "data": "data"
+  },
+  "plans": [
+   {
+    "name": "01 Outboard profile",
+    "png": "01-plans/png/01.png"
+   },
+   {
+    "name": "02 Deck plan",
+    "png": "01-plans/png/02.png"
+   },
+   {
+    "name": "03 Flybridge",
+    "png": "01-plans/png/03.png"
+   },
+   {
+    "name": "04 Main deck",
+    "png": "01-plans/png/04.png"
+   },
+   {
+    "name": "05 Lower deck",
+    "png": "01-plans/png/05.png"
+   },
+   {
+    "name": "06 Lines plan",
+    "png": "01-plans/png/06.png"
+   },
+   {
+    "name": "07 Midship section and structure",
+    "png": "01-plans/png/07.png"
+   },
+   {
+    "name": "08 Engine room and propulsion",
+    "png": "01-plans/png/08.png"
+   },
+   {
+    "name": "09 Systems",
+    "png": "01-plans/png/09.png"
+   },
+   {
+    "name": "10 Weights and performance",
+    "png": "01-plans/png/10.png"
+   }
+  ],
+  "view3d": "02-render/3D model view.png",
+  "rooms": null,
+  "areas": [
+   [
+    "Saloon (main deck)",
+    17.26
+   ],
+   [
+    "Cockpit",
+    11.62
+   ],
+   [
+    "Flybridge",
+    26.64
+   ],
+   [
+    "Length overall",
+    13.3,
+    "m"
+   ],
+   [
+    "Beam",
+    4.05,
+    "m"
+   ],
+   [
+    "Full-load displacement",
+    13.1,
+    "t"
+   ],
+   [
+    "Top speed",
+    29.6,
+    "knots"
+   ],
+   [
+    "Cruising speed",
+    25.6,
+    "knots"
+   ]
+  ],
+  "analysis": null,
+  "electrical": null,
+  "built": {
+   "ground": 28.88,
+   "upper": 26.64
+  },
+  "budget": {
+   "currency": "EUR",
+   "cost": 442260.2,
+   "sale": 508599.41,
+   "items": 49,
+   "resources": 54,
+   "chapters": [
+    {
+     "code": "01",
+     "name": "Hull",
+     "amount": 46659.34,
+     "items": 6
+    },
+    {
+     "code": "02",
+     "name": "Deck, deckhouse and flybridge",
+     "amount": 33178.12,
+     "items": 5
+    },
+    {
+     "code": "03",
+     "name": "Propulsion and steering",
+     "amount": 213731.87,
+     "items": 8
+    },
+    {
+     "code": "04",
+     "name": "Systems",
+     "amount": 22813.83,
+     "items": 10
+    },
+    {
+     "code": "05",
+     "name": "Interiors",
+     "amount": 44009.37,
+     "items": 7
+    },
+    {
+     "code": "06",
+     "name": "Glazing, deck gear and electronics",
+     "amount": 68003.6,
+     "items": 8
+    },
+    {
+     "code": "07",
+     "name": "Launch, trials and certification",
+     "amount": 13864.07,
+     "items": 5
+    }
+   ]
+  },
+  "schedule": {
+   "start": "2027-01-11",
+   "finish": "2027-04-12",
+   "days": 66,
+   "tasks": [
+    {
+     "code": "01",
+     "name": "Hull",
+     "level": 0,
+     "start": "2027-01-11",
+     "finish": "2027-02-12",
+     "duration": 25,
+     "critical": true
+    },
+    {
+     "code": "01.001",
+     "name": "Mould preparation and hull gelcoat",
+     "level": 1,
+     "start": "2027-01-12",
+     "finish": "2027-01-14",
+     "duration": 3,
+     "critical": true
+    },
+    {
+     "code": "01.002",
+     "name": "Hull lamination: solid bottom and sandwich topsides",
+     "level": 1,
+     "start": "2027-01-15",
+     "finish": "2027-02-01",
+     "duration": 12,
+     "critical": true
+    },
+    {
+     "code": "01.003",
+     "name": "Foam-filled top-hat stringers",
+     "level": 1,
+     "start": "2027-02-02",
+     "finish": "2027-02-08",
+     "duration": 5,
+     "critical": true
+    },
+    {
+     "code": "01.004",
+     "name": "Floors and engine beds",
+     "level": 1,
+     "start": "2027-02-04",
+     "finish": "2027-02-10",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "01.005",
+     "name": "Structural bulkheads bonded to the hull",
+     "level": 1,
+     "start": "2027-02-09",
+     "finish": "2027-02-12",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "01.006",
+     "name": "Mould set amortisation",
+     "level": 1,
+     "start": "2027-01-11",
+     "finish": "2027-01-11",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "02",
+     "name": "Deck, deckhouse and flybridge",
+     "level": 0,
+     "start": "2027-01-15",
+     "finish": "2027-03-09",
+     "duration": 38,
+     "critical": true
+    },
+    {
+     "code": "02.001",
+     "name": "Sandwich-laminated deck and deckhouse",
+     "level": 1,
+     "start": "2027-01-15",
+     "finish": "2027-02-05",
+     "duration": 16,
+     "critical": false
+    },
+    {
+     "code": "02.002",
+     "name": "Laminated flybridge and hardtop",
+     "level": 1,
+     "start": "2027-01-27",
+     "finish": "2027-02-05",
+     "duration": 8,
+     "critical": false
+    },
+    {
+     "code": "02.003",
+     "name": "Bonded and bolted hull-deck joint with stainless rubbing strake",
+     "level": 1,
+     "start": "2027-02-19",
+     "finish": "2027-02-24",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "02.004",
+     "name": "Swim platform with telescopic ladder",
+     "level": 1,
+     "start": "2027-02-25",
+     "finish": "2027-03-01",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "02.005",
+     "name": "Teak decking in the cockpit, side decks and platform",
+     "level": 1,
+     "start": "2027-03-02",
+     "finish": "2027-03-09",
+     "duration": 6,
+     "critical": false
+    },
+    {
+     "code": "03",
+     "name": "Propulsion and steering",
+     "level": 0,
+     "start": "2027-02-11",
+     "finish": "2027-02-22",
+     "duration": 8,
+     "critical": false
+    },
+    {
+     "code": "03.001",
+     "name": "370 kW diesel engine with gearbox, aligned on its bed",
+     "level": 1,
+     "start": "2027-02-11",
+     "finish": "2027-02-16",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "03.002",
+     "name": "Shaft line: shaft, stern tube, seal and coupling",
+     "level": 1,
+     "start": "2027-02-17",
+     "finish": "2027-02-19",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "03.003",
+     "name": "4-blade bronze propeller",
+     "level": 1,
+     "start": "2027-02-22",
+     "finish": "2027-02-22",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "03.004",
+     "name": "Bronze shaft strut",
+     "level": 1,
+     "start": "2027-02-18",
+     "finish": "2027-02-19",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "03.005",
+     "name": "Rudder with stock and hydraulic steering",
+     "level": 1,
+     "start": "2027-02-11",
+     "finish": "2027-02-15",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "03.006",
+     "name": "600 L stainless fuel tank",
+     "level": 1,
+     "start": "2027-02-11",
+     "finish": "2027-02-12",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "03.007",
+     "name": "Engine room fan with intake",
+     "level": 1,
+     "start": "2027-02-17",
+     "finish": "2027-02-17",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "03.008",
+     "name": "9 kW sound-shielded generator",
+     "level": 1,
+     "start": "2027-02-17",
+     "finish": "2027-02-18",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "04",
+     "name": "Systems",
+     "level": 0,
+     "start": "2027-02-02",
+     "finish": "2027-03-03",
+     "duration": 22,
+     "critical": true
+    },
+    {
+     "code": "04.001",
+     "name": "Electrical panel with shore power, charger and inverter",
+     "level": 1,
+     "start": "2027-02-15",
+     "finish": "2027-02-19",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "04.002",
+     "name": "200 Ah AGM battery",
+     "level": 1,
+     "start": "2027-02-22",
+     "finish": "2027-02-22",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "04.003",
+     "name": "Tinned marine cable runs",
+     "level": 1,
+     "start": "2027-02-16",
+     "finish": "2027-03-03",
+     "duration": 12,
+     "critical": false
+    },
+    {
+     "code": "04.004",
+     "name": "LED light point",
+     "level": 1,
+     "start": "2027-02-24",
+     "finish": "2027-03-01",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "04.005",
+     "name": "Fresh, hot, black water and bilge plumbing",
+     "level": 1,
+     "start": "2027-02-15",
+     "finish": "2027-02-24",
+     "duration": 8,
+     "critical": true
+    },
+    {
+     "code": "04.006",
+     "name": "400 L water tank with pressure pump and heater",
+     "level": 1,
+     "start": "2027-02-18",
+     "finish": "2027-02-19",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "04.007",
+     "name": "100 L holding tank",
+     "level": 1,
+     "start": "2027-02-18",
+     "finish": "2027-02-18",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "04.008",
+     "name": "Automatic bilge pump with alarm",
+     "level": 1,
+     "start": "2027-02-25",
+     "finish": "2027-02-25",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "04.009",
+     "name": "Seacock with through-hull",
+     "level": 1,
+     "start": "2027-02-02",
+     "finish": "2027-02-03",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "04.010",
+     "name": "Engine room fixed fire extinguisher",
+     "level": 1,
+     "start": "2027-02-19",
+     "finish": "2027-02-19",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "05",
+     "name": "Interiors",
+     "level": 0,
+     "start": "2027-02-25",
+     "finish": "2027-03-30",
+     "duration": 24,
+     "critical": true
+    },
+    {
+     "code": "05.001",
+     "name": "Interior joinery: linings, furniture and soles in veneered plywood",
+     "level": 1,
+     "start": "2027-02-25",
+     "finish": "2027-03-26",
+     "duration": 22,
+     "critical": true
+    },
+    {
+     "code": "05.002",
+     "name": "Berth with base, mattress and linen",
+     "level": 1,
+     "start": "2027-03-29",
+     "finish": "2027-03-30",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "05.003",
+     "name": "Upholstery of settees, seats and sunpads",
+     "level": 1,
+     "start": "2027-03-17",
+     "finish": "2027-03-24",
+     "duration": 6,
+     "critical": false
+    },
+    {
+     "code": "05.004",
+     "name": "Galley module with hob, oven, sink and fridge",
+     "level": 1,
+     "start": "2027-03-15",
+     "finish": "2027-03-18",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "05.005",
+     "name": "Marine electric toilet",
+     "level": 1,
+     "start": "2027-03-17",
+     "finish": "2027-03-17",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "05.006",
+     "name": "Shower with tray, mixer and screen",
+     "level": 1,
+     "start": "2027-03-17",
+     "finish": "2027-03-17",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "05.007",
+     "name": "Washbasin with mixer and vanity",
+     "level": 1,
+     "start": "2027-03-17",
+     "finish": "2027-03-17",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "06",
+     "name": "Glazing, deck gear and electronics",
+     "level": 0,
+     "start": "2027-02-25",
+     "finish": "2027-03-15",
+     "duration": 13,
+     "critical": false
+    },
+    {
+     "code": "06.001",
+     "name": "Tinted tempered glass deckhouse window",
+     "level": 1,
+     "start": "2027-02-25",
+     "finish": "2027-03-02",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "06.002",
+     "name": "Laminated windscreen with wipers",
+     "level": 1,
+     "start": "2027-03-03",
+     "finish": "2027-03-04",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "06.003",
+     "name": "Opening hull port",
+     "level": 1,
+     "start": "2027-02-25",
+     "finish": "2027-02-26",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "06.004",
+     "name": "Aluminium deck hatch",
+     "level": 1,
+     "start": "2027-02-25",
+     "finish": "2027-02-25",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "06.005",
+     "name": "Stainless steel rail",
+     "level": 1,
+     "start": "2027-03-10",
+     "finish": "2027-03-15",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "06.006",
+     "name": "Stainless steel cleat",
+     "level": 1,
+     "start": "2027-02-25",
+     "finish": "2027-02-25",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "06.007",
+     "name": "Windlass with 25 kg anchor and 60 m of chain",
+     "level": 1,
+     "start": "2027-02-25",
+     "finish": "2027-02-26",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "06.008",
+     "name": "Helm station with navigation electronics",
+     "level": 1,
+     "start": "2027-03-05",
+     "finish": "2027-03-12",
+     "duration": 6,
+     "critical": false
+    },
+    {
+     "code": "07",
+     "name": "Launch, trials and certification",
+     "level": 0,
+     "start": "2027-01-11",
+     "finish": "2027-04-12",
+     "duration": 66,
+     "critical": true
+    },
+    {
+     "code": "07.001",
+     "name": "Epoxy primer and antifouling below the waterline",
+     "level": 1,
+     "start": "2027-03-29",
+     "finish": "2027-03-31",
+     "duration": 3,
+     "critical": true
+    },
+    {
+     "code": "07.002",
+     "name": "Launch with the travel lift",
+     "level": 1,
+     "start": "2027-04-01",
+     "finish": "2027-04-01",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "07.003",
+     "name": "Sea trials, engine tuning and inclining test",
+     "level": 1,
+     "start": "2027-04-02",
+     "finish": "2027-04-07",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "07.004",
+     "name": "Category B CE certification and owner's documents",
+     "level": 1,
+     "start": "2027-04-08",
+     "finish": "2027-04-12",
+     "duration": 3,
+     "critical": true
+    },
+    {
+     "code": "07.005",
+     "name": "Health and safety, and yard waste management",
+     "level": 1,
+     "start": "2027-01-11",
+     "finish": "2027-04-12",
+     "duration": 66,
+     "critical": true
+    }
+   ]
+  },
+  "links": [
+   {
+    "code": "01.001",
+    "name": "Mould preparation and hull gelcoat",
+    "unit": "m2",
+    "price": 19,
+    "chapter": "Hull",
+    "quantity": 75.84792410000001,
+    "amount": 1441.11,
+    "lines": [
+     {
+      "comment": "Hull plan area × 1.697: bottom and topsides (plan 02)",
+      "partial": 75.84792410000001,
+      "plan": "02 Deck plan",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Deck plan",
+      "png": "cad/01.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "01.002",
+    "name": "Hull lamination: solid bottom and sandwich topsides",
+    "unit": "m2",
+    "price": 195.41,
+    "chapter": "Hull",
+    "quantity": 75.84792410000001,
+    "amount": 14821.44,
+    "lines": [
+     {
+      "comment": "Hull plan area × 1.697 (plan 02)",
+      "partial": 75.84792410000001,
+      "plan": "02 Deck plan",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Deck plan",
+      "png": "cad/01.002-02.png"
+     }
+    ]
+   },
+   {
+    "code": "01.003",
+    "name": "Foam-filled top-hat stringers",
+    "unit": "m",
+    "price": 80.66,
+    "chapter": "Hull",
+    "quantity": 29.2,
+    "amount": 2355.27,
+    "lines": [
+     {
+      "comment": "The four stringers (plan 07)",
+      "partial": 29.2,
+      "plan": "07 Midship section and structure",
+      "measure": "length",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "07 Midship section and structure",
+      "png": "cad/01.003-07.png"
+     }
+    ]
+   },
+   {
+    "code": "01.004",
+    "name": "Floors and engine beds",
+    "unit": "ud",
+    "price": 190.36,
+    "chapter": "Hull",
+    "quantity": 14,
+    "amount": 2665.04,
+    "lines": [
+     {
+      "comment": "Floors every 0.60 m (plan 07)",
+      "partial": 14,
+      "plan": "07 Midship section and structure",
+      "measure": "count",
+      "objects": 14
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "07 Midship section and structure",
+      "png": "cad/01.004-07.png"
+     }
+    ]
+   },
+   {
+    "code": "01.005",
+    "name": "Structural bulkheads bonded to the hull",
+    "unit": "ud",
+    "price": 1094.12,
+    "chapter": "Hull",
+    "quantity": 4,
+    "amount": 4376.48,
+    "lines": [
+     {
+      "comment": "Lazarette, engine room, cabin and collision (plan 07)",
+      "partial": 4,
+      "plan": "07 Midship section and structure",
+      "measure": "count",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "07 Midship section and structure",
+      "png": "cad/01.005-07.png"
+     }
+    ]
+   },
+   {
+    "code": "02.001",
+    "name": "Sandwich-laminated deck and deckhouse",
+    "unit": "m2",
+    "price": 195.84,
+    "chapter": "Deck, deckhouse and flybridge",
+    "quantity": 62.57342,
+    "amount": 12254.38,
+    "lines": [
+     {
+      "comment": "Deck plan area × 1.40: deckhouse sides and roof (plan 02)",
+      "partial": 62.57342,
+      "plan": "02 Deck plan",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Deck plan",
+      "png": "cad/02.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "02.002",
+    "name": "Laminated flybridge and hardtop",
+    "unit": "m2",
+    "price": 206.8,
+    "chapter": "Deck, deckhouse and flybridge",
+    "quantity": 46.102000000000004,
+    "amount": 9533.89,
+    "lines": [
+     {
+      "comment": "Flybridge sole × 1.30 with its bulwark (plan 03)",
+      "partial": 34.632000000000005,
+      "plan": "03 Flybridge",
+      "measure": "area",
+      "objects": 1
+     },
+     {
+      "comment": "Hardtop (plan 03)",
+      "partial": 11.47,
+      "plan": "03 Flybridge",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 Flybridge",
+      "png": "cad/02.002-03.png"
+     }
+    ]
+   },
+   {
+    "code": "02.003",
+    "name": "Bonded and bolted hull-deck joint with stainless rubbing strake",
+    "unit": "m",
+    "price": 95.6,
+    "chapter": "Deck, deckhouse and flybridge",
+    "quantity": 30.0843,
+    "amount": 2876.06,
+    "lines": [
+     {
+      "comment": "The deck edge, stern to bow on both sides (plan 02)",
+      "partial": 30.0843,
+      "plan": "02 Deck plan",
+      "measure": "length",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Deck plan",
+      "png": "cad/02.003-02.png"
+     }
+    ]
+   },
+   {
+    "code": "02.004",
+    "name": "Swim platform with telescopic ladder",
+    "unit": "m2",
+    "price": 490.5,
+    "chapter": "Deck, deckhouse and flybridge",
+    "quantity": 3.15,
+    "amount": 1545.08,
+    "lines": [
+     {
+      "comment": "Platform (plan 02)",
+      "partial": 3.15,
+      "plan": "02 Deck plan",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Deck plan",
+      "png": "cad/02.004-02.png"
+     }
+    ]
+   },
+   {
+    "code": "02.005",
+    "name": "Teak decking in the cockpit, side decks and platform",
+    "unit": "m2",
+    "price": 391.8,
+    "chapter": "Deck, deckhouse and flybridge",
+    "quantity": 17.7864,
+    "amount": 6968.71,
+    "lines": [
+     {
+      "comment": "Cockpit, side decks and platform (plan 02)",
+      "partial": 17.7864,
+      "plan": "02 Deck plan",
+      "measure": "area",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Deck plan",
+      "png": "cad/02.005-02.png"
+     }
+    ]
+   },
+   {
+    "code": "03.001",
+    "name": "370 kW diesel engine with gearbox, aligned on its bed",
+    "unit": "ud",
+    "price": 80400,
+    "chapter": "Propulsion and steering",
+    "quantity": 2,
+    "amount": 160800,
+    "lines": [
+     {
+      "comment": "Port and starboard (plan 08)",
+      "partial": 2,
+      "plan": "08 Engine room and propulsion",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "08 Engine room and propulsion",
+      "png": "cad/03.001-08.png"
+     }
+    ]
+   },
+   {
+    "code": "03.002",
+    "name": "Shaft line: shaft, stern tube, seal and coupling",
+    "unit": "m",
+    "price": 1654,
+    "chapter": "Propulsion and steering",
+    "quantity": 6.8657,
+    "amount": 11355.87,
+    "lines": [
+     {
+      "comment": "Both lines, gearbox to propeller (plan 08)",
+      "partial": 6.8657,
+      "plan": "08 Engine room and propulsion",
+      "measure": "length",
+      "objects": 3
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "08 Engine room and propulsion",
+      "png": "cad/03.002-08.png"
+     }
+    ]
+   },
+   {
+    "code": "03.003",
+    "name": "4-blade bronze propeller",
+    "unit": "ud",
+    "price": 3018,
+    "chapter": "Propulsion and steering",
+    "quantity": 2,
+    "amount": 6036,
+    "lines": [
+     {
+      "comment": "Two propellers (plan 08)",
+      "partial": 2,
+      "plan": "08 Engine room and propulsion",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "08 Engine room and propulsion",
+      "png": "cad/03.003-08.png"
+     }
+    ]
+   },
+   {
+    "code": "03.004",
+    "name": "Bronze shaft strut",
+    "unit": "ud",
+    "price": 1340,
+    "chapter": "Propulsion and steering",
+    "quantity": 2,
+    "amount": 2680,
+    "lines": [
+     {
+      "comment": "One per shaft (plan 08)",
+      "partial": 2,
+      "plan": "08 Engine room and propulsion",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "08 Engine room and propulsion",
+      "png": "cad/03.004-08.png"
+     }
+    ]
+   },
+   {
+    "code": "03.005",
+    "name": "Rudder with stock and hydraulic steering",
+    "unit": "ud",
+    "price": 3672,
+    "chapter": "Propulsion and steering",
+    "quantity": 2,
+    "amount": 7344,
+    "lines": [
+     {
+      "comment": "Two rudders (plan 08)",
+      "partial": 2,
+      "plan": "08 Engine room and propulsion",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "08 Engine room and propulsion",
+      "png": "cad/03.005-08.png"
+     }
+    ]
+   },
+   {
+    "code": "03.006",
+    "name": "600 L stainless fuel tank",
+    "unit": "ud",
+    "price": 3580,
+    "chapter": "Propulsion and steering",
+    "quantity": 2,
+    "amount": 7160,
+    "lines": [
+     {
+      "comment": "Outboard in the engine room (plan 08)",
+      "partial": 2,
+      "plan": "08 Engine room and propulsion",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "08 Engine room and propulsion",
+      "png": "cad/03.006-08.png"
+     }
+    ]
+   },
+   {
+    "code": "03.007",
+    "name": "Engine room fan with intake",
+    "unit": "ud",
+    "price": 444,
+    "chapter": "Propulsion and steering",
+    "quantity": 2,
+    "amount": 888,
+    "lines": [
+     {
+      "comment": "(plan 08)",
+      "partial": 2,
+      "plan": "08 Engine room and propulsion",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "08 Engine room and propulsion",
+      "png": "cad/03.007-08.png"
+     }
+    ]
+   },
+   {
+    "code": "03.008",
+    "name": "9 kW sound-shielded generator",
+    "unit": "ud",
+    "price": 17468,
+    "chapter": "Propulsion and steering",
+    "quantity": 1,
+    "amount": 17468,
+    "lines": [
+     {
+      "comment": "(plan 08)",
+      "partial": 1,
+      "plan": "08 Engine room and propulsion",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "08 Engine room and propulsion",
+      "png": "cad/03.008-08.png"
+     }
+    ]
+   },
+   {
+    "code": "04.001",
+    "name": "Electrical panel with shore power, charger and inverter",
+    "unit": "ud",
+    "price": 8496,
+    "chapter": "Systems",
+    "quantity": 1,
+    "amount": 8496,
+    "lines": [
+     {
+      "comment": "(plan 09)",
+      "partial": 1,
+      "plan": "09 Systems",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "09 Systems",
+      "png": "cad/04.001-09.png"
+     }
+    ]
+   },
+   {
+    "code": "04.002",
+    "name": "200 Ah AGM battery",
+    "unit": "ud",
+    "price": 478,
+    "chapter": "Systems",
+    "quantity": 4,
+    "amount": 1912,
+    "lines": [
+     {
+      "comment": "Two engine and two house (plan 09)",
+      "partial": 4,
+      "plan": "09 Systems",
+      "measure": "count",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "09 Systems",
+      "png": "cad/04.002-09.png"
+     }
+    ]
+   },
+   {
+    "code": "04.003",
+    "name": "Tinned marine cable runs",
+    "unit": "m",
+    "price": 47.45,
+    "chapter": "Systems",
+    "quantity": 24.8,
+    "amount": 1176.76,
+    "lines": [
+     {
+      "comment": "Runs × 2.5 cables per run (plan 09)",
+      "partial": 24.8,
+      "plan": "09 Systems",
+      "measure": "length",
+      "objects": 9
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "09 Systems",
+      "png": "cad/04.003-09.png"
+     }
+    ]
+   },
+   {
+    "code": "04.004",
+    "name": "LED light point",
+    "unit": "ud",
+    "price": 120.6,
+    "chapter": "Systems",
+    "quantity": 21,
+    "amount": 2532.6,
+    "lines": [
+     {
+      "comment": "Cabins, saloon, cockpit and engine room (plan 09)",
+      "partial": 21,
+      "plan": "09 Systems",
+      "measure": "count",
+      "objects": 21
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "09 Systems",
+      "png": "cad/04.004-09.png"
+     }
+    ]
+   },
+   {
+    "code": "04.005",
+    "name": "Fresh, hot, black water and bilge plumbing",
+    "unit": "m",
+    "price": 34.4,
+    "chapter": "Systems",
+    "quantity": 15.13,
+    "amount": 520.47,
+    "lines": [
+     {
+      "comment": "Pipe runs (plan 09)",
+      "partial": 15.13,
+      "plan": "09 Systems",
+      "measure": "length",
+      "objects": 9
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "09 Systems",
+      "png": "cad/04.005-09.png"
+     }
+    ]
+   },
+   {
+    "code": "04.006",
+    "name": "400 L water tank with pressure pump and heater",
+    "unit": "ud",
+    "price": 2630,
+    "chapter": "Systems",
+    "quantity": 1,
+    "amount": 2630,
+    "lines": [
+     {
+      "comment": "(plan 09)",
+      "partial": 1,
+      "plan": "09 Systems",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "09 Systems",
+      "png": "cad/04.006-09.png"
+     }
+    ]
+   },
+   {
+    "code": "04.007",
+    "name": "100 L holding tank",
+    "unit": "ud",
+    "price": 1318,
+    "chapter": "Systems",
+    "quantity": 1,
+    "amount": 1318,
+    "lines": [
+     {
+      "comment": "(plan 09)",
+      "partial": 1,
+      "plan": "09 Systems",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "09 Systems",
+      "png": "cad/04.007-09.png"
+     }
+    ]
+   },
+   {
+    "code": "04.008",
+    "name": "Automatic bilge pump with alarm",
+    "unit": "ud",
+    "price": 378,
+    "chapter": "Systems",
+    "quantity": 3,
+    "amount": 1134,
+    "lines": [
+     {
+      "comment": "Lazarette, engine room and bow (plan 09)",
+      "partial": 3,
+      "plan": "09 Systems",
+      "measure": "count",
+      "objects": 3
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "09 Systems",
+      "png": "cad/04.008-09.png"
+     }
+    ]
+   },
+   {
+    "code": "04.009",
+    "name": "Seacock with through-hull",
+    "unit": "ud",
+    "price": 252,
+    "chapter": "Systems",
+    "quantity": 4,
+    "amount": 1008,
+    "lines": [
+     {
+      "comment": "(plan 08)",
+      "partial": 4,
+      "plan": "08 Engine room and propulsion",
+      "measure": "count",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "08 Engine room and propulsion",
+      "png": "cad/04.009-08.png"
+     }
+    ]
+   },
+   {
+    "code": "04.010",
+    "name": "Engine room fixed fire extinguisher",
+    "unit": "ud",
+    "price": 2086,
+    "chapter": "Systems",
+    "quantity": 1,
+    "amount": 2086,
+    "lines": [
+     {
+      "comment": "(plan 08)",
+      "partial": 1,
+      "plan": "08 Engine room and propulsion",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "08 Engine room and propulsion",
+      "png": "cad/04.010-08.png"
+     }
+    ]
+   },
+   {
+    "code": "05.001",
+    "name": "Interior joinery: linings, furniture and soles in veneered plywood",
+    "unit": "m2",
+    "price": 694.62,
+    "chapter": "Interiors",
+    "quantity": 34.7076,
+    "amount": 24108.59,
+    "lines": [
+     {
+      "comment": "Main deck soles (plan 04)",
+      "partial": 27.4832,
+      "plan": "04 Main deck",
+      "measure": "area",
+      "objects": 2
+     },
+     {
+      "comment": "Lower deck soles (plan 05)",
+      "partial": 7.2244,
+      "plan": "05 Lower deck",
+      "measure": "area",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "04 Main deck",
+      "png": "cad/05.001-04.png"
+     },
+     {
+      "plan": "05 Lower deck",
+      "png": "cad/05.001-05.png"
+     }
+    ]
+   },
+   {
+    "code": "05.002",
+    "name": "Berth with base, mattress and linen",
+    "unit": "ud",
+    "price": 1470,
+    "chapter": "Interiors",
+    "quantity": 3,
+    "amount": 4410,
+    "lines": [
+     {
+      "comment": "The forward double and two guest singles (plan 05)",
+      "partial": 3,
+      "plan": "05 Lower deck",
+      "measure": "count",
+      "objects": 3
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Lower deck",
+      "png": "cad/05.002-05.png"
+     }
+    ]
+   },
+   {
+    "code": "05.003",
+    "name": "Upholstery of settees, seats and sunpads",
+    "unit": "m2",
+    "price": 246.5,
+    "chapter": "Interiors",
+    "quantity": 12.92,
+    "amount": 3184.78,
+    "lines": [
+     {
+      "comment": "Saloon and cockpit (plan 04)",
+      "partial": 3.66,
+      "plan": "04 Main deck",
+      "measure": "area",
+      "objects": 4
+     },
+     {
+      "comment": "Flybridge (plan 03)",
+      "partial": 6.74,
+      "plan": "03 Flybridge",
+      "measure": "area",
+      "objects": 3
+     },
+     {
+      "comment": "Foredeck sunpad (plan 02)",
+      "partial": 2.52,
+      "plan": "02 Deck plan",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "04 Main deck",
+      "png": "cad/05.003-04.png"
+     },
+     {
+      "plan": "03 Flybridge",
+      "png": "cad/05.003-03.png"
+     },
+     {
+      "plan": "02 Deck plan",
+      "png": "cad/05.003-02.png"
+     }
+    ]
+   },
+   {
+    "code": "05.004",
+    "name": "Galley module with hob, oven, sink and fridge",
+    "unit": "ud",
+    "price": 8920,
+    "chapter": "Interiors",
+    "quantity": 1,
+    "amount": 8920,
+    "lines": [
+     {
+      "comment": "(plan 04)",
+      "partial": 1,
+      "plan": "04 Main deck",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "04 Main deck",
+      "png": "cad/05.004-04.png"
+     }
+    ]
+   },
+   {
+    "code": "05.005",
+    "name": "Marine electric toilet",
+    "unit": "ud",
+    "price": 1462,
+    "chapter": "Interiors",
+    "quantity": 1,
+    "amount": 1462,
+    "lines": [
+     {
+      "comment": "(plan 05)",
+      "partial": 1,
+      "plan": "05 Lower deck",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Lower deck",
+      "png": "cad/05.005-05.png"
+     }
+    ]
+   },
+   {
+    "code": "05.006",
+    "name": "Shower with tray, mixer and screen",
+    "unit": "ud",
+    "price": 1120,
+    "chapter": "Interiors",
+    "quantity": 1,
+    "amount": 1120,
+    "lines": [
+     {
+      "comment": "(plan 05)",
+      "partial": 1,
+      "plan": "05 Lower deck",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Lower deck",
+      "png": "cad/05.006-05.png"
+     }
+    ]
+   },
+   {
+    "code": "05.007",
+    "name": "Washbasin with mixer and vanity",
+    "unit": "ud",
+    "price": 804,
+    "chapter": "Interiors",
+    "quantity": 1,
+    "amount": 804,
+    "lines": [
+     {
+      "comment": "(plan 05)",
+      "partial": 1,
+      "plan": "05 Lower deck",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "05 Lower deck",
+      "png": "cad/05.007-05.png"
+     }
+    ]
+   },
+   {
+    "code": "06.001",
+    "name": "Tinted tempered glass deckhouse window",
+    "unit": "ud",
+    "price": 1800,
+    "chapter": "Glazing, deck gear and electronics",
+    "quantity": 4,
+    "amount": 7200,
+    "lines": [
+     {
+      "comment": "Those on the profile × 2 sides (plan 01)",
+      "partial": 4,
+      "plan": "01 Outboard profile",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Outboard profile",
+      "png": "cad/06.001-01.png"
+     }
+    ]
+   },
+   {
+    "code": "06.002",
+    "name": "Laminated windscreen with wipers",
+    "unit": "ud",
+    "price": 5500,
+    "chapter": "Glazing, deck gear and electronics",
+    "quantity": 1,
+    "amount": 5500,
+    "lines": [
+     {
+      "comment": "(plan 01)",
+      "partial": 1,
+      "plan": "01 Outboard profile",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Outboard profile",
+      "png": "cad/06.002-01.png"
+     }
+    ]
+   },
+   {
+    "code": "06.003",
+    "name": "Opening hull port",
+    "unit": "ud",
+    "price": 650,
+    "chapter": "Glazing, deck gear and electronics",
+    "quantity": 8,
+    "amount": 5200,
+    "lines": [
+     {
+      "comment": "Those on the profile × 2 sides (plan 01)",
+      "partial": 8,
+      "plan": "01 Outboard profile",
+      "measure": "count",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Outboard profile",
+      "png": "cad/06.003-01.png"
+     }
+    ]
+   },
+   {
+    "code": "06.004",
+    "name": "Aluminium deck hatch",
+    "unit": "ud",
+    "price": 910,
+    "chapter": "Glazing, deck gear and electronics",
+    "quantity": 2,
+    "amount": 1820,
+    "lines": [
+     {
+      "comment": "(plan 02)",
+      "partial": 2,
+      "plan": "02 Deck plan",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Deck plan",
+      "png": "cad/06.004-02.png"
+     }
+    ]
+   },
+   {
+    "code": "06.005",
+    "name": "Stainless steel rail",
+    "unit": "m",
+    "price": 215.8,
+    "chapter": "Glazing, deck gear and electronics",
+    "quantity": 29.5162,
+    "amount": 6369.6,
+    "lines": [
+     {
+      "comment": "Bow and side decks (plan 02)",
+      "partial": 11.7162,
+      "plan": "02 Deck plan",
+      "measure": "length",
+      "objects": 2
+     },
+     {
+      "comment": "Flybridge (plan 03)",
+      "partial": 17.8,
+      "plan": "03 Flybridge",
+      "measure": "length",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Deck plan",
+      "png": "cad/06.005-02.png"
+     },
+     {
+      "plan": "03 Flybridge",
+      "png": "cad/06.005-03.png"
+     }
+    ]
+   },
+   {
+    "code": "06.006",
+    "name": "Stainless steel cleat",
+    "unit": "ud",
+    "price": 149,
+    "chapter": "Glazing, deck gear and electronics",
+    "quantity": 6,
+    "amount": 894,
+    "lines": [
+     {
+      "comment": "Bow, midships and stern (plan 02)",
+      "partial": 6,
+      "plan": "02 Deck plan",
+      "measure": "count",
+      "objects": 6
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Deck plan",
+      "png": "cad/06.006-02.png"
+     }
+    ]
+   },
+   {
+    "code": "06.007",
+    "name": "Windlass with 25 kg anchor and 60 m of chain",
+    "unit": "ud",
+    "price": 5668,
+    "chapter": "Glazing, deck gear and electronics",
+    "quantity": 1,
+    "amount": 5668,
+    "lines": [
+     {
+      "comment": "(plan 02)",
+      "partial": 1,
+      "plan": "02 Deck plan",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Deck plan",
+      "png": "cad/06.007-02.png"
+     }
+    ]
+   },
+   {
+    "code": "06.008",
+    "name": "Helm station with navigation electronics",
+    "unit": "ud",
+    "price": 17676,
+    "chapter": "Glazing, deck gear and electronics",
+    "quantity": 2,
+    "amount": 35352,
+    "lines": [
+     {
+      "comment": "The lower helm (plan 04)",
+      "partial": 1,
+      "plan": "04 Main deck",
+      "measure": "count",
+      "objects": 1
+     },
+     {
+      "comment": "The flybridge helm (plan 03)",
+      "partial": 1,
+      "plan": "03 Flybridge",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "04 Main deck",
+      "png": "cad/06.008-04.png"
+     },
+     {
+      "plan": "03 Flybridge",
+      "png": "cad/06.008-03.png"
+     }
+    ]
+   },
+   {
+    "code": "07.001",
+    "name": "Epoxy primer and antifouling below the waterline",
+    "unit": "m2",
+    "price": 53.6,
+    "chapter": "Launch, trials and certification",
+    "quantity": 36.3819742,
+    "amount": 1950.07,
+    "lines": [
+     {
+      "comment": "Hull plan area × 0.814: the wetted surface (plan 02)",
+      "partial": 36.3819742,
+      "plan": "02 Deck plan",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Deck plan",
+      "png": "cad/07.001-02.png"
+     }
+    ]
+   }
+  ],
+  "files": [
+   {
+    "path": "01-plans/Plans.pdf",
+    "size": 181115
+   },
+   {
+    "path": "01-plans/dxf/01 Outboard profile.dxf",
+    "size": 26170
+   },
+   {
+    "path": "01-plans/dxf/02 Deck plan.dxf",
+    "size": 45854
+   },
+   {
+    "path": "01-plans/dxf/03 Flybridge.dxf",
+    "size": 4964
+   },
+   {
+    "path": "01-plans/dxf/04 Main deck.dxf",
+    "size": 18990
+   },
+   {
+    "path": "01-plans/dxf/05 Lower deck.dxf",
+    "size": 16477
+   },
+   {
+    "path": "01-plans/dxf/06 Lines plan.dxf",
+    "size": 96977
+   },
+   {
+    "path": "01-plans/dxf/07 Midship section and structure.dxf",
+    "size": 30400
+   },
+   {
+    "path": "01-plans/dxf/08 Engine room and propulsion.dxf",
+    "size": 13998
+   },
+   {
+    "path": "01-plans/dxf/09 Systems.dxf",
+    "size": 18086
+   },
+   {
+    "path": "01-plans/dxf/10 Weights and performance.dxf",
+    "size": 12707
+   },
+   {
+    "path": "01-plans/png/01.png",
+    "size": 95900
+   },
+   {
+    "path": "01-plans/png/02.png",
+    "size": 84765
+   },
+   {
+    "path": "01-plans/png/03.png",
+    "size": 58723
+   },
+   {
+    "path": "01-plans/png/04.png",
+    "size": 81824
+   },
+   {
+    "path": "01-plans/png/05.png",
+    "size": 79438
+   },
+   {
+    "path": "01-plans/png/06.png",
+    "size": 106203
+   },
+   {
+    "path": "01-plans/png/07.png",
+    "size": 88598
+   },
+   {
+    "path": "01-plans/png/08.png",
+    "size": 81802
+   },
+   {
+    "path": "01-plans/png/09.png",
+    "size": 75772
+   },
+   {
+    "path": "01-plans/png/10.png",
+    "size": 112218
+   },
+   {
+    "path": "02-render/3D model view.png",
+    "size": 70676
+   },
+   {
+    "path": "03-budget/Budget (BIM30 Excel).xlsx",
+    "size": 115818
+   },
+   {
+    "path": "03-budget/Budget (report).xlsx",
+    "size": 27131
+   },
+   {
+    "path": "03-budget/Budget (unit price analysis).pdf",
+    "size": 120331
+   },
+   {
+    "path": "03-budget/Budget.bc3",
+    "size": 13047
+   },
+   {
+    "path": "03-budget/Budget.docx",
+    "size": 23472
+   },
+   {
+    "path": "03-budget/Budget.pdf",
+    "size": 22151
+   },
+   {
+    "path": "03-budget/Budget.pptx",
+    "size": 43987
+   },
+   {
+    "path": "04-schedule/Schedule.xlsx",
+    "size": 32974
+   },
+   {
+    "path": "04-schedule/Schedule.xml",
+    "size": 46197
+   },
+   {
+    "path": "05-documents/Description and calculations.docx",
+    "size": 57940
+   },
+   {
+    "path": "05-documents/Weight estimate.xlsx",
+    "size": 8653
+   },
+   {
+    "path": "Flybridge motor yacht.b30",
+    "size": 278528
+   }
+  ]
+ }
+}

@@ -1,0 +1,221 @@
+~V||FIEBDC-3/2020\11122026|DMarlon Studio|12.40 m flybridge motor yacht\|ANSI||2||||
+~K|\2\2\3\2\2\2\2\EUR\|0\13\6\0\21\|
+~X||MARGEN\Margen comercial\%\NATURALEZA\Naturaleza del recurso\\IFC\Identificador BIM (IFC)\\|
+~C|OBRA##||12.40 m flybridge motor yacht|442260.2|11122026|0|
+~D|OBRA##|01#\1\1\02#\1\1\03#\1\1\04#\1\1\05#\1\1\06#\1\1\07#\1\1\|
+~X|OBRA##|MARGEN\15\|
+~C|01#||Hull|46659.34|11122026|0|
+~D|01#|01.001\1\75.847924\01.002\1\75.847924\01.003\1\29.2\01.004\1\14\01.005\1\4\01.006\1\1\|
+~C|02#||Deck, deckhouse and flybridge|33178.12|11122026|0|
+~D|02#|02.001\1\62.57342\02.002\1\46.102\02.003\1\30.0843\02.004\1\3.15\02.005\1\17.7864\|
+~C|03#||Propulsion and steering|213731.87|11122026|0|
+~D|03#|03.001\1\2\03.002\1\6.8657\03.003\1\2\03.004\1\2\03.005\1\2\03.006\1\2\03.007\1\2\03.008\1\1\|
+~C|04#||Systems|22813.83|11122026|0|
+~D|04#|04.001\1\1\04.002\1\4\04.003\1\24.8\04.004\1\21\04.005\1\15.13\04.006\1\1\04.007\1\1\04.008\1\3\04.009\1\4\04.010\1\1\|
+~C|05#||Interiors|44009.37|11122026|0|
+~D|05#|05.001\1\34.7076\05.002\1\3\05.003\1\12.92\05.004\1\1\05.005\1\1\05.006\1\1\05.007\1\1\|
+~C|06#||Glazing, deck gear and electronics|68003.6|11122026|0|
+~D|06#|06.001\1\4\06.002\1\1\06.003\1\8\06.004\1\2\06.005\1\29.5162\06.006\1\6\06.007\1\1\06.008\1\2\|
+~C|07#||Launch, trials and certification|13864.07|11122026|0|
+~D|07#|07.001\1\36.381974\07.002\1\1\07.003\1\1\07.004\1\1\07.005\1\1\|
+~C|01.001|m2|Mould preparation and hull gelcoat|19|11122026|0|
+~D|01.001|MO.LAM\1\0.3\MO.AYU\1\0.2\MT.GEL\1\0.75\|
+~C|MO.LAM|h|Laminator|27|11122026|1|
+~C|MO.AYU|h|Yard hand|20|11122026|1|
+~C|MT.GEL|kg|ISO-NPG gelcoat|9.2|11122026|3|
+~C|01.002|m2|Hull lamination: solid bottom and sandwich topsides|195.41|11122026|0|
+~D|01.002|MO.LAM\1\2.4\MO.AYU\1\1.2\MT.FV\1\6.5\MT.RES\1\7.8\MT.NUC\1\0.55\%MA\1\0.02\|
+~C|MT.FV|kg|Biaxial glass fabric|6.4|11122026|3|
+~C|MT.RES|kg|Vinylester resin|4.6|11122026|3|
+~C|MT.NUC|m2|20 mm PVC core|46|11122026|3|
+~C|%MA|%|Ancillary means|0|11122026|0|
+~C|01.003|m|Foam-filled top-hat stringers|80.66|11122026|0|
+~D|01.003|MO.LAM\1\1.3\MO.AYU\1\0.6\MT.FV\1\2.8\MT.RES\1\3.4\|
+~C|01.004|ud|Floors and engine beds|190.36|11122026|0|
+~D|01.004|MO.LAM\1\3\MO.AYU\1\1.5\MT.FV\1\5.5\MT.RES\1\6.6\MT.NUC\1\0.3\|
+~C|01.005|ud|Structural bulkheads bonded to the hull|1094.12|11122026|0|
+~D|01.005|MO.LAM\1\9\MO.CAR\1\6\MT.MAD\1\4\MT.FV\1\11\MT.RES\1\13.2\|
+~C|MO.CAR|h|Boat joiner|30|11122026|1|
+~C|MT.MAD|m2|Veneered marine plywood|135|11122026|3|
+~C|01.006|ud|Mould set amortisation|21000|11122026|0|
+~D|01.006|EQ.MOL\1\1\|
+~C|EQ.MOL|ud|Hull and deck moulds (cost per unit)|21000|11122026|2|
+~C|02.001|m2|Sandwich-laminated deck and deckhouse|195.84|11122026|0|
+~D|02.001|MO.LAM\1\2.2\MO.AYU\1\1\MT.GEL\1\0.75\MT.FV\1\4.8\MT.RES\1\5.8\MT.NUC\1\1.05\%MA\1\0.02\|
+~C|02.002|m2|Laminated flybridge and hardtop|206.8|11122026|0|
+~D|02.002|MO.LAM\1\2.6\MO.AYU\1\1.2\MT.GEL\1\0.75\MT.FV\1\4.8\MT.RES\1\5.8\MT.NUC\1\1.05\|
+~C|02.003|m|Bonded and bolted hull-deck joint with stainless rubbing strake|95.6|11122026|0|
+~D|02.003|MO.LAM\1\0.8\MO.AYU\1\0.8\MT.REG\1\1\|
+~C|MT.REG|m|Stainless steel rubbing strake with fixings|58|11122026|3|
+~C|02.004|m2|Swim platform with telescopic ladder|490.5|11122026|0|
+~D|02.004|MO.LAM\1\1.5\MO.CAR\1\1\MT.PLA\1\1\|
+~C|MT.PLA|m2|Swim platform with telescopic ladder|420|11122026|3|
+~C|02.005|m2|Teak decking in the cockpit, side decks and platform|391.8|11122026|0|
+~D|02.005|MO.CAR\1\2.8\MT.TEC\1\1.08\|
+~C|MT.TEC|m2|12 mm teak decking|285|11122026|3|
+~C|03.001|ud|370 kW diesel engine with gearbox, aligned on its bed|80400|11122026|0|
+~D|03.001|MO.MEC\1\40\MO.AYU\1\20\MT.MOT\1\1\EQ.TRA\1\1\|
+~C|MO.MEC|h|Marine engineer|34|11122026|1|
+~C|MT.MOT|ud|370 kW diesel engine with 2:1 gearbox|78500|11122026|3|
+~C|EQ.TRA|h|35 t travel lift|140|11122026|2|
+~C|03.002|m|Shaft line: shaft, stern tube, seal and coupling|1654|11122026|0|
+~D|03.002|MO.MEC\1\6\MT.EJE\1\1\|
+~C|MT.EJE|m|Stainless shaft with stern tube, seal and coupling|1450|11122026|3|
+~C|03.003|ud|4-blade bronze propeller|3018|11122026|0|
+~D|03.003|MO.MEC\1\2\MT.HEL\1\1\|
+~C|MT.HEL|ud|4-blade bronze propeller|2950|11122026|3|
+~C|03.004|ud|Bronze shaft strut|1340|11122026|0|
+~D|03.004|MO.MEC\1\4\MO.LAM\1\2\MT.ARB\1\1\|
+~C|MT.ARB|ud|Bronze shaft strut|1150|11122026|3|
+~C|03.005|ud|Rudder with stock and hydraulic steering|3672|11122026|0|
+~D|03.005|MO.MEC\1\8\MT.TIM\1\1\|
+~C|MT.TIM|ud|Rudder with stock and hydraulic steering|3400|11122026|3|
+~C|03.006|ud|600 L stainless fuel tank|3580|11122026|0|
+~D|03.006|MO.MEC\1\6\MO.AYU\1\4\MT.TDC\1\1\MT.TUB\1\6\|
+~C|MT.TDC|ud|600 L stainless fuel tank|3200|11122026|3|
+~C|MT.TUB|m|Pipe and hose with fittings|16|11122026|3|
+~C|03.007|ud|Engine room fan with intake|444|11122026|0|
+~D|03.007|MO.ELE\1\2\MT.VEN\1\1\|
+~C|MO.ELE|h|Marine electrician|32|11122026|1|
+~C|MT.VEN|ud|Engine room fan|380|11122026|3|
+~C|03.008|ud|9 kW sound-shielded generator|17468|11122026|0|
+~D|03.008|MO.MEC\1\14\MO.ELE\1\6\MT.GEN\1\1\|
+~C|MT.GEN|ud|9 kW sound-shielded generator|16800|11122026|3|
+~C|04.001|ud|Electrical panel with shore power, charger and inverter|8496|11122026|0|
+~D|04.001|MO.ELE\1\28\MT.CUA\1\1\|
+~C|MT.CUA|ud|Electrical panel with shore power, charger and inverter|7600|11122026|3|
+~C|04.002|ud|200 Ah AGM battery|478|11122026|0|
+~D|04.002|MO.ELE\1\1.5\MT.BAT\1\1\|
+~C|MT.BAT|ud|200 Ah AGM battery|430|11122026|3|
+~C|04.003|m|Tinned marine cable runs|47.45|11122026|0|
+~D|04.003|MO.ELE\1\0.35\MT.CAB\1\2.5\|
+~C|MT.CAB|m|Tinned marine cable (multicore)|14.5|11122026|3|
+~C|04.004|ud|LED light point|120.6|11122026|0|
+~D|04.004|MO.ELE\1\0.8\MT.LUZ\1\1\|
+~C|MT.LUZ|ud|LED light point with switch|95|11122026|3|
+~C|04.005|m|Fresh, hot, black water and bilge plumbing|34.4|11122026|0|
+~D|04.005|MO.FON\1\0.6\MT.TUB\1\1.1\|
+~C|MO.FON|h|Marine plumber|28|11122026|1|
+~C|04.006|ud|400 L water tank with pressure pump and heater|2630|11122026|0|
+~D|04.006|MO.FON\1\10\MT.DAG\1\1\|
+~C|MT.DAG|ud|400 L water tank with pressure pump and heater|2350|11122026|3|
+~C|04.007|ud|100 L holding tank|1318|11122026|0|
+~D|04.007|MO.FON\1\6\MT.DNG\1\1\|
+~C|MT.DNG|ud|100 L holding tank with discharge pump|1150|11122026|3|
+~C|04.008|ud|Automatic bilge pump with alarm|378|11122026|0|
+~D|04.008|MO.FON\1\2\MO.ELE\1\1\MT.BOM\1\1\|
+~C|MT.BOM|ud|Automatic bilge pump with alarm|290|11122026|3|
+~C|04.009|ud|Seacock with through-hull|252|11122026|0|
+~D|04.009|MO.FON\1\1.5\MT.GRI\1\1\|
+~C|MT.GRI|ud|Bronze seacock with through-hull|210|11122026|3|
+~C|04.010|ud|Engine room fixed fire extinguisher|2086|11122026|0|
+~D|04.010|MO.MEC\1\4\MT.EXT\1\1\|
+~C|MT.EXT|ud|Engine room fixed fire extinguisher|1950|11122026|3|
+~C|05.001|m2|Interior joinery: linings, furniture and soles in veneered plywood|694.62|11122026|0|
+~D|05.001|MO.CAR\1\9\MO.AYU\1\3\MT.MAD\1\2.6\%MA\1\0.02\|
+~C|05.002|ud|Berth with base, mattress and linen|1470|11122026|0|
+~D|05.002|MO.CAR\1\4\MT.CAM\1\1\|
+~C|MT.CAM|ud|Berth with base, mattress and linen|1350|11122026|3|
+~C|05.003|m2|Upholstery of settees, seats and sunpads|246.5|11122026|0|
+~D|05.003|MO.TAP\1\2.5\MT.TAP\1\1.1\|
+~C|MO.TAP|h|Upholsterer|26|11122026|1|
+~C|MT.TAP|m2|Marine upholstery with foam|165|11122026|3|
+~C|05.004|ud|Galley module with hob, oven, sink and fridge|8920|11122026|0|
+~D|05.004|MO.CAR\1\16\MO.FON\1\4\MO.ELE\1\4\MT.COC\1\1\|
+~C|MT.COC|ud|Galley module (hob, oven, sink, fridge and worktop)|8200|11122026|3|
+~C|05.005|ud|Marine electric toilet|1462|11122026|0|
+~D|05.005|MO.FON\1\4\MT.WC\1\1\|
+~C|MT.WC|ud|Marine electric toilet|1350|11122026|3|
+~C|05.006|ud|Shower with tray, mixer and screen|1120|11122026|0|
+~D|05.006|MO.FON\1\5\MT.DUC\1\1\|
+~C|MT.DUC|ud|Shower tray, mixer and screen|980|11122026|3|
+~C|05.007|ud|Washbasin with mixer and vanity|804|11122026|0|
+~D|05.007|MO.FON\1\3\MT.LAV\1\1\|
+~C|MT.LAV|ud|Washbasin with mixer and vanity|720|11122026|3|
+~C|06.001|ud|Tinted tempered glass deckhouse window|1800|11122026|0|
+~D|06.001|MO.CAR\1\5\MT.VTA\1\1\|
+~C|MT.VTA|ud|Tinted tempered glass window with frame|1650|11122026|3|
+~C|06.002|ud|Laminated windscreen with wipers|5500|11122026|0|
+~D|06.002|MO.CAR\1\10\MT.PAR\1\1\|
+~C|MT.PAR|ud|Laminated windscreen with wipers|5200|11122026|3|
+~C|06.003|ud|Opening hull port|650|11122026|0|
+~D|06.003|MO.CAR\1\3\MT.POR\1\1\|
+~C|MT.POR|ud|Opening stainless steel hull port|560|11122026|3|
+~C|06.004|ud|Aluminium deck hatch|910|11122026|0|
+~D|06.004|MO.CAR\1\3\MT.ESC\1\1\|
+~C|MT.ESC|ud|Aluminium deck hatch|820|11122026|3|
+~C|06.005|m|Stainless steel rail|215.8|11122026|0|
+~D|06.005|MO.MEC\1\1.2\MT.BAR\1\1\|
+~C|MT.BAR|m|25 mm stainless steel rail|175|11122026|3|
+~C|06.006|ud|Stainless steel cleat|149|11122026|0|
+~D|06.006|MO.MEC\1\1\MT.COR\1\1\|
+~C|MT.COR|ud|Stainless steel cleat|115|11122026|3|
+~C|06.007|ud|Windlass with 25 kg anchor and 60 m of chain|5668|11122026|0|
+~D|06.007|MO.MEC\1\8\MO.ELE\1\3\MT.MOL\1\1\|
+~C|MT.MOL|ud|Windlass with 25 kg anchor and 60 m chain|5300|11122026|3|
+~C|06.008|ud|Helm station with navigation electronics|17676|11122026|0|
+~D|06.008|MO.ELE\1\24\MO.MEC\1\12\MT.PUE\1\1\|
+~C|MT.PUE|ud|Helm station with electronics (plotter, radar, autopilot and VHF)|16500|11122026|3|
+~C|07.001|m2|Epoxy primer and antifouling below the waterline|53.6|11122026|0|
+~D|07.001|MO.PIN\1\0.6\MT.AIN\1\1\|
+~C|MO.PIN|h|Painter|26|11122026|1|
+~C|MT.AIN|m2|Epoxy primer and antifouling|38|11122026|3|
+~C|07.002|ud|Launch with the travel lift|642|11122026|0|
+~D|07.002|EQ.TRA\1\3\MO.AYU\1\6\MO.MEC\1\3\|
+~C|07.003|ud|Sea trials, engine tuning and inclining test|1952|11122026|0|
+~D|07.003|MO.ING\1\16\MO.MEC\1\24\MO.ELE\1\8\|
+~C|MO.ING|h|Naval architect|55|11122026|1|
+~C|07.004|ud|Category B CE certification and owner's documents|8120|11122026|0|
+~D|07.004|MO.ING\1\24\MT.CER\1\1\|
+~C|MT.CER|ud|CE certification by a notified body and documents|6800|11122026|3|
+~C|07.005|ud|Health and safety, and yard waste management|1200|11122026|0|
+~D|07.005|MO.AYU\1\60\|
+~M|01#\01.001||75.847924|\Hull plan area × 1.697: bottom and topsides (plan 02)\44.6953\1.697\\\|
+~M|01#\01.002||75.847924|\Hull plan area × 1.697 (plan 02)\44.6953\1.697\\\|
+~M|01#\01.003||29.2|\The four stringers (plan 07)\29.2\\\\|
+~M|01#\01.004||14|\Floors every 0.60 m (plan 07)\14\\\\|
+~M|01#\01.005||4|\Lazarette, engine room, cabin and collision (plan 07)\4\\\\|
+~M|01#\01.006||1|\Per unit built\1\\\\|
+~M|02#\02.001||62.57342|\Deck plan area × 1.40: deckhouse sides and roof (plan 02)\44.6953\1.4\\\|
+~M|02#\02.002||46.102|\Flybridge sole × 1.30 with its bulwark (plan 03)\26.64\1.3\\\\Hardtop (plan 03)\11.47\\\\|
+~M|02#\02.003||30.0843|\The deck edge, stern to bow on both sides (plan 02)\30.0843\\\\|
+~M|02#\02.004||3.15|\Platform (plan 02)\3.15\\\\|
+~M|02#\02.005||17.7864|\Cockpit, side decks and platform (plan 02)\17.7864\\\\|
+~M|03#\03.001||2|\Port and starboard (plan 08)\2\\\\|
+~M|03#\03.002||6.8657|\Both lines, gearbox to propeller (plan 08)\6.8657\\\\|
+~M|03#\03.003||2|\Two propellers (plan 08)\2\\\\|
+~M|03#\03.004||2|\One per shaft (plan 08)\2\\\\|
+~M|03#\03.005||2|\Two rudders (plan 08)\2\\\\|
+~M|03#\03.006||2|\Outboard in the engine room (plan 08)\2\\\\|
+~M|03#\03.007||2|\(plan 08)\2\\\\|
+~M|03#\03.008||1|\(plan 08)\1\\\\|
+~M|04#\04.001||1|\(plan 09)\1\\\\|
+~M|04#\04.002||4|\Two engine and two house (plan 09)\4\\\\|
+~M|04#\04.003||24.8|\Runs × 2.5 cables per run (plan 09)\24.8\1\\\|
+~M|04#\04.004||21|\Cabins, saloon, cockpit and engine room (plan 09)\21\\\\|
+~M|04#\04.005||15.13|\Pipe runs (plan 09)\15.13\\\\|
+~M|04#\04.006||1|\(plan 09)\1\\\\|
+~M|04#\04.007||1|\(plan 09)\1\\\\|
+~M|04#\04.008||3|\Lazarette, engine room and bow (plan 09)\3\\\\|
+~M|04#\04.009||4|\(plan 08)\4\\\\|
+~M|04#\04.010||1|\(plan 08)\1\\\\|
+~M|05#\05.001||34.7076|\Main deck soles (plan 04)\27.4832\\\\\Lower deck soles (plan 05)\7.2244\\\\|
+~M|05#\05.002||3|\The forward double and two guest singles (plan 05)\3\\\\|
+~M|05#\05.003||12.92|\Saloon and cockpit (plan 04)\3.66\\\\\Flybridge (plan 03)\6.74\\\\\Foredeck sunpad (plan 02)\2.52\\\\|
+~M|05#\05.004||1|\(plan 04)\1\\\\|
+~M|05#\05.005||1|\(plan 05)\1\\\\|
+~M|05#\05.006||1|\(plan 05)\1\\\\|
+~M|05#\05.007||1|\(plan 05)\1\\\\|
+~M|06#\06.001||4|\Those on the profile × 2 sides (plan 01)\2\2\\\|
+~M|06#\06.002||1|\(plan 01)\1\\\\|
+~M|06#\06.003||8|\Those on the profile × 2 sides (plan 01)\4\2\\\|
+~M|06#\06.004||2|\(plan 02)\2\\\\|
+~M|06#\06.005||29.5162|\Bow and side decks (plan 02)\11.7162\\\\\Flybridge (plan 03)\17.8\\\\|
+~M|06#\06.006||6|\Bow, midships and stern (plan 02)\6\\\\|
+~M|06#\06.007||1|\(plan 02)\1\\\\|
+~M|06#\06.008||2|\The lower helm (plan 04)\1\\\\\The flybridge helm (plan 03)\1\\\\|
+~M|07#\07.001||36.381974|\Hull plan area × 0.814: the wetted surface (plan 02)\44.6953\0.814\\\|
+~M|07#\07.002||1|\One launch\1\\\\|
+~M|07#\07.003||1|\Trials at sea\1\\\\|
+~M|07#\07.004||1|\One boat\1\\\\|
+~M|07#\07.005||1|\Whole build\1\\\\|

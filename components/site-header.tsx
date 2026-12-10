@@ -1,5 +1,6 @@
 import { CONTENT, FAQ_PAGE, HOME, NEWS_PAGE, manualPdf, type Lang } from "@/lib/content";
 import { EXAMPLES_PAGE, EXAMPLES_TEXT } from "@/lib/examples";
+import { MobileMenu } from "@/components/mobile-menu";
 
 export function Logo({ light = false }: { light?: boolean }) {
   return (
@@ -53,6 +54,7 @@ export function SiteHeader({ lang, alt, overlay = false }: { lang: Lang; alt: Re
           >
             {t.nav.download}
           </a>
+          <MobileMenu nav={nav} download={[`${home}/#descargar`, t.nav.download]} label={lang === "es" ? "Menú" : "Menu"} />
         </div>
       </div>
     </header>

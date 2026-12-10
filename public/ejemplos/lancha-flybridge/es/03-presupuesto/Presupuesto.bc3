@@ -1,0 +1,221 @@
+~V||FIEBDC-3/2020\11122026|DMarlon Studio|Lancha de 12,40 m con flybridge\|ANSI||2||||
+~K|\2\2\3\2\2\2\2\EUR\|0\13\6\0\21\|
+~X||MARGEN\Margen comercial\%\NATURALEZA\Naturaleza del recurso\\IFC\Identificador BIM (IFC)\\|
+~C|OBRA##||Lancha de 12,40 m con flybridge|442260.2|11122026|0|
+~D|OBRA##|01#\1\1\02#\1\1\03#\1\1\04#\1\1\05#\1\1\06#\1\1\07#\1\1\|
+~X|OBRA##|MARGEN\15\|
+~C|01#||Casco|46659.34|11122026|0|
+~D|01#|01.001\1\75.847924\01.002\1\75.847924\01.003\1\29.2\01.004\1\14\01.005\1\4\01.006\1\1\|
+~C|02#||Cubierta, superestructura y flybridge|33178.12|11122026|0|
+~D|02#|02.001\1\62.57342\02.002\1\46.102\02.003\1\30.0843\02.004\1\3.15\02.005\1\17.7864\|
+~C|03#||Propulsión y gobierno|213731.87|11122026|0|
+~D|03#|03.001\1\2\03.002\1\6.8657\03.003\1\2\03.004\1\2\03.005\1\2\03.006\1\2\03.007\1\2\03.008\1\1\|
+~C|04#||Instalaciones|22813.83|11122026|0|
+~D|04#|04.001\1\1\04.002\1\4\04.003\1\24.8\04.004\1\21\04.005\1\15.13\04.006\1\1\04.007\1\1\04.008\1\3\04.009\1\4\04.010\1\1\|
+~C|05#||Interiores|44009.37|11122026|0|
+~D|05#|05.001\1\34.7076\05.002\1\3\05.003\1\12.92\05.004\1\1\05.005\1\1\05.006\1\1\05.007\1\1\|
+~C|06#||Cristales, equipo de cubierta y electrónica|68003.6|11122026|0|
+~D|06#|06.001\1\4\06.002\1\1\06.003\1\8\06.004\1\2\06.005\1\29.5162\06.006\1\6\06.007\1\1\06.008\1\2\|
+~C|07#||Botadura, pruebas y certificación|13864.07|11122026|0|
+~D|07#|07.001\1\36.381974\07.002\1\1\07.003\1\1\07.004\1\1\07.005\1\1\|
+~C|01.001|m2|Preparación del molde y gelcoat del casco|19|11122026|0|
+~D|01.001|MO.LAM\1\0.3\MO.AYU\1\0.2\MT.GEL\1\0.75\|
+~C|MO.LAM|h|Laminador|27|11122026|1|
+~C|MO.AYU|h|Ayudante de astillero|20|11122026|1|
+~C|MT.GEL|kg|Gelcoat isoftálico NPG|9.2|11122026|3|
+~C|01.002|m2|Laminado del casco: fondo macizo y costados en sándwich|195.41|11122026|0|
+~D|01.002|MO.LAM\1\2.4\MO.AYU\1\1.2\MT.FV\1\6.5\MT.RES\1\7.8\MT.NUC\1\0.55\%MA\1\0.02\|
+~C|MT.FV|kg|Tejido biaxial de fibra de vidrio|6.4|11122026|3|
+~C|MT.RES|kg|Resina viniléster|4.6|11122026|3|
+~C|MT.NUC|m2|Núcleo de PVC de 20 mm|46|11122026|3|
+~C|%MA|%|Medios auxiliares|0|11122026|0|
+~C|01.003|m|Largueros en sombrero de copa rellenos de espuma|80.66|11122026|0|
+~D|01.003|MO.LAM\1\1.3\MO.AYU\1\0.6\MT.FV\1\2.8\MT.RES\1\3.4\|
+~C|01.004|ud|Varengas y bancadas de los motores|190.36|11122026|0|
+~D|01.004|MO.LAM\1\3\MO.AYU\1\1.5\MT.FV\1\5.5\MT.RES\1\6.6\MT.NUC\1\0.3\|
+~C|01.005|ud|Mamparos estructurales laminados al casco|1094.12|11122026|0|
+~D|01.005|MO.LAM\1\9\MO.CAR\1\6\MT.MAD\1\4\MT.FV\1\11\MT.RES\1\13.2\|
+~C|MO.CAR|h|Carpintero de ribera|30|11122026|1|
+~C|MT.MAD|m2|Contrachapado marino chapado|135|11122026|3|
+~C|01.006|ud|Amortización del juego de moldes|21000|11122026|0|
+~D|01.006|EQ.MOL\1\1\|
+~C|EQ.MOL|ud|Juego de moldes del casco y la cubierta (amortización por unidad)|21000|11122026|2|
+~C|02.001|m2|Cubierta y superestructura laminadas en sándwich|195.84|11122026|0|
+~D|02.001|MO.LAM\1\2.2\MO.AYU\1\1\MT.GEL\1\0.75\MT.FV\1\4.8\MT.RES\1\5.8\MT.NUC\1\1.05\%MA\1\0.02\|
+~C|02.002|m2|Flybridge y hardtop laminados|206.8|11122026|0|
+~D|02.002|MO.LAM\1\2.6\MO.AYU\1\1.2\MT.GEL\1\0.75\MT.FV\1\4.8\MT.RES\1\5.8\MT.NUC\1\1.05\|
+~C|02.003|m|Unión casco-cubierta pegada y atornillada, con regala de inoxidable|95.6|11122026|0|
+~D|02.003|MO.LAM\1\0.8\MO.AYU\1\0.8\MT.REG\1\1\|
+~C|MT.REG|m|Regala de acero inoxidable con tornillería|58|11122026|3|
+~C|02.004|m2|Plataforma de baño con escalera telescópica|490.5|11122026|0|
+~D|02.004|MO.LAM\1\1.5\MO.CAR\1\1\MT.PLA\1\1\|
+~C|MT.PLA|m2|Plataforma de baño con escalera telescópica|420|11122026|3|
+~C|02.005|m2|Tarima de teca en la bañera, los pasillos y la plataforma|391.8|11122026|0|
+~D|02.005|MO.CAR\1\2.8\MT.TEC\1\1.08\|
+~C|MT.TEC|m2|Tarima de teca de 12 mm|285|11122026|3|
+~C|03.001|ud|Motor diésel de 370 kW con inversor, alineado sobre su bancada|80400|11122026|0|
+~D|03.001|MO.MEC\1\40\MO.AYU\1\20\MT.MOT\1\1\EQ.TRA\1\1\|
+~C|MO.MEC|h|Mecánico naval|34|11122026|1|
+~C|MT.MOT|ud|Motor diésel de 370 kW con inversor 2:1|78500|11122026|3|
+~C|EQ.TRA|h|Travel lift de 35 t|140|11122026|2|
+~C|03.002|m|Línea de ejes: eje, bocina, prensaestopas y acoplamiento|1654|11122026|0|
+~D|03.002|MO.MEC\1\6\MT.EJE\1\1\|
+~C|MT.EJE|m|Eje de acero inoxidable con bocina, prensaestopas y acoplamiento|1450|11122026|3|
+~C|03.003|ud|Hélice de bronce de 4 palas|3018|11122026|0|
+~D|03.003|MO.MEC\1\2\MT.HEL\1\1\|
+~C|MT.HEL|ud|Hélice de bronce de 4 palas|2950|11122026|3|
+~C|03.004|ud|Arbotante de bronce|1340|11122026|0|
+~D|03.004|MO.MEC\1\4\MO.LAM\1\2\MT.ARB\1\1\|
+~C|MT.ARB|ud|Arbotante de bronce|1150|11122026|3|
+~C|03.005|ud|Timón con mecha y gobierno hidráulico|3672|11122026|0|
+~D|03.005|MO.MEC\1\8\MT.TIM\1\1\|
+~C|MT.TIM|ud|Timón con mecha y sistema hidráulico|3400|11122026|3|
+~C|03.006|ud|Depósito de combustible de inoxidable de 600 L|3580|11122026|0|
+~D|03.006|MO.MEC\1\6\MO.AYU\1\4\MT.TDC\1\1\MT.TUB\1\6\|
+~C|MT.TDC|ud|Depósito de combustible de acero inoxidable de 600 L|3200|11122026|3|
+~C|MT.TUB|m|Tubería y manguera con accesorios|16|11122026|3|
+~C|03.007|ud|Ventilador de la cámara de máquinas con su toma|444|11122026|0|
+~D|03.007|MO.ELE\1\2\MT.VEN\1\1\|
+~C|MO.ELE|h|Electricista naval|32|11122026|1|
+~C|MT.VEN|ud|Ventilador de la cámara de máquinas|380|11122026|3|
+~C|03.008|ud|Grupo electrógeno de 9 kW insonorizado|17468|11122026|0|
+~D|03.008|MO.MEC\1\14\MO.ELE\1\6\MT.GEN\1\1\|
+~C|MT.GEN|ud|Grupo electrógeno de 9 kW insonorizado|16800|11122026|3|
+~C|04.001|ud|Cuadro eléctrico con toma de puerto, cargador e inversor|8496|11122026|0|
+~D|04.001|MO.ELE\1\28\MT.CUA\1\1\|
+~C|MT.CUA|ud|Cuadro eléctrico con toma de puerto, cargador e inversor|7600|11122026|3|
+~C|04.002|ud|Batería AGM de 200 Ah|478|11122026|0|
+~D|04.002|MO.ELE\1\1.5\MT.BAT\1\1\|
+~C|MT.BAT|ud|Batería AGM de 200 Ah|430|11122026|3|
+~C|04.003|m|Líneas de cable marino estañado|47.45|11122026|0|
+~D|04.003|MO.ELE\1\0.35\MT.CAB\1\2.5\|
+~C|MT.CAB|m|Cable marino estañado (multipolar)|14.5|11122026|3|
+~C|04.004|ud|Punto de luz LED|120.6|11122026|0|
+~D|04.004|MO.ELE\1\0.8\MT.LUZ\1\1\|
+~C|MT.LUZ|ud|Punto de luz LED con su interruptor|95|11122026|3|
+~C|04.005|m|Fontanería de agua dulce, caliente, negras y achique|34.4|11122026|0|
+~D|04.005|MO.FON\1\0.6\MT.TUB\1\1.1\|
+~C|MO.FON|h|Fontanero naval|28|11122026|1|
+~C|04.006|ud|Depósito de agua de 400 L con bomba a presión y calentador|2630|11122026|0|
+~D|04.006|MO.FON\1\10\MT.DAG\1\1\|
+~C|MT.DAG|ud|Depósito de agua de 400 L con bomba a presión y calentador|2350|11122026|3|
+~C|04.007|ud|Depósito de aguas negras de 100 L|1318|11122026|0|
+~D|04.007|MO.FON\1\6\MT.DNG\1\1\|
+~C|MT.DNG|ud|Depósito de aguas negras de 100 L con bomba de vaciado|1150|11122026|3|
+~C|04.008|ud|Bomba de achique automática con alarma|378|11122026|0|
+~D|04.008|MO.FON\1\2\MO.ELE\1\1\MT.BOM\1\1\|
+~C|MT.BOM|ud|Bomba de achique automática con alarma|290|11122026|3|
+~C|04.009|ud|Grifo de fondo con pasacascos|252|11122026|0|
+~D|04.009|MO.FON\1\1.5\MT.GRI\1\1\|
+~C|MT.GRI|ud|Grifo de fondo de bronce con pasacascos|210|11122026|3|
+~C|04.010|ud|Extinción automática de la cámara de máquinas|2086|11122026|0|
+~D|04.010|MO.MEC\1\4\MT.EXT\1\1\|
+~C|MT.EXT|ud|Extinción automática de la cámara de máquinas|1950|11122026|3|
+~C|05.001|m2|Carpintería interior: forros, muebles y suelos en contrachapado chapado|694.62|11122026|0|
+~D|05.001|MO.CAR\1\9\MO.AYU\1\3\MT.MAD\1\2.6\%MA\1\0.02\|
+~C|05.002|ud|Cama con somier, colchón y lencería|1470|11122026|0|
+~D|05.002|MO.CAR\1\4\MT.CAM\1\1\|
+~C|MT.CAM|ud|Cama con somier, colchón y lencería|1350|11122026|3|
+~C|05.003|m2|Tapicería de sofás, asientos y solárium|246.5|11122026|0|
+~D|05.003|MO.TAP\1\2.5\MT.TAP\1\1.1\|
+~C|MO.TAP|h|Tapicero|26|11122026|1|
+~C|MT.TAP|m2|Tapicería náutica con espuma|165|11122026|3|
+~C|05.004|ud|Módulo de cocina con placa, horno, fregadero y nevera|8920|11122026|0|
+~D|05.004|MO.CAR\1\16\MO.FON\1\4\MO.ELE\1\4\MT.COC\1\1\|
+~C|MT.COC|ud|Módulo de cocina (placa, horno, fregadero, nevera y encimera)|8200|11122026|3|
+~C|05.005|ud|Inodoro eléctrico marino|1462|11122026|0|
+~D|05.005|MO.FON\1\4\MT.WC\1\1\|
+~C|MT.WC|ud|Inodoro eléctrico marino|1350|11122026|3|
+~C|05.006|ud|Ducha con plato, grifería y mampara|1120|11122026|0|
+~D|05.006|MO.FON\1\5\MT.DUC\1\1\|
+~C|MT.DUC|ud|Plato y grifería de ducha con mampara|980|11122026|3|
+~C|05.007|ud|Lavabo con grifería y mueble|804|11122026|0|
+~D|05.007|MO.FON\1\3\MT.LAV\1\1\|
+~C|MT.LAV|ud|Lavabo con grifería y mueble|720|11122026|3|
+~C|06.001|ud|Ventana de la superestructura de vidrio templado tintado|1800|11122026|0|
+~D|06.001|MO.CAR\1\5\MT.VTA\1\1\|
+~C|MT.VTA|ud|Ventana de vidrio templado tintado con marco|1650|11122026|3|
+~C|06.002|ud|Parabrisas de vidrio laminado con limpiaparabrisas|5500|11122026|0|
+~D|06.002|MO.CAR\1\10\MT.PAR\1\1\|
+~C|MT.PAR|ud|Parabrisas de vidrio laminado con limpiaparabrisas|5200|11122026|3|
+~C|06.003|ud|Portillo del casco practicable|650|11122026|0|
+~D|06.003|MO.CAR\1\3\MT.POR\1\1\|
+~C|MT.POR|ud|Portillo de acero inoxidable practicable|560|11122026|3|
+~C|06.004|ud|Escotilla de cubierta de aluminio|910|11122026|0|
+~D|06.004|MO.CAR\1\3\MT.ESC\1\1\|
+~C|MT.ESC|ud|Escotilla de cubierta de aluminio|820|11122026|3|
+~C|06.005|m|Barandilla de acero inoxidable|215.8|11122026|0|
+~D|06.005|MO.MEC\1\1.2\MT.BAR\1\1\|
+~C|MT.BAR|m|Barandilla de acero inoxidable de 25 mm|175|11122026|3|
+~C|06.006|ud|Cornamusa de acero inoxidable|149|11122026|0|
+~D|06.006|MO.MEC\1\1\MT.COR\1\1\|
+~C|MT.COR|ud|Cornamusa de acero inoxidable|115|11122026|3|
+~C|06.007|ud|Molinete con ancla de 25 kg y 60 m de cadena|5668|11122026|0|
+~D|06.007|MO.MEC\1\8\MO.ELE\1\3\MT.MOL\1\1\|
+~C|MT.MOL|ud|Molinete con ancla de 25 kg y 60 m de cadena|5300|11122026|3|
+~C|06.008|ud|Puesto de gobierno con electrónica de navegación|17676|11122026|0|
+~D|06.008|MO.ELE\1\24\MO.MEC\1\12\MT.PUE\1\1\|
+~C|MT.PUE|ud|Puesto de gobierno con electrónica (plotter, radar, piloto y VHF)|16500|11122026|3|
+~C|07.001|m2|Imprimación epoxi y antiincrustante de la obra viva|53.6|11122026|0|
+~D|07.001|MO.PIN\1\0.6\MT.AIN\1\1\|
+~C|MO.PIN|h|Pintor|26|11122026|1|
+~C|MT.AIN|m2|Imprimación epoxi y antiincrustante|38|11122026|3|
+~C|07.002|ud|Botadura con travel lift y puesta a flote|642|11122026|0|
+~D|07.002|EQ.TRA\1\3\MO.AYU\1\6\MO.MEC\1\3\|
+~C|07.003|ud|Pruebas de mar, ajuste de motores y prueba de estabilidad|1952|11122026|0|
+~D|07.003|MO.ING\1\16\MO.MEC\1\24\MO.ELE\1\8\|
+~C|MO.ING|h|Ingeniero naval|55|11122026|1|
+~C|07.004|ud|Certificación CE de categoría B y documentación del barco|8120|11122026|0|
+~D|07.004|MO.ING\1\24\MT.CER\1\1\|
+~C|MT.CER|ud|Certificación CE por organismo notificado y documentación|6800|11122026|3|
+~C|07.005|ud|Seguridad y salud, y gestión de residuos del astillero|1200|11122026|0|
+~D|07.005|MO.AYU\1\60\|
+~M|01#\01.001||75.847924|\Planta del casco × 1,697: fondo y costados (plano 02)\44.6953\1.697\\\|
+~M|01#\01.002||75.847924|\Planta del casco × 1,697 (plano 02)\44.6953\1.697\\\|
+~M|01#\01.003||29.2|\Los cuatro largueros (plano 07)\29.2\\\\|
+~M|01#\01.004||14|\Varengas cada 0,60 m (plano 07)\14\\\\|
+~M|01#\01.005||4|\Pañol, cámara de máquinas, camarote y colisión (plano 07)\4\\\\|
+~M|01#\01.006||1|\Por unidad construida\1\\\\|
+~M|02#\02.001||62.57342|\Planta de la cubierta × 1,40: costados y techo de la superestructura (plano 02)\44.6953\1.4\\\|
+~M|02#\02.002||46.102|\Suelo del flybridge × 1,30 con su borda (plano 03)\26.64\1.3\\\\Hardtop (plano 03)\11.47\\\\|
+~M|02#\02.003||30.0843|\El canto de la cubierta, de popa a proa por los dos costados (plano 02)\30.0843\\\\|
+~M|02#\02.004||3.15|\Plataforma (plano 02)\3.15\\\\|
+~M|02#\02.005||17.7864|\Bañera, pasillos y plataforma (plano 02)\17.7864\\\\|
+~M|03#\03.001||2|\Babor y estribor (plano 08)\2\\\\|
+~M|03#\03.002||6.8657|\Las dos líneas, del inversor a la hélice (plano 08)\6.8657\\\\|
+~M|03#\03.003||2|\Dos hélices (plano 08)\2\\\\|
+~M|03#\03.004||2|\Uno por eje (plano 08)\2\\\\|
+~M|03#\03.005||2|\Dos timones (plano 08)\2\\\\|
+~M|03#\03.006||2|\A los costados de la cámara de máquinas (plano 08)\2\\\\|
+~M|03#\03.007||2|\(plano 08)\2\\\\|
+~M|03#\03.008||1|\(plano 08)\1\\\\|
+~M|04#\04.001||1|\(plano 09)\1\\\\|
+~M|04#\04.002||4|\Dos de arranque y dos de servicio (plano 09)\4\\\\|
+~M|04#\04.003||24.8|\Recorridos × 2,5 cables por recorrido (plano 09)\24.8\1\\\|
+~M|04#\04.004||21|\Camarotes, salón, bañera y cámara (plano 09)\21\\\\|
+~M|04#\04.005||15.13|\Recorridos de tubería (plano 09)\15.13\\\\|
+~M|04#\04.006||1|\(plano 09)\1\\\\|
+~M|04#\04.007||1|\(plano 09)\1\\\\|
+~M|04#\04.008||3|\Pañol, cámara de máquinas y proa (plano 09)\3\\\\|
+~M|04#\04.009||4|\(plano 08)\4\\\\|
+~M|04#\04.010||1|\(plano 08)\1\\\\|
+~M|05#\05.001||34.7076|\Suelos de la cubierta principal (plano 04)\27.4832\\\\\Suelos de la cubierta inferior (plano 05)\7.2244\\\\|
+~M|05#\05.002||3|\La doble de proa y las dos de invitados (plano 05)\3\\\\|
+~M|05#\05.003||12.92|\Salón y bañera (plano 04)\3.66\\\\\Flybridge (plano 03)\6.74\\\\\Solárium de proa (plano 02)\2.52\\\\|
+~M|05#\05.004||1|\(plano 04)\1\\\\|
+~M|05#\05.005||1|\(plano 05)\1\\\\|
+~M|05#\05.006||1|\(plano 05)\1\\\\|
+~M|05#\05.007||1|\(plano 05)\1\\\\|
+~M|06#\06.001||4|\Las del perfil × 2 costados (plano 01)\2\2\\\|
+~M|06#\06.002||1|\(plano 01)\1\\\\|
+~M|06#\06.003||8|\Los del perfil × 2 costados (plano 01)\4\2\\\|
+~M|06#\06.004||2|\(plano 02)\2\\\\|
+~M|06#\06.005||29.5162|\Proa y pasillos (plano 02)\11.7162\\\\\Flybridge (plano 03)\17.8\\\\|
+~M|06#\06.006||6|\Proa, través y popa (plano 02)\6\\\\|
+~M|06#\06.007||1|\(plano 02)\1\\\\|
+~M|06#\06.008||2|\El interior (plano 04)\1\\\\\El del flybridge (plano 03)\1\\\\|
+~M|07#\07.001||36.381974|\Planta del casco × 0,814: la superficie mojada (plano 02)\44.6953\0.814\\\|
+~M|07#\07.002||1|\Una botadura\1\\\\|
+~M|07#\07.003||1|\Pruebas en el mar\1\\\\|
+~M|07#\07.004||1|\Un barco\1\\\\|
+~M|07#\07.005||1|\Toda la construcción\1\\\\|

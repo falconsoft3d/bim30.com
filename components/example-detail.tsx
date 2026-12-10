@@ -15,6 +15,7 @@ import {
   type Example,
   type ExampleData,
   type ExamplesUi,
+  type Headline,
 } from "@/lib/example-data";
 import { manualPdf, type Lang } from "@/lib/content";
 import { EXAMPLES_PAGE } from "@/lib/examples";
@@ -26,9 +27,9 @@ function builtArea(d: ExampleData) {
 }
 
 /** Las cifras de la obra, en una fila. */
-function Stats({ lang, d, u }: { lang: Lang; d: ExampleData; u: ExamplesUi }) {
+function Stats({ lang, d, u, h }: { lang: Lang; d: ExampleData; u: ExamplesUi; h?: Headline }) {
   const stats = [
-    { icon: Ruler, value: `${num(lang, builtArea(d), 0)} m²`, label: u.built },
+    { icon: Ruler, value: h ? h.value : `${num(lang, builtArea(d), 0)} m²`, label: h ? h.label : u.built },
     { icon: Layers, value: String(d.plans.length), label: u.plansN },
     { icon: FileText, value: money(lang, d.budget.cost, d.budget.currency), label: u.budget.toLowerCase() },
     { icon: CalendarRange, value: String(Math.round(d.schedule.days / 5)), label: u.weeks },
@@ -102,7 +103,7 @@ export function Gantt({ lang, d, compact = false }: { lang: Lang; d: ExampleData
 }
 
 /** El presupuesto por capítulos, con una barra por su peso. */
-function Chapters({ lang, d, u }: { lang: Lang; d: ExampleData; u: ExamplesUi }) {
+function Chapters({ lang, d, u, h }: { lang: Lang; d: ExampleData; u: ExamplesUi; h?: Headline }) {
   const s = u.sections;
   const max = Math.max(...d.budget.chapters.map((c) => c.amount));
   return (
@@ -145,11 +146,13 @@ function Chapters({ lang, d, u }: { lang: Lang; d: ExampleData; u: ExamplesUi })
           </td>
           <td className="pt-1 text-right text-muted tabular-nums">{money(lang, d.budget.sale, d.budget.currency)}</td>
         </tr>
-        <tr>
-          <td className="pt-1 pr-3 text-xs text-muted" colSpan={3}>
-            {money(lang, d.budget.cost / builtArea(d), d.budget.currency)} {s.perM2}
-          </td>
-        </tr>
+        {!h && (
+          <tr>
+            <td className="pt-1 pr-3 text-xs text-muted" colSpan={3}>
+              {money(lang, d.budget.cost / builtArea(d), d.budget.currency)} {s.perM2}
+            </td>
+          </tr>
+        )}
       </tfoot>
     </table>
   );
@@ -405,7 +408,7 @@ function ExampleCard({ lang, e, u }: { lang: Lang; e: Example; u: ExamplesUi }) 
         </h2>
         <p className="mt-2 text-muted">{e.text[lang].summary}</p>
         <div className="mt-4">
-          <Stats lang={lang} d={d} u={u} />
+          <Stats lang={lang} d={d} u={u} h={e.text[lang].headline} />
         </div>
         <div className="mt-5 flex flex-wrap gap-2">
           <ButtonLink href={href} primary>
@@ -500,7 +503,7 @@ export function ExampleDetail({ lang, slug }: { lang: Lang; slug: string }) {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={f(d.view3d)} alt={`${s.view3d} · ${d.name}`} width={1536} height={1024} className="h-auto w-full rounded-xl border border-line shadow-md" />
               <div className="mt-4">
-                <Stats lang={lang} d={d} u={u} />
+                <Stats lang={lang} d={d} u={u} h={e.text[lang].headline} />
               </div>
             </div>
           </div>
@@ -603,7 +606,7 @@ export function ExampleDetail({ lang, slug }: { lang: Lang; slug: string }) {
 
         <Section id="presupuesto" title={s.budget} text={x.budgetText}>
           <div className="max-w-4xl">
-            <Chapters lang={lang} d={d} u={u} />
+            <Chapters lang={lang} d={d} u={u} h={x.headline} />
           </div>
         </Section>
 
@@ -737,7 +740,7 @@ export function ExamplePresentation({ lang, slug }: { lang: Lang; slug: string }
 
       <Slide n={++n} total={total} name={d.name}>
         <SlideTitle eyebrow={x.what}>
-          {num(lang, builtArea(d), 0)} m² {u.built}
+          {x.headline ? `${x.headline.value} ${x.headline.label}` : `${num(lang, builtArea(d), 0)} m² ${u.built}`}
         </SlideTitle>
         <div className="min-h-0 flex-1 overflow-hidden text-xs sm:text-sm">
           <Rooms lang={lang} d={d} u={u} />
@@ -788,7 +791,7 @@ export function ExamplePresentation({ lang, slug }: { lang: Lang; slug: string }
       <Slide n={++n} total={total} name={d.name}>
         <SlideTitle eyebrow={sl.budget}>{money(lang, d.budget.cost, d.budget.currency)}</SlideTitle>
         <div className="min-h-0 flex-1 overflow-hidden text-xs sm:text-sm [&_td]:py-[0.35%]">
-          <Chapters lang={lang} d={d} u={u} />
+          <Chapters lang={lang} d={d} u={u} h={x.headline} />
         </div>
       </Slide>
 

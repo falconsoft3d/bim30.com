@@ -50,7 +50,7 @@ export function ExamplesPage({ lang }: { lang: Lang }) {
           const built = d.built.ground + (d.built.upper ?? 0);
           const weeks = Math.round(d.schedule.days / 5);
           const stats: [string, string][] = [
-            [`${num(lang, built, 0)} m²`, u.built],
+            x.headline ? [x.headline.value, x.headline.label] : [`${num(lang, built, 0)} m²`, u.built],
             [String(d.plans.length), u.plansN],
             [money(lang, d.budget.cost, d.budget.currency), u.budget.toLowerCase()],
             [String(weeks), u.weeks],
