@@ -1,0 +1,205 @@
+~V||FIEBDC-3/2020\11122026|DMarlon Studio|Casa sobre la cascada\|ANSI||2||||
+~K|\2\2\3\2\2\2\2\EUR\|0\13\6\0\21\|
+~X||MARGEN\Margen comercial\%\NATURALEZA\Naturaleza del recurso\\IFC\Identificador BIM (IFC)\\|
+~C|OBRA##||Casa sobre la cascada|415153.9|11122026|0|
+~D|OBRA##|01#\1\1\02#\1\1\03#\1\1\04#\1\1\05#\1\1\06#\1\1\07#\1\1\08#\1\1\09#\1\1\10#\1\1\11#\1\1\12#\1\1\|
+~X|OBRA##|MARGEN\15\|
+~C|01#||Protección del arroyo y movimiento de tierras|5521.82|11122026|0|
+~D|01#|01.001\1\1\01.002\1\67.2152\|
+~C|02#||Cimentación y machones|34007.33|11122026|0|
+~D|02#|02.001\1\58.448\02.002\1\32\02.003\1\27.52\|
+~C|03#||Estructura de hormigón|112196.17|11122026|0|
+~D|03#|03.001\1\42.36\03.002\1\678.25\03.003\1\76\03.004\1\1\|
+~C|04#||Muros de piedra|68155.69|11122026|0|
+~D|04#|04.001\1\372.72\04.002\1\1\|
+~C|05#||Cubiertas y terrazas|36141.53|11122026|0|
+~D|05#|05.001\1\246.43\05.002\1\189.5\05.003\1\6\|
+~C|06#||Carpintería de acero y vidrio|56618.7|11122026|0|
+~D|06#|06.001\1\108.325\06.002\1\6\|
+~C|07#||Electricidad|8790.4|11122026|0|
+~D|07#|07.001\1\1\07.002\1\39\07.003\1\12\07.004\1\41\07.005\1\11\07.006\1\4\|
+~C|08#||Fontanería|11900.58|11122026|0|
+~D|08#|08.001\1\1\08.002\1\119.6827\08.003\1\2\08.004\1\3\08.005\1\1\08.006\1\1\08.007\1\1\08.008\1\1\|
+~C|09#||Saneamiento y depuración|6763.48|11122026|0|
+~D|09#|09.001\1\56.2558\09.002\1\3\09.003\1\1\|
+~C|10#||Climatización|28431.37|11122026|0|
+~D|10#|10.001\1\269.66\10.002\1\2\10.003\1\1\10.004\1\1\|
+~C|11#||Acabados|31426.83|11122026|0|
+~D|11#|11.001\1\395\11.002\1\182.4\|
+~C|12#||Seguridad, salud y residuos|15200|11122026|0|
+~D|12#|12.001\1\1\12.002\1\1\|
+~C|01.001|ud|Desvío provisional del arroyo con ataguía de sacos y tubo, mantenimiento y retirada|1868|11122026|0|
+~D|01.001|MO.PEO\1\60\EQ.RET\1\10\|
+~C|MO.PEO|h|Peón ordinario|19.8|11122026|1|
+~C|EQ.RET|h|Retroexcavadora de orugas con martillo|68|11122026|2|
+~C|01.002|m3|Excavación en roca para los encepados, con martillo y retirada|54.36|11122026|0|
+~D|01.002|MO.PEO\1\1.2\EQ.RET\1\0.45\|
+~C|02.001|m3|Encepado de hormigón HA-30 armado sobre roca, con limpieza|254.08|11122026|0|
+~D|02.001|MO.OF1\1\1.4\MO.PEO\1\1.4\MT.HA30\1\1.05\MT.HL\1\0.12\MT.B500\1\60\EQ.BOM\1\0.15\|
+~C|MO.OF1|h|Oficial 1ª de construcción|24.5|11122026|1|
+~C|MT.HA30|m3|Hormigón HA-30/B/20/IIa|98|11122026|3|
+~C|MT.HL|m3|Hormigón de limpieza HL-150|68|11122026|3|
+~C|MT.B500|kg|Acero corrugado B 500 S|1.05|11122026|3|
+~C|EQ.BOM|h|Bomba de hormigón|120|11122026|2|
+~C|02.002|ud|Anclaje a la roca con barra de 25 mm inyectada, de 4 m|249.75|11122026|0|
+~D|02.002|MO.OF1\1\1.5\EQ.PER\1\1\MT.ANC\1\4\|
+~C|EQ.PER|h|Perforadora de anclajes|85|11122026|2|
+~C|MT.ANC|m|Anclaje a la roca: barra de 25 mm inyectada con lechada|32|11122026|3|
+~C|02.003|m3|Machón de mampostería de arenisca con mortero de cal|405.7|11122026|0|
+~D|02.003|MO.CAN\1\6.5\MO.PEO\1\4\MT.PIE\1\1.15\MT.MOR\1\0.3\|
+~C|MO.CAN|h|Oficial cantero|28.5|11122026|1|
+~C|MT.PIE|m3|Piedra arenisca local en mampuesto|85|11122026|3|
+~C|MT.MOR|m3|Mortero de cal hidráulica|145|11122026|3|
+~C|03.001|m3|Viga de hormigón HA-30 de los voladizos, armada (B 500 S, 160 kg/m³), encofrada y apeada|550.85|11122026|0|
+~D|03.001|MO.FER\1\2.4\MO.ENC\1\3.2\MO.OF1\1\1\MO.PEO\1\1.5\MT.HA30\1\1.05\MT.B500\1\160\MT.ENC\1\6.5\EQ.BOM\1\0.2\|
+~C|MO.FER|h|Oficial ferrallista|25|11122026|1|
+~C|MO.ENC|h|Oficial encofrador|25|11122026|1|
+~C|MT.ENC|m2|Encofrado de madera para vigas y losas|9.5|11122026|3|
+~C|03.002|m2|Losa maciza de hormigón HA-30 de 25 cm, armada (22 kg/m²), encofrada y apeada|117.5|11122026|0|
+~D|03.002|MO.FER\1\0.35\MO.ENC\1\0.55\MO.OF1\1\0.2\MO.PEO\1\0.3\MT.HA30\1\0.26\MT.B500\1\22\MT.ENC\1\1.05\EQ.APE\1\1\EQ.BOM\1\0.03\|
+~C|EQ.APE|m2|Apeo y cimbra de los voladizos|22|11122026|2|
+~C|03.003|m|Antepecho de hormigón armado de 20 cm y 1 m de alto, de cantos redondeados|88.68|11122026|0|
+~D|03.003|MO.ENC\1\0.9\MO.FER\1\0.4\MT.HA30\1\0.21\MT.B500\1\14\MT.ENC\1\2.2\|
+~C|03.004|ud|Escalera colgante de hormigón y acero, de la sala al arroyo|2428.1|11122026|0|
+~D|03.004|MO.CER\1\40\MO.OF1\1\24\MT.B500\1\650\MT.HA30\1\1.2\|
+~C|MO.CER|h|Oficial cerrajero|26|11122026|1|
+~C|04.001|m2|Muro de mampostería de arenisca de 45 cm con mortero de cal, a dos caras|167.13|11122026|0|
+~D|04.001|MO.CAN\1\2.6\MO.PEO\1\1.6\MT.PIE\1\0.5\MT.MOR\1\0.13\|
+~C|04.002|ud|Chimenea de mampostería de arenisca con hogar sobre la roca|5863|11122026|0|
+~D|04.002|MO.CAN\1\90\MO.PEO\1\60\MT.PIE\1\18\MT.MOR\1\4\|
+~C|05.001|m2|Cubierta plana: aislamiento XPS, impermeabilización bicapa y protección|60.79|11122026|0|
+~D|05.001|MO.IMP\1\0.45\MO.PEO\1\0.2\MT.AIS\1\1.05\MT.IMP\1\1.1\|
+~C|MO.IMP|h|Oficial impermeabilizador|24|11122026|1|
+~C|MT.AIS|m2|Aislamiento de XPS de 10 cm|14.5|11122026|3|
+~C|MT.IMP|m2|Impermeabilización bicapa con lámina de betún y protección|28|11122026|3|
+~C|05.002|m2|Terraza: impermeabilización bajo enlosado de arenisca sobre arena|107.9|11122026|0|
+~D|05.002|MO.IMP\1\0.4\MO.CAN\1\0.6\MT.IMP\1\1.1\MT.LAJ\1\1.05\|
+~C|MT.LAJ|m2|Losa de piedra arenisca de 4 cm|48|11122026|3|
+~C|05.003|ud|Gárgola de acero inoxidable|119|11122026|0|
+~D|05.003|MO.IMP\1\1\MT.GAR\1\1\|
+~C|MT.GAR|ud|Gárgola de acero inoxidable|95|11122026|3|
+~C|06.001|m2|Cerramiento de carpintería de acero con vidrio laminar bajo emisivo, de suelo a techo|436.6|11122026|0|
+~D|06.001|MO.CER\1\1.6\MT.VID\1\1\|
+~C|MT.VID|m2|Carpintería de acero con vidrio laminar bajo emisivo|395|11122026|3|
+~C|06.002|ud|Puerta de acero y vidrio a las terrazas|1554|11122026|0|
+~D|06.002|MO.CER\1\4\MT.PTA\1\1\|
+~C|MT.PTA|ud|Puerta de acero y vidrio|1450|11122026|3|
+~C|07.001|ud|Cuadro general de mando y protección de 48 módulos|1454|11122026|0|
+~D|07.001|MO.ELE\1\8\MT.CGMP\1\1\|
+~C|MO.ELE|h|Oficial electricista|25.5|11122026|1|
+~C|MT.CGMP|ud|Cuadro general de 48 módulos con sus protecciones|1250|11122026|3|
+~C|07.002|ud|Punto de luz con downlight LED de 9 W, cable y tubo|74.95|11122026|0|
+~D|07.002|MO.ELE\1\0.9\MT.CAB\1\1\MT.DOWN\1\1\|
+~C|MT.CAB|ud|Cable, tubo y caja por punto de luz o toma|24|11122026|3|
+~C|MT.DOWN|ud|Downlight LED de 9 W|28|11122026|3|
+~C|07.003|ud|Luminaria exterior estanca IP65 en las terrazas|135.5|11122026|0|
+~D|07.003|MO.ELE\1\1\MT.CAB\1\1\MT.EXT\1\1\|
+~C|MT.EXT|ud|Luminaria exterior estanca IP65|86|11122026|3|
+~C|07.004|ud|Toma de corriente 16 A con cable, tubo y caja|50.25|11122026|0|
+~D|07.004|MO.ELE\1\0.7\MT.CAB\1\1\MT.TOM\1\1\|
+~C|MT.TOM|ud|Toma de corriente 16 A con marco|8.4|11122026|3|
+~C|07.005|ud|Interruptor con cable, tubo y caja|49.1|11122026|0|
+~D|07.005|MO.ELE\1\0.6\MT.CAB\1\1\MT.INT\1\1\|
+~C|MT.INT|ud|Interruptor con marco|9.8|11122026|3|
+~C|07.006|ud|Detector de humo óptico a 230 V|46.75|11122026|0|
+~D|07.006|MO.ELE\1\0.5\MT.DET\1\1\|
+~C|MT.DET|ud|Detector de humo óptico a 230 V|34|11122026|3|
+~C|08.001|ud|Captación del manantial con depósito de 5 m³, filtros y conducción|5128.8|11122026|0|
+~D|08.001|MO.FON\1\24\MO.PEO\1\16\MT.CAP\1\1\|
+~C|MO.FON|h|Oficial fontanero|25.5|11122026|1|
+~C|MT.CAP|ud|Captación de manantial con depósito de 5 m³ y filtros|4200|11122026|3|
+~C|08.002|m|Tubería de PEX aislada de agua fría y caliente|14.57|11122026|0|
+~D|08.002|MO.FON\1\0.25\MT.PEX\1\1.05\|
+~C|MT.PEX|m|Tubería PEX con aislamiento, de 20 a 32 mm|7.8|11122026|3|
+~C|08.003|ud|Inodoro de porcelana con cisterna, colocado|348.75|11122026|0|
+~D|08.003|MO.FON\1\2.5\MT.WC\1\1\|
+~C|MT.WC|ud|Inodoro de porcelana con cisterna|285|11122026|3|
+~C|08.004|ud|Lavabo con grifería, colocado|296|11122026|0|
+~D|08.004|MO.FON\1\2\MT.LAV\1\1\|
+~C|MT.LAV|ud|Lavabo con grifería|245|11122026|3|
+~C|08.005|ud|Plato de ducha con grifería termostática|496.5|11122026|0|
+~D|08.005|MO.FON\1\3\MT.DUC\1\1\|
+~C|MT.DUC|ud|Plato de ducha y grifería termostática|420|11122026|3|
+~C|08.006|ud|Bañera de hierro fundido con grifería|1082|11122026|0|
+~D|08.006|MO.FON\1\4\MT.BAN\1\1\|
+~C|MT.BAN|ud|Bañera de hierro fundido con grifería|980|11122026|3|
+~C|08.007|ud|Fregadero de acero con grifería|361|11122026|0|
+~D|08.007|MO.FON\1\2\MT.FRE\1\1\|
+~C|MT.FRE|ud|Fregadero de acero con grifería|310|11122026|3|
+~C|08.008|ud|Acumulador de ACS de 300 l, conectado a la bomba de calor|1503|11122026|0|
+~D|08.008|MO.FON\1\6\MT.ACU\1\1\|
+~C|MT.ACU|ud|Acumulador de ACS de 300 l|1350|11122026|3|
+~C|09.001|m|Red de fecales de PVC de 110 a 160 mm, colgada y enterrada|26.02|11122026|0|
+~D|09.001|MO.FON\1\0.35\MO.PEO\1\0.2\MT.PVC\1\1.05\|
+~C|MT.PVC|m|Tubo de PVC de saneamiento de 110 a 160 mm|12.5|11122026|3|
+~C|09.002|ud|Arqueta de registro de 60 × 60|277.9|11122026|0|
+~D|09.002|MO.OF1\1\3\MO.PEO\1\3\MT.ARQ\1\1\|
+~C|MT.ARQ|ud|Arqueta de registro de 60 × 60|145|11122026|3|
+~C|09.003|ud|Depuradora compacta de oxidación total para 6 habitantes, enterrada|4466|11122026|0|
+~D|09.003|MO.FON\1\16\EQ.RET\1\6\MT.DEP\1\1\|
+~C|MT.DEP|ud|Depuradora compacta de oxidación total, 6 habitantes|3650|11122026|3|
+~C|10.001|m2|Suelo radiante con panel aislante, tubo PE-Xa y mortero|47.45|11122026|0|
+~D|10.001|MO.CLI\1\0.35\MT.SR\1\1\|
+~C|MO.CLI|h|Oficial de climatización|27|11122026|1|
+~C|MT.SR|m2|Suelo radiante: panel, tubo PE-Xa y mortero|38|11122026|3|
+~C|10.002|ud|Colector de suelo radiante con caja y cabezales|528|11122026|0|
+~D|10.002|MO.CLI\1\4\MT.COL\1\1\|
+~C|MT.COL|ud|Colector de suelo radiante con caja|420|11122026|3|
+~C|10.003|ud|Bomba de calor aire-agua de 14 kW, instalada en la orilla este|9332|11122026|0|
+~D|10.003|MO.CLI\1\16\MT.BDC\1\1\|
+~C|MT.BDC|ud|Bomba de calor aire-agua de 14 kW|8900|11122026|3|
+~C|10.004|ud|Ventilación con recuperación de calor de doble flujo, con conductos|5248|11122026|0|
+~D|10.004|MO.CLI\1\24\MT.VMC\1\1\|
+~C|MT.VMC|ud|Recuperador de calor de doble flujo con conductos|4600|11122026|3|
+~C|11.001|m2|Solado de losas de arenisca de 4 cm, interior|74.87|11122026|0|
+~D|11.001|MO.CAN\1\0.65\MO.PEO\1\0.3\MT.LAJ\1\1.05\|
+~C|11.002|m2|Pintura al silicato color ocre en hormigón visto (antepechos y cantos)|10.16|11122026|0|
+~D|11.002|MO.OF1\1\0.25\MT.PNT\1\0.35\|
+~C|MT.PNT|l|Pintura al silicato para hormigón, color ocre|11.5|11122026|3|
+~C|12.001|ud|Seguridad y salud: protecciones, redes sobre el arroyo e instalaciones de obra|9800|11122026|0|
+~D|12.001|MT.SYS\1\1\|
+~C|MT.SYS|ud|Seguridad y salud: protecciones colectivas, redes sobre el arroyo e instalaciones|9800|11122026|3|
+~C|12.002|ud|Gestión de residuos y protección del arroyo con barreras de sedimentos|5400|11122026|0|
+~D|12.002|MT.RES\1\1\|
+~C|MT.RES|ud|Gestión de residuos y protección del arroyo (barreras de sedimentos)|5400|11122026|3|
+~M|01#\01.001||1|\Durante la cimentación de los machones\1\\\\|
+~M|01#\01.002||67.2152|\Encepados (plano 02)\58.448\1.15\\\|
+~M|02#\02.001||58.448|\Encepados de los machones y del núcleo (plano 02)\58.448\\\\|
+~M|02#\02.002||32|\Cuatro por encepado de machón\32\\\\|
+~M|02#\02.003||27.52|\Machones M1 a M8 (plano 02)\27.52\\\\|
+~M|03#\03.001||42.36|\Vigas V1 40×120 (plano 12)\29.76\\\\\Vigas V2 40×100 (plano 12)\12.6\\\\|
+~M|03#\03.002||678.25|\Losas de los tres niveles y de las cubiertas (plano 12)\678.25\\\\|
+~M|03#\03.003||76|\Terrazas de la planta primera (plano 03)\43\\\\\Terraza alta (plano 04)\20\\\\\Terraza del estudio (plano 05)\13\\\\|
+~M|03#\03.004||1|\La escalera colgante (plano 02)\1\\\\|
+~M|04#\04.001||372.72|\Planta primera (plano 03)\141.41\\\\\Planta segunda (plano 04)\162.28\\\\\Planta tercera (plano 05)\69.03\\\\|
+~M|04#\04.002||1|\La chimenea del núcleo\1\\\\|
+~M|05#\05.001||246.43|\Cubiertas (plano 06)\246.43\\\\|
+~M|05#\05.002||189.5|\Terrazas sur y oeste (plano 03)\118.5\\\\\Terraza alta (plano 04)\50\\\\\Terraza del estudio (plano 05)\21\\\\|
+~M|05#\05.003||6|\Gárgolas (plano 19)\6\\\\|
+~M|06#\06.001||108.325|\Planta primera (plano 03)\29.36\\\\\Planta segunda (plano 04)\43.365\\\\\Planta tercera (plano 05)\35.6\\\\|
+~M|06#\06.002||6|\Planta primera (plano 03)\3\\\\\Planta segunda (plano 04)\1\\\\\Planta tercera (plano 05)\2\\\\|
+~M|07#\07.001||1|\Cuadro (plano 18)\1\\\\|
+~M|07#\07.002||39|\Downlights (plano 18)\39\\\\|
+~M|07#\07.003||12|\Terrazas (plano 18)\12\\\\|
+~M|07#\07.004||41|\Tomas (plano 18)\41\\\\|
+~M|07#\07.005||11|\Interruptores (plano 18)\11\\\\|
+~M|07#\07.006||4|\Detectores (plano 18)\4\\\\|
+~M|08#\08.001||1|\Manantial (plano 19)\1\\\\|
+~M|08#\08.002||119.6827|\Agua fría (plano 19)\72.1773\\\\\Agua caliente (plano 19)\47.5054\\\\|
+~M|08#\08.003||2|\Aparatos (plano 19)\2\\\\|
+~M|08#\08.004||3|\Aparatos (plano 19)\3\\\\|
+~M|08#\08.005||1|\Aparatos (plano 19)\1\\\\|
+~M|08#\08.006||1|\Aparatos (plano 19)\1\\\\|
+~M|08#\08.007||1|\Aparatos (plano 19)\1\\\\|
+~M|08#\08.008||1|\Aparatos (plano 19)\1\\\\|
+~M|09#\09.001||56.2558|\Fecales (plano 19)\50.6777\\\\\Vertido depurado (plano 19)\5.5781\\\\|
+~M|09#\09.002||3|\Arquetas (plano 19)\3\\\\|
+~M|09#\09.003||1|\Depuradora (plano 19)\1\\\\|
+~M|10#\10.001||269.66|\Recintos con suelo radiante (plano 20)\269.66\\\\|
+~M|10#\10.002||2|\Colectores (plano 20)\2\\\\|
+~M|10#\10.003||1|\Bomba de calor (plano 20)\1\\\\|
+~M|10#\10.004||1|\Recuperador (plano 20)\1\\\\|
+~M|11#\11.001||395|\Planta primera (plano 03)\205\\\\\Planta segunda (plano 04)\127\\\\\Planta tercera (plano 05)\63\\\\|
+~M|11#\11.002||182.4|\Antepechos de la planta primera, dos caras (plano 03)\43\2.4\\\\Antepechos de la planta segunda (plano 04)\20\2.4\\\\Antepechos de la planta tercera (plano 05)\13\2.4\\\|
+~M|12#\12.001||1|\Toda la obra\1\\\\|
+~M|12#\12.002||1|\Toda la obra\1\\\\|

@@ -1,0 +1,4161 @@
+{
+ "slug": "casa-cascada",
+ "es": {
+  "name": "Casa sobre la cascada",
+  "b30": "Casa sobre la cascada.b30",
+  "zip": {
+   "path": "casa-cascada-es.zip",
+   "size": 1991783
+  },
+  "dirs": {
+   "planos": "01-planos",
+   "render": "02-render",
+   "pres": "03-presupuesto",
+   "prog": "04-programacion",
+   "docs": "05-documentos",
+   "data": "datos"
+  },
+  "plans": [
+   {
+    "name": "01 Emplazamiento: el arroyo y la cascada",
+    "png": "01-planos/png/01.png"
+   },
+   {
+    "name": "02 Nivel del arroyo: machones y cimentación",
+    "png": "01-planos/png/02.png"
+   },
+   {
+    "name": "03 Planta primera: sala, cocina y terrazas",
+    "png": "01-planos/png/03.png"
+   },
+   {
+    "name": "04 Planta segunda: dormitorios y terraza alta",
+    "png": "01-planos/png/04.png"
+   },
+   {
+    "name": "05 Planta tercera: estudio y galería",
+    "png": "01-planos/png/05.png"
+   },
+   {
+    "name": "06 Cubiertas",
+    "png": "01-planos/png/06.png"
+   },
+   {
+    "name": "07 Alzado sur, sobre la cascada",
+    "png": "01-planos/png/07.png"
+   },
+   {
+    "name": "08 Alzado oeste",
+    "png": "01-planos/png/08.png"
+   },
+   {
+    "name": "09 Sección A-A (norte-sur)",
+    "png": "01-planos/png/09.png"
+   },
+   {
+    "name": "10 Sección B-B (este-oeste)",
+    "png": "01-planos/png/10.png"
+   },
+   {
+    "name": "11 Perfiles del arroyo y de la cascada",
+    "png": "01-planos/png/11.png"
+   },
+   {
+    "name": "12 Estructura: vigas y losas",
+    "png": "01-planos/png/12.png"
+   },
+   {
+    "name": "13 Voladizo principal: viga V1",
+    "png": "01-planos/png/13.png"
+   },
+   {
+    "name": "14 Voladizo principal: cargas y flectores (ELU 1)",
+    "png": "01-planos/png/14.png"
+   },
+   {
+    "name": "15 Voladizo principal: cortantes (ELU 1)",
+    "png": "01-planos/png/15.png"
+   },
+   {
+    "name": "16 Voladizo principal: deformada y reacciones (ELS)",
+    "png": "01-planos/png/16.png"
+   },
+   {
+    "name": "17 Voladizo de la terraza alta: viga V2 y flectores (ELU 1)",
+    "png": "01-planos/png/17.png"
+   },
+   {
+    "name": "18 Electricidad",
+    "png": "01-planos/png/18.png"
+   },
+   {
+    "name": "19 Fontanería y saneamiento",
+    "png": "01-planos/png/19.png"
+   },
+   {
+    "name": "20 Climatización",
+    "png": "01-planos/png/20.png"
+   }
+  ],
+  "view3d": "02-render/Vista 3D de la casa sobre la cascada.png",
+  "rooms": null,
+  "areas": [
+   [
+    "Planta primera · Sala",
+    140.0
+   ],
+   [
+    "Planta primera · Cocina",
+    25.0
+   ],
+   [
+    "Planta primera · Escalera y chimenea",
+    25.0
+   ],
+   [
+    "Planta primera · Vestíbulo de entrada",
+    15.0
+   ],
+   [
+    "Planta primera · Terraza sur",
+    93.5
+   ],
+   [
+    "Planta primera · Terraza oeste",
+    25.0
+   ],
+   [
+    "Planta segunda · Dormitorio principal",
+    38.5
+   ],
+   [
+    "Planta segunda · Vestidor",
+    9.0
+   ],
+   [
+    "Planta segunda · Baño principal",
+    7.5
+   ],
+   [
+    "Planta segunda · Dormitorio 2",
+    22.0
+   ],
+   [
+    "Planta segunda · Dormitorio 3",
+    20.0
+   ],
+   [
+    "Planta segunda · Baño 2",
+    15.0
+   ],
+   [
+    "Planta segunda · Escalera",
+    15.0
+   ],
+   [
+    "Planta segunda · Terraza alta",
+    50.0
+   ],
+   [
+    "Planta tercera · Estudio",
+    36.0
+   ],
+   [
+    "Planta tercera · Galería",
+    12.0
+   ],
+   [
+    "Planta tercera · Escalera",
+    15.0
+   ],
+   [
+    "Planta tercera · Terraza del estudio",
+    21.0
+   ]
+  ],
+  "analysis": {
+   "combos": [
+    {
+     "id": "elu1",
+     "name": "ELU 1 · todo cargado",
+     "formula": "1,35 G + 1,50 Q",
+     "summary": {
+      "bars": 3,
+      "nodes": 4,
+      "n_max": 0,
+      "n_min": 0,
+      "v_max": 403.014,
+      "m_max": 1167.044,
+      "deflection_max_mm": 11.13
+     },
+     "classification": "Isostática"
+    },
+    {
+     "id": "elu2",
+     "name": "ELU 2 · vuelco",
+     "formula": "0,90 G atrás · 1,35 G + 1,50 Q en el voladizo",
+     "summary": {
+      "bars": 3,
+      "nodes": 4,
+      "n_max": 0,
+      "n_min": 0,
+      "v_max": 400.755,
+      "m_max": 1167.044,
+      "deflection_max_mm": 13.11
+     },
+     "classification": "Isostática"
+    },
+    {
+     "id": "els",
+     "name": "ELS · flecha",
+     "formula": "G + Q",
+     "summary": {
+      "bars": 3,
+      "nodes": 4,
+      "n_max": 0,
+      "n_min": 0,
+      "v_max": 291.947,
+      "m_max": 846.828,
+      "deflection_max_mm": 8.09
+     },
+     "classification": "Isostática"
+    }
+   ],
+   "groups": [
+    {
+     "name": "Viga V1 (6Ø25, estribos Ø10 c/15)",
+     "section": "40×120",
+     "ratio": 0.863,
+     "combo": "elu1",
+     "n_max": 0,
+     "n_min": 0,
+     "m_max": 1167.044
+    },
+    {
+     "name": "Viga V2 (6Ø25, estribos Ø12 c/15)",
+     "section": "40×100",
+     "ratio": 0.855,
+     "combo": "elu1",
+     "n_max": 0,
+     "n_min": 0,
+     "m_max": 941.488
+    }
+   ],
+   "deflection_limit_mm": 44.0,
+   "loads_text": "Viga V1 (cada 3,50 m): G = 39,12 kN/m (losa de 25 cm, solado de piedra y su peso), Q = 10,50 kN/m y 17,50 kN del antepecho en la punta; voladizo de 5,50 m. El aprovechamiento es el del armado (flector o cortante) con HA-30 y B 500 S.",
+   "reactions": [
+    {
+     "at": [
+      2,
+      0
+     ],
+     "rx": 0,
+     "ry": 282.676
+    },
+    {
+     "at": [
+      10,
+      0
+     ],
+     "rx": 0,
+     "ry": 803.769
+    }
+   ],
+   "sheets": [
+    12,
+    13,
+    14,
+    15,
+    16
+   ]
+  },
+  "electrical": null,
+  "earthworks": null,
+  "road": null,
+  "robot": null,
+  "gis": null,
+  "built": {
+   "ground": 205.0,
+   "upper": 190.0
+  },
+  "budget": {
+   "currency": "EUR",
+   "cost": 415153.9,
+   "sale": 477431.72,
+   "items": 41,
+   "resources": 52,
+   "chapters": [
+    {
+     "code": "01",
+     "name": "Protección del arroyo y movimiento de tierras",
+     "amount": 5521.82,
+     "items": 2
+    },
+    {
+     "code": "02",
+     "name": "Cimentación y machones",
+     "amount": 34007.33,
+     "items": 3
+    },
+    {
+     "code": "03",
+     "name": "Estructura de hormigón",
+     "amount": 112196.17,
+     "items": 4
+    },
+    {
+     "code": "04",
+     "name": "Muros de piedra",
+     "amount": 68155.69,
+     "items": 2
+    },
+    {
+     "code": "05",
+     "name": "Cubiertas y terrazas",
+     "amount": 36141.53,
+     "items": 3
+    },
+    {
+     "code": "06",
+     "name": "Carpintería de acero y vidrio",
+     "amount": 56618.7,
+     "items": 2
+    },
+    {
+     "code": "07",
+     "name": "Electricidad",
+     "amount": 8790.4,
+     "items": 6
+    },
+    {
+     "code": "08",
+     "name": "Fontanería",
+     "amount": 11900.58,
+     "items": 8
+    },
+    {
+     "code": "09",
+     "name": "Saneamiento y depuración",
+     "amount": 6763.48,
+     "items": 3
+    },
+    {
+     "code": "10",
+     "name": "Climatización",
+     "amount": 28431.37,
+     "items": 4
+    },
+    {
+     "code": "11",
+     "name": "Acabados",
+     "amount": 31426.83,
+     "items": 2
+    },
+    {
+     "code": "12",
+     "name": "Seguridad, salud y residuos",
+     "amount": 15200,
+     "items": 2
+    }
+   ]
+  },
+  "schedule": {
+   "start": "2027-04-05",
+   "finish": "2027-12-10",
+   "days": 180,
+   "tasks": [
+    {
+     "code": "01",
+     "name": "Protección del arroyo y movimiento de tierras",
+     "level": 0,
+     "start": "2027-04-05",
+     "finish": "2027-04-27",
+     "duration": 17,
+     "critical": true
+    },
+    {
+     "code": "01.001",
+     "name": "Desvío provisional del arroyo con ataguía de sacos y tubo, mantenimiento y retirada",
+     "level": 1,
+     "start": "2027-04-05",
+     "finish": "2027-04-16",
+     "duration": 10,
+     "critical": true
+    },
+    {
+     "code": "01.002",
+     "name": "Excavación en roca para los encepados, con martillo y retirada",
+     "level": 1,
+     "start": "2027-04-12",
+     "finish": "2027-04-27",
+     "duration": 12,
+     "critical": true
+    },
+    {
+     "code": "02",
+     "name": "Cimentación y machones",
+     "level": 0,
+     "start": "2027-04-16",
+     "finish": "2027-05-28",
+     "duration": 31,
+     "critical": true
+    },
+    {
+     "code": "02.001",
+     "name": "Encepado de hormigón HA-30 armado sobre roca, con limpieza",
+     "level": 1,
+     "start": "2027-04-16",
+     "finish": "2027-05-06",
+     "duration": 15,
+     "critical": true
+    },
+    {
+     "code": "02.002",
+     "name": "Anclaje a la roca con barra de 25 mm inyectada, de 4 m",
+     "level": 1,
+     "start": "2027-04-21",
+     "finish": "2027-05-04",
+     "duration": 10,
+     "critical": false
+    },
+    {
+     "code": "02.003",
+     "name": "Machón de mampostería de arenisca con mortero de cal",
+     "level": 1,
+     "start": "2027-04-26",
+     "finish": "2027-05-28",
+     "duration": 25,
+     "critical": true
+    },
+    {
+     "code": "03",
+     "name": "Estructura de hormigón",
+     "level": 0,
+     "start": "2027-05-31",
+     "finish": "2027-09-10",
+     "duration": 75,
+     "critical": true
+    },
+    {
+     "code": "03.001",
+     "name": "Viga de hormigón HA-30 de los voladizos, armada (B 500 S, 160 kg/m³), encofrada y apeada",
+     "level": 1,
+     "start": "2027-05-31",
+     "finish": "2027-07-09",
+     "duration": 30,
+     "critical": true
+    },
+    {
+     "code": "03.002",
+     "name": "Losa maciza de hormigón HA-30 de 25 cm, armada (22 kg/m²), encofrada y apeada",
+     "level": 1,
+     "start": "2027-06-14",
+     "finish": "2027-08-13",
+     "duration": 45,
+     "critical": true
+    },
+    {
+     "code": "03.003",
+     "name": "Antepecho de hormigón armado de 20 cm y 1 m de alto, de cantos redondeados",
+     "level": 1,
+     "start": "2027-08-16",
+     "finish": "2027-09-03",
+     "duration": 15,
+     "critical": false
+    },
+    {
+     "code": "03.004",
+     "name": "Escalera colgante de hormigón y acero, de la sala al arroyo",
+     "level": 1,
+     "start": "2027-08-23",
+     "finish": "2027-09-10",
+     "duration": 15,
+     "critical": false
+    },
+    {
+     "code": "04",
+     "name": "Muros de piedra",
+     "level": 0,
+     "start": "2027-07-12",
+     "finish": "2027-10-01",
+     "duration": 60,
+     "critical": true
+    },
+    {
+     "code": "04.001",
+     "name": "Muro de mampostería de arenisca de 45 cm con mortero de cal, a dos caras",
+     "level": 1,
+     "start": "2027-07-12",
+     "finish": "2027-10-01",
+     "duration": 60,
+     "critical": true
+    },
+    {
+     "code": "04.002",
+     "name": "Chimenea de mampostería de arenisca con hogar sobre la roca",
+     "level": 1,
+     "start": "2027-08-02",
+     "finish": "2027-09-03",
+     "duration": 25,
+     "critical": false
+    },
+    {
+     "code": "05",
+     "name": "Cubiertas y terrazas",
+     "level": 0,
+     "start": "2027-08-16",
+     "finish": "2027-09-17",
+     "duration": 25,
+     "critical": false
+    },
+    {
+     "code": "05.001",
+     "name": "Cubierta plana: aislamiento XPS, impermeabilización bicapa y protección",
+     "level": 1,
+     "start": "2027-08-16",
+     "finish": "2027-09-03",
+     "duration": 15,
+     "critical": false
+    },
+    {
+     "code": "05.002",
+     "name": "Terraza: impermeabilización bajo enlosado de arenisca sobre arena",
+     "level": 1,
+     "start": "2027-08-23",
+     "finish": "2027-09-17",
+     "duration": 20,
+     "critical": false
+    },
+    {
+     "code": "05.003",
+     "name": "Gárgola de acero inoxidable",
+     "level": 1,
+     "start": "2027-09-06",
+     "finish": "2027-09-08",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "06",
+     "name": "Carpintería de acero y vidrio",
+     "level": 0,
+     "start": "2027-09-20",
+     "finish": "2027-10-29",
+     "duration": 30,
+     "critical": false
+    },
+    {
+     "code": "06.001",
+     "name": "Cerramiento de carpintería de acero con vidrio laminar bajo emisivo, de suelo a techo",
+     "level": 1,
+     "start": "2027-09-20",
+     "finish": "2027-10-29",
+     "duration": 30,
+     "critical": false
+    },
+    {
+     "code": "06.002",
+     "name": "Puerta de acero y vidrio a las terrazas",
+     "level": 1,
+     "start": "2027-10-04",
+     "finish": "2027-10-15",
+     "duration": 10,
+     "critical": false
+    },
+    {
+     "code": "07",
+     "name": "Electricidad",
+     "level": 0,
+     "start": "2027-10-04",
+     "finish": "2027-10-26",
+     "duration": 17,
+     "critical": false
+    },
+    {
+     "code": "07.001",
+     "name": "Cuadro general de mando y protección de 48 módulos",
+     "level": 1,
+     "start": "2027-10-04",
+     "finish": "2027-10-06",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "07.002",
+     "name": "Punto de luz con downlight LED de 9 W, cable y tubo",
+     "level": 1,
+     "start": "2027-10-07",
+     "finish": "2027-10-22",
+     "duration": 12,
+     "critical": false
+    },
+    {
+     "code": "07.003",
+     "name": "Luminaria exterior estanca IP65 en las terrazas",
+     "level": 1,
+     "start": "2027-10-13",
+     "finish": "2027-10-18",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "07.004",
+     "name": "Toma de corriente 16 A con cable, tubo y caja",
+     "level": 1,
+     "start": "2027-10-11",
+     "finish": "2027-10-22",
+     "duration": 10,
+     "critical": false
+    },
+    {
+     "code": "07.005",
+     "name": "Interruptor con cable, tubo y caja",
+     "level": 1,
+     "start": "2027-10-13",
+     "finish": "2027-10-19",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "07.006",
+     "name": "Detector de humo óptico a 230 V",
+     "level": 1,
+     "start": "2027-10-25",
+     "finish": "2027-10-26",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "08",
+     "name": "Fontanería",
+     "level": 0,
+     "start": "2027-04-05",
+     "finish": "2027-10-27",
+     "duration": 148,
+     "critical": true
+    },
+    {
+     "code": "08.001",
+     "name": "Captación del manantial con depósito de 5 m³, filtros y conducción",
+     "level": 1,
+     "start": "2027-04-05",
+     "finish": "2027-04-23",
+     "duration": 15,
+     "critical": false
+    },
+    {
+     "code": "08.002",
+     "name": "Tubería de PEX aislada de agua fría y caliente",
+     "level": 1,
+     "start": "2027-10-04",
+     "finish": "2027-10-22",
+     "duration": 15,
+     "critical": true
+    },
+    {
+     "code": "08.003",
+     "name": "Inodoro de porcelana con cisterna, colocado",
+     "level": 1,
+     "start": "2027-10-25",
+     "finish": "2027-10-27",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "08.004",
+     "name": "Lavabo con grifería, colocado",
+     "level": 1,
+     "start": "2027-10-25",
+     "finish": "2027-10-27",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "08.005",
+     "name": "Plato de ducha con grifería termostática",
+     "level": 1,
+     "start": "2027-10-25",
+     "finish": "2027-10-27",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "08.006",
+     "name": "Bañera de hierro fundido con grifería",
+     "level": 1,
+     "start": "2027-10-25",
+     "finish": "2027-10-27",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "08.007",
+     "name": "Fregadero de acero con grifería",
+     "level": 1,
+     "start": "2027-10-25",
+     "finish": "2027-10-27",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "08.008",
+     "name": "Acumulador de ACS de 300 l, conectado a la bomba de calor",
+     "level": 1,
+     "start": "2027-10-25",
+     "finish": "2027-10-27",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "09",
+     "name": "Saneamiento y depuración",
+     "level": 0,
+     "start": "2027-05-31",
+     "finish": "2027-06-17",
+     "duration": 14,
+     "critical": false
+    },
+    {
+     "code": "09.001",
+     "name": "Red de fecales de PVC de 110 a 160 mm, colgada y enterrada",
+     "level": 1,
+     "start": "2027-05-31",
+     "finish": "2027-06-15",
+     "duration": 12,
+     "critical": false
+    },
+    {
+     "code": "09.002",
+     "name": "Arqueta de registro de 60 × 60",
+     "level": 1,
+     "start": "2027-06-04",
+     "finish": "2027-06-09",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "09.003",
+     "name": "Depuradora compacta de oxidación total para 6 habitantes, enterrada",
+     "level": 1,
+     "start": "2027-06-08",
+     "finish": "2027-06-17",
+     "duration": 8,
+     "critical": false
+    },
+    {
+     "code": "10",
+     "name": "Climatización",
+     "level": 0,
+     "start": "2027-10-11",
+     "finish": "2027-11-10",
+     "duration": 23,
+     "critical": true
+    },
+    {
+     "code": "10.001",
+     "name": "Suelo radiante con panel aislante, tubo PE-Xa y mortero",
+     "level": 1,
+     "start": "2027-10-11",
+     "finish": "2027-10-29",
+     "duration": 15,
+     "critical": true
+    },
+    {
+     "code": "10.002",
+     "name": "Colector de suelo radiante con caja y cabezales",
+     "level": 1,
+     "start": "2027-10-18",
+     "finish": "2027-10-20",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "10.003",
+     "name": "Bomba de calor aire-agua de 14 kW, instalada en la orilla este",
+     "level": 1,
+     "start": "2027-10-21",
+     "finish": "2027-10-27",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "10.004",
+     "name": "Ventilación con recuperación de calor de doble flujo, con conductos",
+     "level": 1,
+     "start": "2027-11-01",
+     "finish": "2027-11-10",
+     "duration": 8,
+     "critical": false
+    },
+    {
+     "code": "11",
+     "name": "Acabados",
+     "level": 0,
+     "start": "2027-11-01",
+     "finish": "2027-12-10",
+     "duration": 30,
+     "critical": true
+    },
+    {
+     "code": "11.001",
+     "name": "Solado de losas de arenisca de 4 cm, interior",
+     "level": 1,
+     "start": "2027-11-01",
+     "finish": "2027-12-10",
+     "duration": 30,
+     "critical": true
+    },
+    {
+     "code": "11.002",
+     "name": "Pintura al silicato color ocre en hormigón visto (antepechos y cantos)",
+     "level": 1,
+     "start": "2027-11-01",
+     "finish": "2027-11-12",
+     "duration": 10,
+     "critical": false
+    },
+    {
+     "code": "12",
+     "name": "Seguridad, salud y residuos",
+     "level": 0,
+     "start": "2027-04-05",
+     "finish": "2027-12-10",
+     "duration": 180,
+     "critical": true
+    },
+    {
+     "code": "12.001",
+     "name": "Seguridad y salud: protecciones, redes sobre el arroyo e instalaciones de obra",
+     "level": 1,
+     "start": "2027-04-05",
+     "finish": "2027-12-10",
+     "duration": 180,
+     "critical": true
+    },
+    {
+     "code": "12.002",
+     "name": "Gestión de residuos y protección del arroyo con barreras de sedimentos",
+     "level": 1,
+     "start": "2027-04-05",
+     "finish": "2027-12-10",
+     "duration": 180,
+     "critical": true
+    }
+   ]
+  },
+  "links": [
+   {
+    "code": "01.002",
+    "name": "Excavación en roca para los encepados, con martillo y retirada",
+    "unit": "m3",
+    "price": 54.36,
+    "chapter": "Protección del arroyo y movimiento de tierras",
+    "quantity": 67.2152,
+    "amount": 3653.82,
+    "lines": [
+     {
+      "comment": "Encepados (plano 02)",
+      "partial": 67.2152,
+      "plan": "02 Nivel del arroyo: machones y cimentación",
+      "measure": "volume",
+      "objects": 9
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Nivel del arroyo: machones y cimentación",
+      "png": "cad/01.002-02.png"
+     }
+    ]
+   },
+   {
+    "code": "02.001",
+    "name": "Encepado de hormigón HA-30 armado sobre roca, con limpieza",
+    "unit": "m3",
+    "price": 254.08,
+    "chapter": "Cimentación y machones",
+    "quantity": 58.448,
+    "amount": 14850.47,
+    "lines": [
+     {
+      "comment": "Encepados de los machones y del núcleo (plano 02)",
+      "partial": 58.448,
+      "plan": "02 Nivel del arroyo: machones y cimentación",
+      "measure": "volume",
+      "objects": 9
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Nivel del arroyo: machones y cimentación",
+      "png": "cad/02.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "02.003",
+    "name": "Machón de mampostería de arenisca con mortero de cal",
+    "unit": "m3",
+    "price": 405.7,
+    "chapter": "Cimentación y machones",
+    "quantity": 27.52,
+    "amount": 11164.86,
+    "lines": [
+     {
+      "comment": "Machones M1 a M8 (plano 02)",
+      "partial": 27.52,
+      "plan": "02 Nivel del arroyo: machones y cimentación",
+      "measure": "volume",
+      "objects": 8
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Nivel del arroyo: machones y cimentación",
+      "png": "cad/02.003-02.png"
+     }
+    ]
+   },
+   {
+    "code": "03.001",
+    "name": "Viga de hormigón HA-30 de los voladizos, armada (B 500 S, 160 kg/m³), encofrada y apeada",
+    "unit": "m3",
+    "price": 550.85,
+    "chapter": "Estructura de hormigón",
+    "quantity": 42.36,
+    "amount": 23334.01,
+    "lines": [
+     {
+      "comment": "Vigas V1 40×120 (plano 12)",
+      "partial": 29.76,
+      "plan": "12 Estructura: vigas y losas",
+      "measure": "volume",
+      "objects": 4
+     },
+     {
+      "comment": "Vigas V2 40×100 (plano 12)",
+      "partial": 12.6,
+      "plan": "12 Estructura: vigas y losas",
+      "measure": "volume",
+      "objects": 3
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "12 Estructura: vigas y losas",
+      "png": "cad/03.001-12.png"
+     }
+    ]
+   },
+   {
+    "code": "03.002",
+    "name": "Losa maciza de hormigón HA-30 de 25 cm, armada (22 kg/m²), encofrada y apeada",
+    "unit": "m2",
+    "price": 117.5,
+    "chapter": "Estructura de hormigón",
+    "quantity": 678.25,
+    "amount": 79694.38,
+    "lines": [
+     {
+      "comment": "Losas de los tres niveles y de las cubiertas (plano 12)",
+      "partial": 678.25,
+      "plan": "12 Estructura: vigas y losas",
+      "measure": "area",
+      "objects": 6
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "12 Estructura: vigas y losas",
+      "png": "cad/03.002-12.png"
+     }
+    ]
+   },
+   {
+    "code": "03.003",
+    "name": "Antepecho de hormigón armado de 20 cm y 1 m de alto, de cantos redondeados",
+    "unit": "m",
+    "price": 88.68,
+    "chapter": "Estructura de hormigón",
+    "quantity": 76,
+    "amount": 6739.68,
+    "lines": [
+     {
+      "comment": "Terrazas de la planta primera (plano 03)",
+      "partial": 43,
+      "plan": "03 Planta primera: sala, cocina y terrazas",
+      "measure": "length",
+      "objects": 2
+     },
+     {
+      "comment": "Terraza alta (plano 04)",
+      "partial": 20,
+      "plan": "04 Planta segunda: dormitorios y terraza alta",
+      "measure": "length",
+      "objects": 1
+     },
+     {
+      "comment": "Terraza del estudio (plano 05)",
+      "partial": 13,
+      "plan": "05 Planta tercera: estudio y galería",
+      "measure": "length",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 Planta primera: sala, cocina y terrazas",
+      "png": "cad/03.003-03.png"
+     },
+     {
+      "plan": "04 Planta segunda: dormitorios y terraza alta",
+      "png": "cad/03.003-04.png"
+     },
+     {
+      "plan": "05 Planta tercera: estudio y galería",
+      "png": "cad/03.003-05.png"
+     }
+    ]
+   },
+   {
+    "code": "04.001",
+    "name": "Muro de mampostería de arenisca de 45 cm con mortero de cal, a dos caras",
+    "unit": "m2",
+    "price": 167.13,
+    "chapter": "Muros de piedra",
+    "quantity": 372.72,
+    "amount": 62292.69,
+    "lines": [
+     {
+      "comment": "Planta primera (plano 03)",
+      "partial": 141.41,
+      "plan": "03 Planta primera: sala, cocina y terrazas",
+      "measure": "side",
+      "objects": 6
+     },
+     {
+      "comment": "Planta segunda (plano 04)",
+      "partial": 162.28,
+      "plan": "04 Planta segunda: dormitorios y terraza alta",
+      "measure": "side",
+      "objects": 5
+     },
+     {
+      "comment": "Planta tercera (plano 05)",
+      "partial": 69.03,
+      "plan": "05 Planta tercera: estudio y galería",
+      "measure": "side",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 Planta primera: sala, cocina y terrazas",
+      "png": "cad/04.001-03.png"
+     },
+     {
+      "plan": "04 Planta segunda: dormitorios y terraza alta",
+      "png": "cad/04.001-04.png"
+     },
+     {
+      "plan": "05 Planta tercera: estudio y galería",
+      "png": "cad/04.001-05.png"
+     }
+    ]
+   },
+   {
+    "code": "05.001",
+    "name": "Cubierta plana: aislamiento XPS, impermeabilización bicapa y protección",
+    "unit": "m2",
+    "price": 60.79,
+    "chapter": "Cubiertas y terrazas",
+    "quantity": 246.43,
+    "amount": 14980.48,
+    "lines": [
+     {
+      "comment": "Cubiertas (plano 06)",
+      "partial": 246.43,
+      "plan": "06 Cubiertas",
+      "measure": "area",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "06 Cubiertas",
+      "png": "cad/05.001-06.png"
+     }
+    ]
+   },
+   {
+    "code": "05.002",
+    "name": "Terraza: impermeabilización bajo enlosado de arenisca sobre arena",
+    "unit": "m2",
+    "price": 107.9,
+    "chapter": "Cubiertas y terrazas",
+    "quantity": 189.5,
+    "amount": 20447.05,
+    "lines": [
+     {
+      "comment": "Terrazas sur y oeste (plano 03)",
+      "partial": 118.5,
+      "plan": "03 Planta primera: sala, cocina y terrazas",
+      "measure": "area",
+      "objects": 2
+     },
+     {
+      "comment": "Terraza alta (plano 04)",
+      "partial": 50,
+      "plan": "04 Planta segunda: dormitorios y terraza alta",
+      "measure": "area",
+      "objects": 1
+     },
+     {
+      "comment": "Terraza del estudio (plano 05)",
+      "partial": 21,
+      "plan": "05 Planta tercera: estudio y galería",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 Planta primera: sala, cocina y terrazas",
+      "png": "cad/05.002-03.png"
+     },
+     {
+      "plan": "04 Planta segunda: dormitorios y terraza alta",
+      "png": "cad/05.002-04.png"
+     },
+     {
+      "plan": "05 Planta tercera: estudio y galería",
+      "png": "cad/05.002-05.png"
+     }
+    ]
+   },
+   {
+    "code": "05.003",
+    "name": "Gárgola de acero inoxidable",
+    "unit": "ud",
+    "price": 119,
+    "chapter": "Cubiertas y terrazas",
+    "quantity": 6,
+    "amount": 714,
+    "lines": [
+     {
+      "comment": "Gárgolas (plano 19)",
+      "partial": 6,
+      "plan": "19 Fontanería y saneamiento",
+      "measure": "count",
+      "objects": 6
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "19 Fontanería y saneamiento",
+      "png": "cad/05.003-19.png"
+     }
+    ]
+   },
+   {
+    "code": "06.001",
+    "name": "Cerramiento de carpintería de acero con vidrio laminar bajo emisivo, de suelo a techo",
+    "unit": "m2",
+    "price": 436.6,
+    "chapter": "Carpintería de acero y vidrio",
+    "quantity": 108.32499999999999,
+    "amount": 47294.7,
+    "lines": [
+     {
+      "comment": "Planta primera (plano 03)",
+      "partial": 29.36,
+      "plan": "03 Planta primera: sala, cocina y terrazas",
+      "measure": "side",
+      "objects": 2
+     },
+     {
+      "comment": "Planta segunda (plano 04)",
+      "partial": 43.365,
+      "plan": "04 Planta segunda: dormitorios y terraza alta",
+      "measure": "side",
+      "objects": 2
+     },
+     {
+      "comment": "Planta tercera (plano 05)",
+      "partial": 35.6,
+      "plan": "05 Planta tercera: estudio y galería",
+      "measure": "side",
+      "objects": 3
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 Planta primera: sala, cocina y terrazas",
+      "png": "cad/06.001-03.png"
+     },
+     {
+      "plan": "04 Planta segunda: dormitorios y terraza alta",
+      "png": "cad/06.001-04.png"
+     },
+     {
+      "plan": "05 Planta tercera: estudio y galería",
+      "png": "cad/06.001-05.png"
+     }
+    ]
+   },
+   {
+    "code": "06.002",
+    "name": "Puerta de acero y vidrio a las terrazas",
+    "unit": "ud",
+    "price": 1554,
+    "chapter": "Carpintería de acero y vidrio",
+    "quantity": 6,
+    "amount": 9324,
+    "lines": [
+     {
+      "comment": "Planta primera (plano 03)",
+      "partial": 3,
+      "plan": "03 Planta primera: sala, cocina y terrazas",
+      "measure": "doors",
+      "objects": 2
+     },
+     {
+      "comment": "Planta segunda (plano 04)",
+      "partial": 1,
+      "plan": "04 Planta segunda: dormitorios y terraza alta",
+      "measure": "doors",
+      "objects": 2
+     },
+     {
+      "comment": "Planta tercera (plano 05)",
+      "partial": 2,
+      "plan": "05 Planta tercera: estudio y galería",
+      "measure": "doors",
+      "objects": 3
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 Planta primera: sala, cocina y terrazas",
+      "png": "cad/06.002-03.png"
+     },
+     {
+      "plan": "04 Planta segunda: dormitorios y terraza alta",
+      "png": "cad/06.002-04.png"
+     },
+     {
+      "plan": "05 Planta tercera: estudio y galería",
+      "png": "cad/06.002-05.png"
+     }
+    ]
+   },
+   {
+    "code": "07.001",
+    "name": "Cuadro general de mando y protección de 48 módulos",
+    "unit": "ud",
+    "price": 1454,
+    "chapter": "Electricidad",
+    "quantity": 1,
+    "amount": 1454,
+    "lines": [
+     {
+      "comment": "Cuadro (plano 18)",
+      "partial": 1,
+      "plan": "18 Electricidad",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "18 Electricidad",
+      "png": "cad/07.001-18.png"
+     }
+    ]
+   },
+   {
+    "code": "07.002",
+    "name": "Punto de luz con downlight LED de 9 W, cable y tubo",
+    "unit": "ud",
+    "price": 74.95,
+    "chapter": "Electricidad",
+    "quantity": 39,
+    "amount": 2923.05,
+    "lines": [
+     {
+      "comment": "Downlights (plano 18)",
+      "partial": 39,
+      "plan": "18 Electricidad",
+      "measure": "count",
+      "objects": 39
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "18 Electricidad",
+      "png": "cad/07.002-18.png"
+     }
+    ]
+   },
+   {
+    "code": "07.003",
+    "name": "Luminaria exterior estanca IP65 en las terrazas",
+    "unit": "ud",
+    "price": 135.5,
+    "chapter": "Electricidad",
+    "quantity": 12,
+    "amount": 1626,
+    "lines": [
+     {
+      "comment": "Terrazas (plano 18)",
+      "partial": 12,
+      "plan": "18 Electricidad",
+      "measure": "count",
+      "objects": 12
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "18 Electricidad",
+      "png": "cad/07.003-18.png"
+     }
+    ]
+   },
+   {
+    "code": "07.004",
+    "name": "Toma de corriente 16 A con cable, tubo y caja",
+    "unit": "ud",
+    "price": 50.25,
+    "chapter": "Electricidad",
+    "quantity": 41,
+    "amount": 2060.25,
+    "lines": [
+     {
+      "comment": "Tomas (plano 18)",
+      "partial": 41,
+      "plan": "18 Electricidad",
+      "measure": "count",
+      "objects": 41
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "18 Electricidad",
+      "png": "cad/07.004-18.png"
+     }
+    ]
+   },
+   {
+    "code": "07.005",
+    "name": "Interruptor con cable, tubo y caja",
+    "unit": "ud",
+    "price": 49.1,
+    "chapter": "Electricidad",
+    "quantity": 11,
+    "amount": 540.1,
+    "lines": [
+     {
+      "comment": "Interruptores (plano 18)",
+      "partial": 11,
+      "plan": "18 Electricidad",
+      "measure": "count",
+      "objects": 11
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "18 Electricidad",
+      "png": "cad/07.005-18.png"
+     }
+    ]
+   },
+   {
+    "code": "07.006",
+    "name": "Detector de humo óptico a 230 V",
+    "unit": "ud",
+    "price": 46.75,
+    "chapter": "Electricidad",
+    "quantity": 4,
+    "amount": 187,
+    "lines": [
+     {
+      "comment": "Detectores (plano 18)",
+      "partial": 4,
+      "plan": "18 Electricidad",
+      "measure": "count",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "18 Electricidad",
+      "png": "cad/07.006-18.png"
+     }
+    ]
+   },
+   {
+    "code": "08.001",
+    "name": "Captación del manantial con depósito de 5 m³, filtros y conducción",
+    "unit": "ud",
+    "price": 5128.8,
+    "chapter": "Fontanería",
+    "quantity": 1,
+    "amount": 5128.8,
+    "lines": [
+     {
+      "comment": "Manantial (plano 19)",
+      "partial": 1,
+      "plan": "19 Fontanería y saneamiento",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "19 Fontanería y saneamiento",
+      "png": "cad/08.001-19.png"
+     }
+    ]
+   },
+   {
+    "code": "08.002",
+    "name": "Tubería de PEX aislada de agua fría y caliente",
+    "unit": "m",
+    "price": 14.57,
+    "chapter": "Fontanería",
+    "quantity": 119.68270000000001,
+    "amount": 1743.78,
+    "lines": [
+     {
+      "comment": "Agua fría (plano 19)",
+      "partial": 72.1773,
+      "plan": "19 Fontanería y saneamiento",
+      "measure": "length",
+      "objects": 10
+     },
+     {
+      "comment": "Agua caliente (plano 19)",
+      "partial": 47.5054,
+      "plan": "19 Fontanería y saneamiento",
+      "measure": "length",
+      "objects": 7
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "19 Fontanería y saneamiento",
+      "png": "cad/08.002-19.png"
+     }
+    ]
+   },
+   {
+    "code": "08.003",
+    "name": "Inodoro de porcelana con cisterna, colocado",
+    "unit": "ud",
+    "price": 348.75,
+    "chapter": "Fontanería",
+    "quantity": 2,
+    "amount": 697.5,
+    "lines": [
+     {
+      "comment": "Aparatos (plano 19)",
+      "partial": 2,
+      "plan": "19 Fontanería y saneamiento",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "19 Fontanería y saneamiento",
+      "png": "cad/08.003-19.png"
+     }
+    ]
+   },
+   {
+    "code": "08.004",
+    "name": "Lavabo con grifería, colocado",
+    "unit": "ud",
+    "price": 296,
+    "chapter": "Fontanería",
+    "quantity": 3,
+    "amount": 888,
+    "lines": [
+     {
+      "comment": "Aparatos (plano 19)",
+      "partial": 3,
+      "plan": "19 Fontanería y saneamiento",
+      "measure": "count",
+      "objects": 3
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "19 Fontanería y saneamiento",
+      "png": "cad/08.004-19.png"
+     }
+    ]
+   },
+   {
+    "code": "08.005",
+    "name": "Plato de ducha con grifería termostática",
+    "unit": "ud",
+    "price": 496.5,
+    "chapter": "Fontanería",
+    "quantity": 1,
+    "amount": 496.5,
+    "lines": [
+     {
+      "comment": "Aparatos (plano 19)",
+      "partial": 1,
+      "plan": "19 Fontanería y saneamiento",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "19 Fontanería y saneamiento",
+      "png": "cad/08.005-19.png"
+     }
+    ]
+   },
+   {
+    "code": "08.006",
+    "name": "Bañera de hierro fundido con grifería",
+    "unit": "ud",
+    "price": 1082,
+    "chapter": "Fontanería",
+    "quantity": 1,
+    "amount": 1082,
+    "lines": [
+     {
+      "comment": "Aparatos (plano 19)",
+      "partial": 1,
+      "plan": "19 Fontanería y saneamiento",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "19 Fontanería y saneamiento",
+      "png": "cad/08.006-19.png"
+     }
+    ]
+   },
+   {
+    "code": "08.007",
+    "name": "Fregadero de acero con grifería",
+    "unit": "ud",
+    "price": 361,
+    "chapter": "Fontanería",
+    "quantity": 1,
+    "amount": 361,
+    "lines": [
+     {
+      "comment": "Aparatos (plano 19)",
+      "partial": 1,
+      "plan": "19 Fontanería y saneamiento",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "19 Fontanería y saneamiento",
+      "png": "cad/08.007-19.png"
+     }
+    ]
+   },
+   {
+    "code": "08.008",
+    "name": "Acumulador de ACS de 300 l, conectado a la bomba de calor",
+    "unit": "ud",
+    "price": 1503,
+    "chapter": "Fontanería",
+    "quantity": 1,
+    "amount": 1503,
+    "lines": [
+     {
+      "comment": "Aparatos (plano 19)",
+      "partial": 1,
+      "plan": "19 Fontanería y saneamiento",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "19 Fontanería y saneamiento",
+      "png": "cad/08.008-19.png"
+     }
+    ]
+   },
+   {
+    "code": "09.001",
+    "name": "Red de fecales de PVC de 110 a 160 mm, colgada y enterrada",
+    "unit": "m",
+    "price": 26.02,
+    "chapter": "Saneamiento y depuración",
+    "quantity": 56.2558,
+    "amount": 1463.78,
+    "lines": [
+     {
+      "comment": "Fecales (plano 19)",
+      "partial": 50.6777,
+      "plan": "19 Fontanería y saneamiento",
+      "measure": "length",
+      "objects": 10
+     },
+     {
+      "comment": "Vertido depurado (plano 19)",
+      "partial": 5.5781,
+      "plan": "19 Fontanería y saneamiento",
+      "measure": "length",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "19 Fontanería y saneamiento",
+      "png": "cad/09.001-19.png"
+     }
+    ]
+   },
+   {
+    "code": "09.002",
+    "name": "Arqueta de registro de 60 × 60",
+    "unit": "ud",
+    "price": 277.9,
+    "chapter": "Saneamiento y depuración",
+    "quantity": 3,
+    "amount": 833.7,
+    "lines": [
+     {
+      "comment": "Arquetas (plano 19)",
+      "partial": 3,
+      "plan": "19 Fontanería y saneamiento",
+      "measure": "count",
+      "objects": 3
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "19 Fontanería y saneamiento",
+      "png": "cad/09.002-19.png"
+     }
+    ]
+   },
+   {
+    "code": "09.003",
+    "name": "Depuradora compacta de oxidación total para 6 habitantes, enterrada",
+    "unit": "ud",
+    "price": 4466,
+    "chapter": "Saneamiento y depuración",
+    "quantity": 1,
+    "amount": 4466,
+    "lines": [
+     {
+      "comment": "Depuradora (plano 19)",
+      "partial": 1,
+      "plan": "19 Fontanería y saneamiento",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "19 Fontanería y saneamiento",
+      "png": "cad/09.003-19.png"
+     }
+    ]
+   },
+   {
+    "code": "10.001",
+    "name": "Suelo radiante con panel aislante, tubo PE-Xa y mortero",
+    "unit": "m2",
+    "price": 47.45,
+    "chapter": "Climatización",
+    "quantity": 269.66,
+    "amount": 12795.37,
+    "lines": [
+     {
+      "comment": "Recintos con suelo radiante (plano 20)",
+      "partial": 269.66,
+      "plan": "20 Climatización",
+      "measure": "area",
+      "objects": 11
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "20 Climatización",
+      "png": "cad/10.001-20.png"
+     }
+    ]
+   },
+   {
+    "code": "10.002",
+    "name": "Colector de suelo radiante con caja y cabezales",
+    "unit": "ud",
+    "price": 528,
+    "chapter": "Climatización",
+    "quantity": 2,
+    "amount": 1056,
+    "lines": [
+     {
+      "comment": "Colectores (plano 20)",
+      "partial": 2,
+      "plan": "20 Climatización",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "20 Climatización",
+      "png": "cad/10.002-20.png"
+     }
+    ]
+   },
+   {
+    "code": "10.003",
+    "name": "Bomba de calor aire-agua de 14 kW, instalada en la orilla este",
+    "unit": "ud",
+    "price": 9332,
+    "chapter": "Climatización",
+    "quantity": 1,
+    "amount": 9332,
+    "lines": [
+     {
+      "comment": "Bomba de calor (plano 20)",
+      "partial": 1,
+      "plan": "20 Climatización",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "20 Climatización",
+      "png": "cad/10.003-20.png"
+     }
+    ]
+   },
+   {
+    "code": "10.004",
+    "name": "Ventilación con recuperación de calor de doble flujo, con conductos",
+    "unit": "ud",
+    "price": 5248,
+    "chapter": "Climatización",
+    "quantity": 1,
+    "amount": 5248,
+    "lines": [
+     {
+      "comment": "Recuperador (plano 20)",
+      "partial": 1,
+      "plan": "20 Climatización",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "20 Climatización",
+      "png": "cad/10.004-20.png"
+     }
+    ]
+   },
+   {
+    "code": "11.001",
+    "name": "Solado de losas de arenisca de 4 cm, interior",
+    "unit": "m2",
+    "price": 74.87,
+    "chapter": "Acabados",
+    "quantity": 395,
+    "amount": 29573.65,
+    "lines": [
+     {
+      "comment": "Planta primera (plano 03)",
+      "partial": 205,
+      "plan": "03 Planta primera: sala, cocina y terrazas",
+      "measure": "area",
+      "objects": 4
+     },
+     {
+      "comment": "Planta segunda (plano 04)",
+      "partial": 127,
+      "plan": "04 Planta segunda: dormitorios y terraza alta",
+      "measure": "area",
+      "objects": 7
+     },
+     {
+      "comment": "Planta tercera (plano 05)",
+      "partial": 63,
+      "plan": "05 Planta tercera: estudio y galería",
+      "measure": "area",
+      "objects": 3
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 Planta primera: sala, cocina y terrazas",
+      "png": "cad/11.001-03.png"
+     },
+     {
+      "plan": "04 Planta segunda: dormitorios y terraza alta",
+      "png": "cad/11.001-04.png"
+     },
+     {
+      "plan": "05 Planta tercera: estudio y galería",
+      "png": "cad/11.001-05.png"
+     }
+    ]
+   },
+   {
+    "code": "11.002",
+    "name": "Pintura al silicato color ocre en hormigón visto (antepechos y cantos)",
+    "unit": "m2",
+    "price": 10.16,
+    "chapter": "Acabados",
+    "quantity": 182.39999999999998,
+    "amount": 1853.18,
+    "lines": [
+     {
+      "comment": "Antepechos de la planta primera, dos caras (plano 03)",
+      "partial": 103.2,
+      "plan": "03 Planta primera: sala, cocina y terrazas",
+      "measure": "length",
+      "objects": 2
+     },
+     {
+      "comment": "Antepechos de la planta segunda (plano 04)",
+      "partial": 48,
+      "plan": "04 Planta segunda: dormitorios y terraza alta",
+      "measure": "length",
+      "objects": 1
+     },
+     {
+      "comment": "Antepechos de la planta tercera (plano 05)",
+      "partial": 31.2,
+      "plan": "05 Planta tercera: estudio y galería",
+      "measure": "length",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 Planta primera: sala, cocina y terrazas",
+      "png": "cad/11.002-03.png"
+     },
+     {
+      "plan": "04 Planta segunda: dormitorios y terraza alta",
+      "png": "cad/11.002-04.png"
+     },
+     {
+      "plan": "05 Planta tercera: estudio y galería",
+      "png": "cad/11.002-05.png"
+     }
+    ]
+   }
+  ],
+  "files": [
+   {
+    "path": "01-planos/Planos.pdf",
+    "size": 591099
+   },
+   {
+    "path": "01-planos/dxf/01 Emplazamiento: el arroyo y la cascada.dxf",
+    "size": 4441
+   },
+   {
+    "path": "01-planos/dxf/02 Nivel del arroyo: machones y cimentación.dxf",
+    "size": 9234
+   },
+   {
+    "path": "01-planos/dxf/03 Planta primera: sala, cocina y terrazas.dxf",
+    "size": 32376
+   },
+   {
+    "path": "01-planos/dxf/04 Planta segunda: dormitorios y terraza alta.dxf",
+    "size": 24989
+   },
+   {
+    "path": "01-planos/dxf/05 Planta tercera: estudio y galería.dxf",
+    "size": 19374
+   },
+   {
+    "path": "01-planos/dxf/06 Cubiertas.dxf",
+    "size": 3273
+   },
+   {
+    "path": "01-planos/dxf/07 Alzado sur, sobre la cascada.dxf",
+    "size": 9610
+   },
+   {
+    "path": "01-planos/dxf/08 Alzado oeste.dxf",
+    "size": 5055
+   },
+   {
+    "path": "01-planos/dxf/09 Sección A-A (norte-sur).dxf",
+    "size": 6166
+   },
+   {
+    "path": "01-planos/dxf/10 Sección B-B (este-oeste).dxf",
+    "size": 6113
+   },
+   {
+    "path": "01-planos/dxf/11 Perfiles del arroyo y de la cascada.dxf",
+    "size": 60791
+   },
+   {
+    "path": "01-planos/dxf/12 Estructura: vigas y losas.dxf",
+    "size": 8551
+   },
+   {
+    "path": "01-planos/dxf/13 Voladizo principal: viga V1.dxf",
+    "size": 1834
+   },
+   {
+    "path": "01-planos/dxf/14 Voladizo principal: cargas y flectores (ELU 1).dxf",
+    "size": 13295
+   },
+   {
+    "path": "01-planos/dxf/15 Voladizo principal: cortantes (ELU 1).dxf",
+    "size": 6635
+   },
+   {
+    "path": "01-planos/dxf/16 Voladizo principal: deformada y reacciones (ELS).dxf",
+    "size": 5857
+   },
+   {
+    "path": "01-planos/dxf/17 Voladizo de la terraza alta: viga V2 y flectores (ELU 1).dxf",
+    "size": 10778
+   },
+   {
+    "path": "01-planos/dxf/18 Electricidad.dxf",
+    "size": 63109
+   },
+   {
+    "path": "01-planos/dxf/19 Fontanería y saneamiento.dxf",
+    "size": 53145
+   },
+   {
+    "path": "01-planos/dxf/20 Climatización.dxf",
+    "size": 52973
+   },
+   {
+    "path": "01-planos/png/01.png",
+    "size": 258978
+   },
+   {
+    "path": "01-planos/png/02.png",
+    "size": 62890
+   },
+   {
+    "path": "01-planos/png/03.png",
+    "size": 83086
+   },
+   {
+    "path": "01-planos/png/04.png",
+    "size": 86810
+   },
+   {
+    "path": "01-planos/png/05.png",
+    "size": 71823
+   },
+   {
+    "path": "01-planos/png/06.png",
+    "size": 69340
+   },
+   {
+    "path": "01-planos/png/07.png",
+    "size": 96095
+   },
+   {
+    "path": "01-planos/png/08.png",
+    "size": 52845
+   },
+   {
+    "path": "01-planos/png/09.png",
+    "size": 71297
+   },
+   {
+    "path": "01-planos/png/10.png",
+    "size": 65067
+   },
+   {
+    "path": "01-planos/png/11.png",
+    "size": 79226
+   },
+   {
+    "path": "01-planos/png/12.png",
+    "size": 65568
+   },
+   {
+    "path": "01-planos/png/13.png",
+    "size": 72086
+   },
+   {
+    "path": "01-planos/png/14.png",
+    "size": 79540
+   },
+   {
+    "path": "01-planos/png/15.png",
+    "size": 62676
+   },
+   {
+    "path": "01-planos/png/16.png",
+    "size": 75540
+   },
+   {
+    "path": "01-planos/png/17.png",
+    "size": 83844
+   },
+   {
+    "path": "01-planos/png/18.png",
+    "size": 115996
+   },
+   {
+    "path": "01-planos/png/19.png",
+    "size": 107385
+   },
+   {
+    "path": "01-planos/png/20.png",
+    "size": 95859
+   },
+   {
+    "path": "02-render/Vista 3D de la casa sobre la cascada.png",
+    "size": 104989
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (BIM30 Excel).xlsx",
+    "size": 110126
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (análisis de precios).pdf",
+    "size": 107177
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (informe).xlsx",
+    "size": 27069
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.bc3",
+    "size": 13550
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.docx",
+    "size": 29079
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.pdf",
+    "size": 21832
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.pptx",
+    "size": 56465
+   },
+   {
+    "path": "04-programacion/Programación.xlsx",
+    "size": 31953
+   },
+   {
+    "path": "04-programacion/Programación.xml",
+    "size": 41661
+   },
+   {
+    "path": "05-documentos/Cálculo de la estructura.xlsx",
+    "size": 12398
+   },
+   {
+    "path": "05-documentos/Memoria de la casa sobre la cascada.docx",
+    "size": 106217
+   },
+   {
+    "path": "Casa sobre la cascada.b30",
+    "size": 294912
+   }
+  ]
+ },
+ "en": {
+  "name": "House over the waterfall",
+  "b30": "House over the waterfall.b30",
+  "zip": {
+   "path": "casa-cascada-en.zip",
+   "size": 1925623
+  },
+  "dirs": {
+   "planos": "01-plans",
+   "render": "02-render",
+   "pres": "03-budget",
+   "prog": "04-schedule",
+   "docs": "05-documents",
+   "data": "data"
+  },
+  "plans": [
+   {
+    "name": "01 Site plan: the stream and the waterfall",
+    "png": "01-plans/png/01.png"
+   },
+   {
+    "name": "02 Stream level: piers and foundations",
+    "png": "01-plans/png/02.png"
+   },
+   {
+    "name": "03 First floor: living room, kitchen and terraces",
+    "png": "01-plans/png/03.png"
+   },
+   {
+    "name": "04 Second floor: bedrooms and upper terrace",
+    "png": "01-plans/png/04.png"
+   },
+   {
+    "name": "05 Third floor: study and gallery",
+    "png": "01-plans/png/05.png"
+   },
+   {
+    "name": "06 Roofs",
+    "png": "01-plans/png/06.png"
+   },
+   {
+    "name": "07 South elevation, over the waterfall",
+    "png": "01-plans/png/07.png"
+   },
+   {
+    "name": "08 West elevation",
+    "png": "01-plans/png/08.png"
+   },
+   {
+    "name": "09 Section A-A (north-south)",
+    "png": "01-plans/png/09.png"
+   },
+   {
+    "name": "10 Section B-B (east-west)",
+    "png": "01-plans/png/10.png"
+   },
+   {
+    "name": "11 Profiles of the stream and the waterfall",
+    "png": "01-plans/png/11.png"
+   },
+   {
+    "name": "12 Structure: beams and slabs",
+    "png": "01-plans/png/12.png"
+   },
+   {
+    "name": "13 Main cantilever: beam V1",
+    "png": "01-plans/png/13.png"
+   },
+   {
+    "name": "14 Main cantilever: loads and bending (ULS 1)",
+    "png": "01-plans/png/14.png"
+   },
+   {
+    "name": "15 Main cantilever: shear (ULS 1)",
+    "png": "01-plans/png/15.png"
+   },
+   {
+    "name": "16 Main cantilever: deflection and reactions (SLS)",
+    "png": "01-plans/png/16.png"
+   },
+   {
+    "name": "17 Upper terrace cantilever: beam V2 and bending (ULS 1)",
+    "png": "01-plans/png/17.png"
+   },
+   {
+    "name": "18 Electrical",
+    "png": "01-plans/png/18.png"
+   },
+   {
+    "name": "19 Plumbing and drainage",
+    "png": "01-plans/png/19.png"
+   },
+   {
+    "name": "20 HVAC",
+    "png": "01-plans/png/20.png"
+   }
+  ],
+  "view3d": "02-render/3D view of the house over the waterfall.png",
+  "rooms": null,
+  "areas": [
+   [
+    "First floor · Living room",
+    140.0
+   ],
+   [
+    "First floor · Kitchen",
+    25.0
+   ],
+   [
+    "First floor · Stair and chimney",
+    25.0
+   ],
+   [
+    "First floor · Entrance hall",
+    15.0
+   ],
+   [
+    "First floor · South terrace",
+    93.5
+   ],
+   [
+    "First floor · West terrace",
+    25.0
+   ],
+   [
+    "Second floor · Main bedroom",
+    38.5
+   ],
+   [
+    "Second floor · Dressing room",
+    9.0
+   ],
+   [
+    "Second floor · Main bathroom",
+    7.5
+   ],
+   [
+    "Second floor · Bedroom 2",
+    22.0
+   ],
+   [
+    "Second floor · Bedroom 3",
+    20.0
+   ],
+   [
+    "Second floor · Bathroom 2",
+    15.0
+   ],
+   [
+    "Second floor · Stair",
+    15.0
+   ],
+   [
+    "Second floor · Upper terrace",
+    50.0
+   ],
+   [
+    "Third floor · Study",
+    36.0
+   ],
+   [
+    "Third floor · Gallery",
+    12.0
+   ],
+   [
+    "Third floor · Stair",
+    15.0
+   ],
+   [
+    "Third floor · Study terrace",
+    21.0
+   ]
+  ],
+  "analysis": {
+   "combos": [
+    {
+     "id": "elu1",
+     "name": "ULS 1 · fully loaded",
+     "formula": "1.35 G + 1.50 Q",
+     "summary": {
+      "bars": 3,
+      "nodes": 4,
+      "n_max": 0,
+      "n_min": 0,
+      "v_max": 403.014,
+      "m_max": 1167.044,
+      "deflection_max_mm": 11.13
+     },
+     "classification": "Statically determinate"
+    },
+    {
+     "id": "elu2",
+     "name": "ULS 2 · overturning",
+     "formula": "0.90 G behind · 1.35 G + 1.50 Q on the cantilever",
+     "summary": {
+      "bars": 3,
+      "nodes": 4,
+      "n_max": 0,
+      "n_min": 0,
+      "v_max": 400.755,
+      "m_max": 1167.044,
+      "deflection_max_mm": 13.11
+     },
+     "classification": "Statically determinate"
+    },
+    {
+     "id": "els",
+     "name": "SLS · deflection",
+     "formula": "G + Q",
+     "summary": {
+      "bars": 3,
+      "nodes": 4,
+      "n_max": 0,
+      "n_min": 0,
+      "v_max": 291.947,
+      "m_max": 846.828,
+      "deflection_max_mm": 8.09
+     },
+     "classification": "Statically determinate"
+    }
+   ],
+   "groups": [
+    {
+     "name": "Beam V1 (6Ø25, stirrups Ø10 c/15)",
+     "section": "40×120",
+     "ratio": 0.863,
+     "combo": "elu1",
+     "n_max": 0,
+     "n_min": 0,
+     "m_max": 1167.044
+    },
+    {
+     "name": "Beam V2 (6Ø25, stirrups Ø12 c/15)",
+     "section": "40×100",
+     "ratio": 0.855,
+     "combo": "elu1",
+     "n_max": 0,
+     "n_min": 0,
+     "m_max": 941.488
+    }
+   ],
+   "deflection_limit_mm": 44.0,
+   "loads_text": "Beam V1 (every 3.50 m): G = 39.12 kN/m (25 cm slab, stone paving and self-weight), Q = 10.50 kN/m and 17.50 kN from the parapet at the tip; 5.50 m cantilever. Utilisation is that of the reinforcement (bending or shear) with C30 and B500S.",
+   "reactions": [
+    {
+     "at": [
+      2,
+      0
+     ],
+     "rx": 0,
+     "ry": 282.676
+    },
+    {
+     "at": [
+      10,
+      0
+     ],
+     "rx": 0,
+     "ry": 803.769
+    }
+   ],
+   "sheets": [
+    12,
+    13,
+    14,
+    15,
+    16
+   ]
+  },
+  "electrical": null,
+  "earthworks": null,
+  "road": null,
+  "robot": null,
+  "gis": null,
+  "built": {
+   "ground": 205.0,
+   "upper": 190.0
+  },
+  "budget": {
+   "currency": "EUR",
+   "cost": 415153.9,
+   "sale": 477431.72,
+   "items": 41,
+   "resources": 52,
+   "chapters": [
+    {
+     "code": "01",
+     "name": "Stream protection and earthworks",
+     "amount": 5521.82,
+     "items": 2
+    },
+    {
+     "code": "02",
+     "name": "Foundations and piers",
+     "amount": 34007.33,
+     "items": 3
+    },
+    {
+     "code": "03",
+     "name": "Concrete structure",
+     "amount": 112196.17,
+     "items": 4
+    },
+    {
+     "code": "04",
+     "name": "Stone walls",
+     "amount": 68155.69,
+     "items": 2
+    },
+    {
+     "code": "05",
+     "name": "Roofs and terraces",
+     "amount": 36141.53,
+     "items": 3
+    },
+    {
+     "code": "06",
+     "name": "Steel windows and glazing",
+     "amount": 56618.7,
+     "items": 2
+    },
+    {
+     "code": "07",
+     "name": "Electrical",
+     "amount": 8790.4,
+     "items": 6
+    },
+    {
+     "code": "08",
+     "name": "Plumbing",
+     "amount": 11900.58,
+     "items": 8
+    },
+    {
+     "code": "09",
+     "name": "Drainage and treatment",
+     "amount": 6763.48,
+     "items": 3
+    },
+    {
+     "code": "10",
+     "name": "HVAC",
+     "amount": 28431.37,
+     "items": 4
+    },
+    {
+     "code": "11",
+     "name": "Finishes",
+     "amount": 31426.83,
+     "items": 2
+    },
+    {
+     "code": "12",
+     "name": "Health, safety and waste",
+     "amount": 15200,
+     "items": 2
+    }
+   ]
+  },
+  "schedule": {
+   "start": "2027-04-05",
+   "finish": "2027-12-10",
+   "days": 180,
+   "tasks": [
+    {
+     "code": "01",
+     "name": "Stream protection and earthworks",
+     "level": 0,
+     "start": "2027-04-05",
+     "finish": "2027-04-27",
+     "duration": 17,
+     "critical": true
+    },
+    {
+     "code": "01.001",
+     "name": "Temporary stream diversion with sandbag cofferdam and pipe, upkeep and removal",
+     "level": 1,
+     "start": "2027-04-05",
+     "finish": "2027-04-16",
+     "duration": 10,
+     "critical": true
+    },
+    {
+     "code": "01.002",
+     "name": "Rock excavation for the footings, with breaker and removal",
+     "level": 1,
+     "start": "2027-04-12",
+     "finish": "2027-04-27",
+     "duration": 12,
+     "critical": true
+    },
+    {
+     "code": "02",
+     "name": "Foundations and piers",
+     "level": 0,
+     "start": "2027-04-16",
+     "finish": "2027-05-28",
+     "duration": 31,
+     "critical": true
+    },
+    {
+     "code": "02.001",
+     "name": "C30 reinforced concrete footing on rock, with blinding",
+     "level": 1,
+     "start": "2027-04-16",
+     "finish": "2027-05-06",
+     "duration": 15,
+     "critical": true
+    },
+    {
+     "code": "02.002",
+     "name": "Rock anchor with 25 mm grouted bar, 4 m long",
+     "level": 1,
+     "start": "2027-04-21",
+     "finish": "2027-05-04",
+     "duration": 10,
+     "critical": false
+    },
+    {
+     "code": "02.003",
+     "name": "Sandstone rubble pier with lime mortar",
+     "level": 1,
+     "start": "2027-04-26",
+     "finish": "2027-05-28",
+     "duration": 25,
+     "critical": true
+    },
+    {
+     "code": "03",
+     "name": "Concrete structure",
+     "level": 0,
+     "start": "2027-05-31",
+     "finish": "2027-09-10",
+     "duration": 75,
+     "critical": true
+    },
+    {
+     "code": "03.001",
+     "name": "C30 cantilever beam, reinforced (B500S, 160 kg/m³), formed and propped",
+     "level": 1,
+     "start": "2027-05-31",
+     "finish": "2027-07-09",
+     "duration": 30,
+     "critical": true
+    },
+    {
+     "code": "03.002",
+     "name": "25 cm C30 solid slab, reinforced (22 kg/m²), formed and propped",
+     "level": 1,
+     "start": "2027-06-14",
+     "finish": "2027-08-13",
+     "duration": 45,
+     "critical": true
+    },
+    {
+     "code": "03.003",
+     "name": "20 cm reinforced concrete parapet, 1 m high, with rounded edges",
+     "level": 1,
+     "start": "2027-08-16",
+     "finish": "2027-09-03",
+     "duration": 15,
+     "critical": false
+    },
+    {
+     "code": "03.004",
+     "name": "Hanging concrete and steel stair from the living room to the stream",
+     "level": 1,
+     "start": "2027-08-23",
+     "finish": "2027-09-10",
+     "duration": 15,
+     "critical": false
+    },
+    {
+     "code": "04",
+     "name": "Stone walls",
+     "level": 0,
+     "start": "2027-07-12",
+     "finish": "2027-10-01",
+     "duration": 60,
+     "critical": true
+    },
+    {
+     "code": "04.001",
+     "name": "45 cm sandstone rubble wall with lime mortar, fair-faced both sides",
+     "level": 1,
+     "start": "2027-07-12",
+     "finish": "2027-10-01",
+     "duration": 60,
+     "critical": true
+    },
+    {
+     "code": "04.002",
+     "name": "Sandstone rubble chimney with a hearth on the rock",
+     "level": 1,
+     "start": "2027-08-02",
+     "finish": "2027-09-03",
+     "duration": 25,
+     "critical": false
+    },
+    {
+     "code": "05",
+     "name": "Roofs and terraces",
+     "level": 0,
+     "start": "2027-08-16",
+     "finish": "2027-09-17",
+     "duration": 25,
+     "critical": false
+    },
+    {
+     "code": "05.001",
+     "name": "Flat roof: XPS insulation, two-layer membrane and protection",
+     "level": 1,
+     "start": "2027-08-16",
+     "finish": "2027-09-03",
+     "duration": 15,
+     "critical": false
+    },
+    {
+     "code": "05.002",
+     "name": "Terrace: membrane under sandstone flags on sand",
+     "level": 1,
+     "start": "2027-08-23",
+     "finish": "2027-09-17",
+     "duration": 20,
+     "critical": false
+    },
+    {
+     "code": "05.003",
+     "name": "Stainless steel spout",
+     "level": 1,
+     "start": "2027-09-06",
+     "finish": "2027-09-08",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "06",
+     "name": "Steel windows and glazing",
+     "level": 0,
+     "start": "2027-09-20",
+     "finish": "2027-10-29",
+     "duration": 30,
+     "critical": false
+    },
+    {
+     "code": "06.001",
+     "name": "Floor-to-ceiling steel-framed glazing with low-e laminated glass",
+     "level": 1,
+     "start": "2027-09-20",
+     "finish": "2027-10-29",
+     "duration": 30,
+     "critical": false
+    },
+    {
+     "code": "06.002",
+     "name": "Steel and glass door to the terraces",
+     "level": 1,
+     "start": "2027-10-04",
+     "finish": "2027-10-15",
+     "duration": 10,
+     "critical": false
+    },
+    {
+     "code": "07",
+     "name": "Electrical",
+     "level": 0,
+     "start": "2027-10-04",
+     "finish": "2027-10-26",
+     "duration": 17,
+     "critical": false
+    },
+    {
+     "code": "07.001",
+     "name": "48-module main distribution board",
+     "level": 1,
+     "start": "2027-10-04",
+     "finish": "2027-10-06",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "07.002",
+     "name": "Lighting point with 9 W LED downlight, cable and conduit",
+     "level": 1,
+     "start": "2027-10-07",
+     "finish": "2027-10-22",
+     "duration": 12,
+     "critical": false
+    },
+    {
+     "code": "07.003",
+     "name": "IP65 outdoor sealed light on the terraces",
+     "level": 1,
+     "start": "2027-10-13",
+     "finish": "2027-10-18",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "07.004",
+     "name": "16 A receptacle with cable, conduit and box",
+     "level": 1,
+     "start": "2027-10-11",
+     "finish": "2027-10-22",
+     "duration": 10,
+     "critical": false
+    },
+    {
+     "code": "07.005",
+     "name": "Switch with cable, conduit and box",
+     "level": 1,
+     "start": "2027-10-13",
+     "finish": "2027-10-19",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "07.006",
+     "name": "230 V optical smoke alarm",
+     "level": 1,
+     "start": "2027-10-25",
+     "finish": "2027-10-26",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "08",
+     "name": "Plumbing",
+     "level": 0,
+     "start": "2027-04-05",
+     "finish": "2027-10-27",
+     "duration": 148,
+     "critical": true
+    },
+    {
+     "code": "08.001",
+     "name": "Spring intake with 5 m³ tank, filters and supply line",
+     "level": 1,
+     "start": "2027-04-05",
+     "finish": "2027-04-23",
+     "duration": 15,
+     "critical": false
+    },
+    {
+     "code": "08.002",
+     "name": "Insulated PEX pipe for cold and hot water",
+     "level": 1,
+     "start": "2027-10-04",
+     "finish": "2027-10-22",
+     "duration": 15,
+     "critical": true
+    },
+    {
+     "code": "08.003",
+     "name": "Porcelain WC with cistern, installed",
+     "level": 1,
+     "start": "2027-10-25",
+     "finish": "2027-10-27",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "08.004",
+     "name": "Washbasin with taps, installed",
+     "level": 1,
+     "start": "2027-10-25",
+     "finish": "2027-10-27",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "08.005",
+     "name": "Shower tray with thermostatic mixer",
+     "level": 1,
+     "start": "2027-10-25",
+     "finish": "2027-10-27",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "08.006",
+     "name": "Cast-iron bathtub with taps",
+     "level": 1,
+     "start": "2027-10-25",
+     "finish": "2027-10-27",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "08.007",
+     "name": "Steel kitchen sink with tap",
+     "level": 1,
+     "start": "2027-10-25",
+     "finish": "2027-10-27",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "08.008",
+     "name": "300 l hot water cylinder, connected to the heat pump",
+     "level": 1,
+     "start": "2027-10-25",
+     "finish": "2027-10-27",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "09",
+     "name": "Drainage and treatment",
+     "level": 0,
+     "start": "2027-05-31",
+     "finish": "2027-06-17",
+     "duration": 14,
+     "critical": false
+    },
+    {
+     "code": "09.001",
+     "name": "110 to 160 mm PVC foul drainage, hung and buried",
+     "level": 1,
+     "start": "2027-05-31",
+     "finish": "2027-06-15",
+     "duration": 12,
+     "critical": false
+    },
+    {
+     "code": "09.002",
+     "name": "60 × 60 inspection chamber",
+     "level": 1,
+     "start": "2027-06-04",
+     "finish": "2027-06-09",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "09.003",
+     "name": "Buried packaged extended-aeration plant for 6 people",
+     "level": 1,
+     "start": "2027-06-08",
+     "finish": "2027-06-17",
+     "duration": 8,
+     "critical": false
+    },
+    {
+     "code": "10",
+     "name": "HVAC",
+     "level": 0,
+     "start": "2027-10-11",
+     "finish": "2027-11-10",
+     "duration": 23,
+     "critical": true
+    },
+    {
+     "code": "10.001",
+     "name": "Underfloor heating with insulation panel, PE-Xa pipe and screed",
+     "level": 1,
+     "start": "2027-10-11",
+     "finish": "2027-10-29",
+     "duration": 15,
+     "critical": true
+    },
+    {
+     "code": "10.002",
+     "name": "Underfloor heating manifold with cabinet and heads",
+     "level": 1,
+     "start": "2027-10-18",
+     "finish": "2027-10-20",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "10.003",
+     "name": "14 kW air-to-water heat pump, installed on the east bank",
+     "level": 1,
+     "start": "2027-10-21",
+     "finish": "2027-10-27",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "10.004",
+     "name": "Heat-recovery ventilation with ducts",
+     "level": 1,
+     "start": "2027-11-01",
+     "finish": "2027-11-10",
+     "duration": 8,
+     "critical": false
+    },
+    {
+     "code": "11",
+     "name": "Finishes",
+     "level": 0,
+     "start": "2027-11-01",
+     "finish": "2027-12-10",
+     "duration": 30,
+     "critical": true
+    },
+    {
+     "code": "11.001",
+     "name": "4 cm sandstone flag flooring, indoors",
+     "level": 1,
+     "start": "2027-11-01",
+     "finish": "2027-12-10",
+     "duration": 30,
+     "critical": true
+    },
+    {
+     "code": "11.002",
+     "name": "Ochre silicate paint on exposed concrete (parapets and edges)",
+     "level": 1,
+     "start": "2027-11-01",
+     "finish": "2027-11-12",
+     "duration": 10,
+     "critical": false
+    },
+    {
+     "code": "12",
+     "name": "Health, safety and waste",
+     "level": 0,
+     "start": "2027-04-05",
+     "finish": "2027-12-10",
+     "duration": 180,
+     "critical": true
+    },
+    {
+     "code": "12.001",
+     "name": "Health and safety: edge protection, nets over the stream and site facilities",
+     "level": 1,
+     "start": "2027-04-05",
+     "finish": "2027-12-10",
+     "duration": 180,
+     "critical": true
+    },
+    {
+     "code": "12.002",
+     "name": "Waste management and stream protection with silt barriers",
+     "level": 1,
+     "start": "2027-04-05",
+     "finish": "2027-12-10",
+     "duration": 180,
+     "critical": true
+    }
+   ]
+  },
+  "links": [
+   {
+    "code": "01.002",
+    "name": "Rock excavation for the footings, with breaker and removal",
+    "unit": "m3",
+    "price": 54.36,
+    "chapter": "Stream protection and earthworks",
+    "quantity": 67.2152,
+    "amount": 3653.82,
+    "lines": [
+     {
+      "comment": "Footings (plan 02)",
+      "partial": 67.2152,
+      "plan": "02 Stream level: piers and foundations",
+      "measure": "volume",
+      "objects": 9
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Stream level: piers and foundations",
+      "png": "cad/01.002-02.png"
+     }
+    ]
+   },
+   {
+    "code": "02.001",
+    "name": "C30 reinforced concrete footing on rock, with blinding",
+    "unit": "m3",
+    "price": 254.08,
+    "chapter": "Foundations and piers",
+    "quantity": 58.448,
+    "amount": 14850.47,
+    "lines": [
+     {
+      "comment": "Pier and core footings (plan 02)",
+      "partial": 58.448,
+      "plan": "02 Stream level: piers and foundations",
+      "measure": "volume",
+      "objects": 9
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Stream level: piers and foundations",
+      "png": "cad/02.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "02.003",
+    "name": "Sandstone rubble pier with lime mortar",
+    "unit": "m3",
+    "price": 405.7,
+    "chapter": "Foundations and piers",
+    "quantity": 27.52,
+    "amount": 11164.86,
+    "lines": [
+     {
+      "comment": "Piers M1 to M8 (plan 02)",
+      "partial": 27.52,
+      "plan": "02 Stream level: piers and foundations",
+      "measure": "volume",
+      "objects": 8
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Stream level: piers and foundations",
+      "png": "cad/02.003-02.png"
+     }
+    ]
+   },
+   {
+    "code": "03.001",
+    "name": "C30 cantilever beam, reinforced (B500S, 160 kg/m³), formed and propped",
+    "unit": "m3",
+    "price": 550.85,
+    "chapter": "Concrete structure",
+    "quantity": 42.36,
+    "amount": 23334.01,
+    "lines": [
+     {
+      "comment": "V1 40×120 beams (plan 12)",
+      "partial": 29.76,
+      "plan": "12 Structure: beams and slabs",
+      "measure": "volume",
+      "objects": 4
+     },
+     {
+      "comment": "V2 40×100 beams (plan 12)",
+      "partial": 12.6,
+      "plan": "12 Structure: beams and slabs",
+      "measure": "volume",
+      "objects": 3
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "12 Structure: beams and slabs",
+      "png": "cad/03.001-12.png"
+     }
+    ]
+   },
+   {
+    "code": "03.002",
+    "name": "25 cm C30 solid slab, reinforced (22 kg/m²), formed and propped",
+    "unit": "m2",
+    "price": 117.5,
+    "chapter": "Concrete structure",
+    "quantity": 678.25,
+    "amount": 79694.38,
+    "lines": [
+     {
+      "comment": "Slabs of the three levels and the roofs (plan 12)",
+      "partial": 678.25,
+      "plan": "12 Structure: beams and slabs",
+      "measure": "area",
+      "objects": 6
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "12 Structure: beams and slabs",
+      "png": "cad/03.002-12.png"
+     }
+    ]
+   },
+   {
+    "code": "03.003",
+    "name": "20 cm reinforced concrete parapet, 1 m high, with rounded edges",
+    "unit": "m",
+    "price": 88.68,
+    "chapter": "Concrete structure",
+    "quantity": 76,
+    "amount": 6739.68,
+    "lines": [
+     {
+      "comment": "First floor terraces (plan 03)",
+      "partial": 43,
+      "plan": "03 First floor: living room, kitchen and terraces",
+      "measure": "length",
+      "objects": 2
+     },
+     {
+      "comment": "Upper terrace (plan 04)",
+      "partial": 20,
+      "plan": "04 Second floor: bedrooms and upper terrace",
+      "measure": "length",
+      "objects": 1
+     },
+     {
+      "comment": "Study terrace (plan 05)",
+      "partial": 13,
+      "plan": "05 Third floor: study and gallery",
+      "measure": "length",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 First floor: living room, kitchen and terraces",
+      "png": "cad/03.003-03.png"
+     },
+     {
+      "plan": "04 Second floor: bedrooms and upper terrace",
+      "png": "cad/03.003-04.png"
+     },
+     {
+      "plan": "05 Third floor: study and gallery",
+      "png": "cad/03.003-05.png"
+     }
+    ]
+   },
+   {
+    "code": "04.001",
+    "name": "45 cm sandstone rubble wall with lime mortar, fair-faced both sides",
+    "unit": "m2",
+    "price": 167.13,
+    "chapter": "Stone walls",
+    "quantity": 372.72,
+    "amount": 62292.69,
+    "lines": [
+     {
+      "comment": "First floor (plan 03)",
+      "partial": 141.41,
+      "plan": "03 First floor: living room, kitchen and terraces",
+      "measure": "side",
+      "objects": 6
+     },
+     {
+      "comment": "Second floor (plan 04)",
+      "partial": 162.28,
+      "plan": "04 Second floor: bedrooms and upper terrace",
+      "measure": "side",
+      "objects": 5
+     },
+     {
+      "comment": "Third floor (plan 05)",
+      "partial": 69.03,
+      "plan": "05 Third floor: study and gallery",
+      "measure": "side",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 First floor: living room, kitchen and terraces",
+      "png": "cad/04.001-03.png"
+     },
+     {
+      "plan": "04 Second floor: bedrooms and upper terrace",
+      "png": "cad/04.001-04.png"
+     },
+     {
+      "plan": "05 Third floor: study and gallery",
+      "png": "cad/04.001-05.png"
+     }
+    ]
+   },
+   {
+    "code": "05.001",
+    "name": "Flat roof: XPS insulation, two-layer membrane and protection",
+    "unit": "m2",
+    "price": 60.79,
+    "chapter": "Roofs and terraces",
+    "quantity": 246.43,
+    "amount": 14980.48,
+    "lines": [
+     {
+      "comment": "Roofs (plan 06)",
+      "partial": 246.43,
+      "plan": "06 Roofs",
+      "measure": "area",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "06 Roofs",
+      "png": "cad/05.001-06.png"
+     }
+    ]
+   },
+   {
+    "code": "05.002",
+    "name": "Terrace: membrane under sandstone flags on sand",
+    "unit": "m2",
+    "price": 107.9,
+    "chapter": "Roofs and terraces",
+    "quantity": 189.5,
+    "amount": 20447.05,
+    "lines": [
+     {
+      "comment": "South and west terraces (plan 03)",
+      "partial": 118.5,
+      "plan": "03 First floor: living room, kitchen and terraces",
+      "measure": "area",
+      "objects": 2
+     },
+     {
+      "comment": "Upper terrace (plan 04)",
+      "partial": 50,
+      "plan": "04 Second floor: bedrooms and upper terrace",
+      "measure": "area",
+      "objects": 1
+     },
+     {
+      "comment": "Study terrace (plan 05)",
+      "partial": 21,
+      "plan": "05 Third floor: study and gallery",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 First floor: living room, kitchen and terraces",
+      "png": "cad/05.002-03.png"
+     },
+     {
+      "plan": "04 Second floor: bedrooms and upper terrace",
+      "png": "cad/05.002-04.png"
+     },
+     {
+      "plan": "05 Third floor: study and gallery",
+      "png": "cad/05.002-05.png"
+     }
+    ]
+   },
+   {
+    "code": "05.003",
+    "name": "Stainless steel spout",
+    "unit": "ud",
+    "price": 119,
+    "chapter": "Roofs and terraces",
+    "quantity": 6,
+    "amount": 714,
+    "lines": [
+     {
+      "comment": "Spouts (plan 19)",
+      "partial": 6,
+      "plan": "19 Plumbing and drainage",
+      "measure": "count",
+      "objects": 6
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "19 Plumbing and drainage",
+      "png": "cad/05.003-19.png"
+     }
+    ]
+   },
+   {
+    "code": "06.001",
+    "name": "Floor-to-ceiling steel-framed glazing with low-e laminated glass",
+    "unit": "m2",
+    "price": 436.6,
+    "chapter": "Steel windows and glazing",
+    "quantity": 108.32499999999999,
+    "amount": 47294.7,
+    "lines": [
+     {
+      "comment": "First floor (plan 03)",
+      "partial": 29.36,
+      "plan": "03 First floor: living room, kitchen and terraces",
+      "measure": "side",
+      "objects": 2
+     },
+     {
+      "comment": "Second floor (plan 04)",
+      "partial": 43.365,
+      "plan": "04 Second floor: bedrooms and upper terrace",
+      "measure": "side",
+      "objects": 2
+     },
+     {
+      "comment": "Third floor (plan 05)",
+      "partial": 35.6,
+      "plan": "05 Third floor: study and gallery",
+      "measure": "side",
+      "objects": 3
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 First floor: living room, kitchen and terraces",
+      "png": "cad/06.001-03.png"
+     },
+     {
+      "plan": "04 Second floor: bedrooms and upper terrace",
+      "png": "cad/06.001-04.png"
+     },
+     {
+      "plan": "05 Third floor: study and gallery",
+      "png": "cad/06.001-05.png"
+     }
+    ]
+   },
+   {
+    "code": "06.002",
+    "name": "Steel and glass door to the terraces",
+    "unit": "ud",
+    "price": 1554,
+    "chapter": "Steel windows and glazing",
+    "quantity": 6,
+    "amount": 9324,
+    "lines": [
+     {
+      "comment": "First floor (plan 03)",
+      "partial": 3,
+      "plan": "03 First floor: living room, kitchen and terraces",
+      "measure": "doors",
+      "objects": 2
+     },
+     {
+      "comment": "Second floor (plan 04)",
+      "partial": 1,
+      "plan": "04 Second floor: bedrooms and upper terrace",
+      "measure": "doors",
+      "objects": 2
+     },
+     {
+      "comment": "Third floor (plan 05)",
+      "partial": 2,
+      "plan": "05 Third floor: study and gallery",
+      "measure": "doors",
+      "objects": 3
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 First floor: living room, kitchen and terraces",
+      "png": "cad/06.002-03.png"
+     },
+     {
+      "plan": "04 Second floor: bedrooms and upper terrace",
+      "png": "cad/06.002-04.png"
+     },
+     {
+      "plan": "05 Third floor: study and gallery",
+      "png": "cad/06.002-05.png"
+     }
+    ]
+   },
+   {
+    "code": "07.001",
+    "name": "48-module main distribution board",
+    "unit": "ud",
+    "price": 1454,
+    "chapter": "Electrical",
+    "quantity": 1,
+    "amount": 1454,
+    "lines": [
+     {
+      "comment": "Board (plan 18)",
+      "partial": 1,
+      "plan": "18 Electrical",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "18 Electrical",
+      "png": "cad/07.001-18.png"
+     }
+    ]
+   },
+   {
+    "code": "07.002",
+    "name": "Lighting point with 9 W LED downlight, cable and conduit",
+    "unit": "ud",
+    "price": 74.95,
+    "chapter": "Electrical",
+    "quantity": 39,
+    "amount": 2923.05,
+    "lines": [
+     {
+      "comment": "Downlights (plan 18)",
+      "partial": 39,
+      "plan": "18 Electrical",
+      "measure": "count",
+      "objects": 39
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "18 Electrical",
+      "png": "cad/07.002-18.png"
+     }
+    ]
+   },
+   {
+    "code": "07.003",
+    "name": "IP65 outdoor sealed light on the terraces",
+    "unit": "ud",
+    "price": 135.5,
+    "chapter": "Electrical",
+    "quantity": 12,
+    "amount": 1626,
+    "lines": [
+     {
+      "comment": "Terraces (plan 18)",
+      "partial": 12,
+      "plan": "18 Electrical",
+      "measure": "count",
+      "objects": 12
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "18 Electrical",
+      "png": "cad/07.003-18.png"
+     }
+    ]
+   },
+   {
+    "code": "07.004",
+    "name": "16 A receptacle with cable, conduit and box",
+    "unit": "ud",
+    "price": 50.25,
+    "chapter": "Electrical",
+    "quantity": 41,
+    "amount": 2060.25,
+    "lines": [
+     {
+      "comment": "Receptacles (plan 18)",
+      "partial": 41,
+      "plan": "18 Electrical",
+      "measure": "count",
+      "objects": 41
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "18 Electrical",
+      "png": "cad/07.004-18.png"
+     }
+    ]
+   },
+   {
+    "code": "07.005",
+    "name": "Switch with cable, conduit and box",
+    "unit": "ud",
+    "price": 49.1,
+    "chapter": "Electrical",
+    "quantity": 11,
+    "amount": 540.1,
+    "lines": [
+     {
+      "comment": "Switches (plan 18)",
+      "partial": 11,
+      "plan": "18 Electrical",
+      "measure": "count",
+      "objects": 11
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "18 Electrical",
+      "png": "cad/07.005-18.png"
+     }
+    ]
+   },
+   {
+    "code": "07.006",
+    "name": "230 V optical smoke alarm",
+    "unit": "ud",
+    "price": 46.75,
+    "chapter": "Electrical",
+    "quantity": 4,
+    "amount": 187,
+    "lines": [
+     {
+      "comment": "Smoke alarms (plan 18)",
+      "partial": 4,
+      "plan": "18 Electrical",
+      "measure": "count",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "18 Electrical",
+      "png": "cad/07.006-18.png"
+     }
+    ]
+   },
+   {
+    "code": "08.001",
+    "name": "Spring intake with 5 m³ tank, filters and supply line",
+    "unit": "ud",
+    "price": 5128.8,
+    "chapter": "Plumbing",
+    "quantity": 1,
+    "amount": 5128.8,
+    "lines": [
+     {
+      "comment": "Spring (plan 19)",
+      "partial": 1,
+      "plan": "19 Plumbing and drainage",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "19 Plumbing and drainage",
+      "png": "cad/08.001-19.png"
+     }
+    ]
+   },
+   {
+    "code": "08.002",
+    "name": "Insulated PEX pipe for cold and hot water",
+    "unit": "m",
+    "price": 14.57,
+    "chapter": "Plumbing",
+    "quantity": 119.68270000000001,
+    "amount": 1743.78,
+    "lines": [
+     {
+      "comment": "Cold water (plan 19)",
+      "partial": 72.1773,
+      "plan": "19 Plumbing and drainage",
+      "measure": "length",
+      "objects": 10
+     },
+     {
+      "comment": "Hot water (plan 19)",
+      "partial": 47.5054,
+      "plan": "19 Plumbing and drainage",
+      "measure": "length",
+      "objects": 7
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "19 Plumbing and drainage",
+      "png": "cad/08.002-19.png"
+     }
+    ]
+   },
+   {
+    "code": "08.003",
+    "name": "Porcelain WC with cistern, installed",
+    "unit": "ud",
+    "price": 348.75,
+    "chapter": "Plumbing",
+    "quantity": 2,
+    "amount": 697.5,
+    "lines": [
+     {
+      "comment": "Fixtures (plan 19)",
+      "partial": 2,
+      "plan": "19 Plumbing and drainage",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "19 Plumbing and drainage",
+      "png": "cad/08.003-19.png"
+     }
+    ]
+   },
+   {
+    "code": "08.004",
+    "name": "Washbasin with taps, installed",
+    "unit": "ud",
+    "price": 296,
+    "chapter": "Plumbing",
+    "quantity": 3,
+    "amount": 888,
+    "lines": [
+     {
+      "comment": "Fixtures (plan 19)",
+      "partial": 3,
+      "plan": "19 Plumbing and drainage",
+      "measure": "count",
+      "objects": 3
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "19 Plumbing and drainage",
+      "png": "cad/08.004-19.png"
+     }
+    ]
+   },
+   {
+    "code": "08.005",
+    "name": "Shower tray with thermostatic mixer",
+    "unit": "ud",
+    "price": 496.5,
+    "chapter": "Plumbing",
+    "quantity": 1,
+    "amount": 496.5,
+    "lines": [
+     {
+      "comment": "Fixtures (plan 19)",
+      "partial": 1,
+      "plan": "19 Plumbing and drainage",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "19 Plumbing and drainage",
+      "png": "cad/08.005-19.png"
+     }
+    ]
+   },
+   {
+    "code": "08.006",
+    "name": "Cast-iron bathtub with taps",
+    "unit": "ud",
+    "price": 1082,
+    "chapter": "Plumbing",
+    "quantity": 1,
+    "amount": 1082,
+    "lines": [
+     {
+      "comment": "Fixtures (plan 19)",
+      "partial": 1,
+      "plan": "19 Plumbing and drainage",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "19 Plumbing and drainage",
+      "png": "cad/08.006-19.png"
+     }
+    ]
+   },
+   {
+    "code": "08.007",
+    "name": "Steel kitchen sink with tap",
+    "unit": "ud",
+    "price": 361,
+    "chapter": "Plumbing",
+    "quantity": 1,
+    "amount": 361,
+    "lines": [
+     {
+      "comment": "Fixtures (plan 19)",
+      "partial": 1,
+      "plan": "19 Plumbing and drainage",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "19 Plumbing and drainage",
+      "png": "cad/08.007-19.png"
+     }
+    ]
+   },
+   {
+    "code": "08.008",
+    "name": "300 l hot water cylinder, connected to the heat pump",
+    "unit": "ud",
+    "price": 1503,
+    "chapter": "Plumbing",
+    "quantity": 1,
+    "amount": 1503,
+    "lines": [
+     {
+      "comment": "Fixtures (plan 19)",
+      "partial": 1,
+      "plan": "19 Plumbing and drainage",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "19 Plumbing and drainage",
+      "png": "cad/08.008-19.png"
+     }
+    ]
+   },
+   {
+    "code": "09.001",
+    "name": "110 to 160 mm PVC foul drainage, hung and buried",
+    "unit": "m",
+    "price": 26.02,
+    "chapter": "Drainage and treatment",
+    "quantity": 56.2558,
+    "amount": 1463.78,
+    "lines": [
+     {
+      "comment": "Foul drains (plan 19)",
+      "partial": 50.6777,
+      "plan": "19 Plumbing and drainage",
+      "measure": "length",
+      "objects": 10
+     },
+     {
+      "comment": "Treated outfall (plan 19)",
+      "partial": 5.5781,
+      "plan": "19 Plumbing and drainage",
+      "measure": "length",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "19 Plumbing and drainage",
+      "png": "cad/09.001-19.png"
+     }
+    ]
+   },
+   {
+    "code": "09.002",
+    "name": "60 × 60 inspection chamber",
+    "unit": "ud",
+    "price": 277.9,
+    "chapter": "Drainage and treatment",
+    "quantity": 3,
+    "amount": 833.7,
+    "lines": [
+     {
+      "comment": "Chambers (plan 19)",
+      "partial": 3,
+      "plan": "19 Plumbing and drainage",
+      "measure": "count",
+      "objects": 3
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "19 Plumbing and drainage",
+      "png": "cad/09.002-19.png"
+     }
+    ]
+   },
+   {
+    "code": "09.003",
+    "name": "Buried packaged extended-aeration plant for 6 people",
+    "unit": "ud",
+    "price": 4466,
+    "chapter": "Drainage and treatment",
+    "quantity": 1,
+    "amount": 4466,
+    "lines": [
+     {
+      "comment": "Treatment plant (plan 19)",
+      "partial": 1,
+      "plan": "19 Plumbing and drainage",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "19 Plumbing and drainage",
+      "png": "cad/09.003-19.png"
+     }
+    ]
+   },
+   {
+    "code": "10.001",
+    "name": "Underfloor heating with insulation panel, PE-Xa pipe and screed",
+    "unit": "m2",
+    "price": 47.45,
+    "chapter": "HVAC",
+    "quantity": 269.66,
+    "amount": 12795.37,
+    "lines": [
+     {
+      "comment": "Rooms with underfloor heating (plan 20)",
+      "partial": 269.66,
+      "plan": "20 HVAC",
+      "measure": "area",
+      "objects": 11
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "20 HVAC",
+      "png": "cad/10.001-20.png"
+     }
+    ]
+   },
+   {
+    "code": "10.002",
+    "name": "Underfloor heating manifold with cabinet and heads",
+    "unit": "ud",
+    "price": 528,
+    "chapter": "HVAC",
+    "quantity": 2,
+    "amount": 1056,
+    "lines": [
+     {
+      "comment": "Manifolds (plan 20)",
+      "partial": 2,
+      "plan": "20 HVAC",
+      "measure": "count",
+      "objects": 2
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "20 HVAC",
+      "png": "cad/10.002-20.png"
+     }
+    ]
+   },
+   {
+    "code": "10.003",
+    "name": "14 kW air-to-water heat pump, installed on the east bank",
+    "unit": "ud",
+    "price": 9332,
+    "chapter": "HVAC",
+    "quantity": 1,
+    "amount": 9332,
+    "lines": [
+     {
+      "comment": "Heat pump (plan 20)",
+      "partial": 1,
+      "plan": "20 HVAC",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "20 HVAC",
+      "png": "cad/10.003-20.png"
+     }
+    ]
+   },
+   {
+    "code": "10.004",
+    "name": "Heat-recovery ventilation with ducts",
+    "unit": "ud",
+    "price": 5248,
+    "chapter": "HVAC",
+    "quantity": 1,
+    "amount": 5248,
+    "lines": [
+     {
+      "comment": "Ventilation unit (plan 20)",
+      "partial": 1,
+      "plan": "20 HVAC",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "20 HVAC",
+      "png": "cad/10.004-20.png"
+     }
+    ]
+   },
+   {
+    "code": "11.001",
+    "name": "4 cm sandstone flag flooring, indoors",
+    "unit": "m2",
+    "price": 74.87,
+    "chapter": "Finishes",
+    "quantity": 395,
+    "amount": 29573.65,
+    "lines": [
+     {
+      "comment": "First floor (plan 03)",
+      "partial": 205,
+      "plan": "03 First floor: living room, kitchen and terraces",
+      "measure": "area",
+      "objects": 4
+     },
+     {
+      "comment": "Second floor (plan 04)",
+      "partial": 127,
+      "plan": "04 Second floor: bedrooms and upper terrace",
+      "measure": "area",
+      "objects": 7
+     },
+     {
+      "comment": "Third floor (plan 05)",
+      "partial": 63,
+      "plan": "05 Third floor: study and gallery",
+      "measure": "area",
+      "objects": 3
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 First floor: living room, kitchen and terraces",
+      "png": "cad/11.001-03.png"
+     },
+     {
+      "plan": "04 Second floor: bedrooms and upper terrace",
+      "png": "cad/11.001-04.png"
+     },
+     {
+      "plan": "05 Third floor: study and gallery",
+      "png": "cad/11.001-05.png"
+     }
+    ]
+   },
+   {
+    "code": "11.002",
+    "name": "Ochre silicate paint on exposed concrete (parapets and edges)",
+    "unit": "m2",
+    "price": 10.16,
+    "chapter": "Finishes",
+    "quantity": 182.39999999999998,
+    "amount": 1853.18,
+    "lines": [
+     {
+      "comment": "First floor parapets, both faces (plan 03)",
+      "partial": 103.2,
+      "plan": "03 First floor: living room, kitchen and terraces",
+      "measure": "length",
+      "objects": 2
+     },
+     {
+      "comment": "Second floor parapets (plan 04)",
+      "partial": 48,
+      "plan": "04 Second floor: bedrooms and upper terrace",
+      "measure": "length",
+      "objects": 1
+     },
+     {
+      "comment": "Third floor parapets (plan 05)",
+      "partial": 31.2,
+      "plan": "05 Third floor: study and gallery",
+      "measure": "length",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "03 First floor: living room, kitchen and terraces",
+      "png": "cad/11.002-03.png"
+     },
+     {
+      "plan": "04 Second floor: bedrooms and upper terrace",
+      "png": "cad/11.002-04.png"
+     },
+     {
+      "plan": "05 Third floor: study and gallery",
+      "png": "cad/11.002-05.png"
+     }
+    ]
+   }
+  ],
+  "files": [
+   {
+    "path": "01-plans/Plans.pdf",
+    "size": 590839
+   },
+   {
+    "path": "01-plans/dxf/01 Site plan: the stream and the waterfall.dxf",
+    "size": 4460
+   },
+   {
+    "path": "01-plans/dxf/02 Stream level: piers and foundations.dxf",
+    "size": 9187
+   },
+   {
+    "path": "01-plans/dxf/03 First floor: living room, kitchen and terraces.dxf",
+    "size": 32388
+   },
+   {
+    "path": "01-plans/dxf/04 Second floor: bedrooms and upper terrace.dxf",
+    "size": 24974
+   },
+   {
+    "path": "01-plans/dxf/05 Third floor: study and gallery.dxf",
+    "size": 19346
+   },
+   {
+    "path": "01-plans/dxf/06 Roofs.dxf",
+    "size": 3246
+   },
+   {
+    "path": "01-plans/dxf/07 South elevation, over the waterfall.dxf",
+    "size": 9705
+   },
+   {
+    "path": "01-plans/dxf/08 West elevation.dxf",
+    "size": 5147
+   },
+   {
+    "path": "01-plans/dxf/09 Section A-A (north-south).dxf",
+    "size": 6261
+   },
+   {
+    "path": "01-plans/dxf/10 Section B-B (east-west).dxf",
+    "size": 6197
+   },
+   {
+    "path": "01-plans/dxf/11 Profiles of the stream and the waterfall.dxf",
+    "size": 66555
+   },
+   {
+    "path": "01-plans/dxf/12 Structure: beams and slabs.dxf",
+    "size": 8584
+   },
+   {
+    "path": "01-plans/dxf/13 Main cantilever: beam V1.dxf",
+    "size": 1890
+   },
+   {
+    "path": "01-plans/dxf/14 Main cantilever: loads and bending (ULS 1).dxf",
+    "size": 13519
+   },
+   {
+    "path": "01-plans/dxf/15 Main cantilever: shear (ULS 1).dxf",
+    "size": 6563
+   },
+   {
+    "path": "01-plans/dxf/16 Main cantilever: deflection and reactions (SLS).dxf",
+    "size": 5810
+   },
+   {
+    "path": "01-plans/dxf/17 Upper terrace cantilever: beam V2 and bending (ULS 1).dxf",
+    "size": 11429
+   },
+   {
+    "path": "01-plans/dxf/18 Electrical.dxf",
+    "size": 62645
+   },
+   {
+    "path": "01-plans/dxf/19 Plumbing and drainage.dxf",
+    "size": 53051
+   },
+   {
+    "path": "01-plans/dxf/20 HVAC.dxf",
+    "size": 52952
+   },
+   {
+    "path": "01-plans/png/01.png",
+    "size": 254559
+   },
+   {
+    "path": "01-plans/png/02.png",
+    "size": 60650
+   },
+   {
+    "path": "01-plans/png/03.png",
+    "size": 81112
+   },
+   {
+    "path": "01-plans/png/04.png",
+    "size": 86587
+   },
+   {
+    "path": "01-plans/png/05.png",
+    "size": 66716
+   },
+   {
+    "path": "01-plans/png/06.png",
+    "size": 57785
+   },
+   {
+    "path": "01-plans/png/07.png",
+    "size": 94041
+   },
+   {
+    "path": "01-plans/png/08.png",
+    "size": 53889
+   },
+   {
+    "path": "01-plans/png/09.png",
+    "size": 72858
+   },
+   {
+    "path": "01-plans/png/10.png",
+    "size": 64380
+   },
+   {
+    "path": "01-plans/png/11.png",
+    "size": 63827
+   },
+   {
+    "path": "01-plans/png/12.png",
+    "size": 63903
+   },
+   {
+    "path": "01-plans/png/13.png",
+    "size": 66313
+   },
+   {
+    "path": "01-plans/png/14.png",
+    "size": 77112
+   },
+   {
+    "path": "01-plans/png/15.png",
+    "size": 56314
+   },
+   {
+    "path": "01-plans/png/16.png",
+    "size": 76452
+   },
+   {
+    "path": "01-plans/png/17.png",
+    "size": 80139
+   },
+   {
+    "path": "01-plans/png/18.png",
+    "size": 114798
+   },
+   {
+    "path": "01-plans/png/19.png",
+    "size": 106563
+   },
+   {
+    "path": "01-plans/png/20.png",
+    "size": 92022
+   },
+   {
+    "path": "02-render/3D view of the house over the waterfall.png",
+    "size": 104989
+   },
+   {
+    "path": "03-budget/Budget (BIM30 Excel).xlsx",
+    "size": 107971
+   },
+   {
+    "path": "03-budget/Budget (report).xlsx",
+    "size": 26645
+   },
+   {
+    "path": "03-budget/Budget (unit price analysis).pdf",
+    "size": 104511
+   },
+   {
+    "path": "03-budget/Budget.bc3",
+    "size": 12644
+   },
+   {
+    "path": "03-budget/Budget.docx",
+    "size": 28972
+   },
+   {
+    "path": "03-budget/Budget.pdf",
+    "size": 21574
+   },
+   {
+    "path": "03-budget/Budget.pptx",
+    "size": 56373
+   },
+   {
+    "path": "04-schedule/Schedule.xlsx",
+    "size": 31540
+   },
+   {
+    "path": "04-schedule/Schedule.xml",
+    "size": 41277
+   },
+   {
+    "path": "05-documents/House over the waterfall report.docx",
+    "size": 105537
+   },
+   {
+    "path": "05-documents/Structural analysis.xlsx",
+    "size": 12421
+   },
+   {
+    "path": "House over the waterfall.b30",
+    "size": 299008
+   }
+  ]
+ }
+}

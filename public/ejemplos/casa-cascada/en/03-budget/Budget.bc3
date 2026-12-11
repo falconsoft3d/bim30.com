@@ -1,0 +1,205 @@
+~V||FIEBDC-3/2020\11122026|DMarlon Studio|House over the waterfall\|ANSI||2||||
+~K|\2\2\3\2\2\2\2\EUR\|0\13\6\0\21\|
+~X||MARGEN\Margen comercial\%\NATURALEZA\Naturaleza del recurso\\IFC\Identificador BIM (IFC)\\|
+~C|OBRA##||House over the waterfall|415153.9|11122026|0|
+~D|OBRA##|01#\1\1\02#\1\1\03#\1\1\04#\1\1\05#\1\1\06#\1\1\07#\1\1\08#\1\1\09#\1\1\10#\1\1\11#\1\1\12#\1\1\|
+~X|OBRA##|MARGEN\15\|
+~C|01#||Stream protection and earthworks|5521.82|11122026|0|
+~D|01#|01.001\1\1\01.002\1\67.2152\|
+~C|02#||Foundations and piers|34007.33|11122026|0|
+~D|02#|02.001\1\58.448\02.002\1\32\02.003\1\27.52\|
+~C|03#||Concrete structure|112196.17|11122026|0|
+~D|03#|03.001\1\42.36\03.002\1\678.25\03.003\1\76\03.004\1\1\|
+~C|04#||Stone walls|68155.69|11122026|0|
+~D|04#|04.001\1\372.72\04.002\1\1\|
+~C|05#||Roofs and terraces|36141.53|11122026|0|
+~D|05#|05.001\1\246.43\05.002\1\189.5\05.003\1\6\|
+~C|06#||Steel windows and glazing|56618.7|11122026|0|
+~D|06#|06.001\1\108.325\06.002\1\6\|
+~C|07#||Electrical|8790.4|11122026|0|
+~D|07#|07.001\1\1\07.002\1\39\07.003\1\12\07.004\1\41\07.005\1\11\07.006\1\4\|
+~C|08#||Plumbing|11900.58|11122026|0|
+~D|08#|08.001\1\1\08.002\1\119.6827\08.003\1\2\08.004\1\3\08.005\1\1\08.006\1\1\08.007\1\1\08.008\1\1\|
+~C|09#||Drainage and treatment|6763.48|11122026|0|
+~D|09#|09.001\1\56.2558\09.002\1\3\09.003\1\1\|
+~C|10#||HVAC|28431.37|11122026|0|
+~D|10#|10.001\1\269.66\10.002\1\2\10.003\1\1\10.004\1\1\|
+~C|11#||Finishes|31426.83|11122026|0|
+~D|11#|11.001\1\395\11.002\1\182.4\|
+~C|12#||Health, safety and waste|15200|11122026|0|
+~D|12#|12.001\1\1\12.002\1\1\|
+~C|01.001|ud|Temporary stream diversion with sandbag cofferdam and pipe, upkeep and removal|1868|11122026|0|
+~D|01.001|MO.PEO\1\60\EQ.RET\1\10\|
+~C|MO.PEO|h|Laborer|19.8|11122026|1|
+~C|EQ.RET|h|Tracked excavator with breaker|68|11122026|2|
+~C|01.002|m3|Rock excavation for the footings, with breaker and removal|54.36|11122026|0|
+~D|01.002|MO.PEO\1\1.2\EQ.RET\1\0.45\|
+~C|02.001|m3|C30 reinforced concrete footing on rock, with blinding|254.08|11122026|0|
+~D|02.001|MO.OF1\1\1.4\MO.PEO\1\1.4\MT.HA30\1\1.05\MT.HL\1\0.12\MT.B500\1\60\EQ.BOM\1\0.15\|
+~C|MO.OF1|h|Skilled builder|24.5|11122026|1|
+~C|MT.HA30|m3|C30 concrete|98|11122026|3|
+~C|MT.HL|m3|Blinding concrete|68|11122026|3|
+~C|MT.B500|kg|B500S reinforcing steel|1.05|11122026|3|
+~C|EQ.BOM|h|Concrete pump|120|11122026|2|
+~C|02.002|ud|Rock anchor with 25 mm grouted bar, 4 m long|249.75|11122026|0|
+~D|02.002|MO.OF1\1\1.5\EQ.PER\1\1\MT.ANC\1\4\|
+~C|EQ.PER|h|Anchor drilling rig|85|11122026|2|
+~C|MT.ANC|m|Rock anchor: 25 mm grouted bar|32|11122026|3|
+~C|02.003|m3|Sandstone rubble pier with lime mortar|405.7|11122026|0|
+~D|02.003|MO.CAN\1\6.5\MO.PEO\1\4\MT.PIE\1\1.15\MT.MOR\1\0.3\|
+~C|MO.CAN|h|Stonemason|28.5|11122026|1|
+~C|MT.PIE|m3|Local sandstone rubble|85|11122026|3|
+~C|MT.MOR|m3|Hydraulic lime mortar|145|11122026|3|
+~C|03.001|m3|C30 cantilever beam, reinforced (B500S, 160 kg/m³), formed and propped|550.85|11122026|0|
+~D|03.001|MO.FER\1\2.4\MO.ENC\1\3.2\MO.OF1\1\1\MO.PEO\1\1.5\MT.HA30\1\1.05\MT.B500\1\160\MT.ENC\1\6.5\EQ.BOM\1\0.2\|
+~C|MO.FER|h|Steel fixer|25|11122026|1|
+~C|MO.ENC|h|Formwork carpenter|25|11122026|1|
+~C|MT.ENC|m2|Timber formwork for beams and slabs|9.5|11122026|3|
+~C|03.002|m2|25 cm C30 solid slab, reinforced (22 kg/m²), formed and propped|117.5|11122026|0|
+~D|03.002|MO.FER\1\0.35\MO.ENC\1\0.55\MO.OF1\1\0.2\MO.PEO\1\0.3\MT.HA30\1\0.26\MT.B500\1\22\MT.ENC\1\1.05\EQ.APE\1\1\EQ.BOM\1\0.03\|
+~C|EQ.APE|m2|Propping and falsework for the cantilevers|22|11122026|2|
+~C|03.003|m|20 cm reinforced concrete parapet, 1 m high, with rounded edges|88.68|11122026|0|
+~D|03.003|MO.ENC\1\0.9\MO.FER\1\0.4\MT.HA30\1\0.21\MT.B500\1\14\MT.ENC\1\2.2\|
+~C|03.004|ud|Hanging concrete and steel stair from the living room to the stream|2428.1|11122026|0|
+~D|03.004|MO.CER\1\40\MO.OF1\1\24\MT.B500\1\650\MT.HA30\1\1.2\|
+~C|MO.CER|h|Metalworker|26|11122026|1|
+~C|04.001|m2|45 cm sandstone rubble wall with lime mortar, fair-faced both sides|167.13|11122026|0|
+~D|04.001|MO.CAN\1\2.6\MO.PEO\1\1.6\MT.PIE\1\0.5\MT.MOR\1\0.13\|
+~C|04.002|ud|Sandstone rubble chimney with a hearth on the rock|5863|11122026|0|
+~D|04.002|MO.CAN\1\90\MO.PEO\1\60\MT.PIE\1\18\MT.MOR\1\4\|
+~C|05.001|m2|Flat roof: XPS insulation, two-layer membrane and protection|60.79|11122026|0|
+~D|05.001|MO.IMP\1\0.45\MO.PEO\1\0.2\MT.AIS\1\1.05\MT.IMP\1\1.1\|
+~C|MO.IMP|h|Roofer|24|11122026|1|
+~C|MT.AIS|m2|10 cm XPS insulation|14.5|11122026|3|
+~C|MT.IMP|m2|Two-layer bitumen membrane with protection|28|11122026|3|
+~C|05.002|m2|Terrace: membrane under sandstone flags on sand|107.9|11122026|0|
+~D|05.002|MO.IMP\1\0.4\MO.CAN\1\0.6\MT.IMP\1\1.1\MT.LAJ\1\1.05\|
+~C|MT.LAJ|m2|4 cm sandstone flag|48|11122026|3|
+~C|05.003|ud|Stainless steel spout|119|11122026|0|
+~D|05.003|MO.IMP\1\1\MT.GAR\1\1\|
+~C|MT.GAR|ud|Stainless steel spout|95|11122026|3|
+~C|06.001|m2|Floor-to-ceiling steel-framed glazing with low-e laminated glass|436.6|11122026|0|
+~D|06.001|MO.CER\1\1.6\MT.VID\1\1\|
+~C|MT.VID|m2|Steel-framed low-e laminated glazing|395|11122026|3|
+~C|06.002|ud|Steel and glass door to the terraces|1554|11122026|0|
+~D|06.002|MO.CER\1\4\MT.PTA\1\1\|
+~C|MT.PTA|ud|Steel and glass door|1450|11122026|3|
+~C|07.001|ud|48-module main distribution board|1454|11122026|0|
+~D|07.001|MO.ELE\1\8\MT.CGMP\1\1\|
+~C|MO.ELE|h|Electrician|25.5|11122026|1|
+~C|MT.CGMP|ud|48-module main board with its protection|1250|11122026|3|
+~C|07.002|ud|Lighting point with 9 W LED downlight, cable and conduit|74.95|11122026|0|
+~D|07.002|MO.ELE\1\0.9\MT.CAB\1\1\MT.DOWN\1\1\|
+~C|MT.CAB|ud|Cable, conduit and box per point|24|11122026|3|
+~C|MT.DOWN|ud|9 W LED downlight|28|11122026|3|
+~C|07.003|ud|IP65 outdoor sealed light on the terraces|135.5|11122026|0|
+~D|07.003|MO.ELE\1\1\MT.CAB\1\1\MT.EXT\1\1\|
+~C|MT.EXT|ud|IP65 outdoor sealed light|86|11122026|3|
+~C|07.004|ud|16 A receptacle with cable, conduit and box|50.25|11122026|0|
+~D|07.004|MO.ELE\1\0.7\MT.CAB\1\1\MT.TOM\1\1\|
+~C|MT.TOM|ud|16 A receptacle with plate|8.4|11122026|3|
+~C|07.005|ud|Switch with cable, conduit and box|49.1|11122026|0|
+~D|07.005|MO.ELE\1\0.6\MT.CAB\1\1\MT.INT\1\1\|
+~C|MT.INT|ud|Switch with plate|9.8|11122026|3|
+~C|07.006|ud|230 V optical smoke alarm|46.75|11122026|0|
+~D|07.006|MO.ELE\1\0.5\MT.DET\1\1\|
+~C|MT.DET|ud|230 V optical smoke alarm|34|11122026|3|
+~C|08.001|ud|Spring intake with 5 m³ tank, filters and supply line|5128.8|11122026|0|
+~D|08.001|MO.FON\1\24\MO.PEO\1\16\MT.CAP\1\1\|
+~C|MO.FON|h|Plumber|25.5|11122026|1|
+~C|MT.CAP|ud|Spring intake with 5 m³ tank and filters|4200|11122026|3|
+~C|08.002|m|Insulated PEX pipe for cold and hot water|14.57|11122026|0|
+~D|08.002|MO.FON\1\0.25\MT.PEX\1\1.05\|
+~C|MT.PEX|m|Insulated 20 to 32 mm PEX pipe|7.8|11122026|3|
+~C|08.003|ud|Porcelain WC with cistern, installed|348.75|11122026|0|
+~D|08.003|MO.FON\1\2.5\MT.WC\1\1\|
+~C|MT.WC|ud|Porcelain WC with cistern|285|11122026|3|
+~C|08.004|ud|Washbasin with taps, installed|296|11122026|0|
+~D|08.004|MO.FON\1\2\MT.LAV\1\1\|
+~C|MT.LAV|ud|Washbasin with taps|245|11122026|3|
+~C|08.005|ud|Shower tray with thermostatic mixer|496.5|11122026|0|
+~D|08.005|MO.FON\1\3\MT.DUC\1\1\|
+~C|MT.DUC|ud|Shower tray and thermostatic mixer|420|11122026|3|
+~C|08.006|ud|Cast-iron bathtub with taps|1082|11122026|0|
+~D|08.006|MO.FON\1\4\MT.BAN\1\1\|
+~C|MT.BAN|ud|Cast-iron bathtub with taps|980|11122026|3|
+~C|08.007|ud|Steel kitchen sink with tap|361|11122026|0|
+~D|08.007|MO.FON\1\2\MT.FRE\1\1\|
+~C|MT.FRE|ud|Steel kitchen sink with tap|310|11122026|3|
+~C|08.008|ud|300 l hot water cylinder, connected to the heat pump|1503|11122026|0|
+~D|08.008|MO.FON\1\6\MT.ACU\1\1\|
+~C|MT.ACU|ud|300 l hot water cylinder|1350|11122026|3|
+~C|09.001|m|110 to 160 mm PVC foul drainage, hung and buried|26.02|11122026|0|
+~D|09.001|MO.FON\1\0.35\MO.PEO\1\0.2\MT.PVC\1\1.05\|
+~C|MT.PVC|m|110 to 160 mm PVC drain pipe|12.5|11122026|3|
+~C|09.002|ud|60 × 60 inspection chamber|277.9|11122026|0|
+~D|09.002|MO.OF1\1\3\MO.PEO\1\3\MT.ARQ\1\1\|
+~C|MT.ARQ|ud|60 × 60 inspection chamber|145|11122026|3|
+~C|09.003|ud|Buried packaged extended-aeration plant for 6 people|4466|11122026|0|
+~D|09.003|MO.FON\1\16\EQ.RET\1\6\MT.DEP\1\1\|
+~C|MT.DEP|ud|Packaged extended-aeration plant, 6 people|3650|11122026|3|
+~C|10.001|m2|Underfloor heating with insulation panel, PE-Xa pipe and screed|47.45|11122026|0|
+~D|10.001|MO.CLI\1\0.35\MT.SR\1\1\|
+~C|MO.CLI|h|HVAC technician|27|11122026|1|
+~C|MT.SR|m2|Underfloor heating: panel, PE-Xa pipe and screed|38|11122026|3|
+~C|10.002|ud|Underfloor heating manifold with cabinet and heads|528|11122026|0|
+~D|10.002|MO.CLI\1\4\MT.COL\1\1\|
+~C|MT.COL|ud|Underfloor heating manifold with cabinet|420|11122026|3|
+~C|10.003|ud|14 kW air-to-water heat pump, installed on the east bank|9332|11122026|0|
+~D|10.003|MO.CLI\1\16\MT.BDC\1\1\|
+~C|MT.BDC|ud|14 kW air-to-water heat pump|8900|11122026|3|
+~C|10.004|ud|Heat-recovery ventilation with ducts|5248|11122026|0|
+~D|10.004|MO.CLI\1\24\MT.VMC\1\1\|
+~C|MT.VMC|ud|Heat-recovery ventilation unit with ducts|4600|11122026|3|
+~C|11.001|m2|4 cm sandstone flag flooring, indoors|74.87|11122026|0|
+~D|11.001|MO.CAN\1\0.65\MO.PEO\1\0.3\MT.LAJ\1\1.05\|
+~C|11.002|m2|Ochre silicate paint on exposed concrete (parapets and edges)|10.16|11122026|0|
+~D|11.002|MO.OF1\1\0.25\MT.PNT\1\0.35\|
+~C|MT.PNT|l|Ochre silicate paint for concrete|11.5|11122026|3|
+~C|12.001|ud|Health and safety: edge protection, nets over the stream and site facilities|9800|11122026|0|
+~D|12.001|MT.SYS\1\1\|
+~C|MT.SYS|ud|Health and safety: edge protection, nets over the stream and site facilities|9800|11122026|3|
+~C|12.002|ud|Waste management and stream protection with silt barriers|5400|11122026|0|
+~D|12.002|MT.RES\1\1\|
+~C|MT.RES|ud|Waste management and stream protection (silt barriers)|5400|11122026|3|
+~M|01#\01.001||1|\While the piers are founded\1\\\\|
+~M|01#\01.002||67.2152|\Footings (plan 02)\58.448\1.15\\\|
+~M|02#\02.001||58.448|\Pier and core footings (plan 02)\58.448\\\\|
+~M|02#\02.002||32|\Four per pier footing\32\\\\|
+~M|02#\02.003||27.52|\Piers M1 to M8 (plan 02)\27.52\\\\|
+~M|03#\03.001||42.36|\V1 40×120 beams (plan 12)\29.76\\\\\V2 40×100 beams (plan 12)\12.6\\\\|
+~M|03#\03.002||678.25|\Slabs of the three levels and the roofs (plan 12)\678.25\\\\|
+~M|03#\03.003||76|\First floor terraces (plan 03)\43\\\\\Upper terrace (plan 04)\20\\\\\Study terrace (plan 05)\13\\\\|
+~M|03#\03.004||1|\The hanging stair (plan 02)\1\\\\|
+~M|04#\04.001||372.72|\First floor (plan 03)\141.41\\\\\Second floor (plan 04)\162.28\\\\\Third floor (plan 05)\69.03\\\\|
+~M|04#\04.002||1|\The core chimney\1\\\\|
+~M|05#\05.001||246.43|\Roofs (plan 06)\246.43\\\\|
+~M|05#\05.002||189.5|\South and west terraces (plan 03)\118.5\\\\\Upper terrace (plan 04)\50\\\\\Study terrace (plan 05)\21\\\\|
+~M|05#\05.003||6|\Spouts (plan 19)\6\\\\|
+~M|06#\06.001||108.325|\First floor (plan 03)\29.36\\\\\Second floor (plan 04)\43.365\\\\\Third floor (plan 05)\35.6\\\\|
+~M|06#\06.002||6|\First floor (plan 03)\3\\\\\Second floor (plan 04)\1\\\\\Third floor (plan 05)\2\\\\|
+~M|07#\07.001||1|\Board (plan 18)\1\\\\|
+~M|07#\07.002||39|\Downlights (plan 18)\39\\\\|
+~M|07#\07.003||12|\Terraces (plan 18)\12\\\\|
+~M|07#\07.004||41|\Receptacles (plan 18)\41\\\\|
+~M|07#\07.005||11|\Switches (plan 18)\11\\\\|
+~M|07#\07.006||4|\Smoke alarms (plan 18)\4\\\\|
+~M|08#\08.001||1|\Spring (plan 19)\1\\\\|
+~M|08#\08.002||119.6827|\Cold water (plan 19)\72.1773\\\\\Hot water (plan 19)\47.5054\\\\|
+~M|08#\08.003||2|\Fixtures (plan 19)\2\\\\|
+~M|08#\08.004||3|\Fixtures (plan 19)\3\\\\|
+~M|08#\08.005||1|\Fixtures (plan 19)\1\\\\|
+~M|08#\08.006||1|\Fixtures (plan 19)\1\\\\|
+~M|08#\08.007||1|\Fixtures (plan 19)\1\\\\|
+~M|08#\08.008||1|\Fixtures (plan 19)\1\\\\|
+~M|09#\09.001||56.2558|\Foul drains (plan 19)\50.6777\\\\\Treated outfall (plan 19)\5.5781\\\\|
+~M|09#\09.002||3|\Chambers (plan 19)\3\\\\|
+~M|09#\09.003||1|\Treatment plant (plan 19)\1\\\\|
+~M|10#\10.001||269.66|\Rooms with underfloor heating (plan 20)\269.66\\\\|
+~M|10#\10.002||2|\Manifolds (plan 20)\2\\\\|
+~M|10#\10.003||1|\Heat pump (plan 20)\1\\\\|
+~M|10#\10.004||1|\Ventilation unit (plan 20)\1\\\\|
+~M|11#\11.001||395|\First floor (plan 03)\205\\\\\Second floor (plan 04)\127\\\\\Third floor (plan 05)\63\\\\|
+~M|11#\11.002||182.4|\First floor parapets, both faces (plan 03)\43\2.4\\\\Second floor parapets (plan 04)\20\2.4\\\\Third floor parapets (plan 05)\13\2.4\\\|
+~M|12#\12.001||1|\Whole works\1\\\\|
+~M|12#\12.002||1|\Whole works\1\\\\|

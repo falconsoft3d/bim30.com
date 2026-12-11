@@ -13,6 +13,7 @@ import tierras from "./examples/movimiento-tierras.json";
 import carretera from "./examples/carretera-10-km.json";
 import brazo from "./examples/brazo-robotico.json";
 import alumbrado from "./examples/alumbrado-arbolado-barrio.json";
+import cascada from "./examples/casa-cascada.json";
 import type { Lang } from "@/lib/content";
 
 type Alternates = Record<Lang, string>;
@@ -520,6 +521,46 @@ export const EXAMPLES: Example[] = [
         gisText:
           "Each point carries its data as key = value pairs; the app colours the sheets by one of them (texts, one colour per value; numbers, in five intervals) and draws the legend with how many of each. The sodium lamps are replaced by LED and the shared streets and the square get new columns; the power and the savings come from each lamp's data, with 4,100 burning hours a year.",
         headline: { value: "475", label: "lamps and trees on the map" },
+      },
+    },
+  },
+  {
+    slug: cascada.slug,
+    script: "casa_cascada.py",
+    data: { es: cascada.es as unknown as ExampleData, en: cascada.en as unknown as ExampleData },
+    featuredItem: "03.001",
+    text: {
+      es: {
+        summary: "Casa de tres niveles sobre una cascada, con terrazas en voladizo: veinte láminas con plantas, alzados, secciones, el terreno, la estructura calculada y las instalaciones, presupuesto, programación y memoria.",
+        intro:
+          "Una casa de 395 m² en tres niveles, anclada a la roca sobre una cascada de 4,50 m: un núcleo de piedra sube por la orilla y las losas de hormigón vuelan sobre el agua en terrazas. Todo se ha hecho con BIM30 por su API: veinte láminas A3 (emplazamiento con las curvas del terreno, plantas, cubiertas, alzados, secciones, perfiles del arroyo, la estructura con sus dos voladizos calculados y las instalaciones de electricidad, fontanería, saneamiento y climatización), el modelo 3D con el terreno y el agua, el presupuesto medido desde los planos, la programación y la memoria con el cálculo.",
+        source:
+          "La casa se inspira en la Casa de la Cascada de Frank Lloyd Wright (1936-1939), a partir de imágenes de sus planos y vistas, pero se ha redibujado para este ejemplo con planos propios y aproximados: la distribución, las medidas, la estructura, las instalaciones, el presupuesto y la programación son del ejemplo, no de la casa real. El cálculo es un predimensionado.",
+        facts: ["395 m² y 190 m² de terrazas", "Voladizo de 5,50 m", "20 láminas", "Cascada de 4,50 m", "Cálculo por la API"],
+        renderNote:
+          "La vista 3D sale del modelo de la obra: los muros de piedra, los vidrios, las losas y los antepechos, los machones en el cauce y el terreno de la app con el arroyo, la cascada y la poza. Con una clave de OpenAI o de Google Gemini, la app la convierte en una foto realista.",
+        what: "La casa",
+        budgetText:
+          "Las partidas se miden desde los planos: el hormigón de las vigas por el volumen de su capa en la planta de estructura, las losas por su área, los muros de piedra y los vidrios por su cara sin los huecos, los antepechos por la longitud de los bordes libres de las terrazas, los suelos por el área de los recintos, los aparatos y las luminarias por su nombre BIM y las tuberías por la longitud de sus capas.",
+        how: "Un guion en Python escribe las llamadas a la API de la app (322 en la primera pasada) y la app las hace una tras otra: dibuja las veinte láminas y el modelo 3D, pone los 613 puntos del terreno y traza las curvas y los perfiles, dibuja las vigas en capas con su sección, pone los apoyos y las cargas de cada combinación, calcula, dibuja los diagramas como láminas, crea el presupuesto midiendo desde los planos, programa la obra, la guarda, exporta todo y escribe la memoria con el cálculo y el armado.",
+        analysisText:
+          "Los dos voladizos se calculan con la pestaña Estructura de la app (método de la rigidez): la viga V1 de 40×120 apoya en dos machones y vuela 5,50 m sobre la cascada; la V2 de 40×100, bajo la terraza alta, vuela 5,00 m. Tres combinaciones (todo cargado, vuelco y servicio), puestas y calculadas por la API; el aprovechamiento es el del armado a flexión o cortante con HA-30 y B 500 S, que calcula el guion con los esfuerzos de la app.",
+      },
+      en: {
+        summary: "Three-level house over a waterfall with cantilevered terraces: twenty sheets with plans, elevations, sections, the ground, the analysed structure and the building services, budget, schedule and report.",
+        intro:
+          "A 395 m² house on three levels, anchored to the rock above a 4.50 m waterfall: a stone core rises from the bank and the concrete slabs fly over the water as terraces. Everything was made with BIM30 through its API: twenty A3 sheets (site plan with the ground contours, floor plans, roofs, elevations, sections, stream profiles, the structure with its two cantilevers analysed, and the electrical, plumbing, drainage and HVAC services), the 3D model with the ground and the water, the budget measured from the drawings, the schedule and the report with the analysis.",
+        source:
+          "The house is inspired by Frank Lloyd Wright's Fallingwater (1936-1939), from images of its plans and views, but it has been redrawn for this example with our own approximate drawings: the layout, dimensions, structure, services, budget and schedule belong to the example, not to the real house. The analysis is a preliminary design.",
+        facts: ["395 m² plus 190 m² of terraces", "5.50 m cantilever", "20 sheets", "4.50 m waterfall", "Analysed through the API"],
+        renderNote:
+          "The 3D view comes from the project's model: the stone walls, the glazing, the slabs and parapets, the piers in the stream bed and the app's terrain with the stream, the waterfall and the pool. With an OpenAI or Google Gemini key, the app turns it into a realistic photo.",
+        what: "The house",
+        budgetText:
+          "The items are measured from the drawings: the beams' concrete from the volume of their layer on the structure plan, the slabs by area, the stone walls and the glazing by their face less the openings, the parapets by the length of the terraces' free edges, the floors by room area, the fixtures and lights by their BIM name and the pipes by the length of their layers.",
+        how: "A Python script writes the calls to the app's API (322 in the first pass) and the app makes them one after another: it draws the twenty sheets and the 3D model, sets the 613 ground points and draws the contours and profiles, draws the beams on layers named after their section, sets the supports and loads of each combination, analyses them, draws the diagrams as sheets, builds the budget measuring from the plans, schedules the work, saves it, exports everything and writes the report with the analysis and the reinforcement.",
+        analysisText:
+          "The two cantilevers are analysed with the app's Structure tab (stiffness method): beam V1, 40×120, bears on two piers and cantilevers 5.50 m over the waterfall; V2, 40×100, under the upper terrace, cantilevers 5.00 m. Three combinations (fully loaded, overturning and serviceability), set and analysed through the API; utilisation is that of the bending or shear reinforcement with C30 and B500S, which the script works out from the app's forces.",
       },
     },
   },

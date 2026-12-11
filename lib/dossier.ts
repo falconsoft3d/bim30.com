@@ -111,7 +111,7 @@ export const DOSSIER: Record<Lang, DossierText> = {
     },
     examples: {
       eyebrow: "Obras de ejemplo",
-      title: "Nueve obras completas, para descargar",
+      title: "Diez obras completas, para descargar",
       text: "Cada una con sus planos, su vista 3D, su presupuesto medido desde los planos, su programación y sus documentos, en una carpeta que se abre con BIM30.",
       items: [
         { slug: "casa-mediterranea", name: "Casa de dos plantas", fact: "10 planos · 3 dormitorios" },
@@ -123,6 +123,7 @@ export const DOSSIER: Record<Lang, DossierText> = {
         { slug: "carretera-10-km", name: "Carretera de 10 km", fact: "Perfiles cada 20 m · diagrama de masas" },
         { slug: "brazo-robotico", name: "Brazo robótico", fact: "8 piezas en STL · impreso en 3D" },
         { slug: "alumbrado-arbolado-barrio", name: "Alumbrado y arbolado", fact: "475 puntos sobre el mapa · SIG" },
+        { slug: "casa-cascada", name: "Casa sobre la cascada", fact: "20 láminas · voladizos calculados" },
       ],
     },
     license: {
@@ -222,7 +223,7 @@ export const DOSSIER: Record<Lang, DossierText> = {
     },
     examples: {
       eyebrow: "Sample projects",
-      title: "Nine complete projects to download",
+      title: "Ten complete projects to download",
       text: "Each with its drawings, 3D view, budget measured from the drawings, schedule and documents, in one folder that opens in BIM30.",
       items: [
         { slug: "casa-mediterranea", name: "Two-storey house", fact: "10 drawings · 3 bedrooms" },
@@ -234,6 +235,7 @@ export const DOSSIER: Record<Lang, DossierText> = {
         { slug: "carretera-10-km", name: "10 km road", fact: "Sections every 20 m · mass haul" },
         { slug: "brazo-robotico", name: "Robot arm", fact: "8 parts as STL · 3D-printed" },
         { slug: "alumbrado-arbolado-barrio", name: "Street lighting and trees", fact: "475 points on the map · GIS" },
+        { slug: "casa-cascada", name: "House over the waterfall", fact: "20 sheets · cantilevers analysed" },
       ],
     },
     license: {
