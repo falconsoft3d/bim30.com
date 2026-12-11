@@ -1,0 +1,2127 @@
+{
+ "slug": "movimiento-tierras",
+ "es": {
+  "name": "Movimiento de tierras de una parcela de 5 ha",
+  "b30": "Movimiento de tierras 5 ha.b30",
+  "zip": {
+   "path": "movimiento-tierras-es.zip",
+   "size": 2249438
+  },
+  "dirs": {
+   "planos": "01-planos",
+   "render": "02-render",
+   "pres": "03-presupuesto",
+   "prog": "04-programacion",
+   "docs": "05-documentos",
+   "data": "datos"
+  },
+  "plans": [
+   {
+    "name": "01 Estado actual: topografía",
+    "png": "01-planos/png/01.png"
+   },
+   {
+    "name": "02 Proyecto: plataformas y taludes",
+    "png": "01-planos/png/02.png"
+   },
+   {
+    "name": "03 Desmonte y terraplén",
+    "png": "01-planos/png/03.png"
+   },
+   {
+    "name": "04 Perfiles longitudinales",
+    "png": "01-planos/png/04.png"
+   },
+   {
+    "name": "05 Perfiles transversales",
+    "png": "01-planos/png/05.png"
+   },
+   {
+    "name": "06 Balsa de laminación: perfiles",
+    "png": "01-planos/png/06.png"
+   },
+   {
+    "name": "07 Replanteo de las plataformas",
+    "png": "01-planos/png/07.png"
+   },
+   {
+    "name": "08 Circulación de tierras",
+    "png": "01-planos/png/08.png"
+   }
+  ],
+  "view3d": "02-render/Vista 3D del terreno acabado.png",
+  "rooms": null,
+  "areas": [
+   [
+    "Parcela",
+    50000.0
+   ],
+   [
+    "Plataforma A · nave logística",
+    13500
+   ],
+   [
+    "Plataforma B · patio de maniobras y aparcamiento",
+    9380
+   ],
+   [
+    "Balsa de laminación",
+    1600
+   ]
+  ],
+  "analysis": null,
+  "electrical": null,
+  "earthworks": {
+   "summary": {
+    "cut": 23617.224,
+    "fill": 21685.453,
+    "balance": -1931.771,
+    "haul": 2414.713,
+    "borrow": 0,
+    "area": 27640.417,
+    "cut_area": 12079.452,
+    "fill_area": 15560.964,
+    "triangles": 1000,
+    "cell": 0.645
+   },
+   "points": 546,
+   "swell": 1.25,
+   "cut_slope": 1.0,
+   "fill_slope": 1.5,
+   "topsoil": 0.3,
+   "pads": [
+    {
+     "name": "Plataforma A · nave logística",
+     "level": 105.2,
+     "area": 13500,
+     "cut": 17576.844,
+     "fill": 8786.847
+    },
+    {
+     "name": "Plataforma B · patio de maniobras y aparcamiento",
+     "level": 102.8,
+     "area": 9380,
+     "cut": 1545.611,
+     "fill": 12888.328
+    },
+    {
+     "name": "Balsa de laminación",
+     "level": 96.5,
+     "area": 1600,
+     "cut": 4476.673,
+     "fill": 0
+    }
+   ],
+   "sections": [
+    {
+     "name": "A-A'",
+     "layer": "Perfil A-A'",
+     "length": 250,
+     "cut_area": 175.531,
+     "fill_area": 151.324,
+     "z_min": 101.582,
+     "z_max": 109.892
+    },
+    {
+     "name": "B-B'",
+     "layer": "Perfil B-B'",
+     "length": 250,
+     "cut_area": 95.717,
+     "fill_area": 318.333,
+     "z_min": 96.5,
+     "z_max": 103.877
+    },
+    {
+     "name": "1-1'",
+     "layer": "Perfil 1-1'",
+     "length": 200,
+     "cut_area": 118.467,
+     "fill_area": 119.868,
+     "z_min": 96.5,
+     "z_max": 105.2
+    },
+    {
+     "name": "2-2'",
+     "layer": "Perfil 2-2'",
+     "length": 200,
+     "cut_area": 1.939,
+     "fill_area": 166.687,
+     "z_min": 99.758,
+     "z_max": 105.2
+    },
+    {
+     "name": "3-3'",
+     "layer": "Perfil 3-3'",
+     "length": 200,
+     "cut_area": 208.252,
+     "fill_area": 55.034,
+     "z_min": 100.969,
+     "z_max": 108.886
+    },
+    {
+     "name": "4-4'",
+     "layer": "Perfil 4-4'",
+     "length": 200,
+     "cut_area": 414.684,
+     "fill_area": 27.029,
+     "z_min": 101.576,
+     "z_max": 111.727
+    },
+    {
+     "name": "5-5'",
+     "layer": "Perfil 5-5'",
+     "length": 75,
+     "cut_area": 90.222,
+     "fill_area": 57.748,
+     "z_min": 96.5,
+     "z_max": 102.8
+    },
+    {
+     "name": "6-6'",
+     "layer": "Perfil 6-6'",
+     "length": 80,
+     "cut_area": 106.001,
+     "fill_area": 0,
+     "z_min": 96.5,
+     "z_max": 100.731
+    }
+   ],
+   "sheets": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "built": {
+   "ground": 50000.0
+  },
+  "budget": {
+   "currency": "EUR",
+   "cost": 189502.73,
+   "sale": 217966.47,
+   "items": 18,
+   "resources": 22,
+   "chapters": [
+    {
+     "code": "01",
+     "name": "Trabajos previos y replanteo",
+     "amount": 20149.76,
+     "items": 3
+    },
+    {
+     "code": "02",
+     "name": "Excavaciones",
+     "amount": 57533.24,
+     "items": 3
+    },
+    {
+     "code": "03",
+     "name": "Terraplenes",
+     "amount": 34680.28,
+     "items": 2
+    },
+    {
+     "code": "04",
+     "name": "Transporte y gestión de tierras",
+     "amount": 13739.72,
+     "items": 2
+    },
+    {
+     "code": "05",
+     "name": "Explanadas, taludes y drenaje",
+     "amount": 30941.73,
+     "items": 4
+    },
+    {
+     "code": "06",
+     "name": "Balsa de laminación",
+     "amount": 24708,
+     "items": 2
+    },
+    {
+     "code": "07",
+     "name": "Control de calidad y seguridad",
+     "amount": 7750,
+     "items": 2
+    }
+   ]
+  },
+  "schedule": {
+   "start": "2027-03-01",
+   "finish": "2027-04-14",
+   "days": 33,
+   "tasks": [
+    {
+     "code": "01",
+     "name": "Trabajos previos y replanteo",
+     "level": 0,
+     "start": "2027-03-01",
+     "finish": "2027-03-11",
+     "duration": 9,
+     "critical": true
+    },
+    {
+     "code": "01.001",
+     "name": "Replanteo topográfico de plataformas y taludes",
+     "level": 1,
+     "start": "2027-03-01",
+     "finish": "2027-03-03",
+     "duration": 3,
+     "critical": true
+    },
+    {
+     "code": "01.002",
+     "name": "Desbroce y limpieza del terreno, hasta 25 cm, con carga",
+     "level": 1,
+     "start": "2027-03-02",
+     "finish": "2027-03-05",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "01.003",
+     "name": "Retirada de la tierra vegetal (30 cm) y acopio para su reutilización",
+     "level": 1,
+     "start": "2027-03-04",
+     "finish": "2027-03-11",
+     "duration": 6,
+     "critical": true
+    },
+    {
+     "code": "02",
+     "name": "Excavaciones",
+     "level": 0,
+     "start": "2027-03-09",
+     "finish": "2027-03-26",
+     "duration": 14,
+     "critical": true
+    },
+    {
+     "code": "02.001",
+     "name": "Excavación en desmonte de la plataforma A, con bulldozer y excavadora",
+     "level": 1,
+     "start": "2027-03-09",
+     "finish": "2027-03-26",
+     "duration": 14,
+     "critical": true
+    },
+    {
+     "code": "02.002",
+     "name": "Excavación en desmonte de la plataforma B",
+     "level": 1,
+     "start": "2027-03-11",
+     "finish": "2027-03-12",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "02.003",
+     "name": "Excavación de la balsa de laminación con taludes 1:1, con excavadora",
+     "level": 1,
+     "start": "2027-03-16",
+     "finish": "2027-03-24",
+     "duration": 7,
+     "critical": false
+    },
+    {
+     "code": "03",
+     "name": "Terraplenes",
+     "level": 0,
+     "start": "2027-03-12",
+     "finish": "2027-03-29",
+     "duration": 12,
+     "critical": true
+    },
+    {
+     "code": "03.001",
+     "name": "Terraplén de la plataforma A con tierras de la obra, en tongadas de 30 cm compactadas al 98 % PM",
+     "level": 1,
+     "start": "2027-03-16",
+     "finish": "2027-03-25",
+     "duration": 8,
+     "critical": false
+    },
+    {
+     "code": "03.002",
+     "name": "Terraplén de la plataforma B con tierras de la obra, en tongadas de 30 cm compactadas al 98 % PM",
+     "level": 1,
+     "start": "2027-03-12",
+     "finish": "2027-03-29",
+     "duration": 12,
+     "critical": true
+    },
+    {
+     "code": "04",
+     "name": "Transporte y gestión de tierras",
+     "level": 0,
+     "start": "2027-03-17",
+     "finish": "2027-03-18",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "04.001",
+     "name": "Carga y transporte a vertedero autorizado de las tierras sobrantes, hasta 10 km",
+     "level": 1,
+     "start": "2027-03-17",
+     "finish": "2027-03-18",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "04.002",
+     "name": "Canon de vertido de tierras limpias",
+     "level": 1,
+     "start": "2027-03-18",
+     "finish": "2027-03-18",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "05",
+     "name": "Explanadas, taludes y drenaje",
+     "level": 0,
+     "start": "2027-03-30",
+     "finish": "2027-04-14",
+     "duration": 12,
+     "critical": true
+    },
+    {
+     "code": "05.001",
+     "name": "Refino y compactación de la explanada de las plataformas al 98 % PM",
+     "level": 1,
+     "start": "2027-03-30",
+     "finish": "2027-04-02",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "05.002",
+     "name": "Refino y perfilado de taludes de desmonte y terraplén",
+     "level": 1,
+     "start": "2027-04-01",
+     "finish": "2027-04-02",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "05.003",
+     "name": "Hidrosiembra de taludes con extendido previo de tierra vegetal",
+     "level": 1,
+     "start": "2027-04-05",
+     "finish": "2027-04-05",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "05.004",
+     "name": "Cuneta triangular de hormigón HM-20 en pie de talud, 1,0 m de ancho",
+     "level": 1,
+     "start": "2027-04-05",
+     "finish": "2027-04-14",
+     "duration": 8,
+     "critical": true
+    },
+    {
+     "code": "06",
+     "name": "Balsa de laminación",
+     "level": 0,
+     "start": "2027-03-25",
+     "finish": "2027-03-31",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "06.001",
+     "name": "Geotextil de protección 300 g/m² en fondo y taludes de la balsa",
+     "level": 1,
+     "start": "2027-03-25",
+     "finish": "2027-03-29",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "06.002",
+     "name": "Impermeabilización de la balsa con lámina de PEAD 1,5 mm soldada",
+     "level": 1,
+     "start": "2027-03-26",
+     "finish": "2027-03-31",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "07",
+     "name": "Control de calidad y seguridad",
+     "level": 0,
+     "start": "2027-03-01",
+     "finish": "2027-04-14",
+     "duration": 33,
+     "critical": true
+    },
+    {
+     "code": "07.001",
+     "name": "Control de compactación: Proctor modificado y densidades in situ por lote de 5.000 m²",
+     "level": 1,
+     "start": "2027-04-02",
+     "finish": "2027-04-02",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "07.002",
+     "name": "Seguridad y salud durante el movimiento de tierras",
+     "level": 1,
+     "start": "2027-03-01",
+     "finish": "2027-04-14",
+     "duration": 33,
+     "critical": true
+    }
+   ]
+  },
+  "links": [
+   {
+    "code": "01.001",
+    "name": "Replanteo topográfico de plataformas y taludes",
+    "unit": "m2",
+    "price": 0.07,
+    "chapter": "Trabajos previos y replanteo",
+    "quantity": 24480,
+    "amount": 1713.6,
+    "lines": [
+     {
+      "comment": "Superficie de las plataformas (plano 02)",
+      "partial": 13500,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "area",
+      "objects": 1
+     },
+     {
+      "comment": "Superficie de las plataformas (plano 02)",
+      "partial": 9380,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "area",
+      "objects": 1
+     },
+     {
+      "comment": "Superficie de las plataformas (plano 02)",
+      "partial": 1600,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Proyecto: plataformas y taludes",
+      "png": "cad/01.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "01.002",
+    "name": "Desbroce y limpieza del terreno, hasta 25 cm, con carga",
+    "unit": "m2",
+    "price": 0.28,
+    "chapter": "Trabajos previos y replanteo",
+    "quantity": 27640.4167,
+    "amount": 7739.32,
+    "lines": [
+     {
+      "comment": "Superficie afectada por el movimiento de tierras (plano 02)",
+      "partial": 27640.4167,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "earth-area",
+      "objects": 0
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Proyecto: plataformas y taludes",
+      "png": "cad/01.002-02.png"
+     }
+    ]
+   },
+   {
+    "code": "01.003",
+    "name": "Retirada de la tierra vegetal (30 cm) y acopio para su reutilización",
+    "unit": "m3",
+    "price": 1.29,
+    "chapter": "Trabajos previos y replanteo",
+    "quantity": 8292.12501,
+    "amount": 10696.84,
+    "lines": [
+     {
+      "comment": "Superficie afectada × 0,30 m",
+      "partial": 8292.12501,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "earth-area",
+      "objects": 0
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Proyecto: plataformas y taludes",
+      "png": "cad/01.003-02.png"
+     }
+    ]
+   },
+   {
+    "code": "02.001",
+    "name": "Excavación en desmonte de la plataforma A, con bulldozer y excavadora",
+    "unit": "m3",
+    "price": 2.4,
+    "chapter": "Excavaciones",
+    "quantity": 17576.8437,
+    "amount": 42184.42,
+    "lines": [
+     {
+      "comment": "Desmonte de la plataforma A y sus taludes (plano 03)",
+      "partial": 17576.8437,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "cut",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Proyecto: plataformas y taludes",
+      "png": "cad/02.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "02.002",
+    "name": "Excavación en desmonte de la plataforma B",
+    "unit": "m3",
+    "price": 2.4,
+    "chapter": "Excavaciones",
+    "quantity": 1545.6108,
+    "amount": 3709.47,
+    "lines": [
+     {
+      "comment": "Desmonte de la plataforma B y sus taludes (plano 03)",
+      "partial": 1545.6108,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "cut",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Proyecto: plataformas y taludes",
+      "png": "cad/02.002-02.png"
+     }
+    ]
+   },
+   {
+    "code": "02.003",
+    "name": "Excavación de la balsa de laminación con taludes 1:1, con excavadora",
+    "unit": "m3",
+    "price": 2.6,
+    "chapter": "Excavaciones",
+    "quantity": 4476.6732,
+    "amount": 11639.35,
+    "lines": [
+     {
+      "comment": "Desmonte de la balsa (planos 03 y 06)",
+      "partial": 4476.6732,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "cut",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Proyecto: plataformas y taludes",
+      "png": "cad/02.003-02.png"
+     }
+    ]
+   },
+   {
+    "code": "03.001",
+    "name": "Terraplén de la plataforma A con tierras de la obra, en tongadas de 30 cm compactadas al 98 % PM",
+    "unit": "m3",
+    "price": 1.6,
+    "chapter": "Terraplenes",
+    "quantity": 8786.8467,
+    "amount": 14058.95,
+    "lines": [
+     {
+      "comment": "Terraplén de la plataforma A y sus taludes (plano 03)",
+      "partial": 8786.8467,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "fill",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Proyecto: plataformas y taludes",
+      "png": "cad/03.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "03.002",
+    "name": "Terraplén de la plataforma B con tierras de la obra, en tongadas de 30 cm compactadas al 98 % PM",
+    "unit": "m3",
+    "price": 1.6,
+    "chapter": "Terraplenes",
+    "quantity": 12888.3283,
+    "amount": 20621.33,
+    "lines": [
+     {
+      "comment": "Terraplén de la plataforma B y sus taludes (plano 03)",
+      "partial": 12888.3283,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "fill",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Proyecto: plataformas y taludes",
+      "png": "cad/03.002-02.png"
+     }
+    ]
+   },
+   {
+    "code": "04.001",
+    "name": "Carga y transporte a vertedero autorizado de las tierras sobrantes, hasta 10 km",
+    "unit": "m3",
+    "price": 3.29,
+    "chapter": "Transporte y gestión de tierras",
+    "quantity": 2414.7135,
+    "amount": 7944.41,
+    "lines": [
+     {
+      "comment": "Desmonte − terraplén, esponjado × 1,25 (plano 03)",
+      "partial": 2414.7135,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "haul",
+      "objects": 0
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Proyecto: plataformas y taludes",
+      "png": "cad/04.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "04.002",
+    "name": "Canon de vertido de tierras limpias",
+    "unit": "m3",
+    "price": 2.4,
+    "chapter": "Transporte y gestión de tierras",
+    "quantity": 2414.7135,
+    "amount": 5795.31,
+    "lines": [
+     {
+      "comment": "El mismo volumen esponjado",
+      "partial": 2414.7135,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "haul",
+      "objects": 0
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Proyecto: plataformas y taludes",
+      "png": "cad/04.002-02.png"
+     }
+    ]
+   },
+   {
+    "code": "05.001",
+    "name": "Refino y compactación de la explanada de las plataformas al 98 % PM",
+    "unit": "m2",
+    "price": 0.5,
+    "chapter": "Explanadas, taludes y drenaje",
+    "quantity": 22880,
+    "amount": 11440,
+    "lines": [
+     {
+      "comment": "Plataforma A (plano 02)",
+      "partial": 13500,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "area",
+      "objects": 1
+     },
+     {
+      "comment": "Plataforma B (plano 02)",
+      "partial": 9380,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Proyecto: plataformas y taludes",
+      "png": "cad/05.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "05.002",
+    "name": "Refino y perfilado de taludes de desmonte y terraplén",
+    "unit": "m2",
+    "price": 0.72,
+    "chapter": "Explanadas, taludes y drenaje",
+    "quantity": 3160.4167000000016,
+    "amount": 2275.5,
+    "lines": [
+     {
+      "comment": "Superficie afectada (plano 02)",
+      "partial": 27640.4167,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "earth-area",
+      "objects": 0
+     },
+     {
+      "comment": "Menos las plataformas",
+      "partial": -13500,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "area",
+      "objects": 1
+     },
+     {
+      "comment": "Menos las plataformas",
+      "partial": -9380,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "area",
+      "objects": 1
+     },
+     {
+      "comment": "Menos el fondo de la balsa",
+      "partial": -1600,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Proyecto: plataformas y taludes",
+      "png": "cad/05.002-02.png"
+     }
+    ]
+   },
+   {
+    "code": "05.003",
+    "name": "Hidrosiembra de taludes con extendido previo de tierra vegetal",
+    "unit": "m2",
+    "price": 0.84,
+    "chapter": "Explanadas, taludes y drenaje",
+    "quantity": 3160.4167000000016,
+    "amount": 2654.75,
+    "lines": [
+     {
+      "comment": "Los mismos taludes (plano 02)",
+      "partial": 27640.4167,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "earth-area",
+      "objects": 0
+     },
+     {
+      "comment": "Menos las plataformas",
+      "partial": -13500,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "area",
+      "objects": 1
+     },
+     {
+      "comment": "Menos las plataformas",
+      "partial": -9380,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "area",
+      "objects": 1
+     },
+     {
+      "comment": "Menos el fondo de la balsa",
+      "partial": -1600,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Proyecto: plataformas y taludes",
+      "png": "cad/05.003-02.png"
+     }
+    ]
+   },
+   {
+    "code": "05.004",
+    "name": "Cuneta triangular de hormigón HM-20 en pie de talud, 1,0 m de ancho",
+    "unit": "m",
+    "price": 15.77,
+    "chapter": "Explanadas, taludes y drenaje",
+    "quantity": 924,
+    "amount": 14571.48,
+    "lines": [
+     {
+      "comment": "Perímetro de la plataforma A (plano 02)",
+      "partial": 510,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "length",
+      "objects": 1
+     },
+     {
+      "comment": "Perímetro de la plataforma B",
+      "partial": 414,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "length",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Proyecto: plataformas y taludes",
+      "png": "cad/05.004-02.png"
+     }
+    ]
+   },
+   {
+    "code": "06.001",
+    "name": "Geotextil de protección 300 g/m² en fondo y taludes de la balsa",
+    "unit": "m2",
+    "price": 2.13,
+    "chapter": "Balsa de laminación",
+    "quantity": 2320,
+    "amount": 4941.6,
+    "lines": [
+     {
+      "comment": "Fondo de la balsa y taludes (× 1,45)",
+      "partial": 2320,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Proyecto: plataformas y taludes",
+      "png": "cad/06.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "06.002",
+    "name": "Impermeabilización de la balsa con lámina de PEAD 1,5 mm soldada",
+    "unit": "m2",
+    "price": 8.52,
+    "chapter": "Balsa de laminación",
+    "quantity": 2320,
+    "amount": 19766.4,
+    "lines": [
+     {
+      "comment": "Fondo de la balsa y taludes (× 1,45)",
+      "partial": 2320,
+      "plan": "02 Proyecto: plataformas y taludes",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Proyecto: plataformas y taludes",
+      "png": "cad/06.002-02.png"
+     }
+    ]
+   }
+  ],
+  "files": [
+   {
+    "path": "01-planos/Planos.pdf",
+    "size": 1615042
+   },
+   {
+    "path": "01-planos/dxf/01 Estado actual: topografía.dxf",
+    "size": 1968
+   },
+   {
+    "path": "01-planos/dxf/02 Proyecto: plataformas y taludes.dxf",
+    "size": 3967
+   },
+   {
+    "path": "01-planos/dxf/03 Desmonte y terraplén.dxf",
+    "size": 3036
+   },
+   {
+    "path": "01-planos/dxf/04 Perfiles longitudinales.dxf",
+    "size": 143757
+   },
+   {
+    "path": "01-planos/dxf/05 Perfiles transversales.dxf",
+    "size": 237874
+   },
+   {
+    "path": "01-planos/dxf/06 Balsa de laminación: perfiles.dxf",
+    "size": 81138
+   },
+   {
+    "path": "01-planos/dxf/07 Replanteo de las plataformas.dxf",
+    "size": 6037
+   },
+   {
+    "path": "01-planos/dxf/08 Circulación de tierras.dxf",
+    "size": 4768
+   },
+   {
+    "path": "01-planos/png/01.png",
+    "size": 430204
+   },
+   {
+    "path": "01-planos/png/02.png",
+    "size": 379035
+   },
+   {
+    "path": "01-planos/png/03.png",
+    "size": 289451
+   },
+   {
+    "path": "01-planos/png/04.png",
+    "size": 101714
+   },
+   {
+    "path": "01-planos/png/05.png",
+    "size": 128853
+   },
+   {
+    "path": "01-planos/png/06.png",
+    "size": 110516
+   },
+   {
+    "path": "01-planos/png/07.png",
+    "size": 95064
+   },
+   {
+    "path": "01-planos/png/08.png",
+    "size": 171351
+   },
+   {
+    "path": "02-render/Vista 3D del terreno acabado.png",
+    "size": 55422
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (BIM30 Excel).xlsx",
+    "size": 56694
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (análisis de precios).pdf",
+    "size": 51478
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (informe).xlsx",
+    "size": 16291
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.bc3",
+    "size": 7170
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.docx",
+    "size": 23567
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.pdf",
+    "size": 11217
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.pptx",
+    "size": 44057
+   },
+   {
+    "path": "04-programacion/Programación.xlsx",
+    "size": 18234
+   },
+   {
+    "path": "04-programacion/Programación.xml",
+    "size": 20973
+   },
+   {
+    "path": "05-documentos/Memoria del movimiento de tierras.docx",
+    "size": 62800
+   },
+   {
+    "path": "05-documentos/Puntos del terreno.xlsx",
+    "size": 110975
+   },
+   {
+    "path": "05-documentos/Volúmenes y perfiles.xlsx",
+    "size": 8862
+   },
+   {
+    "path": "Movimiento de tierras 5 ha.b30",
+    "size": 466944
+   }
+  ]
+ },
+ "en": {
+  "name": "Earthworks for a 5 ha site",
+  "b30": "Earthworks 5 ha.b30",
+  "zip": {
+   "path": "movimiento-tierras-en.zip",
+   "size": 2198827
+  },
+  "dirs": {
+   "planos": "01-plans",
+   "render": "02-render",
+   "pres": "03-budget",
+   "prog": "04-schedule",
+   "docs": "05-documents",
+   "data": "data"
+  },
+  "plans": [
+   {
+    "name": "01 Existing ground: survey",
+    "png": "01-plans/png/01.png"
+   },
+   {
+    "name": "02 Design: pads and slopes",
+    "png": "01-plans/png/02.png"
+   },
+   {
+    "name": "03 Cut and fill",
+    "png": "01-plans/png/03.png"
+   },
+   {
+    "name": "04 Long sections",
+    "png": "01-plans/png/04.png"
+   },
+   {
+    "name": "05 Cross sections",
+    "png": "01-plans/png/05.png"
+   },
+   {
+    "name": "06 Detention pond: sections",
+    "png": "01-plans/png/06.png"
+   },
+   {
+    "name": "07 Pad setting out",
+    "png": "01-plans/png/07.png"
+   },
+   {
+    "name": "08 Earth haulage",
+    "png": "01-plans/png/08.png"
+   }
+  ],
+  "view3d": "02-render/3D view of the finished ground.png",
+  "rooms": null,
+  "areas": [
+   [
+    "Site",
+    50000.0
+   ],
+   [
+    "Pad A · logistics warehouse",
+    13500
+   ],
+   [
+    "Pad B · yard and parking",
+    9380
+   ],
+   [
+    "Stormwater detention pond",
+    1600
+   ]
+  ],
+  "analysis": null,
+  "electrical": null,
+  "earthworks": {
+   "summary": {
+    "cut": 23617.224,
+    "fill": 21685.453,
+    "balance": -1931.771,
+    "haul": 2414.713,
+    "borrow": 0,
+    "area": 27640.417,
+    "cut_area": 12079.452,
+    "fill_area": 15560.964,
+    "triangles": 1000,
+    "cell": 0.645
+   },
+   "points": 546,
+   "swell": 1.25,
+   "cut_slope": 1.0,
+   "fill_slope": 1.5,
+   "topsoil": 0.3,
+   "pads": [
+    {
+     "name": "Pad A · logistics warehouse",
+     "level": 105.2,
+     "area": 13500,
+     "cut": 17576.844,
+     "fill": 8786.847
+    },
+    {
+     "name": "Pad B · yard and parking",
+     "level": 102.8,
+     "area": 9380,
+     "cut": 1545.611,
+     "fill": 12888.328
+    },
+    {
+     "name": "Stormwater detention pond",
+     "level": 96.5,
+     "area": 1600,
+     "cut": 4476.673,
+     "fill": 0
+    }
+   ],
+   "sections": [
+    {
+     "name": "A-A'",
+     "layer": "Section A-A'",
+     "length": 250,
+     "cut_area": 175.531,
+     "fill_area": 151.324,
+     "z_min": 101.582,
+     "z_max": 109.892
+    },
+    {
+     "name": "B-B'",
+     "layer": "Section B-B'",
+     "length": 250,
+     "cut_area": 95.717,
+     "fill_area": 318.333,
+     "z_min": 96.5,
+     "z_max": 103.877
+    },
+    {
+     "name": "1-1'",
+     "layer": "Section 1-1'",
+     "length": 200,
+     "cut_area": 118.467,
+     "fill_area": 119.868,
+     "z_min": 96.5,
+     "z_max": 105.2
+    },
+    {
+     "name": "2-2'",
+     "layer": "Section 2-2'",
+     "length": 200,
+     "cut_area": 1.939,
+     "fill_area": 166.687,
+     "z_min": 99.758,
+     "z_max": 105.2
+    },
+    {
+     "name": "3-3'",
+     "layer": "Section 3-3'",
+     "length": 200,
+     "cut_area": 208.252,
+     "fill_area": 55.034,
+     "z_min": 100.969,
+     "z_max": 108.886
+    },
+    {
+     "name": "4-4'",
+     "layer": "Section 4-4'",
+     "length": 200,
+     "cut_area": 414.684,
+     "fill_area": 27.029,
+     "z_min": 101.576,
+     "z_max": 111.727
+    },
+    {
+     "name": "5-5'",
+     "layer": "Section 5-5'",
+     "length": 75,
+     "cut_area": 90.222,
+     "fill_area": 57.748,
+     "z_min": 96.5,
+     "z_max": 102.8
+    },
+    {
+     "name": "6-6'",
+     "layer": "Section 6-6'",
+     "length": 80,
+     "cut_area": 106.001,
+     "fill_area": 0,
+     "z_min": 96.5,
+     "z_max": 100.731
+    }
+   ],
+   "sheets": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "built": {
+   "ground": 50000.0
+  },
+  "budget": {
+   "currency": "EUR",
+   "cost": 189502.73,
+   "sale": 217966.47,
+   "items": 18,
+   "resources": 22,
+   "chapters": [
+    {
+     "code": "01",
+     "name": "Site preparation and setting out",
+     "amount": 20149.76,
+     "items": 3
+    },
+    {
+     "code": "02",
+     "name": "Excavation",
+     "amount": 57533.24,
+     "items": 3
+    },
+    {
+     "code": "03",
+     "name": "Embankments",
+     "amount": 34680.28,
+     "items": 2
+    },
+    {
+     "code": "04",
+     "name": "Haulage and soil management",
+     "amount": 13739.72,
+     "items": 2
+    },
+    {
+     "code": "05",
+     "name": "Formation, slopes and drainage",
+     "amount": 30941.73,
+     "items": 4
+    },
+    {
+     "code": "06",
+     "name": "Detention pond",
+     "amount": 24708,
+     "items": 2
+    },
+    {
+     "code": "07",
+     "name": "Quality control and safety",
+     "amount": 7750,
+     "items": 2
+    }
+   ]
+  },
+  "schedule": {
+   "start": "2027-03-01",
+   "finish": "2027-04-14",
+   "days": 33,
+   "tasks": [
+    {
+     "code": "01",
+     "name": "Site preparation and setting out",
+     "level": 0,
+     "start": "2027-03-01",
+     "finish": "2027-03-11",
+     "duration": 9,
+     "critical": true
+    },
+    {
+     "code": "01.001",
+     "name": "Survey setting out of pads and slopes",
+     "level": 1,
+     "start": "2027-03-01",
+     "finish": "2027-03-03",
+     "duration": 3,
+     "critical": true
+    },
+    {
+     "code": "01.002",
+     "name": "Site clearing and grubbing up to 25 cm, with loading",
+     "level": 1,
+     "start": "2027-03-02",
+     "finish": "2027-03-05",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "01.003",
+     "name": "Topsoil stripping (30 cm) and stockpiling for reuse",
+     "level": 1,
+     "start": "2027-03-04",
+     "finish": "2027-03-11",
+     "duration": 6,
+     "critical": true
+    },
+    {
+     "code": "02",
+     "name": "Excavation",
+     "level": 0,
+     "start": "2027-03-09",
+     "finish": "2027-03-26",
+     "duration": 14,
+     "critical": true
+    },
+    {
+     "code": "02.001",
+     "name": "Bulk excavation of pad A, with dozer and excavator",
+     "level": 1,
+     "start": "2027-03-09",
+     "finish": "2027-03-26",
+     "duration": 14,
+     "critical": true
+    },
+    {
+     "code": "02.002",
+     "name": "Bulk excavation of pad B",
+     "level": 1,
+     "start": "2027-03-11",
+     "finish": "2027-03-12",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "02.003",
+     "name": "Excavation of the detention pond with 1:1 slopes, by excavator",
+     "level": 1,
+     "start": "2027-03-16",
+     "finish": "2027-03-24",
+     "duration": 7,
+     "critical": false
+    },
+    {
+     "code": "03",
+     "name": "Embankments",
+     "level": 0,
+     "start": "2027-03-12",
+     "finish": "2027-03-29",
+     "duration": 12,
+     "critical": true
+    },
+    {
+     "code": "03.001",
+     "name": "Pad A embankment with site-won soil, in 30 cm layers compacted to 98 % MP",
+     "level": 1,
+     "start": "2027-03-16",
+     "finish": "2027-03-25",
+     "duration": 8,
+     "critical": false
+    },
+    {
+     "code": "03.002",
+     "name": "Pad B embankment with site-won soil, in 30 cm layers compacted to 98 % MP",
+     "level": 1,
+     "start": "2027-03-12",
+     "finish": "2027-03-29",
+     "duration": 12,
+     "critical": true
+    },
+    {
+     "code": "04",
+     "name": "Haulage and soil management",
+     "level": 0,
+     "start": "2027-03-17",
+     "finish": "2027-03-18",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "04.001",
+     "name": "Loading and haulage of the surplus soil to a licensed tip, up to 10 km",
+     "level": 1,
+     "start": "2027-03-17",
+     "finish": "2027-03-18",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "04.002",
+     "name": "Clean soil tipping fee",
+     "level": 1,
+     "start": "2027-03-18",
+     "finish": "2027-03-18",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "05",
+     "name": "Formation, slopes and drainage",
+     "level": 0,
+     "start": "2027-03-30",
+     "finish": "2027-04-14",
+     "duration": 12,
+     "critical": true
+    },
+    {
+     "code": "05.001",
+     "name": "Trimming and compaction of the pad formation to 98 % MP",
+     "level": 1,
+     "start": "2027-03-30",
+     "finish": "2027-04-02",
+     "duration": 4,
+     "critical": true
+    },
+    {
+     "code": "05.002",
+     "name": "Trimming of cut and fill slopes",
+     "level": 1,
+     "start": "2027-04-01",
+     "finish": "2027-04-02",
+     "duration": 2,
+     "critical": false
+    },
+    {
+     "code": "05.003",
+     "name": "Slope hydroseeding over spread topsoil",
+     "level": 1,
+     "start": "2027-04-05",
+     "finish": "2027-04-05",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "05.004",
+     "name": "C20 concrete V-ditch at the slope toe, 1.0 m wide",
+     "level": 1,
+     "start": "2027-04-05",
+     "finish": "2027-04-14",
+     "duration": 8,
+     "critical": true
+    },
+    {
+     "code": "06",
+     "name": "Detention pond",
+     "level": 0,
+     "start": "2027-03-25",
+     "finish": "2027-03-31",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "06.001",
+     "name": "300 g/m² protection geotextile on the pond bottom and slopes",
+     "level": 1,
+     "start": "2027-03-25",
+     "finish": "2027-03-29",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "06.002",
+     "name": "Pond lining with welded 1.5 mm HDPE geomembrane",
+     "level": 1,
+     "start": "2027-03-26",
+     "finish": "2027-03-31",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "07",
+     "name": "Quality control and safety",
+     "level": 0,
+     "start": "2027-03-01",
+     "finish": "2027-04-14",
+     "duration": 33,
+     "critical": true
+    },
+    {
+     "code": "07.001",
+     "name": "Compaction control: modified Proctor and in-situ densities per 5,000 m² batch",
+     "level": 1,
+     "start": "2027-04-02",
+     "finish": "2027-04-02",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "07.002",
+     "name": "Health and safety during the earthworks",
+     "level": 1,
+     "start": "2027-03-01",
+     "finish": "2027-04-14",
+     "duration": 33,
+     "critical": true
+    }
+   ]
+  },
+  "links": [
+   {
+    "code": "01.001",
+    "name": "Survey setting out of pads and slopes",
+    "unit": "m2",
+    "price": 0.07,
+    "chapter": "Site preparation and setting out",
+    "quantity": 24480,
+    "amount": 1713.6,
+    "lines": [
+     {
+      "comment": "Pad areas (plan 02)",
+      "partial": 13500,
+      "plan": "02 Design: pads and slopes",
+      "measure": "area",
+      "objects": 1
+     },
+     {
+      "comment": "Pad areas (plan 02)",
+      "partial": 9380,
+      "plan": "02 Design: pads and slopes",
+      "measure": "area",
+      "objects": 1
+     },
+     {
+      "comment": "Pad areas (plan 02)",
+      "partial": 1600,
+      "plan": "02 Design: pads and slopes",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Design: pads and slopes",
+      "png": "cad/01.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "01.002",
+    "name": "Site clearing and grubbing up to 25 cm, with loading",
+    "unit": "m2",
+    "price": 0.28,
+    "chapter": "Site preparation and setting out",
+    "quantity": 27640.4167,
+    "amount": 7739.32,
+    "lines": [
+     {
+      "comment": "Area affected by the earthworks (plan 02)",
+      "partial": 27640.4167,
+      "plan": "02 Design: pads and slopes",
+      "measure": "earth-area",
+      "objects": 0
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Design: pads and slopes",
+      "png": "cad/01.002-02.png"
+     }
+    ]
+   },
+   {
+    "code": "01.003",
+    "name": "Topsoil stripping (30 cm) and stockpiling for reuse",
+    "unit": "m3",
+    "price": 1.29,
+    "chapter": "Site preparation and setting out",
+    "quantity": 8292.12501,
+    "amount": 10696.84,
+    "lines": [
+     {
+      "comment": "Affected area × 0.30 m",
+      "partial": 8292.12501,
+      "plan": "02 Design: pads and slopes",
+      "measure": "earth-area",
+      "objects": 0
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Design: pads and slopes",
+      "png": "cad/01.003-02.png"
+     }
+    ]
+   },
+   {
+    "code": "02.001",
+    "name": "Bulk excavation of pad A, with dozer and excavator",
+    "unit": "m3",
+    "price": 2.4,
+    "chapter": "Excavation",
+    "quantity": 17576.8437,
+    "amount": 42184.42,
+    "lines": [
+     {
+      "comment": "Cut of pad A and its slopes (plan 03)",
+      "partial": 17576.8437,
+      "plan": "02 Design: pads and slopes",
+      "measure": "cut",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Design: pads and slopes",
+      "png": "cad/02.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "02.002",
+    "name": "Bulk excavation of pad B",
+    "unit": "m3",
+    "price": 2.4,
+    "chapter": "Excavation",
+    "quantity": 1545.6108,
+    "amount": 3709.47,
+    "lines": [
+     {
+      "comment": "Cut of pad B and its slopes (plan 03)",
+      "partial": 1545.6108,
+      "plan": "02 Design: pads and slopes",
+      "measure": "cut",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Design: pads and slopes",
+      "png": "cad/02.002-02.png"
+     }
+    ]
+   },
+   {
+    "code": "02.003",
+    "name": "Excavation of the detention pond with 1:1 slopes, by excavator",
+    "unit": "m3",
+    "price": 2.6,
+    "chapter": "Excavation",
+    "quantity": 4476.6732,
+    "amount": 11639.35,
+    "lines": [
+     {
+      "comment": "Pond cut (plans 03 and 06)",
+      "partial": 4476.6732,
+      "plan": "02 Design: pads and slopes",
+      "measure": "cut",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Design: pads and slopes",
+      "png": "cad/02.003-02.png"
+     }
+    ]
+   },
+   {
+    "code": "03.001",
+    "name": "Pad A embankment with site-won soil, in 30 cm layers compacted to 98 % MP",
+    "unit": "m3",
+    "price": 1.6,
+    "chapter": "Embankments",
+    "quantity": 8786.8467,
+    "amount": 14058.95,
+    "lines": [
+     {
+      "comment": "Fill of pad A and its slopes (plan 03)",
+      "partial": 8786.8467,
+      "plan": "02 Design: pads and slopes",
+      "measure": "fill",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Design: pads and slopes",
+      "png": "cad/03.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "03.002",
+    "name": "Pad B embankment with site-won soil, in 30 cm layers compacted to 98 % MP",
+    "unit": "m3",
+    "price": 1.6,
+    "chapter": "Embankments",
+    "quantity": 12888.3283,
+    "amount": 20621.33,
+    "lines": [
+     {
+      "comment": "Fill of pad B and its slopes (plan 03)",
+      "partial": 12888.3283,
+      "plan": "02 Design: pads and slopes",
+      "measure": "fill",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Design: pads and slopes",
+      "png": "cad/03.002-02.png"
+     }
+    ]
+   },
+   {
+    "code": "04.001",
+    "name": "Loading and haulage of the surplus soil to a licensed tip, up to 10 km",
+    "unit": "m3",
+    "price": 3.29,
+    "chapter": "Haulage and soil management",
+    "quantity": 2414.7135,
+    "amount": 7944.41,
+    "lines": [
+     {
+      "comment": "Cut − fill, swollen × 1.25 (plan 03)",
+      "partial": 2414.7135,
+      "plan": "02 Design: pads and slopes",
+      "measure": "haul",
+      "objects": 0
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Design: pads and slopes",
+      "png": "cad/04.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "04.002",
+    "name": "Clean soil tipping fee",
+    "unit": "m3",
+    "price": 2.4,
+    "chapter": "Haulage and soil management",
+    "quantity": 2414.7135,
+    "amount": 5795.31,
+    "lines": [
+     {
+      "comment": "The same swollen volume",
+      "partial": 2414.7135,
+      "plan": "02 Design: pads and slopes",
+      "measure": "haul",
+      "objects": 0
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Design: pads and slopes",
+      "png": "cad/04.002-02.png"
+     }
+    ]
+   },
+   {
+    "code": "05.001",
+    "name": "Trimming and compaction of the pad formation to 98 % MP",
+    "unit": "m2",
+    "price": 0.5,
+    "chapter": "Formation, slopes and drainage",
+    "quantity": 22880,
+    "amount": 11440,
+    "lines": [
+     {
+      "comment": "Pad A (plan 02)",
+      "partial": 13500,
+      "plan": "02 Design: pads and slopes",
+      "measure": "area",
+      "objects": 1
+     },
+     {
+      "comment": "Pad B (plan 02)",
+      "partial": 9380,
+      "plan": "02 Design: pads and slopes",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Design: pads and slopes",
+      "png": "cad/05.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "05.002",
+    "name": "Trimming of cut and fill slopes",
+    "unit": "m2",
+    "price": 0.72,
+    "chapter": "Formation, slopes and drainage",
+    "quantity": 3160.4167000000016,
+    "amount": 2275.5,
+    "lines": [
+     {
+      "comment": "Affected area (plan 02)",
+      "partial": 27640.4167,
+      "plan": "02 Design: pads and slopes",
+      "measure": "earth-area",
+      "objects": 0
+     },
+     {
+      "comment": "Minus the pads",
+      "partial": -13500,
+      "plan": "02 Design: pads and slopes",
+      "measure": "area",
+      "objects": 1
+     },
+     {
+      "comment": "Minus the pads",
+      "partial": -9380,
+      "plan": "02 Design: pads and slopes",
+      "measure": "area",
+      "objects": 1
+     },
+     {
+      "comment": "Minus the pond bottom",
+      "partial": -1600,
+      "plan": "02 Design: pads and slopes",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Design: pads and slopes",
+      "png": "cad/05.002-02.png"
+     }
+    ]
+   },
+   {
+    "code": "05.003",
+    "name": "Slope hydroseeding over spread topsoil",
+    "unit": "m2",
+    "price": 0.84,
+    "chapter": "Formation, slopes and drainage",
+    "quantity": 3160.4167000000016,
+    "amount": 2654.75,
+    "lines": [
+     {
+      "comment": "The same slopes (plan 02)",
+      "partial": 27640.4167,
+      "plan": "02 Design: pads and slopes",
+      "measure": "earth-area",
+      "objects": 0
+     },
+     {
+      "comment": "Minus the pads",
+      "partial": -13500,
+      "plan": "02 Design: pads and slopes",
+      "measure": "area",
+      "objects": 1
+     },
+     {
+      "comment": "Minus the pads",
+      "partial": -9380,
+      "plan": "02 Design: pads and slopes",
+      "measure": "area",
+      "objects": 1
+     },
+     {
+      "comment": "Minus the pond bottom",
+      "partial": -1600,
+      "plan": "02 Design: pads and slopes",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Design: pads and slopes",
+      "png": "cad/05.003-02.png"
+     }
+    ]
+   },
+   {
+    "code": "05.004",
+    "name": "C20 concrete V-ditch at the slope toe, 1.0 m wide",
+    "unit": "m",
+    "price": 15.77,
+    "chapter": "Formation, slopes and drainage",
+    "quantity": 924,
+    "amount": 14571.48,
+    "lines": [
+     {
+      "comment": "Perimeter of pad A (plan 02)",
+      "partial": 510,
+      "plan": "02 Design: pads and slopes",
+      "measure": "length",
+      "objects": 1
+     },
+     {
+      "comment": "Perimeter of pad B",
+      "partial": 414,
+      "plan": "02 Design: pads and slopes",
+      "measure": "length",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Design: pads and slopes",
+      "png": "cad/05.004-02.png"
+     }
+    ]
+   },
+   {
+    "code": "06.001",
+    "name": "300 g/m² protection geotextile on the pond bottom and slopes",
+    "unit": "m2",
+    "price": 2.13,
+    "chapter": "Detention pond",
+    "quantity": 2320,
+    "amount": 4941.6,
+    "lines": [
+     {
+      "comment": "Pond bottom and slopes (× 1.45)",
+      "partial": 2320,
+      "plan": "02 Design: pads and slopes",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Design: pads and slopes",
+      "png": "cad/06.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "06.002",
+    "name": "Pond lining with welded 1.5 mm HDPE geomembrane",
+    "unit": "m2",
+    "price": 8.52,
+    "chapter": "Detention pond",
+    "quantity": 2320,
+    "amount": 19766.4,
+    "lines": [
+     {
+      "comment": "Pond bottom and slopes (× 1.45)",
+      "partial": 2320,
+      "plan": "02 Design: pads and slopes",
+      "measure": "area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "02 Design: pads and slopes",
+      "png": "cad/06.002-02.png"
+     }
+    ]
+   }
+  ],
+  "files": [
+   {
+    "path": "01-plans/Plans.pdf",
+    "size": 1614428
+   },
+   {
+    "path": "01-plans/dxf/01 Existing ground: survey.dxf",
+    "size": 2013
+   },
+   {
+    "path": "01-plans/dxf/02 Design: pads and slopes.dxf",
+    "size": 3873
+   },
+   {
+    "path": "01-plans/dxf/03 Cut and fill.dxf",
+    "size": 2948
+   },
+   {
+    "path": "01-plans/dxf/04 Long sections.dxf",
+    "size": 145937
+   },
+   {
+    "path": "01-plans/dxf/05 Cross sections.dxf",
+    "size": 241338
+   },
+   {
+    "path": "01-plans/dxf/06 Detention pond: sections.dxf",
+    "size": 82293
+   },
+   {
+    "path": "01-plans/dxf/07 Pad setting out.dxf",
+    "size": 6118
+   },
+   {
+    "path": "01-plans/dxf/08 Earth haulage.dxf",
+    "size": 4254
+   },
+   {
+    "path": "01-plans/png/01.png",
+    "size": 427036
+   },
+   {
+    "path": "01-plans/png/02.png",
+    "size": 372263
+   },
+   {
+    "path": "01-plans/png/03.png",
+    "size": 279874
+   },
+   {
+    "path": "01-plans/png/04.png",
+    "size": 97481
+   },
+   {
+    "path": "01-plans/png/05.png",
+    "size": 125854
+   },
+   {
+    "path": "01-plans/png/06.png",
+    "size": 106030
+   },
+   {
+    "path": "01-plans/png/07.png",
+    "size": 88893
+   },
+   {
+    "path": "01-plans/png/08.png",
+    "size": 159861
+   },
+   {
+    "path": "02-render/3D view of the finished ground.png",
+    "size": 55422
+   },
+   {
+    "path": "03-budget/Budget (BIM30 Excel).xlsx",
+    "size": 55521
+   },
+   {
+    "path": "03-budget/Budget (report).xlsx",
+    "size": 15961
+   },
+   {
+    "path": "03-budget/Budget (unit price analysis).pdf",
+    "size": 50191
+   },
+   {
+    "path": "03-budget/Budget.bc3",
+    "size": 6442
+   },
+   {
+    "path": "03-budget/Budget.docx",
+    "size": 23480
+   },
+   {
+    "path": "03-budget/Budget.pdf",
+    "size": 11002
+   },
+   {
+    "path": "03-budget/Budget.pptx",
+    "size": 43995
+   },
+   {
+    "path": "04-schedule/Schedule.xlsx",
+    "size": 17915
+   },
+   {
+    "path": "04-schedule/Schedule.xml",
+    "size": 20620
+   },
+   {
+    "path": "05-documents/Earthworks report.docx",
+    "size": 62413
+   },
+   {
+    "path": "05-documents/Survey points.xlsx",
+    "size": 110953
+   },
+   {
+    "path": "05-documents/Volumes and sections.xlsx",
+    "size": 8780
+   },
+   {
+    "path": "Earthworks 5 ha.b30",
+    "size": 471040
+   }
+  ]
+ }
+}

@@ -341,6 +341,71 @@ function AnalysisTables({ lang, a, u, compact = false }: { lang: Lang; a: NonNul
   );
 }
 
+function EarthTables({ lang, ea, u, compact = false }: { lang: Lang; ea: NonNullable<ExampleData["earthworks"]>; u: ExamplesUi; compact?: boolean }) {
+  const s = u.sections;
+  const th = "py-1.5 pr-3 text-left font-medium text-muted";
+  const td = "py-1.5 pr-3 tabular-nums";
+  const m3 = (v: number) => `${num(lang, v, 0)} m³`;
+  const m2 = (v: number, d = 0) => `${num(lang, v, d)} m²`;
+  return (
+    <div className={compact ? "grid gap-4 md:grid-cols-2" : "space-y-8"}>
+      <div className="overflow-x-auto">
+        <table className="w-full text-sm">
+          <thead className="border-b border-line">
+            <tr>
+              <th className={th}>{s.pad}</th>
+              <th className={th}>{s.level}</th>
+              <th className={th}>{s.padArea}</th>
+              <th className={th}>{s.cut}</th>
+              <th className={th}>{s.fill}</th>
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-line/60">
+            {ea.pads.map((p) => (
+              <tr key={p.name}>
+                <td className="py-1.5 pr-3">{p.name}</td>
+                <td className={td}>{num(lang, p.level, 2)}</td>
+                <td className={td}>{m2(p.area)}</td>
+                <td className={td}>{m3(p.cut)}</td>
+                <td className={td}>{m3(p.fill)}</td>
+              </tr>
+            ))}
+            <tr className="font-medium">
+              <td className="py-1.5 pr-3">{s.earthTotal}</td>
+              <td />
+              <td />
+              <td className={td}>{m3(ea.summary.cut)}</td>
+              <td className={td}>{m3(ea.summary.fill)}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div className="overflow-x-auto">
+        <table className="w-full text-sm">
+          <thead className="border-b border-line">
+            <tr>
+              <th className={th}>{s.section2}</th>
+              {!compact && <th className={th}>{s.length}</th>}
+              <th className={th}>{s.cutArea}</th>
+              <th className={th}>{s.fillArea}</th>
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-line/60">
+            {ea.sections.map((x) => (
+              <tr key={x.name}>
+                <td className="py-1.5 pr-3 font-mono text-xs">{x.name}</td>
+                {!compact && <td className={td}>{num(lang, x.length, 0)} m</td>}
+                <td className={td}>{m2(x.cut_area, 1)}</td>
+                <td className={td}>{m2(x.fill_area, 1)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  );
+}
+
 function ButtonLink({ href, children, primary = false, download = false }: { href: string; children: React.ReactNode; primary?: boolean; download?: boolean }) {
   return (
     <a
@@ -600,6 +665,33 @@ export function ExampleDetail({ lang, slug }: { lang: Lang; slug: string }) {
           </Section>
         )}
 
+        {d.earthworks && (
+          <Section id="movimiento-tierras" title={s.earthworks} text={x.earthworksText}>
+            <p className="-mt-3 mb-6 text-sm text-muted">
+              {s.earthLine
+                .replace("{n}", num(lang, d.earthworks.points, 0))
+                .replace("{t}", num(lang, d.earthworks.summary.triangles, 0))
+                .replace("{c}", num(lang, d.earthworks.cut_slope, d.earthworks.cut_slope % 1 ? 1 : 0))
+                .replace("{f}", num(lang, d.earthworks.fill_slope, d.earthworks.fill_slope % 1 ? 1 : 0))
+                .replace("{s}", num(lang, d.earthworks.swell, 2))
+                .replace("{b}", num(lang, d.earthworks.summary.cut - d.earthworks.summary.fill, 0))
+                .replace("{h}", num(lang, d.earthworks.summary.haul, 0))
+                .replace("{a}", num(lang, d.earthworks.summary.area, 0))}
+            </p>
+            <EarthTables lang={lang} ea={d.earthworks} u={u} />
+            <p className="mt-10 mb-3 text-xs font-medium tracking-wide text-muted uppercase">{s.earthSheets}</p>
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {d.earthworks.sheets.map((i) => d.plans[i]).filter(Boolean).map((p) => (
+                <a key={p.png} href={f(p.png)} className="overflow-hidden rounded-lg border border-line bg-white">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={f(p.png)} alt={p.name} width={1984} height={1403} loading="lazy" className="h-auto w-full" />
+                  <span className="block border-t border-line px-3 py-2 text-sm">{p.name}</span>
+                </a>
+              ))}
+            </div>
+          </Section>
+        )}
+
         <Section id="superficies" title={s.rooms}>
           <Rooms lang={lang} d={d} u={u} />
         </Section>
@@ -703,7 +795,7 @@ export function ExamplePresentation({ lang, slug }: { lang: Lang; slug: string }
   const f = (p: string) => exampleFile(slug, lang, p);
   const pairs = [0, 2, 4, 6, 8].map((i) => d.plans.slice(i, i + 2)).filter((pp) => pp.length > 0);
   const top = d.links.find((q) => q.code === e.featuredItem) ?? d.links[0] ?? null;
-  const total = 6 + pairs.length + (top ? 1 : 0) + (d.analysis ? 1 : 0) + (d.electrical ? 1 : 0);
+  const total = 6 + pairs.length + (top ? 1 : 0) + (d.analysis ? 1 : 0) + (d.electrical ? 1 : 0) + (d.earthworks ? 1 : 0);
   let n = 0;
   return (
     <>
@@ -784,6 +876,17 @@ export function ExamplePresentation({ lang, slug }: { lang: Lang; slug: string }
           </SlideTitle>
           <div className="min-h-0 flex-1 overflow-hidden text-xs sm:text-sm [&_td]:py-[0.3%]">
             <ElectricalTable lang={lang} el={d.electrical} u={u} compact />
+          </div>
+        </Slide>
+      )}
+
+      {d.earthworks && (
+        <Slide n={++n} total={total} name={d.name}>
+          <SlideTitle eyebrow={s.earthworks}>
+            {s.cut} {num(lang, d.earthworks.summary.cut, 0)} m³ · {s.fill.toLowerCase()} {num(lang, d.earthworks.summary.fill, 0)} m³
+          </SlideTitle>
+          <div className="min-h-0 flex-1 overflow-hidden text-xs sm:text-sm">
+            <EarthTables lang={lang} ea={d.earthworks} u={u} compact />
           </div>
         </Slide>
       )}

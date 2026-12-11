@@ -1,0 +1,96 @@
+~V||FIEBDC-3/2020\11122026|DMarlon Studio|Movimiento de tierras de una parcela de 5 ha\|ANSI||2||||
+~K|\2\2\3\2\2\2\2\EUR\|0\13\6\0\21\|
+~X||MARGEN\Margen comercial\%\NATURALEZA\Naturaleza del recurso\\IFC\Identificador BIM (IFC)\\|
+~C|OBRA##||Movimiento de tierras de una parcela de 5 ha|189502.73|11122026|0|
+~D|OBRA##|01#\1\1\02#\1\1\03#\1\1\04#\1\1\05#\1\1\06#\1\1\07#\1\1\|
+~X|OBRA##|MARGEN\15\|
+~C|01#||Trabajos previos y replanteo|20149.76|11122026|0|
+~D|01#|01.001\1\24480\01.002\1\27640.4167\01.003\1\8292.12501\|
+~C|02#||Excavaciones|57533.24|11122026|0|
+~D|02#|02.001\1\17576.8437\02.002\1\1545.6108\02.003\1\4476.6732\|
+~C|03#||Terraplenes|34680.28|11122026|0|
+~D|03#|03.001\1\8786.8467\03.002\1\12888.3283\|
+~C|04#||Transporte y gestión de tierras|13739.72|11122026|0|
+~D|04#|04.001\1\2414.7135\04.002\1\2414.7135\|
+~C|05#||Explanadas, taludes y drenaje|30941.73|11122026|0|
+~D|05#|05.001\1\22880\05.002\1\3160.4167\05.003\1\3160.4167\05.004\1\924\|
+~C|06#||Balsa de laminación|24708|11122026|0|
+~D|06#|06.001\1\2320\06.002\1\2320\|
+~C|07#||Control de calidad y seguridad|7750|11122026|0|
+~D|07#|07.001\1\5\07.002\1\1\|
+~C|01.001|m2|Replanteo topográfico de plataformas y taludes|0.07|11122026|0|
+~D|01.001|MO.TOP\1\0.0012\MO.PEO\1\0.0012\|
+~C|MO.TOP|h|Topógrafo con estación total y GNSS|38|11122026|1|
+~C|MO.PEO|h|Peón especializado|20.4|11122026|1|
+~C|01.002|m2|Desbroce y limpieza del terreno, hasta 25 cm, con carga|0.28|11122026|0|
+~D|01.002|MO.PEO\1\0.002\EQ.BUL\1\0.0018\EQ.PAL\1\0.0008\|
+~C|EQ.BUL|h|Bulldozer de cadenas 160 kW|98|11122026|2|
+~C|EQ.PAL|h|Pala cargadora de neumáticos 180 kW|72|11122026|2|
+~C|01.003|m3|Retirada de la tierra vegetal (30 cm) y acopio para su reutilización|1.29|11122026|0|
+~D|01.003|MO.PEO\1\0.004\EQ.BUL\1\0.008\EQ.PAL\1\0.006\|
+~C|02.001|m3|Excavación en desmonte de la plataforma A, con bulldozer y excavadora|2.4|11122026|0|
+~D|02.001|MO.CAP\1\0.002\EQ.BUL\1\0.006\EQ.RET\1\0.009\EQ.DUM\1\0.012\%MA\1\0.02\|
+~C|MO.CAP|h|Capataz de movimiento de tierras|26.8|11122026|1|
+~C|EQ.RET|h|Excavadora hidráulica de cadenas 30 t|86|11122026|2|
+~C|EQ.DUM|h|Dúmper articulado 25 t|78|11122026|2|
+~C|%MA|%|Medios auxiliares|0|11122026|0|
+~C|02.002|m3|Excavación en desmonte de la plataforma B|2.4|11122026|0|
+~D|02.002|MO.CAP\1\0.002\EQ.BUL\1\0.006\EQ.RET\1\0.009\EQ.DUM\1\0.012\%MA\1\0.02\|
+~C|02.003|m3|Excavación de la balsa de laminación con taludes 1:1, con excavadora|2.6|11122026|0|
+~D|02.003|MO.CAP\1\0.003\EQ.RET\1\0.016\EQ.DUM\1\0.014\%MA\1\0.02\|
+~C|03.001|m3|Terraplén de la plataforma A con tierras de la obra, en tongadas de 30 cm compactadas al 98 % PM|1.6|11122026|0|
+~D|03.001|MO.CAP\1\0.002\EQ.DUM\1\0.008\EQ.MOT\1\0.004\EQ.CVI\1\0.006\EQ.CIS\1\0.002\MT.AGU\1\0.08\%MA\1\0.02\|
+~C|EQ.MOT|h|Motoniveladora 140 kW|82|11122026|2|
+~C|EQ.CVI|h|Rodillo vibratorio autopropulsado 18 t|64|11122026|2|
+~C|EQ.CIS|h|Camión cisterna de agua 10 m³|46|11122026|2|
+~C|MT.AGU|m3|Agua para compactación|1.2|11122026|3|
+~C|03.002|m3|Terraplén de la plataforma B con tierras de la obra, en tongadas de 30 cm compactadas al 98 % PM|1.6|11122026|0|
+~D|03.002|MO.CAP\1\0.002\EQ.DUM\1\0.008\EQ.MOT\1\0.004\EQ.CVI\1\0.006\EQ.CIS\1\0.002\MT.AGU\1\0.08\%MA\1\0.02\|
+~C|04.001|m3|Carga y transporte a vertedero autorizado de las tierras sobrantes, hasta 10 km|3.29|11122026|0|
+~D|04.001|EQ.PAL\1\0.012\EQ.CAM\1\0.045\|
+~C|EQ.CAM|h|Camión basculante 4 ejes, 26 t|54|11122026|2|
+~C|04.002|m3|Canon de vertido de tierras limpias|2.4|11122026|0|
+~D|04.002|MT.CAN\1\1\|
+~C|MT.CAN|m3|Canon de vertido de tierras limpias en vertedero autorizado|2.4|11122026|3|
+~C|05.001|m2|Refino y compactación de la explanada de las plataformas al 98 % PM|0.5|11122026|0|
+~D|05.001|EQ.MOT\1\0.003\EQ.CVI\1\0.003\EQ.CIS\1\0.001\MT.AGU\1\0.01\|
+~C|05.002|m2|Refino y perfilado de taludes de desmonte y terraplén|0.72|11122026|0|
+~D|05.002|MO.PEO\1\0.01\EQ.RET\1\0.006\|
+~C|05.003|m2|Hidrosiembra de taludes con extendido previo de tierra vegetal|0.84|11122026|0|
+~D|05.003|EQ.HID\1\0.0015\MT.SEM\1\1\MO.PEO\1\0.004\|
+~C|EQ.HID|h|Equipo de hidrosiembra sobre camión|92|11122026|2|
+~C|MT.SEM|m2|Mezcla de semillas, mulch y estabilizante para hidrosiembra|0.62|11122026|3|
+~C|05.004|m|Cuneta triangular de hormigón HM-20 en pie de talud, 1,0 m de ancho|15.77|11122026|0|
+~D|05.004|MO.OF1\1\0.18\MO.PEO\1\0.18\MT.HM2\1\0.09\%MA\1\0.02\|
+~C|MO.OF1|h|Oficial 1ª|24.5|11122026|1|
+~C|MT.HM2|m3|Hormigón HM-20 para cunetas|82|11122026|3|
+~C|06.001|m2|Geotextil de protección 300 g/m² en fondo y taludes de la balsa|2.13|11122026|0|
+~D|06.001|MO.OF1\1\0.012\MO.PEO\1\0.012\MT.GEO\1\1.1\|
+~C|MT.GEO|m2|Geotextil de polipropileno 300 g/m²|1.45|11122026|3|
+~C|06.002|m2|Impermeabilización de la balsa con lámina de PEAD 1,5 mm soldada|8.52|11122026|0|
+~D|06.002|MO.OF1\1\0.02\MO.PEO\1\0.02\MT.PEA\1\1.12\|
+~C|MT.PEA|m2|Lámina de polietileno de alta densidad (PEAD) 1,5 mm|6.8|11122026|3|
+~C|07.001|ud|Control de compactación: Proctor modificado y densidades in situ por lote de 5.000 m²|310|11122026|0|
+~D|07.001|MT.ENS\1\1\|
+~C|MT.ENS|ud|Ensayo Proctor modificado y densidades in situ (lote)|310|11122026|3|
+~C|07.002|ud|Seguridad y salud durante el movimiento de tierras|6200|11122026|0|
+~D|07.002|MT.SYS\1\1\|
+~C|MT.SYS|ud|Seguridad y salud: señalización, balizamiento y protecciones|6200|11122026|3|
+~M|01#\01.001||24480|\Superficie de las plataformas (plano 02)\13500\\\\\Superficie de las plataformas (plano 02)\9380\\\\\Superficie de las plataformas (plano 02)\1600\\\\|
+~M|01#\01.002||27640.4167|\Superficie afectada por el movimiento de tierras (plano 02)\27640.4167\\\\|
+~M|01#\01.003||8292.12501|\Superficie afectada × 0,30 m\27640.4167\0.3\\\|
+~M|02#\02.001||17576.8437|\Desmonte de la plataforma A y sus taludes (plano 03)\17576.8437\\\\|
+~M|02#\02.002||1545.6108|\Desmonte de la plataforma B y sus taludes (plano 03)\1545.6108\\\\|
+~M|02#\02.003||4476.6732|\Desmonte de la balsa (planos 03 y 06)\4476.6732\\\\|
+~M|03#\03.001||8786.8467|\Terraplén de la plataforma A y sus taludes (plano 03)\8786.8467\\\\|
+~M|03#\03.002||12888.3283|\Terraplén de la plataforma B y sus taludes (plano 03)\12888.3283\\\\|
+~M|04#\04.001||2414.7135|\Desmonte ? terraplén, esponjado × 1,25 (plano 03)\2414.7135\\\\|
+~M|04#\04.002||2414.7135|\El mismo volumen esponjado\2414.7135\\\\|
+~M|05#\05.001||22880|\Plataforma A (plano 02)\13500\\\\\Plataforma B (plano 02)\9380\\\\|
+~M|05#\05.002||3160.4167|\Superficie afectada (plano 02)\27640.4167\\\\\Menos las plataformas\13500\-1\\\\Menos las plataformas\9380\-1\\\\Menos el fondo de la balsa\1600\-1\\\|
+~M|05#\05.003||3160.4167|\Los mismos taludes (plano 02)\27640.4167\\\\\Menos las plataformas\13500\-1\\\\Menos las plataformas\9380\-1\\\\Menos el fondo de la balsa\1600\-1\\\|
+~M|05#\05.004||924|\Perímetro de la plataforma A (plano 02)\510\\\\\Perímetro de la plataforma B\414\\\\|
+~M|06#\06.001||2320|\Fondo de la balsa y taludes (× 1,45)\1600\1.45\\\|
+~M|06#\06.002||2320|\Fondo de la balsa y taludes (× 1,45)\1600\1.45\\\|
+~M|07#\07.001||5|\Plataformas A y B en lotes de 5.000 m²\5\\\\|
+~M|07#\07.002||1|\Toda la obra\1\\\\|

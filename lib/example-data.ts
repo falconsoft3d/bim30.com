@@ -9,6 +9,7 @@ import nave from "./examples/nave-industrial.json";
 import electrica from "./examples/casa-electrica.json";
 import puente from "./examples/puente-bailey.json";
 import lancha from "./examples/lancha-flybridge.json";
+import tierras from "./examples/movimiento-tierras.json";
 import type { Lang } from "@/lib/content";
 
 type Alternates = Record<Lang, string>;
@@ -41,12 +42,25 @@ export type Electrical = {
   counts: { lights: number; receptacles: number; switches: number };
   sheets: number[];
 };
+/** El movimiento de tierras (pestaña Tierras, por la API): el balance, cada plataforma y los perfiles. */
+export type Earthworks = {
+  summary: { cut: number; fill: number; balance: number; haul: number; borrow: number; area: number; cut_area: number; fill_area: number; triangles: number; cell: number };
+  points: number;
+  swell: number;
+  cut_slope: number;
+  fill_slope: number;
+  topsoil: number;
+  pads: { name: string; level: number; area: number; cut: number; fill: number }[];
+  sections: { name: string; length: number; cut_area: number; fill_area: number; z_min: number; z_max: number }[];
+  sheets: number[];
+};
 export type ExampleData = Omit<Base, "rooms" | "built"> & {
   rooms?: Base["rooms"] | null;
   built: { ground: number; upper?: number };
   areas?: (string | number)[][] | null;
   analysis?: Analysis | null;
   electrical?: Electrical | null;
+  earthworks?: Earthworks | null;
 };
 
 /** La cifra de cabecera cuando no son metros construidos (la eslora de una lancha). */
@@ -73,6 +87,8 @@ type ExampleText = {
   analysisText?: string;
   /** El texto de la sección del cálculo eléctrico (si la obra lo tiene). */
   electricalText?: string;
+  /** El texto de la sección del movimiento de tierras (si la obra lo tiene). */
+  earthworksText?: string;
   /** La primera cifra de la obra en vez de los m² construidos (y sin el precio por m²). */
   headline?: Headline;
 };
@@ -272,6 +288,48 @@ export const EXAMPLES: Example[] = [
       },
     },
   },
+  {
+    slug: tierras.slug,
+    script: "movimiento_tierras.py",
+    data: { es: tierras.es as unknown as ExampleData, en: tierras.en as unknown as ExampleData },
+    featuredItem: "02.001",
+    text: {
+      es: {
+        summary: "Explanación de una parcela de 5 ha para una nave logística, su patio y una balsa: levantamiento de 546 puntos, desmonte y terraplén, perfiles, presupuesto y programación.",
+        intro:
+          "La explanación de una parcela de 250 × 200 m (5 ha) con un cerro al noreste, una loma y una vaguada al sur, para implantar una nave logística, su patio de maniobras y aparcamiento y una balsa de laminación. Toda la obra se ha hecho con BIM30 por su API: el levantamiento topográfico de 546 puntos, las tres plataformas a su cota con sus taludes, el cálculo del desmonte y del terraplén (también por plataforma), los perfiles longitudinales y transversales con su guitarra, el replanteo, la circulación de las tierras, el presupuesto medido desde el terreno, la programación y la memoria.",
+        source:
+          "La parcela se ha diseñado para este ejemplo: el terreno, las plataformas, el cálculo de volúmenes, el presupuesto y la programación son propios. Es un cálculo de proyecto sobre una malla de 10 m; la obra se liquida con los perfiles medidos en el terreno.",
+        facts: ["5 ha (250 × 200 m)", "546 puntos", "3 plataformas", "23.617 m³ de desmonte", "Hecha por la API"],
+        renderNote:
+          "La vista 3D sale del modelo de la obra: el terreno acabado, con el desmonte en naranjas y el terraplén en verdes por profundidades, y los taludes alrededor de cada plataforma.",
+        what: "La parcela",
+        budgetText:
+          "Las partidas se miden desde el terreno: la excavación y el terraplén de cada plataforma, por su desmonte y su terraplén con sus taludes; el transporte a vertedero, por lo que sobra esponjado; el desbroce y la tierra vegetal, por la superficie afectada; el refino, la hidrosiembra y las cunetas, por las plataformas y sus bordes. Si cambia la cota de una plataforma, todo se pone al día.",
+        how: "Un guion en Python genera el levantamiento y escribe las llamadas a la API de la app (unas 200): la app triangula el terreno, pone las plataformas y los taludes, calcula los volúmenes, dibuja los perfiles en láminas, crea el presupuesto midiendo desde el terreno, programa la obra con duraciones que salen de los volúmenes, la guarda, exporta todo y escribe la memoria con el balance de tierras.",
+        earthworksText:
+          "La pestaña Tierras de la app triangula los puntos del levantamiento y, con las plataformas a su cota, calcula el desmonte y el terraplén de cada una con sus taludes, lo que sobra esponjado y la superficie afectada. Los perfiles los dibuja la app desde el terreno, con el rayado del desmonte y del terraplén y la guitarra de distancias, cotas y diferencias.",
+        headline: { value: "5 ha", label: "de parcela explanada" },
+      },
+      en: {
+        summary: "Grading of a 5 ha site for a logistics warehouse, its yard and a pond: a 546-point survey, cut and fill, sections, budget and schedule.",
+        intro:
+          "The grading of a 250 × 200 m (5 ha) site with a hill to the north-east, a ridge and a swale to the south, for a logistics warehouse, its yard and parking and a stormwater detention pond. The whole project was made with BIM30 through its API: the 546-point topographic survey, the three pads at their level with their slopes, the cut and fill calculation (per pad too), the long and cross sections with their tables, the setting out, the earth haulage, the budget measured from the terrain, the schedule and the report.",
+        source:
+          "The site was designed for this example: the terrain, the pads, the volume calculation, the budget and the schedule are our own. It is a design calculation on a 10 m grid; the job is settled with the sections measured on site.",
+        facts: ["5 ha (250 × 200 m)", "546 points", "3 pads", "23,617 m³ of cut", "Built through the API"],
+        renderNote:
+          "The 3D view comes from the project's model: the finished ground, with cut in oranges and fill in greens by depth, and the slopes around each pad.",
+        what: "The site",
+        budgetText:
+          "The items are measured from the terrain: the excavation and embankment of each pad, from its cut and fill with its slopes; haulage to the tip, from the swollen surplus; clearing and topsoil, from the affected area; trimming, hydroseeding and ditches, from the pads and their edges. If a pad's level changes, everything updates.",
+        how: "A Python script generates the survey and writes the calls to the app's API (about 200): the app triangulates the ground, sets the pads and slopes, calculates the volumes, draws the sections on sheets, builds the budget measuring from the terrain, schedules the work with durations that come from the volumes, saves it, exports everything and writes the report with the earth balance.",
+        earthworksText:
+          "The app's Earthworks tab triangulates the survey points and, with the pads at their level, calculates each one's cut and fill with its slopes, the swollen surplus and the affected area. The app draws the sections from the terrain, with the cut and fill hatching and the table of distances, levels and differences.",
+        headline: { value: "5 ha", label: "site graded" },
+      },
+    },
+  },
 ];
 
 export function exampleOf(slug: string): Example | undefined {
@@ -323,7 +381,7 @@ export const EXAMPLES_UI = {
       line: "Línea de medición",
       quantity: "Cantidad",
       price: "Precio",
-      measures: { count: "número", length: "longitud", area: "superficie", side: "cara de los muros", volume: "volumen", doors: "puertas", windows: "ventanas" },
+      measures: { count: "número", length: "longitud", area: "superficie", side: "cara de los muros", volume: "volumen", doors: "puertas", windows: "ventanas", cut: "desmonte", fill: "terraplén", haul: "transporte", borrow: "préstamo", "earth-area": "superficie afectada" },
       openSheet: "Abrir la lámina",
       chapter: "Capítulo",
       amount: "Importe",
@@ -377,6 +435,19 @@ export const EXAMPLES_UI = {
       rcds: "Diferenciales de 30 mA",
       electricalLine: "Electrificación elevada: {p} W a {u} V, interruptor general de {a} A · derivación individual de {s} mm², {l} m, caída {d} % · puesta a tierra {r} Ω ({ring} m de anillo y {rods} picas).",
       electricalSheets: "Los planos de la instalación",
+      earthworks: "Movimiento de tierras",
+      pad: "Plataforma",
+      level: "Cota",
+      padArea: "Superficie",
+      cut: "Desmonte",
+      fill: "Terraplén",
+      section2: "Perfil",
+      length: "Longitud",
+      cutArea: "Área en desmonte",
+      fillArea: "Área en terraplén",
+      earthTotal: "Total, con los taludes",
+      earthLine: "{n} puntos del levantamiento y {t} triángulos · taludes {c}:1 en desmonte y {f}:1 en terraplén · esponjamiento {s} · sobran {b} m³ en banco, {h} m³ esponjados a vertedero · superficie afectada {a} m².",
+      earthSheets: "Las láminas del movimiento de tierras",
     },
     slides: {
       house: "La casa",
@@ -422,7 +493,7 @@ export const EXAMPLES_UI = {
       line: "Measurement line",
       quantity: "Quantity",
       price: "Price",
-      measures: { count: "count", length: "length", area: "area", side: "wall faces", volume: "volume", doors: "doors", windows: "windows" },
+      measures: { count: "count", length: "length", area: "area", side: "wall faces", volume: "volume", doors: "doors", windows: "windows", cut: "cut", fill: "fill", haul: "haul", borrow: "borrow", "earth-area": "affected area" },
       openSheet: "Open the sheet",
       chapter: "Chapter",
       amount: "Amount",
@@ -476,6 +547,19 @@ export const EXAMPLES_UI = {
       rcds: "30 mA RCDs",
       electricalLine: "High electrification: {p} W at {u} V, {a} A main breaker · {s} mm² service cable, {l} m, {d} % drop · earthing {r} Ω ({ring} m ring and {rods} rods).",
       electricalSheets: "The installation drawings",
+      earthworks: "Earthworks",
+      pad: "Pad",
+      level: "Level",
+      padArea: "Area",
+      cut: "Cut",
+      fill: "Fill",
+      section2: "Section",
+      length: "Length",
+      cutArea: "Cut area",
+      fillArea: "Fill area",
+      earthTotal: "Total, with the slopes",
+      earthLine: "{n} survey points and {t} triangles · slopes {c}:1 in cut and {f}:1 in fill · swell {s} · {b} m³ surplus in situ, {h} m³ swollen to the tip · affected area {a} m².",
+      earthSheets: "The earthworks sheets",
     },
     slides: {
       house: "The house",

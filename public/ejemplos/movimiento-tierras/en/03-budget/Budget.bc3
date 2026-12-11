@@ -1,0 +1,96 @@
+~V||FIEBDC-3/2020\11122026|DMarlon Studio|Earthworks for a 5 ha site\|ANSI||2||||
+~K|\2\2\3\2\2\2\2\EUR\|0\13\6\0\21\|
+~X||MARGEN\Margen comercial\%\NATURALEZA\Naturaleza del recurso\\IFC\Identificador BIM (IFC)\\|
+~C|OBRA##||Earthworks for a 5 ha site|189502.73|11122026|0|
+~D|OBRA##|01#\1\1\02#\1\1\03#\1\1\04#\1\1\05#\1\1\06#\1\1\07#\1\1\|
+~X|OBRA##|MARGEN\15\|
+~C|01#||Site preparation and setting out|20149.76|11122026|0|
+~D|01#|01.001\1\24480\01.002\1\27640.4167\01.003\1\8292.12501\|
+~C|02#||Excavation|57533.24|11122026|0|
+~D|02#|02.001\1\17576.8437\02.002\1\1545.6108\02.003\1\4476.6732\|
+~C|03#||Embankments|34680.28|11122026|0|
+~D|03#|03.001\1\8786.8467\03.002\1\12888.3283\|
+~C|04#||Haulage and soil management|13739.72|11122026|0|
+~D|04#|04.001\1\2414.7135\04.002\1\2414.7135\|
+~C|05#||Formation, slopes and drainage|30941.73|11122026|0|
+~D|05#|05.001\1\22880\05.002\1\3160.4167\05.003\1\3160.4167\05.004\1\924\|
+~C|06#||Detention pond|24708|11122026|0|
+~D|06#|06.001\1\2320\06.002\1\2320\|
+~C|07#||Quality control and safety|7750|11122026|0|
+~D|07#|07.001\1\5\07.002\1\1\|
+~C|01.001|m2|Survey setting out of pads and slopes|0.07|11122026|0|
+~D|01.001|MO.TOP\1\0.0012\MO.PEO\1\0.0012\|
+~C|MO.TOP|h|Surveyor with total station and GNSS|38|11122026|1|
+~C|MO.PEO|h|Skilled labourer|20.4|11122026|1|
+~C|01.002|m2|Site clearing and grubbing up to 25 cm, with loading|0.28|11122026|0|
+~D|01.002|MO.PEO\1\0.002\EQ.BUL\1\0.0018\EQ.PAL\1\0.0008\|
+~C|EQ.BUL|h|160 kW crawler dozer|98|11122026|2|
+~C|EQ.PAL|h|180 kW wheel loader|72|11122026|2|
+~C|01.003|m3|Topsoil stripping (30 cm) and stockpiling for reuse|1.29|11122026|0|
+~D|01.003|MO.PEO\1\0.004\EQ.BUL\1\0.008\EQ.PAL\1\0.006\|
+~C|02.001|m3|Bulk excavation of pad A, with dozer and excavator|2.4|11122026|0|
+~D|02.001|MO.CAP\1\0.002\EQ.BUL\1\0.006\EQ.RET\1\0.009\EQ.DUM\1\0.012\%MA\1\0.02\|
+~C|MO.CAP|h|Earthworks foreman|26.8|11122026|1|
+~C|EQ.RET|h|30 t crawler excavator|86|11122026|2|
+~C|EQ.DUM|h|25 t articulated dump truck|78|11122026|2|
+~C|%MA|%|Ancillary means|0|11122026|0|
+~C|02.002|m3|Bulk excavation of pad B|2.4|11122026|0|
+~D|02.002|MO.CAP\1\0.002\EQ.BUL\1\0.006\EQ.RET\1\0.009\EQ.DUM\1\0.012\%MA\1\0.02\|
+~C|02.003|m3|Excavation of the detention pond with 1:1 slopes, by excavator|2.6|11122026|0|
+~D|02.003|MO.CAP\1\0.003\EQ.RET\1\0.016\EQ.DUM\1\0.014\%MA\1\0.02\|
+~C|03.001|m3|Pad A embankment with site-won soil, in 30 cm layers compacted to 98 % MP|1.6|11122026|0|
+~D|03.001|MO.CAP\1\0.002\EQ.DUM\1\0.008\EQ.MOT\1\0.004\EQ.CVI\1\0.006\EQ.CIS\1\0.002\MT.AGU\1\0.08\%MA\1\0.02\|
+~C|EQ.MOT|h|140 kW motor grader|82|11122026|2|
+~C|EQ.CVI|h|18 t self-propelled vibratory roller|64|11122026|2|
+~C|EQ.CIS|h|10 m³ water bowser|46|11122026|2|
+~C|MT.AGU|m3|Water for compaction|1.2|11122026|3|
+~C|03.002|m3|Pad B embankment with site-won soil, in 30 cm layers compacted to 98 % MP|1.6|11122026|0|
+~D|03.002|MO.CAP\1\0.002\EQ.DUM\1\0.008\EQ.MOT\1\0.004\EQ.CVI\1\0.006\EQ.CIS\1\0.002\MT.AGU\1\0.08\%MA\1\0.02\|
+~C|04.001|m3|Loading and haulage of the surplus soil to a licensed tip, up to 10 km|3.29|11122026|0|
+~D|04.001|EQ.PAL\1\0.012\EQ.CAM\1\0.045\|
+~C|EQ.CAM|h|4-axle 26 t tipper truck|54|11122026|2|
+~C|04.002|m3|Clean soil tipping fee|2.4|11122026|0|
+~D|04.002|MT.CAN\1\1\|
+~C|MT.CAN|m3|Clean soil tipping fee at a licensed tip|2.4|11122026|3|
+~C|05.001|m2|Trimming and compaction of the pad formation to 98 % MP|0.5|11122026|0|
+~D|05.001|EQ.MOT\1\0.003\EQ.CVI\1\0.003\EQ.CIS\1\0.001\MT.AGU\1\0.01\|
+~C|05.002|m2|Trimming of cut and fill slopes|0.72|11122026|0|
+~D|05.002|MO.PEO\1\0.01\EQ.RET\1\0.006\|
+~C|05.003|m2|Slope hydroseeding over spread topsoil|0.84|11122026|0|
+~D|05.003|EQ.HID\1\0.0015\MT.SEM\1\1\MO.PEO\1\0.004\|
+~C|EQ.HID|h|Truck-mounted hydroseeder|92|11122026|2|
+~C|MT.SEM|m2|Hydroseeding seed, mulch and tackifier mix|0.62|11122026|3|
+~C|05.004|m|C20 concrete V-ditch at the slope toe, 1.0 m wide|15.77|11122026|0|
+~D|05.004|MO.OF1\1\0.18\MO.PEO\1\0.18\MT.HM2\1\0.09\%MA\1\0.02\|
+~C|MO.OF1|h|Skilled tradesman|24.5|11122026|1|
+~C|MT.HM2|m3|C20 plain concrete for ditches|82|11122026|3|
+~C|06.001|m2|300 g/m² protection geotextile on the pond bottom and slopes|2.13|11122026|0|
+~D|06.001|MO.OF1\1\0.012\MO.PEO\1\0.012\MT.GEO\1\1.1\|
+~C|MT.GEO|m2|300 g/m² polypropylene geotextile|1.45|11122026|3|
+~C|06.002|m2|Pond lining with welded 1.5 mm HDPE geomembrane|8.52|11122026|0|
+~D|06.002|MO.OF1\1\0.02\MO.PEO\1\0.02\MT.PEA\1\1.12\|
+~C|MT.PEA|m2|1.5 mm HDPE geomembrane|6.8|11122026|3|
+~C|07.001|ud|Compaction control: modified Proctor and in-situ densities per 5,000 m² batch|310|11122026|0|
+~D|07.001|MT.ENS\1\1\|
+~C|MT.ENS|ud|Modified Proctor test and in-situ densities (batch)|310|11122026|3|
+~C|07.002|ud|Health and safety during the earthworks|6200|11122026|0|
+~D|07.002|MT.SYS\1\1\|
+~C|MT.SYS|ud|Health and safety: signs, fencing and protections|6200|11122026|3|
+~M|01#\01.001||24480|\Pad areas (plan 02)\13500\\\\\Pad areas (plan 02)\9380\\\\\Pad areas (plan 02)\1600\\\\|
+~M|01#\01.002||27640.4167|\Area affected by the earthworks (plan 02)\27640.4167\\\\|
+~M|01#\01.003||8292.12501|\Affected area × 0.30 m\27640.4167\0.3\\\|
+~M|02#\02.001||17576.8437|\Cut of pad A and its slopes (plan 03)\17576.8437\\\\|
+~M|02#\02.002||1545.6108|\Cut of pad B and its slopes (plan 03)\1545.6108\\\\|
+~M|02#\02.003||4476.6732|\Pond cut (plans 03 and 06)\4476.6732\\\\|
+~M|03#\03.001||8786.8467|\Fill of pad A and its slopes (plan 03)\8786.8467\\\\|
+~M|03#\03.002||12888.3283|\Fill of pad B and its slopes (plan 03)\12888.3283\\\\|
+~M|04#\04.001||2414.7135|\Cut ? fill, swollen × 1.25 (plan 03)\2414.7135\\\\|
+~M|04#\04.002||2414.7135|\The same swollen volume\2414.7135\\\\|
+~M|05#\05.001||22880|\Pad A (plan 02)\13500\\\\\Pad B (plan 02)\9380\\\\|
+~M|05#\05.002||3160.4167|\Affected area (plan 02)\27640.4167\\\\\Minus the pads\13500\-1\\\\Minus the pads\9380\-1\\\\Minus the pond bottom\1600\-1\\\|
+~M|05#\05.003||3160.4167|\The same slopes (plan 02)\27640.4167\\\\\Minus the pads\13500\-1\\\\Minus the pads\9380\-1\\\\Minus the pond bottom\1600\-1\\\|
+~M|05#\05.004||924|\Perimeter of pad A (plan 02)\510\\\\\Perimeter of pad B\414\\\\|
+~M|06#\06.001||2320|\Pond bottom and slopes (× 1.45)\1600\1.45\\\|
+~M|06#\06.002||2320|\Pond bottom and slopes (× 1.45)\1600\1.45\\\|
+~M|07#\07.001||5|\Pads A and B in 5,000 m² batches\5\\\\|
+~M|07#\07.002||1|\The whole job\1\\\\|
