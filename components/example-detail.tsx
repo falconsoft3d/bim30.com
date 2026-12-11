@@ -1,5 +1,6 @@
 import { ArrowLeft, Box, CalendarRange, Download, FileDown, FileText, Layers, Presentation, Ruler } from "lucide-react";
 import { ExampleLinks, type LinkedItem } from "@/components/example-links";
+import { Lightbox } from "@/components/lightbox";
 import { SiteHeader } from "@/components/site-header";
 import {
   EXAMPLES,
@@ -804,8 +805,10 @@ export function ExampleDetail({ lang, slug }: { lang: Lang; slug: string }) {
               <p className="mt-5 text-xs leading-relaxed text-muted">{x.source}</p>
             </div>
             <div>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={f(d.view3d)} alt={`${s.view3d} · ${d.name}`} width={1536} height={1024} className="h-auto w-full rounded-xl border border-line shadow-md" />
+              <a href={f(d.view3d)} data-lb="vista-3d" className="block cursor-zoom-in">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={f(d.view3d)} alt={`${s.view3d} · ${d.name}`} width={1536} height={1024} className="h-auto w-full rounded-xl border border-line shadow-md" />
+              </a>
               <div className="mt-4">
                 <Stats lang={lang} d={d} u={u} h={e.text[lang].headline} />
               </div>
@@ -823,7 +826,7 @@ export function ExampleDetail({ lang, slug }: { lang: Lang; slug: string }) {
           <div className="grid gap-5 sm:grid-cols-2">
             {d.plans.map((p, i) => (
               <figure key={p.png} className="overflow-hidden rounded-lg border border-line bg-white">
-                <a href={f(p.png)}>
+                <a href={f(p.png)} data-lb="planos" className="block cursor-zoom-in">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={f(p.png)} alt={p.name} width={1984} height={1403} loading="lazy" className="h-auto w-full" />
                 </a>
@@ -846,8 +849,10 @@ export function ExampleDetail({ lang, slug }: { lang: Lang; slug: string }) {
         </Section>
 
         <Section id="vista-3d" title={x.viewTitle ?? s.view3d} text={x.renderNote}>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={f(d.view3d)} alt={`${s.view3d} · ${d.name}`} width={1536} height={1024} loading="lazy" className="h-auto w-full max-w-4xl rounded-xl border border-line" />
+          <a href={f(d.view3d)} data-lb="vista-3d" className="block max-w-4xl cursor-zoom-in">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={f(d.view3d)} alt={`${s.view3d} · ${d.name}`} width={1536} height={1024} loading="lazy" className="h-auto w-full rounded-xl border border-line" />
+          </a>
         </Section>
 
         {d.analysis && (
@@ -866,7 +871,7 @@ export function ExampleDetail({ lang, slug }: { lang: Lang; slug: string }) {
             <p className="mt-10 mb-3 text-xs font-medium tracking-wide text-muted uppercase">{s.diagrams}</p>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {d.analysis.sheets.map((i) => d.plans[i]).filter(Boolean).map((p) => (
-                <a key={p.png} href={f(p.png)} className="overflow-hidden rounded-lg border border-line bg-white">
+                <a key={p.png} href={f(p.png)} data-lb="hojas-1" className="cursor-zoom-in overflow-hidden rounded-lg border border-line bg-white">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={f(p.png)} alt={p.name} width={1984} height={1403} loading="lazy" className="h-auto w-full" />
                   <span className="block border-t border-line px-3 py-2 text-sm">{p.name}</span>
@@ -894,7 +899,7 @@ export function ExampleDetail({ lang, slug }: { lang: Lang; slug: string }) {
             <p className="mt-10 mb-3 text-xs font-medium tracking-wide text-muted uppercase">{s.electricalSheets}</p>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {d.electrical.sheets.map((i) => d.plans[i]).filter(Boolean).map((p) => (
-                <a key={p.png} href={f(p.png)} className="overflow-hidden rounded-lg border border-line bg-white">
+                <a key={p.png} href={f(p.png)} data-lb="hojas-2" className="cursor-zoom-in overflow-hidden rounded-lg border border-line bg-white">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={f(p.png)} alt={p.name} width={1984} height={1403} loading="lazy" className="h-auto w-full" />
                   <span className="block border-t border-line px-3 py-2 text-sm">{p.name}</span>
@@ -939,7 +944,7 @@ export function ExampleDetail({ lang, slug }: { lang: Lang; slug: string }) {
             <p className="mt-10 mb-3 text-xs font-medium tracking-wide text-muted uppercase">{s.gisSheets}</p>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {d.gis.sheets.map((sh, i) => ({ sh, p: d.plans[i] })).filter((q) => q.p).map(({ sh, p }) => (
-                <a key={p.png} href={f(p.png)} className="overflow-hidden rounded-lg border border-line bg-white">
+                <a key={p.png} href={f(p.png)} data-lb="hojas-3" className="cursor-zoom-in overflow-hidden rounded-lg border border-line bg-white">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={f(p.png)} alt={p.name} width={1984} height={1403} loading="lazy" className="h-auto w-full" />
                   <span className="block border-t border-line px-3 py-2 text-sm">{p.name}</span>
@@ -978,7 +983,7 @@ export function ExampleDetail({ lang, slug }: { lang: Lang; slug: string }) {
             <p className="mt-10 mb-3 text-xs font-medium tracking-wide text-muted uppercase">{s.robotSheets}</p>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {d.robot.sheets.map((i) => d.plans[i]).filter(Boolean).map((p) => (
-                <a key={p.png} href={f(p.png)} className="overflow-hidden rounded-lg border border-line bg-white">
+                <a key={p.png} href={f(p.png)} data-lb="hojas-4" className="cursor-zoom-in overflow-hidden rounded-lg border border-line bg-white">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={f(p.png)} alt={p.name} width={1984} height={1403} loading="lazy" className="h-auto w-full" />
                   <span className="block border-t border-line px-3 py-2 text-sm">{p.name}</span>
@@ -1005,7 +1010,7 @@ export function ExampleDetail({ lang, slug }: { lang: Lang; slug: string }) {
             <p className="mt-10 mb-3 text-xs font-medium tracking-wide text-muted uppercase">{s.earthSheets}</p>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {d.earthworks.sheets.map((i) => d.plans[i]).filter(Boolean).map((p) => (
-                <a key={p.png} href={f(p.png)} className="overflow-hidden rounded-lg border border-line bg-white">
+                <a key={p.png} href={f(p.png)} data-lb="hojas-5" className="cursor-zoom-in overflow-hidden rounded-lg border border-line bg-white">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={f(p.png)} alt={p.name} width={1984} height={1403} loading="lazy" className="h-auto w-full" />
                   <span className="block border-t border-line px-3 py-2 text-sm">{p.name}</span>
@@ -1081,6 +1086,7 @@ export function ExampleDetail({ lang, slug }: { lang: Lang; slug: string }) {
           </div>
         </Section>
       </main>
+      <Lightbox lang={lang} />
     </>
   );
 }
