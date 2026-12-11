@@ -35,6 +35,31 @@ body {
   size: A4 landscape;
   margin: 0;
 }
+/* El dossier: hojas A4 apaisadas, una por página. */
+@page dossier {
+  size: A4 landscape;
+  margin: 0;
+}
+@media print {
+  .dossier-sheet {
+    page: dossier;
+    break-after: page;
+    width: 297mm;
+    max-width: none;
+    height: 210mm;
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .dossier-sheet:last-child {
+    break-after: auto;
+  }
+  .dossier-inner {
+    width: 297mm;
+    height: 210mm;
+    aspect-ratio: auto;
+  }
+}
 @media print {
   body {
     background: #ffffff;
