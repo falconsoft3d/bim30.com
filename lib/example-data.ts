@@ -10,6 +10,7 @@ import electrica from "./examples/casa-electrica.json";
 import puente from "./examples/puente-bailey.json";
 import lancha from "./examples/lancha-flybridge.json";
 import tierras from "./examples/movimiento-tierras.json";
+import carretera from "./examples/carretera-10-km.json";
 import type { Lang } from "@/lib/content";
 
 type Alternates = Record<Lang, string>;
@@ -54,6 +55,22 @@ export type Earthworks = {
   sections: { name: string; length: number; cut_area: number; fill_area: number; z_min: number; z_max: number }[];
   sheets: number[];
 };
+/** La carretera (un eje con su rasante, en la pestaña Tierras): las alineaciones, los vértices y los perfiles cada 500 m. */
+export type Road = {
+  length: number;
+  width: number;
+  paved: number;
+  crossfall: number;
+  step: number;
+  cut: number;
+  fill: number;
+  alignment: { kind: string; start: number; end: number; radius: number; angle: number }[];
+  pvis: { pk: number; level: number; curve: number; grade: number | null }[];
+  stations: { pk: number; ground: number; grade: number; diff: number; cut_area: number; fill_area: number; mass: number }[];
+  culverts: number[];
+  mass_max: number;
+  mass_min: number;
+};
 export type ExampleData = Omit<Base, "rooms" | "built"> & {
   rooms?: Base["rooms"] | null;
   built: { ground: number; upper?: number };
@@ -61,6 +78,7 @@ export type ExampleData = Omit<Base, "rooms" | "built"> & {
   analysis?: Analysis | null;
   electrical?: Electrical | null;
   earthworks?: Earthworks | null;
+  road?: Road | null;
 };
 
 /** La cifra de cabecera cuando no son metros construidos (la eslora de una lancha). */
@@ -89,6 +107,8 @@ type ExampleText = {
   electricalText?: string;
   /** El texto de la sección del movimiento de tierras (si la obra lo tiene). */
   earthworksText?: string;
+  /** El texto de la sección de la carretera (si la obra lo tiene). */
+  roadText?: string;
   /** La primera cifra de la obra en vez de los m² construidos (y sin el precio por m²). */
   headline?: Headline;
 };
@@ -330,6 +350,52 @@ export const EXAMPLES: Example[] = [
       },
     },
   },
+  {
+    slug: carretera.slug,
+    script: "carretera.py",
+    data: { es: carretera.es as unknown as ExampleData, en: carretera.en as unknown as ExampleData },
+    featuredItem: "01.004",
+    text: {
+      es: {
+        summary: "Carretera convencional de 10 km entre dos núcleos: trazado en planta y rasante, perfiles cada 20 m, desmonte y terraplén, diagrama de masas, catorce láminas, presupuesto y programación.",
+        intro:
+          "Una carretera convencional de 10 km entre dos núcleos, con una calzada de dos carriles de 3,50 m, arcenes de 1,50 m y bermas, que cruza un arroyo y rodea un cerro. Toda la obra se ha hecho con BIM30 por su API: el levantamiento del pasillo (6.953 puntos), el eje con sus rectas y sus curvas, la rasante con sus acuerdos, un perfil cada 20 m con los taludes hasta cortar el terreno, el desmonte, el terraplén y el diagrama de masas, cuatro obras de drenaje transversal, catorce láminas (planta general, planta por tramos, perfiles longitudinales, transversales, sección tipo, diagrama de masas y esquema de la obra), el presupuesto medido desde el eje, la programación y la memoria.",
+        source:
+          "La carretera se ha diseñado para este ejemplo: el terreno, el trazado, la rasante, el cálculo de volúmenes, el presupuesto y la programación son propios. Es un cálculo de proyecto con una sección tipo simétrica, sin peraltes; la obra se liquida con los perfiles medidos en el terreno.",
+        facts: ["10 km de eje", "Plataforma de 11,50 m", "Un perfil cada 20 m", "257.351 m³ de desmonte", "Hecha por la API"],
+        renderNote:
+          "La vista 3D sale del modelo de la obra: el paso del arroyo, con la carretera en terraplén sobre la vaguada, los taludes coloreados por su altura y el terreno natural alrededor.",
+        what: "La carretera",
+        budgetText:
+          "Las partidas se miden desde el eje de la carretera: el desmonte (en tierra y en roca), el terraplén, el transporte a vertedero de lo que sobra, el desbroce y la tierra vegetal por la superficie afectada, el refino y la hidrosiembra de los taludes, y el firme y las marcas viales por la longitud del eje y los anchos de la sección tipo. Las cunetas, las obras de drenaje, la barrera y las bajantes salen de la tabla de perfiles. Si cambia la rasante, todo se pone al día.",
+        how: "Un guion en Python traza el eje, genera el levantamiento del pasillo y escribe las llamadas a la API de la app (unas 300): la app dibuja el eje, triangula el terreno, calcula la carretera perfil a perfil, dibuja la planta por tramos, los perfiles y el diagrama de masas en láminas, crea el presupuesto midiendo desde el eje, programa la obra con duraciones que salen de los volúmenes, la guarda, exporta todo y escribe la memoria con el balance de tierras.",
+        earthworksText:
+          "La carretera se calcula en la pestaña Tierras de la app: el levantamiento se triangula y, en cada perfil, la plataforma con su bombeo y los taludes de desmonte (1:1) y de terraplén (1,5:1) bajan hasta cortar el terreno. Los volúmenes salen de la media de las áreas entre perfiles.",
+        roadText:
+          "El eje tiene cuatro curvas de 850 a 1.100 m de radio y la rasante, trece vértices (los dos extremos incluidos) con acuerdos parabólicos. La tabla de perfiles (por la API, GET /plans/{n}/earth/road) da en cada PK el terreno, la rasante, las áreas y las masas; aquí, cada 500 m.",
+        headline: { value: "10 km", label: "de carretera" },
+      },
+      en: {
+        summary: "A 10 km two-lane road between two villages: horizontal alignment and grade line, sections every 20 m, cut and fill, mass haul, fourteen sheets, budget and schedule.",
+        intro:
+          "A 10 km two-lane road between two villages, with 3.50 m lanes, 1.50 m shoulders and verges, crossing a stream and skirting a hill. The whole project was made with BIM30 through its API: the corridor survey (6,953 points), the centre line with its tangents and curves, the grade line with its vertical curves, a section every 20 m with the slopes down to the ground, the cut, fill and mass haul diagram, four culverts, fourteen sheets (general plan, plans by stretch, long profiles, cross sections, typical section, mass haul diagram and works layout), the budget measured from the centre line, the schedule and the report.",
+        source:
+          "The road was designed for this example: the terrain, the alignment, the grade line, the volume calculation, the budget and the schedule are our own. It is a design calculation with a symmetrical typical section, without superelevation; the job is settled with the sections measured on site.",
+        facts: ["10 km centre line", "11.50 m formation", "A section every 20 m", "257,351 m³ of cut", "Built through the API"],
+        renderNote:
+          "The 3D view comes from the project's model: the stream crossing, with the road on embankment over the valley, the slopes coloured by height and the natural ground around it.",
+        what: "The road",
+        budgetText:
+          "The items are measured from the road's centre line: the cut (in soil and in rock), the embankment, the haulage of the surplus to the tip, clearing and topsoil from the affected area, slope trimming and hydroseeding, and the pavement and road markings from the centre line length and the typical section widths. Ditches, culverts, barrier and down drains come from the table of sections. If the grade line changes, everything updates.",
+        how: "A Python script lays out the centre line, generates the corridor survey and writes the calls to the app's API (about 300): the app draws the centre line, triangulates the ground, works out the road section by section, draws the plans by stretch, the profiles and the mass haul diagram on sheets, builds the budget measuring from the centre line, schedules the work with durations that come from the volumes, saves it, exports everything and writes the report with the earth balance.",
+        earthworksText:
+          "The road is worked out on the app's Earthworks tab: the survey is triangulated and, at each section, the formation with its crossfall and the cut (1:1) and fill (1.5:1) slopes run down to the ground. The volumes come from the average end areas between sections.",
+        roadText:
+          "The centre line has four curves of 850 to 1,100 m radius and the grade line, thirteen vertices (both ends included) with parabolic vertical curves. The table of sections (through the API, GET /plans/{n}/earth/road) gives the ground, grade, areas and mass haul at each chainage; here, every 500 m.",
+        headline: { value: "10 km", label: "of road" },
+      },
+    },
+  },
 ];
 
 export function exampleOf(slug: string): Example | undefined {
@@ -448,6 +514,25 @@ export const EXAMPLES_UI = {
       earthTotal: "Total, con los taludes",
       earthLine: "{n} puntos del levantamiento y {t} triángulos · taludes {c}:1 en desmonte y {f}:1 en terraplén · esponjamiento {s} · sobran {b} m³ en banco, {h} m³ esponjados a vertedero · superficie afectada {a} m².",
       earthSheets: "Las láminas del movimiento de tierras",
+      road: "La carretera",
+      roadLine: "{l} km de eje · {p} m de calzada y arcenes en una plataforma de {w} m · bombeo {c} % · un perfil cada {e} m · {o} obras de drenaje transversal · diagrama de masas entre {mn} y {mx} m³.",
+      stations: "Los perfiles, cada 500 m",
+      pk: "PK",
+      groundLevel: "Terreno",
+      grade: "Rasante",
+      diff: "Diferencia",
+      mass: "Masas",
+      alignment: "La planta: rectas y curvas",
+      kind: "Alineación",
+      tangent: "Recta",
+      curve: "Curva",
+      fromPk: "Desde",
+      toPk: "Hasta",
+      radius: "Radio",
+      angle: "Ángulo",
+      vertical: "El alzado: vértices de la rasante",
+      vcurve: "Acuerdo",
+      slope: "Pendiente",
     },
     slides: {
       house: "La casa",
@@ -560,6 +645,25 @@ export const EXAMPLES_UI = {
       earthTotal: "Total, with the slopes",
       earthLine: "{n} survey points and {t} triangles · slopes {c}:1 in cut and {f}:1 in fill · swell {s} · {b} m³ surplus in situ, {h} m³ swollen to the tip · affected area {a} m².",
       earthSheets: "The earthworks sheets",
+      road: "The road",
+      roadLine: "{l} km of centre line · {p} m of carriageway and shoulders on a {w} m formation · {c} % crossfall · a section every {e} m · {o} culverts · mass haul between {mn} and {mx} m³.",
+      stations: "The sections, every 500 m",
+      pk: "Chainage",
+      groundLevel: "Ground",
+      grade: "Grade line",
+      diff: "Difference",
+      mass: "Mass haul",
+      alignment: "The plan: tangents and curves",
+      kind: "Element",
+      tangent: "Tangent",
+      curve: "Curve",
+      fromPk: "From",
+      toPk: "To",
+      radius: "Radius",
+      angle: "Angle",
+      vertical: "The profile: grade line vertices",
+      vcurve: "Vertical curve",
+      slope: "Grade",
     },
     slides: {
       house: "The house",

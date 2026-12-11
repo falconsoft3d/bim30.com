@@ -1,0 +1,143 @@
+~V||FIEBDC-3/2020\11122026|DMarlon Studio|10 km road between two villages\|ANSI||2||||
+~K|\2\2\3\2\2\2\2\EUR\|0\13\6\0\21\|
+~X||MARGEN\Margen comercial\%\NATURALEZA\Naturaleza del recurso\\IFC\Identificador BIM (IFC)\\|
+~C|OBRA##||10 km road between two villages|4361889.95|11122026|0|
+~D|OBRA##|01#\1\1\02#\1\1\03#\1\1\04#\1\1\05#\1\1\06#\1\1\07#\1\1\|
+~X|OBRA##|MARGEN\15\|
+~C|01#||Earthworks|1683783.04|11122026|0|
+~D|01#|01.001\1\10\01.002\1\181589.7621\01.003\1\54476.92863\01.004\1\211027.808438\01.005\1\46323.177462\01.006\1\227237.5543\01.007\1\36136.1179\01.008\1\66589.9806\01.009\1\57499.89075\|
+~C|02#||Drainage|245350.22|11122026|0|
+~D|02#|02.001\1\9440\02.002\1\118.5\02.003\1\8\02.004\1\22\|
+~C|03#||Pavement|2138629.68|11122026|0|
+~D|03#|03.001\1\27249.948225\03.002\1\102999.8043\03.003\1\17407.216926\03.004\1\99999.81\03.005\1\12249.976725\|
+~C|04#||Signs, markings and barriers|115068.54|11122026|0|
+~D|04#|04.001\1\29999.943\04.002\1\39\04.003\1\3120\04.004\1\400\|
+~C|05#||Landscaping|76578.47|11122026|0|
+~D|05#|05.001\1\66589.9806\05.002\1\66589.9806\|
+~C|06#||Waste management|18900|11122026|0|
+~D|06#|06.001\1\14\|
+~C|07#||Health and safety|83580|11122026|0|
+~D|07#|07.001\1\14\07.002\1\39\|
+~C|01.001|km|Survey setting out of the axis, formation edges and slope toes|1401.6|11122026|0|
+~D|01.001|MO.TOP\1\24\MO.PEO\1\24\|
+~C|MO.TOP|h|Surveyor with total station and GNSS|38|11122026|1|
+~C|MO.PEO|h|Skilled labourer|20.4|11122026|1|
+~C|01.002|m2|Site clearing and grubbing, with loading|0.22|11122026|0|
+~D|01.002|MO.PEO\1\0.0015\EQ.BUL\1\0.0012\EQ.PAL\1\0.0006\|
+~C|EQ.BUL|h|220 kW crawler dozer with ripper|118|11122026|2|
+~C|EQ.PAL|h|200 kW wheel loader|76|11122026|2|
+~C|01.003|m3|Topsoil stripping (30 cm) and stockpiling for the slopes|1.15|11122026|0|
+~D|01.003|MO.PEO\1\0.003\EQ.BUL\1\0.006\EQ.PAL\1\0.005\|
+~C|01.004|m3|Cut in soil, with dozer, excavator and haul to fill|2.09|11122026|0|
+~D|01.004|MO.CAP\1\0.0015\EQ.BUL\1\0.004\EQ.RET\1\0.007\EQ.DUM\1\0.011\%MA\1\0.02\|
+~C|MO.CAP|h|Civil works foreman|27.2|11122026|1|
+~C|EQ.RET|h|35 t crawler excavator|92|11122026|2|
+~C|EQ.DUM|h|30 t articulated dump truck|82|11122026|2|
+~C|%MA|%|Ancillary means|0|11122026|0|
+~C|01.005|m3|Cut in rock with breaker and controlled blasting|6.25|11122026|0|
+~D|01.005|MO.CAP\1\0.004\EQ.RET\1\0.012\EQ.MAR\1\0.022\EQ.DUM\1\0.012\MT.EXP\1\1\%MA\1\0.02\|
+~C|EQ.MAR|h|Excavator-mounted hydraulic breaker|104|11122026|2|
+~C|MT.EXP|m3|Explosives and blasting accessories (per m³ of rock)|1.65|11122026|3|
+~C|01.006|m3|Embankment with site-won material, in 30 cm layers compacted to 98 % MP|0.87|11122026|0|
+~D|01.006|MO.CAP\1\0.0015\EQ.MOT\1\0.0035\EQ.CVI\1\0.005\EQ.CIS\1\0.002\MT.AGU\1\0.08\%MA\1\0.02\|
+~C|EQ.MOT|h|160 kW motor grader|86|11122026|2|
+~C|EQ.CVI|h|18 t self-propelled vibratory roller|64|11122026|2|
+~C|EQ.CIS|h|10 m³ water bowser|46|11122026|2|
+~C|MT.AGU|m3|Water for compaction|1.2|11122026|3|
+~C|01.007|m3|Loading and haulage of the surplus to a licensed tip, with tipping fee|5.32|11122026|0|
+~D|01.007|EQ.PAL\1\0.01\EQ.CAM\1\0.04\MT.CAN\1\1\|
+~C|EQ.CAM|h|4-axle 26 t tipper truck|54|11122026|2|
+~C|MT.CAN|m3|Clean soil tipping fee at a licensed tip|2.4|11122026|3|
+~C|01.008|m2|Trimming of cut and fill slopes|0.62|11122026|0|
+~D|01.008|MO.PEO\1\0.008\EQ.RET\1\0.005\|
+~C|01.009|m3|Selected-soil capping layer (E2 formation), 50 cm|7.05|11122026|0|
+~D|01.009|MO.CAP\1\0.002\MT.SSE\1\1.05\EQ.MOT\1\0.004\EQ.CVI\1\0.006\EQ.CIS\1\0.002\MT.AGU\1\0.08\|
+~C|MT.SSE|m3|Selected borrow soil, delivered|5.8|11122026|3|
+~C|02.001|m|C20 concrete-lined V-ditch, 1.5 m wide, in cuttings|17.46|11122026|0|
+~D|02.001|MO.OF1\1\0.16\MO.PEO\1\0.16\MT.HM2\1\0.11\EQ.RET\1\0.01\%MA\1\0.02\|
+~C|MO.OF1|h|Skilled tradesman|24.5|11122026|1|
+~C|MT.HM2|m3|C20 plain concrete for ditches and beds|82|11122026|3|
+~C|02.002|m|Cross culvert with Ø1,800 mm reinforced concrete pipe on a concrete bed|483.84|11122026|0|
+~D|02.002|MO.OF1\1\0.9\MO.PEO\1\0.9\MT.TUB\1\1\MT.HM2\1\0.65\EQ.GRU\1\0.18\EQ.RET\1\0.25\%MA\1\0.02\|
+~C|MT.TUB|m|Ø1,800 mm class 135 reinforced concrete pipe|340|11122026|3|
+~C|EQ.GRU|h|40 t mobile crane|98|11122026|2|
+~C|02.003|ud|Culvert headwall with C30 concrete wing walls|1945.26|11122026|0|
+~D|02.003|MO.OF1\1\14\MO.PEO\1\14\MT.HA3\1\9.5\EQ.GRU\1\2\%MA\1\0.03\|
+~C|MT.HA3|m3|C30 reinforced concrete for headwalls|112|11122026|3|
+~C|02.004|ud|Precast down drain on fill slopes, with chamber|346.85|11122026|0|
+~D|02.004|MO.OF1\1\2.5\MO.PEO\1\2.5\MT.BAJ\1\1\MT.HM2\1\0.3\|
+~C|MT.BAJ|ud|Precast concrete down drain with inlet|210|11122026|3|
+~C|03.001|m3|Crushed aggregate base, 25 cm, compacted to 100 % MP|22.76|11122026|0|
+~D|03.001|MO.PEO\1\0.01\MT.ZAH\1\2.25\EQ.MOT\1\0.008\EQ.CVI\1\0.009\EQ.CIS\1\0.003\|
+~C|MT.ZAH|t|Crushed aggregate ZA 0/32|9.4|11122026|3|
+~C|03.002|m2|Prime coat with C60BF4 IMP emulsion, 1.0 kg/m²|0.55|11122026|0|
+~D|03.002|EQ.BAR\1\0.0004\MT.C60\1\1\|
+~C|EQ.BAR|h|Sweeper and bitumen sprayer truck|72|11122026|2|
+~C|MT.C60|kg|C60BF4 prime coat emulsion|0.52|11122026|3|
+~C|03.003|t|AC22 bin S binder course, 7 cm|45.62|11122026|0|
+~D|03.003|MO.OF1\1\0.04\MO.PEO\1\0.08\MT.AC22\1\1\EQ.EXT\1\0.008\EQ.CVI\1\0.008\EQ.CNE\1\0.008\|
+~C|MT.AC22|t|AC22 bin S asphalt mix, delivered|41|11122026|3|
+~C|EQ.EXT|h|Tracked asphalt paver|128|11122026|2|
+~C|EQ.CNE|h|21 t pneumatic-tyred roller|60|11122026|2|
+~C|03.004|m2|Tack coat with C60B3 ADH emulsion, 0.5 kg/m²|0.26|11122026|0|
+~D|03.004|EQ.BAR\1\0.0003\MT.C60T\1\0.5\|
+~C|MT.C60T|kg|C60B3 tack coat emulsion|0.48|11122026|3|
+~C|03.005|t|AC16 surf D surface course, 5 cm|52.38|11122026|0|
+~D|03.005|MO.OF1\1\0.04\MO.PEO\1\0.08\MT.AC16\1\1\EQ.EXT\1\0.009\EQ.CVI\1\0.009\EQ.CNE\1\0.009\|
+~C|MT.AC16|t|AC16 surf D asphalt mix with 50/70 binder, delivered|47.5|11122026|3|
+~C|04.001|m|10 cm reflective road marking (centre and edge lines)|0.34|11122026|0|
+~D|04.001|MO.OF1\1\0.002\MO.PEO\1\0.002\EQ.PIN\1\0.0015\MT.PIN\1\0.072\|
+~C|EQ.PIN|h|Road marking machine|68|11122026|2|
+~C|MT.PIN|kg|White acrylic paint and glass beads|2.1|11122026|3|
+~C|04.002|ud|Reflective road sign, with post and footing|217.04|11122026|0|
+~D|04.002|MO.OF1\1\0.6\MO.PEO\1\0.6\MT.SEN\1\1\MT.HM2\1\0.05\|
+~C|MT.SEN|ud|Class 2 reflective road sign with galvanised post|186|11122026|3|
+~C|04.003|m|BMSNA4/T steel safety barrier, N2 containment|29.25|11122026|0|
+~D|04.003|MO.OF1\1\0.08\MO.PEO\1\0.08\MT.BIO\1\1\EQ.HIN\1\0.02\|
+~C|MT.BIO|m|BMSNA4/T single steel barrier with posts every 4 m|24.5|11122026|3|
+~C|EQ.HIN|h|Post driver|58|11122026|2|
+~C|04.004|ud|PVC edge marker post, every 50 m on each side|12.86|11122026|0|
+~D|04.004|MO.PEO\1\0.15\MT.HIT\1\1\|
+~C|MT.HIT|ud|PVC edge marker post with reflectors|9.8|11122026|3|
+~C|05.001|m2|Spreading site topsoil on the slopes, 20 cm|0.36|11122026|0|
+~D|05.001|MO.PEO\1\0.004\EQ.RET\1\0.003\|
+~C|05.002|m2|Slope hydroseeding|0.79|11122026|0|
+~D|05.002|EQ.HID\1\0.0012\MT.SEM\1\1\MO.PEO\1\0.003\|
+~C|EQ.HID|h|Truck-mounted hydroseeder|92|11122026|2|
+~C|MT.SEM|m2|Hydroseeding seed, mulch and tackifier mix|0.62|11122026|3|
+~C|06.001|month|Construction and demolition waste management|1350|11122026|0|
+~D|06.001|MT.RES\1\1\|
+~C|MT.RES|ud|Construction waste management (month)|1350|11122026|3|
+~C|07.001|month|Health and safety of the works|4800|11122026|0|
+~D|07.001|MT.SYS\1\1\|
+~C|MT.SYS|ud|Health and safety: work-zone signs, protections and training (month)|4800|11122026|3|
+~C|07.002|ud|Quality control: compaction, pavement and concrete|420|11122026|0|
+~D|07.002|MT.ENS\1\1\|
+~C|MT.ENS|ud|Quality control tests (batch)|420|11122026|3|
+~M|01#\01.001||10|\Axis length (plan 01)\\10\\\|
+~M|01#\01.002||181589.7621|\Area taken by the road and its slopes (plan 01)\181589.7621\\\\|
+~M|01#\01.003||54476.92863|\Affected area × 0.30 m\181589.7621\0.3\\\|
+~M|01#\01.004||211027.808438|\Road cut × 0.82 (soil) (sections, sheets 10 and 11)\257350.9859\0.82\\\|
+~M|01#\01.005||46323.177462|\Road cut × 0.18 (rock)\257350.9859\0.18\\\|
+~M|01#\01.006||227237.5543|\Road fill (sections, sheets 10 and 11)\227237.5543\\\\|
+~M|01#\01.007||36136.1179|\Cut ? fill, swollen × 1.20 (sheet 13)\36136.1179\\\\|
+~M|01#\01.008||66589.9806|\Slopes: affected area ? formation\181589.7621\\\\\Minus the formation\-1\9999.981\11.5\\|
+~M|01#\01.009||57499.89075|\Under the pavement, along the whole road\\9999.981\11.5\0.5\|
+~M|02#\02.001||9440|\Lengths in cut, both sides (sheet 14): 5 stretches\2\4720\\\|
+~M|02#\02.002||118.5|\Culvert at 1+730: fill width + 4 m\\21.2\\\\Culvert at 4+290: fill width + 4 m\\42.4\\\\Culvert at 5+420: fill width + 4 m\\19.9\\\\Culvert at 8+420: fill width + 4 m\\35\\\|
+~M|02#\02.003||8|\Two per culvert\8\\\\|
+~M|02#\02.004||22|\One every 100 m where the fill is above 2 m (sheet 14)\22\\\\|
+~M|03#\03.001||27249.948225|\Carriageway and shoulders, with the extra width\\9999.981\10.9\0.25\|
+~M|03#\03.002||102999.8043|\On the aggregate base\\9999.981\10.3\\|
+~M|03#\03.003||17407.216926|\Carriageway and shoulders × 7 cm × 2.45 t/m³\2.45\9999.981\10.15\0.07\|
+~M|03#\03.004||99999.81|\On the binder course\\9999.981\10\\|
+~M|03#\03.005||12249.976725|\Carriageway and shoulders × 5 cm × 2.45 t/m³\2.45\9999.981\10\0.05\|
+~M|04#\04.001||29999.943|\Centre line and two edge lines\3\9999.981\\\|
+~M|04#\04.002||39|\Bends, junctions and limits (one every 250 m)\39\\\\|
+~M|04#\04.003||3120|\Fills higher than 3 m, both sides (sheet 14): 4+040 to 4+480\2\480\\\\Fills higher than 3 m, both sides (sheet 14): 5+600 to 6+040\2\480\\\\Fills higher than 3 m, both sides (sheet 14): 8+000 to 8+560\2\600\\\|
+~M|04#\04.004||400|\Every 50 m, on both sides\400\\\\|
+~M|05#\05.001||66589.9806|\Slopes: affected area ? formation\181589.7621\\\\\Minus the formation\-1\9999.981\11.5\\|
+~M|05#\05.002||66589.9806|\Slopes: affected area ? formation\181589.7621\\\\\Minus the formation\-1\9999.981\11.5\\|
+~M|06#\06.001||14|\During the works\14\\\\|
+~M|07#\07.001||14|\During the works\14\\\\|
+~M|07#\07.002||39|\One batch every 250 m of road\39\\\\|

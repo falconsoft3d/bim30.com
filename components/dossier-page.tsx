@@ -403,11 +403,11 @@ export function DossierPage({ lang }: { lang: Lang }) {
               </div>
               <p style={{ fontSize: cq(1.2), color: GREY, lineHeight: 1.45, maxWidth: cq(38) }}>{t.examples.text}</p>
             </div>
-            <div className="grid grid-cols-3" style={{ gap: cq(1.6), marginTop: cq(2.6) }}>
+            <div className="grid grid-cols-4" style={{ gap: cq(1.4), marginTop: cq(2.6) }}>
               {ex.map((e) => (
                 <div key={e.slug} style={{ borderRadius: cq(1), overflow: "hidden", background: "#ffffff", boxShadow: "0 0.6cqw 1.8cqw rgba(15,40,45,0.14)", border: "1px solid #e3e9eb" }}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={e.img} alt={e.name} className="block w-full object-cover" style={{ height: cq(14), background: "#eef3f4" }} />
+                  <img src={e.img} alt={e.name} className="block w-full object-cover" style={{ height: cq(12.5), background: "#eef3f4" }} />
                   <div style={{ padding: `${cq(0.8)} ${cq(1.1)}`, borderTop: `3px solid ${TEAL}` }}>
                     <p style={{ fontSize: cq(1.25), fontWeight: 500, color: "#1f2a2e" }}>{e.name}</p>
                     <p style={{ fontSize: cq(0.95), color: GREY }}>{e.fact}</p>

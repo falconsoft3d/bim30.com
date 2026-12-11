@@ -349,7 +349,7 @@ function EarthTables({ lang, ea, u, compact = false }: { lang: Lang; ea: NonNull
   const m2 = (v: number, d = 0) => `${num(lang, v, d)} m²`;
   return (
     <div className={compact ? "grid gap-4 md:grid-cols-2" : "space-y-8"}>
-      <div className="overflow-x-auto">
+      {ea.pads.length > 0 && <div className="overflow-x-auto">
         <table className="w-full text-sm">
           <thead className="border-b border-line">
             <tr>
@@ -379,7 +379,7 @@ function EarthTables({ lang, ea, u, compact = false }: { lang: Lang; ea: NonNull
             </tr>
           </tbody>
         </table>
-      </div>
+      </div>}
       <div className="overflow-x-auto">
         <table className="w-full text-sm">
           <thead className="border-b border-line">
@@ -401,6 +401,105 @@ function EarthTables({ lang, ea, u, compact = false }: { lang: Lang; ea: NonNull
             ))}
           </tbody>
         </table>
+      </div>
+    </div>
+  );
+}
+
+/** La estación de un PK: 4+250. */
+function pkOf(v: number): string {
+  const r = Math.round(v);
+  return `${Math.floor(r / 1000)}+${String(r % 1000).padStart(3, "0")}`;
+}
+
+function RoadTables({ lang, rd, u, compact = false }: { lang: Lang; rd: NonNullable<ExampleData["road"]>; u: ExamplesUi; compact?: boolean }) {
+  const s = u.sections;
+  const th = "py-1.5 pr-3 text-left font-medium text-muted";
+  const td = "py-1.5 pr-3 tabular-nums";
+  const stations = (
+    <div className="overflow-x-auto">
+      {!compact && <p className="mb-3 text-xs font-medium tracking-wide text-muted uppercase">{s.stations}</p>}
+      <table className="w-full text-sm">
+        <thead className="border-b border-line">
+          <tr>
+            <th className={th}>{s.pk}</th>
+            <th className={th}>{s.groundLevel}</th>
+            <th className={th}>{s.grade}</th>
+            <th className={th}>{s.diff}</th>
+            <th className={th}>{s.cutArea}</th>
+            <th className={th}>{s.fillArea}</th>
+            <th className={th}>{s.mass}</th>
+          </tr>
+        </thead>
+        <tbody className="divide-y divide-line/60">
+          {rd.stations.map((x) => (
+            <tr key={x.pk}>
+              <td className="py-1.5 pr-3 font-mono text-xs">{pkOf(x.pk)}</td>
+              <td className={td}>{num(lang, x.ground, 2)}</td>
+              <td className={td}>{num(lang, x.grade, 2)}</td>
+              <td className={td}>{x.diff > 0 ? "+" : ""}{num(lang, x.diff, 2)}</td>
+              <td className={td}>{num(lang, x.cut_area, 1)} m²</td>
+              <td className={td}>{num(lang, x.fill_area, 1)} m²</td>
+              <td className={td}>{num(lang, x.mass, 0)} m³</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+  if (compact) return stations;
+  return (
+    <div className="space-y-10">
+      {stations}
+      <div className="grid gap-8 lg:grid-cols-2">
+        <div className="overflow-x-auto">
+          <p className="mb-3 text-xs font-medium tracking-wide text-muted uppercase">{s.alignment}</p>
+          <table className="w-full text-sm">
+            <thead className="border-b border-line">
+              <tr>
+                <th className={th}>{s.kind}</th>
+                <th className={th}>{s.fromPk}</th>
+                <th className={th}>{s.toPk}</th>
+                <th className={th}>{s.radius}</th>
+                <th className={th}>{s.angle}</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-line/60">
+              {rd.alignment.map((a) => (
+                <tr key={a.start}>
+                  <td className="py-1.5 pr-3">{a.kind === "C" ? s.curve : s.tangent}</td>
+                  <td className="py-1.5 pr-3 font-mono text-xs">{pkOf(a.start)}</td>
+                  <td className="py-1.5 pr-3 font-mono text-xs">{pkOf(a.end)}</td>
+                  <td className={td}>{a.kind === "C" ? `${num(lang, a.radius, 0)} m` : ""}</td>
+                  <td className={td}>{a.kind === "C" ? `${num(lang, Math.abs(a.angle), 0)}° ${a.angle > 0 ? "↺" : "↻"}` : ""}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <div className="overflow-x-auto">
+          <p className="mb-3 text-xs font-medium tracking-wide text-muted uppercase">{s.vertical}</p>
+          <table className="w-full text-sm">
+            <thead className="border-b border-line">
+              <tr>
+                <th className={th}>{s.pk}</th>
+                <th className={th}>{s.level}</th>
+                <th className={th}>{s.vcurve}</th>
+                <th className={th}>{s.slope}</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-line/60">
+              {rd.pvis.map((v) => (
+                <tr key={v.pk}>
+                  <td className="py-1.5 pr-3 font-mono text-xs">{pkOf(v.pk)}</td>
+                  <td className={td}>{num(lang, v.level, 2)}</td>
+                  <td className={td}>{v.curve ? `${num(lang, v.curve, 0)} m` : ""}</td>
+                  <td className={td}>{v.grade === null ? "" : `${v.grade > 0 ? "+" : ""}${num(lang, v.grade, 2)} %`}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </div>
     </div>
   );
@@ -665,6 +764,23 @@ export function ExampleDetail({ lang, slug }: { lang: Lang; slug: string }) {
           </Section>
         )}
 
+        {d.road && (
+          <Section id="carretera" title={s.road} text={x.roadText}>
+            <p className="-mt-3 mb-6 text-sm text-muted">
+              {s.roadLine
+                .replace("{l}", num(lang, d.road.length / 1000, 2))
+                .replace("{p}", num(lang, d.road.paved, 1))
+                .replace("{w}", num(lang, d.road.width, 1))
+                .replace("{c}", num(lang, d.road.crossfall, 0))
+                .replace("{e}", num(lang, d.road.step, 0))
+                .replace("{o}", String(d.road.culverts.length))
+                .replace("{mn}", num(lang, d.road.mass_min, 0))
+                .replace("{mx}", num(lang, d.road.mass_max, 0))}
+            </p>
+            <RoadTables lang={lang} rd={d.road} u={u} />
+          </Section>
+        )}
+
         {d.earthworks && (
           <Section id="movimiento-tierras" title={s.earthworks} text={x.earthworksText}>
             <p className="-mt-3 mb-6 text-sm text-muted">
@@ -795,7 +911,7 @@ export function ExamplePresentation({ lang, slug }: { lang: Lang; slug: string }
   const f = (p: string) => exampleFile(slug, lang, p);
   const pairs = [0, 2, 4, 6, 8].map((i) => d.plans.slice(i, i + 2)).filter((pp) => pp.length > 0);
   const top = d.links.find((q) => q.code === e.featuredItem) ?? d.links[0] ?? null;
-  const total = 6 + pairs.length + (top ? 1 : 0) + (d.analysis ? 1 : 0) + (d.electrical ? 1 : 0) + (d.earthworks ? 1 : 0);
+  const total = 6 + pairs.length + (top ? 1 : 0) + (d.analysis ? 1 : 0) + (d.electrical ? 1 : 0) + (d.earthworks ? 1 : 0) + (d.road ? 1 : 0);
   let n = 0;
   return (
     <>
@@ -876,6 +992,17 @@ export function ExamplePresentation({ lang, slug }: { lang: Lang; slug: string }
           </SlideTitle>
           <div className="min-h-0 flex-1 overflow-hidden text-xs sm:text-sm [&_td]:py-[0.3%]">
             <ElectricalTable lang={lang} el={d.electrical} u={u} compact />
+          </div>
+        </Slide>
+      )}
+
+      {d.road && (
+        <Slide n={++n} total={total} name={d.name}>
+          <SlideTitle eyebrow={s.road}>
+            {num(lang, d.road.length / 1000, 2)} km · {s.cut.toLowerCase()} {num(lang, d.road.cut, 0)} m³ · {s.fill.toLowerCase()} {num(lang, d.road.fill, 0)} m³
+          </SlideTitle>
+          <div className="min-h-0 flex-1 overflow-hidden text-xs sm:text-sm [&_td]:py-[0.3%]">
+            <RoadTables lang={lang} rd={d.road} u={u} compact />
           </div>
         </Slide>
       )}

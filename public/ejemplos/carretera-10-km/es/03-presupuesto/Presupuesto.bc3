@@ -1,0 +1,143 @@
+~V||FIEBDC-3/2020\11122026|DMarlon Studio|Carretera de 10 km entre dos núcleos\|ANSI||2||||
+~K|\2\2\3\2\2\2\2\EUR\|0\13\6\0\21\|
+~X||MARGEN\Margen comercial\%\NATURALEZA\Naturaleza del recurso\\IFC\Identificador BIM (IFC)\\|
+~C|OBRA##||Carretera de 10 km entre dos núcleos|4361889.95|11122026|0|
+~D|OBRA##|01#\1\1\02#\1\1\03#\1\1\04#\1\1\05#\1\1\06#\1\1\07#\1\1\|
+~X|OBRA##|MARGEN\15\|
+~C|01#||Explanación|1683783.04|11122026|0|
+~D|01#|01.001\1\10\01.002\1\181589.7621\01.003\1\54476.92863\01.004\1\211027.808438\01.005\1\46323.177462\01.006\1\227237.5543\01.007\1\36136.1179\01.008\1\66589.9806\01.009\1\57499.89075\|
+~C|02#||Drenaje|245350.22|11122026|0|
+~D|02#|02.001\1\9440\02.002\1\118.5\02.003\1\8\02.004\1\22\|
+~C|03#||Firmes|2138629.68|11122026|0|
+~D|03#|03.001\1\27249.948225\03.002\1\102999.8043\03.003\1\17407.216926\03.004\1\99999.81\03.005\1\12249.976725\|
+~C|04#||Señalización, balizamiento y defensas|115068.54|11122026|0|
+~D|04#|04.001\1\29999.943\04.002\1\39\04.003\1\3120\04.004\1\400\|
+~C|05#||Integración ambiental|76578.47|11122026|0|
+~D|05#|05.001\1\66589.9806\05.002\1\66589.9806\|
+~C|06#||Gestión de residuos|18900|11122026|0|
+~D|06#|06.001\1\14\|
+~C|07#||Seguridad y salud|83580|11122026|0|
+~D|07#|07.001\1\14\07.002\1\39\|
+~C|01.001|km|Replanteo topográfico del eje, bordes de plataforma y pies de talud|1401.6|11122026|0|
+~D|01.001|MO.TOP\1\24\MO.PEO\1\24\|
+~C|MO.TOP|h|Topógrafo con estación total y GNSS|38|11122026|1|
+~C|MO.PEO|h|Peón especializado|20.4|11122026|1|
+~C|01.002|m2|Desbroce y limpieza del terreno, con carga|0.22|11122026|0|
+~D|01.002|MO.PEO\1\0.0015\EQ.BUL\1\0.0012\EQ.PAL\1\0.0006\|
+~C|EQ.BUL|h|Bulldozer de cadenas 220 kW con ripper|118|11122026|2|
+~C|EQ.PAL|h|Pala cargadora de neumáticos 200 kW|76|11122026|2|
+~C|01.003|m3|Retirada de la tierra vegetal (30 cm) y acopio para los taludes|1.15|11122026|0|
+~D|01.003|MO.PEO\1\0.003\EQ.BUL\1\0.006\EQ.PAL\1\0.005\|
+~C|01.004|m3|Excavación en desmonte en tierra, con bulldozer, excavadora y transporte a terraplén|2.09|11122026|0|
+~D|01.004|MO.CAP\1\0.0015\EQ.BUL\1\0.004\EQ.RET\1\0.007\EQ.DUM\1\0.011\%MA\1\0.02\|
+~C|MO.CAP|h|Capataz de obra civil|27.2|11122026|1|
+~C|EQ.RET|h|Excavadora hidráulica de cadenas 35 t|92|11122026|2|
+~C|EQ.DUM|h|Dúmper articulado 30 t|82|11122026|2|
+~C|%MA|%|Medios auxiliares|0|11122026|0|
+~C|01.005|m3|Excavación en desmonte en roca con martillo y voladura controlada|6.25|11122026|0|
+~D|01.005|MO.CAP\1\0.004\EQ.RET\1\0.012\EQ.MAR\1\0.022\EQ.DUM\1\0.012\MT.EXP\1\1\%MA\1\0.02\|
+~C|EQ.MAR|h|Martillo hidráulico sobre excavadora|104|11122026|2|
+~C|MT.EXP|m3|Explosivo y accesorios de voladura (por m³ de roca)|1.65|11122026|3|
+~C|01.006|m3|Terraplén con material de la traza, en tongadas de 30 cm compactadas al 98 % PM|0.87|11122026|0|
+~D|01.006|MO.CAP\1\0.0015\EQ.MOT\1\0.0035\EQ.CVI\1\0.005\EQ.CIS\1\0.002\MT.AGU\1\0.08\%MA\1\0.02\|
+~C|EQ.MOT|h|Motoniveladora 160 kW|86|11122026|2|
+~C|EQ.CVI|h|Rodillo vibratorio autopropulsado 18 t|64|11122026|2|
+~C|EQ.CIS|h|Camión cisterna de agua 10 m³|46|11122026|2|
+~C|MT.AGU|m3|Agua para compactación|1.2|11122026|3|
+~C|01.007|m3|Carga y transporte a vertedero autorizado del sobrante, con canon|5.32|11122026|0|
+~D|01.007|EQ.PAL\1\0.01\EQ.CAM\1\0.04\MT.CAN\1\1\|
+~C|EQ.CAM|h|Camión basculante 4 ejes, 26 t|54|11122026|2|
+~C|MT.CAN|m3|Canon de vertido de tierras limpias en vertedero autorizado|2.4|11122026|3|
+~C|01.008|m2|Refino y perfilado de taludes de desmonte y terraplén|0.62|11122026|0|
+~D|01.008|MO.PEO\1\0.008\EQ.RET\1\0.005\|
+~C|01.009|m3|Coronación de terraplén y capa de forma con suelo seleccionado (explanada E2), 50 cm|7.05|11122026|0|
+~D|01.009|MO.CAP\1\0.002\MT.SSE\1\1.05\EQ.MOT\1\0.004\EQ.CVI\1\0.006\EQ.CIS\1\0.002\MT.AGU\1\0.08\|
+~C|MT.SSE|m3|Suelo seleccionado de préstamo, a pie de obra|5.8|11122026|3|
+~C|02.001|m|Cuneta triangular revestida de hormigón HM-20, 1,5 m de ancho, en desmonte|17.46|11122026|0|
+~D|02.001|MO.OF1\1\0.16\MO.PEO\1\0.16\MT.HM2\1\0.11\EQ.RET\1\0.01\%MA\1\0.02\|
+~C|MO.OF1|h|Oficial 1ª|24.5|11122026|1|
+~C|MT.HM2|m3|Hormigón HM-20 para cunetas y soleras|82|11122026|3|
+~C|02.002|m|Obra de drenaje transversal con tubo de hormigón armado Ø1.800 mm sobre solera|483.84|11122026|0|
+~D|02.002|MO.OF1\1\0.9\MO.PEO\1\0.9\MT.TUB\1\1\MT.HM2\1\0.65\EQ.GRU\1\0.18\EQ.RET\1\0.25\%MA\1\0.02\|
+~C|MT.TUB|m|Tubo de hormigón armado Ø1.800 mm, clase 135|340|11122026|3|
+~C|EQ.GRU|h|Grúa autopropulsada 40 t|98|11122026|2|
+~C|02.003|ud|Embocadura de ODT con aletas de hormigón HA-30|1945.26|11122026|0|
+~D|02.003|MO.OF1\1\14\MO.PEO\1\14\MT.HA3\1\9.5\EQ.GRU\1\2\%MA\1\0.03\|
+~C|MT.HA3|m3|Hormigón HA-30 para embocaduras|112|11122026|3|
+~C|02.004|ud|Bajante prefabricada en talud de terraplén, con arqueta|346.85|11122026|0|
+~D|02.004|MO.OF1\1\2.5\MO.PEO\1\2.5\MT.BAJ\1\1\MT.HM2\1\0.3\|
+~C|MT.BAJ|ud|Bajante prefabricada de hormigón con embocadura|210|11122026|3|
+~C|03.001|m3|Zahorra artificial en base, 25 cm, compactada al 100 % PM|22.76|11122026|0|
+~D|03.001|MO.PEO\1\0.01\MT.ZAH\1\2.25\EQ.MOT\1\0.008\EQ.CVI\1\0.009\EQ.CIS\1\0.003\|
+~C|MT.ZAH|t|Zahorra artificial ZA 0/32|9.4|11122026|3|
+~C|03.002|m2|Riego de imprimación con emulsión C60BF4 IMP, 1,0 kg/m²|0.55|11122026|0|
+~D|03.002|EQ.BAR\1\0.0004\MT.C60\1\1\|
+~C|EQ.BAR|h|Camión con barredora y regador de betún|72|11122026|2|
+~C|MT.C60|kg|Emulsión bituminosa C60BF4 IMP|0.52|11122026|3|
+~C|03.003|t|Mezcla bituminosa AC22 bin S en capa intermedia, 7 cm|45.62|11122026|0|
+~D|03.003|MO.OF1\1\0.04\MO.PEO\1\0.08\MT.AC22\1\1\EQ.EXT\1\0.008\EQ.CVI\1\0.008\EQ.CNE\1\0.008\|
+~C|MT.AC22|t|Mezcla bituminosa AC22 bin S, a pie de obra|41|11122026|3|
+~C|EQ.EXT|h|Extendedora de aglomerado sobre cadenas|128|11122026|2|
+~C|EQ.CNE|h|Compactador de neumáticos 21 t|60|11122026|2|
+~C|03.004|m2|Riego de adherencia con emulsión C60B3 ADH, 0,5 kg/m²|0.26|11122026|0|
+~D|03.004|EQ.BAR\1\0.0003\MT.C60T\1\0.5\|
+~C|MT.C60T|kg|Emulsión bituminosa C60B3 ADH|0.48|11122026|3|
+~C|03.005|t|Mezcla bituminosa AC16 surf D en capa de rodadura, 5 cm|52.38|11122026|0|
+~D|03.005|MO.OF1\1\0.04\MO.PEO\1\0.08\MT.AC16\1\1\EQ.EXT\1\0.009\EQ.CVI\1\0.009\EQ.CNE\1\0.009\|
+~C|MT.AC16|t|Mezcla bituminosa AC16 surf D con betún 50/70, a pie de obra|47.5|11122026|3|
+~C|04.001|m|Marca vial reflexiva de 10 cm (eje y bordes)|0.34|11122026|0|
+~D|04.001|MO.OF1\1\0.002\MO.PEO\1\0.002\EQ.PIN\1\0.0015\MT.PIN\1\0.072\|
+~C|EQ.PIN|h|Máquina de pintar marcas viales|68|11122026|2|
+~C|MT.PIN|kg|Pintura acrílica blanca y microesferas de vidrio|2.1|11122026|3|
+~C|04.002|ud|Señal vertical reflectante, con poste y cimentación|217.04|11122026|0|
+~D|04.002|MO.OF1\1\0.6\MO.PEO\1\0.6\MT.SEN\1\1\MT.HM2\1\0.05\|
+~C|MT.SEN|ud|Señal vertical reflectante nivel 2 con poste galvanizado|186|11122026|3|
+~C|04.003|m|Barrera de seguridad metálica BMSNA4/T, nivel de contención N2|29.25|11122026|0|
+~D|04.003|MO.OF1\1\0.08\MO.PEO\1\0.08\MT.BIO\1\1\EQ.HIN\1\0.02\|
+~C|MT.BIO|m|Barrera metálica simple BMSNA4/T con postes cada 4 m|24.5|11122026|3|
+~C|EQ.HIN|h|Hincadora de postes|58|11122026|2|
+~C|04.004|ud|Hito de arista de PVC, cada 50 m a cada lado|12.86|11122026|0|
+~D|04.004|MO.PEO\1\0.15\MT.HIT\1\1\|
+~C|MT.HIT|ud|Hito de arista de PVC con reflectantes|9.8|11122026|3|
+~C|05.001|m2|Extendido de tierra vegetal de la obra en taludes, 20 cm|0.36|11122026|0|
+~D|05.001|MO.PEO\1\0.004\EQ.RET\1\0.003\|
+~C|05.002|m2|Hidrosiembra de taludes|0.79|11122026|0|
+~D|05.002|EQ.HID\1\0.0012\MT.SEM\1\1\MO.PEO\1\0.003\|
+~C|EQ.HID|h|Equipo de hidrosiembra sobre camión|92|11122026|2|
+~C|MT.SEM|m2|Semillas, mulch y estabilizante para hidrosiembra|0.62|11122026|3|
+~C|06.001|mes|Gestión de residuos de construcción y demolición|1350|11122026|0|
+~D|06.001|MT.RES\1\1\|
+~C|MT.RES|ud|Gestión de residuos de construcción (mes)|1350|11122026|3|
+~C|07.001|mes|Seguridad y salud de la obra|4800|11122026|0|
+~D|07.001|MT.SYS\1\1\|
+~C|MT.SYS|ud|Seguridad y salud: señalización de obra, protecciones y formación (mes)|4800|11122026|3|
+~C|07.002|ud|Control de calidad: compactación, firmes y hormigones|420|11122026|0|
+~D|07.002|MT.ENS\1\1\|
+~C|MT.ENS|ud|Ensayos de control de calidad (lote)|420|11122026|3|
+~M|01#\01.001||10|\Longitud del eje (plano 01)\\10\\\|
+~M|01#\01.002||181589.7621|\Superficie ocupada por la carretera y sus taludes (plano 01)\181589.7621\\\\|
+~M|01#\01.003||54476.92863|\Superficie ocupada × 0,30 m\181589.7621\0.3\\\|
+~M|01#\01.004||211027.808438|\Desmonte de la traza × 0,82 (en tierra) (perfiles, láminas 10 y 11)\257350.9859\0.82\\\|
+~M|01#\01.005||46323.177462|\Desmonte de la traza × 0,18 (en roca)\257350.9859\0.18\\\|
+~M|01#\01.006||227237.5543|\Terraplén de la traza (perfiles, láminas 10 y 11)\227237.5543\\\\|
+~M|01#\01.007||36136.1179|\Desmonte ? terraplén, esponjado × 1,20 (lámina 13)\36136.1179\\\\|
+~M|01#\01.008||66589.9806|\Taludes: superficie ocupada ? plataforma\181589.7621\\\\\Menos la plataforma\-1\9999.981\11.5\\|
+~M|01#\01.009||57499.89075|\Bajo el firme, en toda la traza\\9999.981\11.5\0.5\|
+~M|02#\02.001||9440|\Tramos en desmonte, a los dos lados (lámina 14): 5 tramos\2\4720\\\|
+~M|02#\02.002||118.5|\ODT en el PK 1+730: ancho del terraplén + 4 m\\21.2\\\\ODT en el PK 4+290: ancho del terraplén + 4 m\\42.4\\\\ODT en el PK 5+420: ancho del terraplén + 4 m\\19.9\\\\ODT en el PK 8+420: ancho del terraplén + 4 m\\35\\\|
+~M|02#\02.003||8|\Dos por ODT\8\\\\|
+~M|02#\02.004||22|\Una cada 100 m donde el terraplén pasa de 2 m (lámina 14)\22\\\\|
+~M|03#\03.001||27249.948225|\Calzada y arcenes, con su sobreancho\\9999.981\10.9\0.25\|
+~M|03#\03.002||102999.8043|\Sobre la zahorra\\9999.981\10.3\\|
+~M|03#\03.003||17407.216926|\Calzada y arcenes × 7 cm × 2,45 t/m³\2.45\9999.981\10.15\0.07\|
+~M|03#\03.004||99999.81|\Sobre la capa intermedia\\9999.981\10\\|
+~M|03#\03.005||12249.976725|\Calzada y arcenes × 5 cm × 2,45 t/m³\2.45\9999.981\10\0.05\|
+~M|04#\04.001||29999.943|\Línea de eje y dos de borde\3\9999.981\\\|
+~M|04#\04.002||39|\Curvas, cruces y limitaciones (una cada 250 m)\39\\\\|
+~M|04#\04.003||3120|\Terraplenes de más de 3 m, a los dos lados (lámina 14): PK 4+040 a 4+480\2\480\\\\Terraplenes de más de 3 m, a los dos lados (lámina 14): PK 5+600 a 6+040\2\480\\\\Terraplenes de más de 3 m, a los dos lados (lámina 14): PK 8+000 a 8+560\2\600\\\|
+~M|04#\04.004||400|\Cada 50 m, a los dos lados\400\\\\|
+~M|05#\05.001||66589.9806|\Taludes: superficie ocupada ? plataforma\181589.7621\\\\\Menos la plataforma\-1\9999.981\11.5\\|
+~M|05#\05.002||66589.9806|\Taludes: superficie ocupada ? plataforma\181589.7621\\\\\Menos la plataforma\-1\9999.981\11.5\\|
+~M|06#\06.001||14|\Durante la obra\14\\\\|
+~M|07#\07.001||14|\Durante la obra\14\\\\|
+~M|07#\07.002||39|\Un lote cada 250 m de carretera\39\\\\|

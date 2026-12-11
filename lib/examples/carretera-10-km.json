@@ -1,0 +1,3131 @@
+{
+ "slug": "carretera-10-km",
+ "es": {
+  "name": "Carretera de 10 km entre dos núcleos",
+  "b30": "Carretera de 10 km.b30",
+  "zip": {
+   "path": "carretera-10-km-es.zip",
+   "size": 3250781
+  },
+  "dirs": {
+   "planos": "01-planos",
+   "render": "02-render",
+   "pres": "03-presupuesto",
+   "prog": "04-programacion",
+   "docs": "05-documentos",
+   "data": "datos"
+  },
+  "plans": [
+   {
+    "name": "01 Planta general del trazado",
+    "png": "01-planos/png/01.png"
+   },
+   {
+    "name": "02 Planta del tramo 1: PK 0+000 a 2+500",
+    "png": "01-planos/png/02.png"
+   },
+   {
+    "name": "03 Planta del tramo 2: PK 2+500 a 5+000",
+    "png": "01-planos/png/03.png"
+   },
+   {
+    "name": "04 Planta del tramo 3: PK 5+000 a 7+500",
+    "png": "01-planos/png/04.png"
+   },
+   {
+    "name": "05 Planta del tramo 4: PK 7+500 a 10+000",
+    "png": "01-planos/png/05.png"
+   },
+   {
+    "name": "06 Perfil longitudinal del tramo 1",
+    "png": "01-planos/png/06.png"
+   },
+   {
+    "name": "07 Perfil longitudinal del tramo 2",
+    "png": "01-planos/png/07.png"
+   },
+   {
+    "name": "08 Perfil longitudinal del tramo 3",
+    "png": "01-planos/png/08.png"
+   },
+   {
+    "name": "09 Perfil longitudinal del tramo 4",
+    "png": "01-planos/png/09.png"
+   },
+   {
+    "name": "10 Perfiles transversales: PK 0+000 a 5+000",
+    "png": "01-planos/png/10.png"
+   },
+   {
+    "name": "11 Perfiles transversales: PK 5+500 a 10+000",
+    "png": "01-planos/png/11.png"
+   },
+   {
+    "name": "12 Sección tipo y firme",
+    "png": "01-planos/png/12.png"
+   },
+   {
+    "name": "13 Diagrama de masas",
+    "png": "01-planos/png/13.png"
+   },
+   {
+    "name": "14 Esquema de drenaje, señalización y defensas",
+    "png": "01-planos/png/14.png"
+   }
+  ],
+  "view3d": "02-render/Vista 3D del paso del arroyo.png",
+  "rooms": null,
+  "areas": [
+   [
+    "Plataforma",
+    115000
+   ],
+   [
+    "Calzada y arcenes",
+    100000
+   ]
+  ],
+  "analysis": null,
+  "electrical": null,
+  "earthworks": {
+   "summary": {
+    "cut": 257350.986,
+    "fill": 227237.554,
+    "balance": -30113.432,
+    "haul": 36136.118,
+    "borrow": 0,
+    "area": 181589.762,
+    "cut_area": 87536.93,
+    "fill_area": 94052.832,
+    "triangles": 13199,
+    "cell": 15.192
+   },
+   "points": 6953,
+   "swell": 1.2,
+   "cut_slope": 1.0,
+   "fill_slope": 1.5,
+   "topsoil": 0.3,
+   "pads": [],
+   "sections": [
+    {
+     "name": "Longitudinal 0+000 a 2+500",
+     "layer": "Perfil Longitudinal 0+000 a 2+500",
+     "length": 2500,
+     "cut_area": 3617.68,
+     "fill_area": 1484.701,
+     "z_min": 182,
+     "z_max": 202.64,
+     "start": 0
+    },
+    {
+     "name": "Longitudinal 2+500 a 5+000",
+     "layer": "Perfil Longitudinal 2+500 a 5+000",
+     "length": 2500,
+     "cut_area": 4812.87,
+     "fill_area": 3464.169,
+     "z_min": 192.33,
+     "z_max": 209.4,
+     "start": 2500
+    },
+    {
+     "name": "Longitudinal 5+000 a 7+500",
+     "layer": "Perfil Longitudinal 5+000 a 7+500",
+     "length": 2500,
+     "cut_area": 5487.876,
+     "fill_area": 2852.248,
+     "z_min": 200.775,
+     "z_max": 247.39,
+     "start": 5000
+    },
+    {
+     "name": "Longitudinal 7+500 a 10+000",
+     "layer": "Perfil Longitudinal 7+500 a 10+000",
+     "length": 2499.981,
+     "cut_area": 1281.057,
+     "fill_area": 4912.726,
+     "z_min": 216.42,
+     "z_max": 245.08,
+     "start": 7500
+    }
+   ],
+   "sheets": [
+    5,
+    9,
+    11,
+    12,
+    13
+   ]
+  },
+  "road": {
+   "length": 9999.98,
+   "width": 11.5,
+   "paved": 10.0,
+   "crossfall": 2.0,
+   "step": 20.0,
+   "cut": 257350.986,
+   "fill": 227237.554,
+   "alignment": [
+    {
+     "kind": "T",
+     "start": 0.0,
+     "end": 700.0,
+     "radius": 0,
+     "angle": 0
+    },
+    {
+     "kind": "C",
+     "start": 700.0,
+     "end": 1590.12,
+     "radius": 850,
+     "angle": 60
+    },
+    {
+     "kind": "T",
+     "start": 1590.12,
+     "end": 2590.12,
+     "radius": 0,
+     "angle": 0
+    },
+    {
+     "kind": "C",
+     "start": 2590.12,
+     "end": 4335.45,
+     "radius": 1000,
+     "angle": -100
+    },
+    {
+     "kind": "T",
+     "start": 4335.45,
+     "end": 5235.45,
+     "radius": 0,
+     "angle": 0
+    },
+    {
+     "kind": "C",
+     "start": 5235.45,
+     "end": 6209.34,
+     "radius": 900,
+     "angle": 62
+    },
+    {
+     "kind": "T",
+     "start": 6209.34,
+     "end": 7409.34,
+     "radius": 0,
+     "angle": 0
+    },
+    {
+     "kind": "C",
+     "start": 7409.34,
+     "end": 7831.71,
+     "radius": 1100,
+     "angle": -22
+    },
+    {
+     "kind": "T",
+     "start": 7831.71,
+     "end": 10000.0,
+     "radius": 0,
+     "angle": 0
+    }
+   ],
+   "pvis": [
+    {
+     "pk": 0.0,
+     "level": 182.6,
+     "curve": 0,
+     "grade": 2.231
+    },
+    {
+     "pk": 700.0,
+     "level": 198.22,
+     "curve": 140,
+     "grade": -0.024
+    },
+    {
+     "pk": 1450.0,
+     "level": 198.04,
+     "curve": 80,
+     "grade": -0.165
+    },
+    {
+     "pk": 2250.0,
+     "level": 196.72,
+     "curve": 80,
+     "grade": 1.308
+    },
+    {
+     "pk": 3050.0,
+     "level": 207.18,
+     "curve": 100,
+     "grade": -0.316
+    },
+    {
+     "pk": 3800.0,
+     "level": 204.81,
+     "curve": 80,
+     "grade": -0.704
+    },
+    {
+     "pk": 4600.0,
+     "level": 199.18,
+     "curve": 80,
+     "grade": 0.399
+    },
+    {
+     "pk": 5350.0,
+     "level": 202.17,
+     "curve": 80,
+     "grade": 1.027
+    },
+    {
+     "pk": 6150.0,
+     "level": 210.39,
+     "curve": 110,
+     "grade": 3.49
+    },
+    {
+     "pk": 6950.0,
+     "level": 238.31,
+     "curve": 230,
+     "grade": -0.411
+    },
+    {
+     "pk": 7750.0,
+     "level": 235.02,
+     "curve": 80,
+     "grade": -1.785
+    },
+    {
+     "pk": 8600.0,
+     "level": 219.85,
+     "curve": 160,
+     "grade": 1.802
+    },
+    {
+     "pk": 9999.981,
+     "level": 245.08,
+     "curve": 0,
+     "grade": null
+    }
+   ],
+   "stations": [
+    {
+     "pk": 0,
+     "ground": 182,
+     "grade": 182.6,
+     "diff": 0.6,
+     "cut_area": 0,
+     "fill_area": 6.574,
+     "mass": 0
+    },
+    {
+     "pk": 500,
+     "ground": 196.4,
+     "grade": 193.757,
+     "diff": -2.643,
+     "cut_area": 38.654,
+     "fill_area": 0,
+     "mass": 20896.258
+    },
+    {
+     "pk": 1000,
+     "ground": 202.34,
+     "grade": 198.148,
+     "diff": -4.192,
+     "cut_area": 67.404,
+     "fill_area": 0,
+     "mass": 34944.732
+    },
+    {
+     "pk": 1500,
+     "ground": 196.91,
+     "grade": 197.957,
+     "diff": 1.047,
+     "cut_area": 0,
+     "fill_area": 12.679,
+     "mass": 54561.19
+    },
+    {
+     "pk": 2000,
+     "ground": 195.87,
+     "grade": 197.133,
+     "diff": 1.262,
+     "cut_area": 0,
+     "fill_area": 15.818,
+     "mass": 43157.394
+    },
+    {
+     "pk": 2500,
+     "ground": 198.66,
+     "grade": 199.989,
+     "diff": 1.329,
+     "cut_area": 0,
+     "fill_area": 16.819,
+     "mass": 35956.61
+    },
+    {
+     "pk": 3000,
+     "ground": 208.63,
+     "grade": 206.526,
+     "diff": -2.104,
+     "cut_area": 29.711,
+     "fill_area": 0,
+     "mass": 42499.886
+    },
+    {
+     "pk": 3500,
+     "ground": 209.26,
+     "grade": 205.758,
+     "diff": -3.502,
+     "cut_area": 53.928,
+     "fill_area": 0,
+     "mass": 60023.41
+    },
+    {
+     "pk": 4000,
+     "ground": 201.75,
+     "grade": 203.403,
+     "diff": 1.653,
+     "cut_area": 0,
+     "fill_area": 21.845,
+     "mass": 81252.582
+    },
+    {
+     "pk": 4500,
+     "ground": 197.27,
+     "grade": 199.884,
+     "diff": 2.614,
+     "cut_area": 0,
+     "fill_area": 38.684,
+     "mass": 10660.974
+    },
+    {
+     "pk": 5000,
+     "ground": 205,
+     "grade": 200.775,
+     "diff": -4.225,
+     "cut_area": 68.085,
+     "fill_area": 0,
+     "mass": 35971.543
+    },
+    {
+     "pk": 5500,
+     "ground": 201.39,
+     "grade": 203.711,
+     "diff": 2.321,
+     "cut_area": 0,
+     "fill_area": 33.321,
+     "mass": 41674.733
+    },
+    {
+     "pk": 6000,
+     "ground": 204.93,
+     "grade": 208.849,
+     "diff": 3.919,
+     "cut_area": 0,
+     "fill_area": 66.117,
+     "mass": 9545.811
+    },
+    {
+     "pk": 6500,
+     "ground": 222.17,
+     "grade": 222.605,
+     "diff": 0.435,
+     "cut_area": 0,
+     "fill_area": 4.468,
+     "mass": 1270.575
+    },
+    {
+     "pk": 7000,
+     "ground": 242.55,
+     "grade": 237.746,
+     "diff": -4.804,
+     "cut_area": 80.123,
+     "fill_area": 0,
+     "mass": 7753.43
+    },
+    {
+     "pk": 7500,
+     "ground": 243.29,
+     "grade": 236.048,
+     "diff": -7.242,
+     "cut_area": 137.952,
+     "fill_area": 0,
+     "mass": 98900.508
+    },
+    {
+     "pk": 8000,
+     "ground": 227.19,
+     "grade": 230.558,
+     "diff": 3.368,
+     "cut_area": 0,
+     "fill_area": 53.948,
+     "mass": 113357.152
+    },
+    {
+     "pk": 8500,
+     "ground": 216.8,
+     "grade": 221.635,
+     "diff": 4.835,
+     "cut_area": 0,
+     "fill_area": 88.241,
+     "mass": 48161.716
+    },
+    {
+     "pk": 9000,
+     "ground": 226.81,
+     "grade": 227.059,
+     "diff": 0.249,
+     "cut_area": 0,
+     "fill_area": 2.219,
+     "mass": 39823.3
+    },
+    {
+     "pk": 9500,
+     "ground": 234.63,
+     "grade": 236.07,
+     "diff": 1.44,
+     "cut_area": 0,
+     "fill_area": 18.437,
+     "mass": 29087.42
+    },
+    {
+     "pk": 9999.981,
+     "ground": 244.48,
+     "grade": 245.08,
+     "diff": 0.6,
+     "cut_area": 0,
+     "fill_area": 6.597,
+     "mass": 30113.432
+    }
+   ],
+   "culverts": [
+    1730.0,
+    4290.0,
+    5420.0,
+    8420.0
+   ],
+   "mass_max": 117439.412,
+   "mass_min": -75.532
+  },
+  "built": {
+   "ground": 115000
+  },
+  "budget": {
+   "currency": "EUR",
+   "cost": 4361889.95,
+   "sale": 5014312.22,
+   "items": 27,
+   "resources": 42,
+   "chapters": [
+    {
+     "code": "01",
+     "name": "Explanación",
+     "amount": 1683783.04,
+     "items": 9
+    },
+    {
+     "code": "02",
+     "name": "Drenaje",
+     "amount": 245350.22,
+     "items": 4
+    },
+    {
+     "code": "03",
+     "name": "Firmes",
+     "amount": 2138629.68,
+     "items": 5
+    },
+    {
+     "code": "04",
+     "name": "Señalización, balizamiento y defensas",
+     "amount": 115068.54,
+     "items": 4
+    },
+    {
+     "code": "05",
+     "name": "Integración ambiental",
+     "amount": 76578.47,
+     "items": 2
+    },
+    {
+     "code": "06",
+     "name": "Gestión de residuos",
+     "amount": 18900,
+     "items": 1
+    },
+    {
+     "code": "07",
+     "name": "Seguridad y salud",
+     "amount": 83580,
+     "items": 2
+    }
+   ]
+  },
+  "schedule": {
+   "start": "2027-04-05",
+   "finish": "2027-10-13",
+   "days": 138,
+   "tasks": [
+    {
+     "code": "01",
+     "name": "Explanación",
+     "level": 0,
+     "start": "2027-04-05",
+     "finish": "2027-10-13",
+     "duration": 138,
+     "critical": true
+    },
+    {
+     "code": "01.001",
+     "name": "Replanteo topográfico del eje, bordes de plataforma y pies de talud",
+     "level": 1,
+     "start": "2027-04-05",
+     "finish": "2027-04-14",
+     "duration": 8,
+     "critical": true
+    },
+    {
+     "code": "01.002",
+     "name": "Desbroce y limpieza del terreno, con carga",
+     "level": 1,
+     "start": "2027-04-08",
+     "finish": "2027-04-23",
+     "duration": 12,
+     "critical": true
+    },
+    {
+     "code": "01.003",
+     "name": "Retirada de la tierra vegetal (30 cm) y acopio para los taludes",
+     "level": 1,
+     "start": "2027-04-14",
+     "finish": "2027-05-12",
+     "duration": 21,
+     "critical": true
+    },
+    {
+     "code": "01.004",
+     "name": "Excavación en desmonte en tierra, con bulldozer, excavadora y transporte a terraplén",
+     "level": 1,
+     "start": "2027-04-26",
+     "finish": "2027-09-06",
+     "duration": 96,
+     "critical": false
+    },
+    {
+     "code": "01.005",
+     "name": "Excavación en desmonte en roca con martillo y voladura controlada",
+     "level": 1,
+     "start": "2027-05-17",
+     "finish": "2027-08-24",
+     "duration": 72,
+     "critical": false
+    },
+    {
+     "code": "01.006",
+     "name": "Terraplén con material de la traza, en tongadas de 30 cm compactadas al 98 % PM",
+     "level": 1,
+     "start": "2027-05-07",
+     "finish": "2027-10-13",
+     "duration": 114,
+     "critical": true
+    },
+    {
+     "code": "01.007",
+     "name": "Carga y transporte a vertedero autorizado del sobrante, con canon",
+     "level": 1,
+     "start": "2027-05-24",
+     "finish": "2027-06-21",
+     "duration": 21,
+     "critical": false
+    },
+    {
+     "code": "01.008",
+     "name": "Refino y perfilado de taludes de desmonte y terraplén",
+     "level": 1,
+     "start": "2027-06-11",
+     "finish": "2027-07-05",
+     "duration": 17,
+     "critical": false
+    },
+    {
+     "code": "01.009",
+     "name": "Coronación de terraplén y capa de forma con suelo seleccionado (explanada E2), 50 cm",
+     "level": 1,
+     "start": "2027-06-18",
+     "finish": "2027-08-11",
+     "duration": 39,
+     "critical": false
+    },
+    {
+     "code": "02",
+     "name": "Drenaje",
+     "level": 0,
+     "start": "2027-04-21",
+     "finish": "2027-09-15",
+     "duration": 106,
+     "critical": true
+    },
+    {
+     "code": "02.001",
+     "name": "Cuneta triangular revestida de hormigón HM-20, 1,5 m de ancho, en desmonte",
+     "level": 1,
+     "start": "2027-06-25",
+     "finish": "2027-09-15",
+     "duration": 59,
+     "critical": false
+    },
+    {
+     "code": "02.002",
+     "name": "Obra de drenaje transversal con tubo de hormigón armado Ø1.800 mm sobre solera",
+     "level": 1,
+     "start": "2027-04-21",
+     "finish": "2027-05-18",
+     "duration": 20,
+     "critical": true
+    },
+    {
+     "code": "02.003",
+     "name": "Embocadura de ODT con aletas de hormigón HA-30",
+     "level": 1,
+     "start": "2027-05-05",
+     "finish": "2027-05-14",
+     "duration": 8,
+     "critical": false
+    },
+    {
+     "code": "02.004",
+     "name": "Bajante prefabricada en talud de terraplén, con arqueta",
+     "level": 1,
+     "start": "2027-07-02",
+     "finish": "2027-07-13",
+     "duration": 8,
+     "critical": false
+    },
+    {
+     "code": "03",
+     "name": "Firmes",
+     "level": 0,
+     "start": "2027-07-16",
+     "finish": "2027-10-01",
+     "duration": 56,
+     "critical": false
+    },
+    {
+     "code": "03.001",
+     "name": "Zahorra artificial en base, 25 cm, compactada al 100 % PM",
+     "level": 1,
+     "start": "2027-07-16",
+     "finish": "2027-08-19",
+     "duration": 25,
+     "critical": false
+    },
+    {
+     "code": "03.002",
+     "name": "Riego de imprimación con emulsión C60BF4 IMP, 1,0 kg/m²",
+     "level": 1,
+     "start": "2027-08-17",
+     "finish": "2027-08-20",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "03.003",
+     "name": "Mezcla bituminosa AC22 bin S en capa intermedia, 7 cm",
+     "level": 1,
+     "start": "2027-08-20",
+     "finish": "2027-09-10",
+     "duration": 16,
+     "critical": false
+    },
+    {
+     "code": "03.004",
+     "name": "Riego de adherencia con emulsión C60B3 ADH, 0,5 kg/m²",
+     "level": 1,
+     "start": "2027-09-08",
+     "finish": "2027-09-13",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "03.005",
+     "name": "Mezcla bituminosa AC16 surf D en capa de rodadura, 5 cm",
+     "level": 1,
+     "start": "2027-09-15",
+     "finish": "2027-10-01",
+     "duration": 13,
+     "critical": false
+    },
+    {
+     "code": "04",
+     "name": "Señalización, balizamiento y defensas",
+     "level": 0,
+     "start": "2027-09-20",
+     "finish": "2027-10-11",
+     "duration": 16,
+     "critical": false
+    },
+    {
+     "code": "04.001",
+     "name": "Marca vial reflexiva de 10 cm (eje y bordes)",
+     "level": 1,
+     "start": "2027-10-06",
+     "finish": "2027-10-11",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "04.002",
+     "name": "Señal vertical reflectante, con poste y cimentación",
+     "level": 1,
+     "start": "2027-09-22",
+     "finish": "2027-09-27",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "04.003",
+     "name": "Barrera de seguridad metálica BMSNA4/T, nivel de contención N2",
+     "level": 1,
+     "start": "2027-09-20",
+     "finish": "2027-10-04",
+     "duration": 11,
+     "critical": false
+    },
+    {
+     "code": "04.004",
+     "name": "Hito de arista de PVC, cada 50 m a cada lado",
+     "level": 1,
+     "start": "2027-09-22",
+     "finish": "2027-09-27",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "05",
+     "name": "Integración ambiental",
+     "level": 0,
+     "start": "2027-07-09",
+     "finish": "2027-07-27",
+     "duration": 13,
+     "critical": false
+    },
+    {
+     "code": "05.001",
+     "name": "Extendido de tierra vegetal de la obra en taludes, 20 cm",
+     "level": 1,
+     "start": "2027-07-09",
+     "finish": "2027-07-26",
+     "duration": 12,
+     "critical": false
+    },
+    {
+     "code": "05.002",
+     "name": "Hidrosiembra de taludes",
+     "level": 1,
+     "start": "2027-07-16",
+     "finish": "2027-07-27",
+     "duration": 8,
+     "critical": false
+    },
+    {
+     "code": "06",
+     "name": "Gestión de residuos",
+     "level": 0,
+     "start": "2027-04-05",
+     "finish": "2027-10-13",
+     "duration": 138,
+     "critical": true
+    },
+    {
+     "code": "06.001",
+     "name": "Gestión de residuos de construcción y demolición",
+     "level": 1,
+     "start": "2027-04-05",
+     "finish": "2027-10-13",
+     "duration": 138,
+     "critical": true
+    },
+    {
+     "code": "07",
+     "name": "Seguridad y salud",
+     "level": 0,
+     "start": "2027-04-05",
+     "finish": "2027-10-13",
+     "duration": 138,
+     "critical": true
+    },
+    {
+     "code": "07.001",
+     "name": "Seguridad y salud de la obra",
+     "level": 1,
+     "start": "2027-04-05",
+     "finish": "2027-10-13",
+     "duration": 138,
+     "critical": true
+    },
+    {
+     "code": "07.002",
+     "name": "Control de calidad: compactación, firmes y hormigones",
+     "level": 1,
+     "start": "2027-10-01",
+     "finish": "2027-10-01",
+     "duration": 1,
+     "critical": false
+    }
+   ]
+  },
+  "links": [
+   {
+    "code": "01.001",
+    "name": "Replanteo topográfico del eje, bordes de plataforma y pies de talud",
+    "unit": "km",
+    "price": 1401.6,
+    "chapter": "Explanación",
+    "quantity": 10,
+    "amount": 14016,
+    "lines": [
+     {
+      "comment": "Longitud del eje (plano 01)",
+      "partial": 10
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "01.002",
+    "name": "Desbroce y limpieza del terreno, con carga",
+    "unit": "m2",
+    "price": 0.22,
+    "chapter": "Explanación",
+    "quantity": 181589.7621,
+    "amount": 39949.75,
+    "lines": [
+     {
+      "comment": "Superficie ocupada por la carretera y sus taludes (plano 01)",
+      "partial": 181589.7621,
+      "plan": "01 Planta general del trazado",
+      "measure": "earth-area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Planta general del trazado",
+      "png": "cad/01.002-01.png"
+     }
+    ]
+   },
+   {
+    "code": "01.003",
+    "name": "Retirada de la tierra vegetal (30 cm) y acopio para los taludes",
+    "unit": "m3",
+    "price": 1.15,
+    "chapter": "Explanación",
+    "quantity": 54476.928629999995,
+    "amount": 62648.47,
+    "lines": [
+     {
+      "comment": "Superficie ocupada × 0,30 m",
+      "partial": 54476.928629999995,
+      "plan": "01 Planta general del trazado",
+      "measure": "earth-area",
+      "objects": 1
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "01.004",
+    "name": "Excavación en desmonte en tierra, con bulldozer, excavadora y transporte a terraplén",
+    "unit": "m3",
+    "price": 2.09,
+    "chapter": "Explanación",
+    "quantity": 211027.80843799998,
+    "amount": 441048.12,
+    "lines": [
+     {
+      "comment": "Desmonte de la traza × 0,82 (en tierra) (perfiles, láminas 10 y 11)",
+      "partial": 211027.80843799998,
+      "plan": "01 Planta general del trazado",
+      "measure": "cut",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Planta general del trazado",
+      "png": "cad/01.004-01.png"
+     }
+    ]
+   },
+   {
+    "code": "01.005",
+    "name": "Excavación en desmonte en roca con martillo y voladura controlada",
+    "unit": "m3",
+    "price": 6.25,
+    "chapter": "Explanación",
+    "quantity": 46323.177462,
+    "amount": 289519.86,
+    "lines": [
+     {
+      "comment": "Desmonte de la traza × 0,18 (en roca)",
+      "partial": 46323.177462,
+      "plan": "01 Planta general del trazado",
+      "measure": "cut",
+      "objects": 1
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "01.006",
+    "name": "Terraplén con material de la traza, en tongadas de 30 cm compactadas al 98 % PM",
+    "unit": "m3",
+    "price": 0.87,
+    "chapter": "Explanación",
+    "quantity": 227237.5543,
+    "amount": 197696.67,
+    "lines": [
+     {
+      "comment": "Terraplén de la traza (perfiles, láminas 10 y 11)",
+      "partial": 227237.5543,
+      "plan": "01 Planta general del trazado",
+      "measure": "fill",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Planta general del trazado",
+      "png": "cad/01.006-01.png"
+     }
+    ]
+   },
+   {
+    "code": "01.007",
+    "name": "Carga y transporte a vertedero autorizado del sobrante, con canon",
+    "unit": "m3",
+    "price": 5.32,
+    "chapter": "Explanación",
+    "quantity": 36136.1179,
+    "amount": 192244.15,
+    "lines": [
+     {
+      "comment": "Desmonte − terraplén, esponjado × 1,20 (lámina 13)",
+      "partial": 36136.1179,
+      "plan": "01 Planta general del trazado",
+      "measure": "haul",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 Planta general del trazado",
+      "png": "cad/01.007-01.png"
+     }
+    ]
+   },
+   {
+    "code": "01.008",
+    "name": "Refino y perfilado de taludes de desmonte y terraplén",
+    "unit": "m2",
+    "price": 0.62,
+    "chapter": "Explanación",
+    "quantity": 66589.9806,
+    "amount": 41285.79,
+    "lines": [
+     {
+      "comment": "Taludes: superficie ocupada − plataforma",
+      "partial": 181589.7621,
+      "plan": "01 Planta general del trazado",
+      "measure": "earth-area",
+      "objects": 1
+     },
+     {
+      "comment": "Menos la plataforma",
+      "partial": -114999.7815
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "01.009",
+    "name": "Coronación de terraplén y capa de forma con suelo seleccionado (explanada E2), 50 cm",
+    "unit": "m3",
+    "price": 7.05,
+    "chapter": "Explanación",
+    "quantity": 57499.89075,
+    "amount": 405374.23,
+    "lines": [
+     {
+      "comment": "Bajo el firme, en toda la traza",
+      "partial": 57499.89075
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "02.001",
+    "name": "Cuneta triangular revestida de hormigón HM-20, 1,5 m de ancho, en desmonte",
+    "unit": "m",
+    "price": 17.46,
+    "chapter": "Drenaje",
+    "quantity": 9440,
+    "amount": 164822.4,
+    "lines": [
+     {
+      "comment": "Tramos en desmonte, a los dos lados (lámina 14): 5 tramos",
+      "partial": 9440
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "02.002",
+    "name": "Obra de drenaje transversal con tubo de hormigón armado Ø1.800 mm sobre solera",
+    "unit": "m",
+    "price": 483.84,
+    "chapter": "Drenaje",
+    "quantity": 118.5,
+    "amount": 57335.04,
+    "lines": [
+     {
+      "comment": "ODT en el PK 1+730: ancho del terraplén + 4 m",
+      "partial": 21.2
+     },
+     {
+      "comment": "ODT en el PK 4+290: ancho del terraplén + 4 m",
+      "partial": 42.4
+     },
+     {
+      "comment": "ODT en el PK 5+420: ancho del terraplén + 4 m",
+      "partial": 19.9
+     },
+     {
+      "comment": "ODT en el PK 8+420: ancho del terraplén + 4 m",
+      "partial": 35
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "02.003",
+    "name": "Embocadura de ODT con aletas de hormigón HA-30",
+    "unit": "ud",
+    "price": 1945.26,
+    "chapter": "Drenaje",
+    "quantity": 8,
+    "amount": 15562.08,
+    "lines": [
+     {
+      "comment": "Dos por ODT",
+      "partial": 8
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "02.004",
+    "name": "Bajante prefabricada en talud de terraplén, con arqueta",
+    "unit": "ud",
+    "price": 346.85,
+    "chapter": "Drenaje",
+    "quantity": 22,
+    "amount": 7630.7,
+    "lines": [
+     {
+      "comment": "Una cada 100 m donde el terraplén pasa de 2 m (lámina 14)",
+      "partial": 22
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "03.001",
+    "name": "Zahorra artificial en base, 25 cm, compactada al 100 % PM",
+    "unit": "m3",
+    "price": 22.76,
+    "chapter": "Firmes",
+    "quantity": 27249.948225,
+    "amount": 620208.82,
+    "lines": [
+     {
+      "comment": "Calzada y arcenes, con su sobreancho",
+      "partial": 27249.948225
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "03.002",
+    "name": "Riego de imprimación con emulsión C60BF4 IMP, 1,0 kg/m²",
+    "unit": "m2",
+    "price": 0.55,
+    "chapter": "Firmes",
+    "quantity": 102999.8043,
+    "amount": 56649.89,
+    "lines": [
+     {
+      "comment": "Sobre la zahorra",
+      "partial": 102999.8043
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "03.003",
+    "name": "Mezcla bituminosa AC22 bin S en capa intermedia, 7 cm",
+    "unit": "t",
+    "price": 45.62,
+    "chapter": "Firmes",
+    "quantity": 17407.216926225003,
+    "amount": 794117.24,
+    "lines": [
+     {
+      "comment": "Calzada y arcenes × 7 cm × 2,45 t/m³",
+      "partial": 17407.216926225003
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "03.004",
+    "name": "Riego de adherencia con emulsión C60B3 ADH, 0,5 kg/m²",
+    "unit": "m2",
+    "price": 0.26,
+    "chapter": "Firmes",
+    "quantity": 99999.81,
+    "amount": 25999.95,
+    "lines": [
+     {
+      "comment": "Sobre la capa intermedia",
+      "partial": 99999.81
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "03.005",
+    "name": "Mezcla bituminosa AC16 surf D en capa de rodadura, 5 cm",
+    "unit": "t",
+    "price": 52.38,
+    "chapter": "Firmes",
+    "quantity": 12249.976725,
+    "amount": 641653.78,
+    "lines": [
+     {
+      "comment": "Calzada y arcenes × 5 cm × 2,45 t/m³",
+      "partial": 12249.976725
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "04.001",
+    "name": "Marca vial reflexiva de 10 cm (eje y bordes)",
+    "unit": "m",
+    "price": 0.34,
+    "chapter": "Señalización, balizamiento y defensas",
+    "quantity": 29999.943,
+    "amount": 10199.98,
+    "lines": [
+     {
+      "comment": "Línea de eje y dos de borde",
+      "partial": 29999.943
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "04.002",
+    "name": "Señal vertical reflectante, con poste y cimentación",
+    "unit": "ud",
+    "price": 217.04,
+    "chapter": "Señalización, balizamiento y defensas",
+    "quantity": 39,
+    "amount": 8464.56,
+    "lines": [
+     {
+      "comment": "Curvas, cruces y limitaciones (una cada 250 m)",
+      "partial": 39
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "04.003",
+    "name": "Barrera de seguridad metálica BMSNA4/T, nivel de contención N2",
+    "unit": "m",
+    "price": 29.25,
+    "chapter": "Señalización, balizamiento y defensas",
+    "quantity": 3120,
+    "amount": 91260,
+    "lines": [
+     {
+      "comment": "Terraplenes de más de 3 m, a los dos lados (lámina 14): PK 4+040 a 4+480",
+      "partial": 960
+     },
+     {
+      "comment": "Terraplenes de más de 3 m, a los dos lados (lámina 14): PK 5+600 a 6+040",
+      "partial": 960
+     },
+     {
+      "comment": "Terraplenes de más de 3 m, a los dos lados (lámina 14): PK 8+000 a 8+560",
+      "partial": 1200
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "04.004",
+    "name": "Hito de arista de PVC, cada 50 m a cada lado",
+    "unit": "ud",
+    "price": 12.86,
+    "chapter": "Señalización, balizamiento y defensas",
+    "quantity": 400,
+    "amount": 5144,
+    "lines": [
+     {
+      "comment": "Cada 50 m, a los dos lados",
+      "partial": 400
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "05.001",
+    "name": "Extendido de tierra vegetal de la obra en taludes, 20 cm",
+    "unit": "m2",
+    "price": 0.36,
+    "chapter": "Integración ambiental",
+    "quantity": 66589.9806,
+    "amount": 23972.39,
+    "lines": [
+     {
+      "comment": "Taludes: superficie ocupada − plataforma",
+      "partial": 181589.7621,
+      "plan": "01 Planta general del trazado",
+      "measure": "earth-area",
+      "objects": 1
+     },
+     {
+      "comment": "Menos la plataforma",
+      "partial": -114999.7815
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "05.002",
+    "name": "Hidrosiembra de taludes",
+    "unit": "m2",
+    "price": 0.79,
+    "chapter": "Integración ambiental",
+    "quantity": 66589.9806,
+    "amount": 52606.08,
+    "lines": [
+     {
+      "comment": "Taludes: superficie ocupada − plataforma",
+      "partial": 181589.7621,
+      "plan": "01 Planta general del trazado",
+      "measure": "earth-area",
+      "objects": 1
+     },
+     {
+      "comment": "Menos la plataforma",
+      "partial": -114999.7815
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "06.001",
+    "name": "Gestión de residuos de construcción y demolición",
+    "unit": "mes",
+    "price": 1350,
+    "chapter": "Gestión de residuos",
+    "quantity": 14,
+    "amount": 18900,
+    "lines": [
+     {
+      "comment": "Durante la obra",
+      "partial": 14
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "07.001",
+    "name": "Seguridad y salud de la obra",
+    "unit": "mes",
+    "price": 4800,
+    "chapter": "Seguridad y salud",
+    "quantity": 14,
+    "amount": 67200,
+    "lines": [
+     {
+      "comment": "Durante la obra",
+      "partial": 14
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "07.002",
+    "name": "Control de calidad: compactación, firmes y hormigones",
+    "unit": "ud",
+    "price": 420,
+    "chapter": "Seguridad y salud",
+    "quantity": 39,
+    "amount": 16380,
+    "lines": [
+     {
+      "comment": "Un lote cada 250 m de carretera",
+      "partial": 39
+     }
+    ],
+    "sheets": []
+   }
+  ],
+  "files": [
+   {
+    "path": "01-planos/Planos.pdf",
+    "size": 1729478
+   },
+   {
+    "path": "01-planos/dxf/01 Planta general del trazado.dxf",
+    "size": 47267
+   },
+   {
+    "path": "01-planos/dxf/02 Planta del tramo 1: PK 0+000 a 2+500.dxf",
+    "size": 45335
+   },
+   {
+    "path": "01-planos/dxf/03 Planta del tramo 2: PK 2+500 a 5+000.dxf",
+    "size": 45532
+   },
+   {
+    "path": "01-planos/dxf/04 Planta del tramo 3: PK 5+000 a 7+500.dxf",
+    "size": 45498
+   },
+   {
+    "path": "01-planos/dxf/05 Planta del tramo 4: PK 7+500 a 10+000.dxf",
+    "size": 45336
+   },
+   {
+    "path": "01-planos/dxf/06 Perfil longitudinal del tramo 1.dxf",
+    "size": 117941
+   },
+   {
+    "path": "01-planos/dxf/07 Perfil longitudinal del tramo 2.dxf",
+    "size": 117168
+   },
+   {
+    "path": "01-planos/dxf/08 Perfil longitudinal del tramo 3.dxf",
+    "size": 117523
+   },
+   {
+    "path": "01-planos/dxf/09 Perfil longitudinal del tramo 4.dxf",
+    "size": 121078
+   },
+   {
+    "path": "01-planos/dxf/10 Perfiles transversales: PK 0+000 a 5+000.dxf",
+    "size": 517262
+   },
+   {
+    "path": "01-planos/dxf/11 Perfiles transversales: PK 5+500 a 10+000.dxf",
+    "size": 471997
+   },
+   {
+    "path": "01-planos/dxf/12 Sección tipo y firme.dxf",
+    "size": 5920
+   },
+   {
+    "path": "01-planos/dxf/13 Diagrama de masas.dxf",
+    "size": 65380
+   },
+   {
+    "path": "01-planos/dxf/14 Esquema de drenaje, señalización y defensas.dxf",
+    "size": 121446
+   },
+   {
+    "path": "01-planos/png/01.png",
+    "size": 138959
+   },
+   {
+    "path": "01-planos/png/02.png",
+    "size": 148853
+   },
+   {
+    "path": "01-planos/png/03.png",
+    "size": 155316
+   },
+   {
+    "path": "01-planos/png/04.png",
+    "size": 186869
+   },
+   {
+    "path": "01-planos/png/05.png",
+    "size": 152082
+   },
+   {
+    "path": "01-planos/png/06.png",
+    "size": 86262
+   },
+   {
+    "path": "01-planos/png/07.png",
+    "size": 87043
+   },
+   {
+    "path": "01-planos/png/08.png",
+    "size": 91536
+   },
+   {
+    "path": "01-planos/png/09.png",
+    "size": 90408
+   },
+   {
+    "path": "01-planos/png/10.png",
+    "size": 126620
+   },
+   {
+    "path": "01-planos/png/11.png",
+    "size": 126596
+   },
+   {
+    "path": "01-planos/png/12.png",
+    "size": 89713
+   },
+   {
+    "path": "01-planos/png/13.png",
+    "size": 111722
+   },
+   {
+    "path": "01-planos/png/14.png",
+    "size": 103620
+   },
+   {
+    "path": "02-render/Vista 3D del paso del arroyo.png",
+    "size": 34105
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (BIM30 Excel).xlsx",
+    "size": 84244
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (análisis de precios).pdf",
+    "size": 82033
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (informe).xlsx",
+    "size": 19782
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.bc3",
+    "size": 10775
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.docx",
+    "size": 23544
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.pdf",
+    "size": 14345
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.pptx",
+    "size": 44032
+   },
+   {
+    "path": "04-programacion/Programación.xlsx",
+    "size": 22485
+   },
+   {
+    "path": "04-programacion/Programación.xml",
+    "size": 28258
+   },
+   {
+    "path": "05-documentos/Memoria de la carretera.docx",
+    "size": 121860
+   },
+   {
+    "path": "05-documentos/Perfiles y volúmenes.xlsx",
+    "size": 268261
+   },
+   {
+    "path": "05-documentos/Puntos del terreno.xlsx",
+    "size": 1463922
+   },
+   {
+    "path": "Carretera de 10 km.b30",
+    "size": 2248704
+   }
+  ]
+ },
+ "en": {
+  "name": "10 km road between two villages",
+  "b30": "10 km road.b30",
+  "zip": {
+   "path": "carretera-10-km-en.zip",
+   "size": 3206315
+  },
+  "dirs": {
+   "planos": "01-plans",
+   "render": "02-render",
+   "pres": "03-budget",
+   "prog": "04-schedule",
+   "docs": "05-documents",
+   "data": "data"
+  },
+  "plans": [
+   {
+    "name": "01 General plan of the route",
+    "png": "01-plans/png/01.png"
+   },
+   {
+    "name": "02 Plan of stretch 1: 0+000 to 2+500",
+    "png": "01-plans/png/02.png"
+   },
+   {
+    "name": "03 Plan of stretch 2: 2+500 to 5+000",
+    "png": "01-plans/png/03.png"
+   },
+   {
+    "name": "04 Plan of stretch 3: 5+000 to 7+500",
+    "png": "01-plans/png/04.png"
+   },
+   {
+    "name": "05 Plan of stretch 4: 7+500 to 10+000",
+    "png": "01-plans/png/05.png"
+   },
+   {
+    "name": "06 Long profile of stretch 1",
+    "png": "01-plans/png/06.png"
+   },
+   {
+    "name": "07 Long profile of stretch 2",
+    "png": "01-plans/png/07.png"
+   },
+   {
+    "name": "08 Long profile of stretch 3",
+    "png": "01-plans/png/08.png"
+   },
+   {
+    "name": "09 Long profile of stretch 4",
+    "png": "01-plans/png/09.png"
+   },
+   {
+    "name": "10 Cross sections: 0+000 to 5+000",
+    "png": "01-plans/png/10.png"
+   },
+   {
+    "name": "11 Cross sections: 5+500 to 10+000",
+    "png": "01-plans/png/11.png"
+   },
+   {
+    "name": "12 Typical section and pavement",
+    "png": "01-plans/png/12.png"
+   },
+   {
+    "name": "13 Mass haul diagram",
+    "png": "01-plans/png/13.png"
+   },
+   {
+    "name": "14 Drainage, signs and barriers scheme",
+    "png": "01-plans/png/14.png"
+   }
+  ],
+  "view3d": "02-render/3D view of the stream crossing.png",
+  "rooms": null,
+  "areas": [
+   [
+    "Formation",
+    115000
+   ],
+   [
+    "Carriageway and shoulders",
+    100000
+   ]
+  ],
+  "analysis": null,
+  "electrical": null,
+  "earthworks": {
+   "summary": {
+    "cut": 257350.986,
+    "fill": 227237.554,
+    "balance": -30113.432,
+    "haul": 36136.118,
+    "borrow": 0,
+    "area": 181589.762,
+    "cut_area": 87536.93,
+    "fill_area": 94052.832,
+    "triangles": 13199,
+    "cell": 15.192
+   },
+   "points": 6953,
+   "swell": 1.2,
+   "cut_slope": 1.0,
+   "fill_slope": 1.5,
+   "topsoil": 0.3,
+   "pads": [],
+   "sections": [
+    {
+     "name": "Long profile 0+000 to 2+500",
+     "layer": "Section Long profile 0+000 to 2+500",
+     "length": 2500,
+     "cut_area": 3617.68,
+     "fill_area": 1484.701,
+     "z_min": 182,
+     "z_max": 202.64,
+     "start": 0
+    },
+    {
+     "name": "Long profile 2+500 to 5+000",
+     "layer": "Section Long profile 2+500 to 5+000",
+     "length": 2500,
+     "cut_area": 4812.87,
+     "fill_area": 3464.169,
+     "z_min": 192.33,
+     "z_max": 209.4,
+     "start": 2500
+    },
+    {
+     "name": "Long profile 5+000 to 7+500",
+     "layer": "Section Long profile 5+000 to 7+500",
+     "length": 2500,
+     "cut_area": 5487.876,
+     "fill_area": 2852.248,
+     "z_min": 200.775,
+     "z_max": 247.39,
+     "start": 5000
+    },
+    {
+     "name": "Long profile 7+500 to 10+000",
+     "layer": "Section Long profile 7+500 to 10+000",
+     "length": 2499.981,
+     "cut_area": 1281.057,
+     "fill_area": 4912.726,
+     "z_min": 216.42,
+     "z_max": 245.08,
+     "start": 7500
+    }
+   ],
+   "sheets": [
+    5,
+    9,
+    11,
+    12,
+    13
+   ]
+  },
+  "road": {
+   "length": 9999.98,
+   "width": 11.5,
+   "paved": 10.0,
+   "crossfall": 2.0,
+   "step": 20.0,
+   "cut": 257350.986,
+   "fill": 227237.554,
+   "alignment": [
+    {
+     "kind": "T",
+     "start": 0.0,
+     "end": 700.0,
+     "radius": 0,
+     "angle": 0
+    },
+    {
+     "kind": "C",
+     "start": 700.0,
+     "end": 1590.12,
+     "radius": 850,
+     "angle": 60
+    },
+    {
+     "kind": "T",
+     "start": 1590.12,
+     "end": 2590.12,
+     "radius": 0,
+     "angle": 0
+    },
+    {
+     "kind": "C",
+     "start": 2590.12,
+     "end": 4335.45,
+     "radius": 1000,
+     "angle": -100
+    },
+    {
+     "kind": "T",
+     "start": 4335.45,
+     "end": 5235.45,
+     "radius": 0,
+     "angle": 0
+    },
+    {
+     "kind": "C",
+     "start": 5235.45,
+     "end": 6209.34,
+     "radius": 900,
+     "angle": 62
+    },
+    {
+     "kind": "T",
+     "start": 6209.34,
+     "end": 7409.34,
+     "radius": 0,
+     "angle": 0
+    },
+    {
+     "kind": "C",
+     "start": 7409.34,
+     "end": 7831.71,
+     "radius": 1100,
+     "angle": -22
+    },
+    {
+     "kind": "T",
+     "start": 7831.71,
+     "end": 10000.0,
+     "radius": 0,
+     "angle": 0
+    }
+   ],
+   "pvis": [
+    {
+     "pk": 0.0,
+     "level": 182.6,
+     "curve": 0,
+     "grade": 2.231
+    },
+    {
+     "pk": 700.0,
+     "level": 198.22,
+     "curve": 140,
+     "grade": -0.024
+    },
+    {
+     "pk": 1450.0,
+     "level": 198.04,
+     "curve": 80,
+     "grade": -0.165
+    },
+    {
+     "pk": 2250.0,
+     "level": 196.72,
+     "curve": 80,
+     "grade": 1.308
+    },
+    {
+     "pk": 3050.0,
+     "level": 207.18,
+     "curve": 100,
+     "grade": -0.316
+    },
+    {
+     "pk": 3800.0,
+     "level": 204.81,
+     "curve": 80,
+     "grade": -0.704
+    },
+    {
+     "pk": 4600.0,
+     "level": 199.18,
+     "curve": 80,
+     "grade": 0.399
+    },
+    {
+     "pk": 5350.0,
+     "level": 202.17,
+     "curve": 80,
+     "grade": 1.027
+    },
+    {
+     "pk": 6150.0,
+     "level": 210.39,
+     "curve": 110,
+     "grade": 3.49
+    },
+    {
+     "pk": 6950.0,
+     "level": 238.31,
+     "curve": 230,
+     "grade": -0.411
+    },
+    {
+     "pk": 7750.0,
+     "level": 235.02,
+     "curve": 80,
+     "grade": -1.785
+    },
+    {
+     "pk": 8600.0,
+     "level": 219.85,
+     "curve": 160,
+     "grade": 1.802
+    },
+    {
+     "pk": 9999.981,
+     "level": 245.08,
+     "curve": 0,
+     "grade": null
+    }
+   ],
+   "stations": [
+    {
+     "pk": 0,
+     "ground": 182,
+     "grade": 182.6,
+     "diff": 0.6,
+     "cut_area": 0,
+     "fill_area": 6.574,
+     "mass": 0
+    },
+    {
+     "pk": 500,
+     "ground": 196.4,
+     "grade": 193.757,
+     "diff": -2.643,
+     "cut_area": 38.654,
+     "fill_area": 0,
+     "mass": 20896.258
+    },
+    {
+     "pk": 1000,
+     "ground": 202.34,
+     "grade": 198.148,
+     "diff": -4.192,
+     "cut_area": 67.404,
+     "fill_area": 0,
+     "mass": 34944.732
+    },
+    {
+     "pk": 1500,
+     "ground": 196.91,
+     "grade": 197.957,
+     "diff": 1.047,
+     "cut_area": 0,
+     "fill_area": 12.679,
+     "mass": 54561.19
+    },
+    {
+     "pk": 2000,
+     "ground": 195.87,
+     "grade": 197.133,
+     "diff": 1.262,
+     "cut_area": 0,
+     "fill_area": 15.818,
+     "mass": 43157.394
+    },
+    {
+     "pk": 2500,
+     "ground": 198.66,
+     "grade": 199.989,
+     "diff": 1.329,
+     "cut_area": 0,
+     "fill_area": 16.819,
+     "mass": 35956.61
+    },
+    {
+     "pk": 3000,
+     "ground": 208.63,
+     "grade": 206.526,
+     "diff": -2.104,
+     "cut_area": 29.711,
+     "fill_area": 0,
+     "mass": 42499.886
+    },
+    {
+     "pk": 3500,
+     "ground": 209.26,
+     "grade": 205.758,
+     "diff": -3.502,
+     "cut_area": 53.928,
+     "fill_area": 0,
+     "mass": 60023.41
+    },
+    {
+     "pk": 4000,
+     "ground": 201.75,
+     "grade": 203.403,
+     "diff": 1.653,
+     "cut_area": 0,
+     "fill_area": 21.845,
+     "mass": 81252.582
+    },
+    {
+     "pk": 4500,
+     "ground": 197.27,
+     "grade": 199.884,
+     "diff": 2.614,
+     "cut_area": 0,
+     "fill_area": 38.684,
+     "mass": 10660.974
+    },
+    {
+     "pk": 5000,
+     "ground": 205,
+     "grade": 200.775,
+     "diff": -4.225,
+     "cut_area": 68.085,
+     "fill_area": 0,
+     "mass": 35971.543
+    },
+    {
+     "pk": 5500,
+     "ground": 201.39,
+     "grade": 203.711,
+     "diff": 2.321,
+     "cut_area": 0,
+     "fill_area": 33.321,
+     "mass": 41674.733
+    },
+    {
+     "pk": 6000,
+     "ground": 204.93,
+     "grade": 208.849,
+     "diff": 3.919,
+     "cut_area": 0,
+     "fill_area": 66.117,
+     "mass": 9545.811
+    },
+    {
+     "pk": 6500,
+     "ground": 222.17,
+     "grade": 222.605,
+     "diff": 0.435,
+     "cut_area": 0,
+     "fill_area": 4.468,
+     "mass": 1270.575
+    },
+    {
+     "pk": 7000,
+     "ground": 242.55,
+     "grade": 237.746,
+     "diff": -4.804,
+     "cut_area": 80.123,
+     "fill_area": 0,
+     "mass": 7753.43
+    },
+    {
+     "pk": 7500,
+     "ground": 243.29,
+     "grade": 236.048,
+     "diff": -7.242,
+     "cut_area": 137.952,
+     "fill_area": 0,
+     "mass": 98900.508
+    },
+    {
+     "pk": 8000,
+     "ground": 227.19,
+     "grade": 230.558,
+     "diff": 3.368,
+     "cut_area": 0,
+     "fill_area": 53.948,
+     "mass": 113357.152
+    },
+    {
+     "pk": 8500,
+     "ground": 216.8,
+     "grade": 221.635,
+     "diff": 4.835,
+     "cut_area": 0,
+     "fill_area": 88.241,
+     "mass": 48161.716
+    },
+    {
+     "pk": 9000,
+     "ground": 226.81,
+     "grade": 227.059,
+     "diff": 0.249,
+     "cut_area": 0,
+     "fill_area": 2.219,
+     "mass": 39823.3
+    },
+    {
+     "pk": 9500,
+     "ground": 234.63,
+     "grade": 236.07,
+     "diff": 1.44,
+     "cut_area": 0,
+     "fill_area": 18.437,
+     "mass": 29087.42
+    },
+    {
+     "pk": 9999.981,
+     "ground": 244.48,
+     "grade": 245.08,
+     "diff": 0.6,
+     "cut_area": 0,
+     "fill_area": 6.597,
+     "mass": 30113.432
+    }
+   ],
+   "culverts": [
+    1730.0,
+    4290.0,
+    5420.0,
+    8420.0
+   ],
+   "mass_max": 117439.412,
+   "mass_min": -75.532
+  },
+  "built": {
+   "ground": 115000
+  },
+  "budget": {
+   "currency": "EUR",
+   "cost": 4361889.95,
+   "sale": 5014312.22,
+   "items": 27,
+   "resources": 42,
+   "chapters": [
+    {
+     "code": "01",
+     "name": "Earthworks",
+     "amount": 1683783.04,
+     "items": 9
+    },
+    {
+     "code": "02",
+     "name": "Drainage",
+     "amount": 245350.22,
+     "items": 4
+    },
+    {
+     "code": "03",
+     "name": "Pavement",
+     "amount": 2138629.68,
+     "items": 5
+    },
+    {
+     "code": "04",
+     "name": "Signs, markings and barriers",
+     "amount": 115068.54,
+     "items": 4
+    },
+    {
+     "code": "05",
+     "name": "Landscaping",
+     "amount": 76578.47,
+     "items": 2
+    },
+    {
+     "code": "06",
+     "name": "Waste management",
+     "amount": 18900,
+     "items": 1
+    },
+    {
+     "code": "07",
+     "name": "Health and safety",
+     "amount": 83580,
+     "items": 2
+    }
+   ]
+  },
+  "schedule": {
+   "start": "2027-04-05",
+   "finish": "2027-10-13",
+   "days": 138,
+   "tasks": [
+    {
+     "code": "01",
+     "name": "Earthworks",
+     "level": 0,
+     "start": "2027-04-05",
+     "finish": "2027-10-13",
+     "duration": 138,
+     "critical": true
+    },
+    {
+     "code": "01.001",
+     "name": "Survey setting out of the axis, formation edges and slope toes",
+     "level": 1,
+     "start": "2027-04-05",
+     "finish": "2027-04-14",
+     "duration": 8,
+     "critical": true
+    },
+    {
+     "code": "01.002",
+     "name": "Site clearing and grubbing, with loading",
+     "level": 1,
+     "start": "2027-04-08",
+     "finish": "2027-04-23",
+     "duration": 12,
+     "critical": true
+    },
+    {
+     "code": "01.003",
+     "name": "Topsoil stripping (30 cm) and stockpiling for the slopes",
+     "level": 1,
+     "start": "2027-04-14",
+     "finish": "2027-05-12",
+     "duration": 21,
+     "critical": true
+    },
+    {
+     "code": "01.004",
+     "name": "Cut in soil, with dozer, excavator and haul to fill",
+     "level": 1,
+     "start": "2027-04-26",
+     "finish": "2027-09-06",
+     "duration": 96,
+     "critical": false
+    },
+    {
+     "code": "01.005",
+     "name": "Cut in rock with breaker and controlled blasting",
+     "level": 1,
+     "start": "2027-05-17",
+     "finish": "2027-08-24",
+     "duration": 72,
+     "critical": false
+    },
+    {
+     "code": "01.006",
+     "name": "Embankment with site-won material, in 30 cm layers compacted to 98 % MP",
+     "level": 1,
+     "start": "2027-05-07",
+     "finish": "2027-10-13",
+     "duration": 114,
+     "critical": true
+    },
+    {
+     "code": "01.007",
+     "name": "Loading and haulage of the surplus to a licensed tip, with tipping fee",
+     "level": 1,
+     "start": "2027-05-24",
+     "finish": "2027-06-21",
+     "duration": 21,
+     "critical": false
+    },
+    {
+     "code": "01.008",
+     "name": "Trimming of cut and fill slopes",
+     "level": 1,
+     "start": "2027-06-11",
+     "finish": "2027-07-05",
+     "duration": 17,
+     "critical": false
+    },
+    {
+     "code": "01.009",
+     "name": "Selected-soil capping layer (E2 formation), 50 cm",
+     "level": 1,
+     "start": "2027-06-18",
+     "finish": "2027-08-11",
+     "duration": 39,
+     "critical": false
+    },
+    {
+     "code": "02",
+     "name": "Drainage",
+     "level": 0,
+     "start": "2027-04-21",
+     "finish": "2027-09-15",
+     "duration": 106,
+     "critical": true
+    },
+    {
+     "code": "02.001",
+     "name": "C20 concrete-lined V-ditch, 1.5 m wide, in cuttings",
+     "level": 1,
+     "start": "2027-06-25",
+     "finish": "2027-09-15",
+     "duration": 59,
+     "critical": false
+    },
+    {
+     "code": "02.002",
+     "name": "Cross culvert with Ø1,800 mm reinforced concrete pipe on a concrete bed",
+     "level": 1,
+     "start": "2027-04-21",
+     "finish": "2027-05-18",
+     "duration": 20,
+     "critical": true
+    },
+    {
+     "code": "02.003",
+     "name": "Culvert headwall with C30 concrete wing walls",
+     "level": 1,
+     "start": "2027-05-05",
+     "finish": "2027-05-14",
+     "duration": 8,
+     "critical": false
+    },
+    {
+     "code": "02.004",
+     "name": "Precast down drain on fill slopes, with chamber",
+     "level": 1,
+     "start": "2027-07-02",
+     "finish": "2027-07-13",
+     "duration": 8,
+     "critical": false
+    },
+    {
+     "code": "03",
+     "name": "Pavement",
+     "level": 0,
+     "start": "2027-07-16",
+     "finish": "2027-10-01",
+     "duration": 56,
+     "critical": false
+    },
+    {
+     "code": "03.001",
+     "name": "Crushed aggregate base, 25 cm, compacted to 100 % MP",
+     "level": 1,
+     "start": "2027-07-16",
+     "finish": "2027-08-19",
+     "duration": 25,
+     "critical": false
+    },
+    {
+     "code": "03.002",
+     "name": "Prime coat with C60BF4 IMP emulsion, 1.0 kg/m²",
+     "level": 1,
+     "start": "2027-08-17",
+     "finish": "2027-08-20",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "03.003",
+     "name": "AC22 bin S binder course, 7 cm",
+     "level": 1,
+     "start": "2027-08-20",
+     "finish": "2027-09-10",
+     "duration": 16,
+     "critical": false
+    },
+    {
+     "code": "03.004",
+     "name": "Tack coat with C60B3 ADH emulsion, 0.5 kg/m²",
+     "level": 1,
+     "start": "2027-09-08",
+     "finish": "2027-09-13",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "03.005",
+     "name": "AC16 surf D surface course, 5 cm",
+     "level": 1,
+     "start": "2027-09-15",
+     "finish": "2027-10-01",
+     "duration": 13,
+     "critical": false
+    },
+    {
+     "code": "04",
+     "name": "Signs, markings and barriers",
+     "level": 0,
+     "start": "2027-09-20",
+     "finish": "2027-10-11",
+     "duration": 16,
+     "critical": false
+    },
+    {
+     "code": "04.001",
+     "name": "10 cm reflective road marking (centre and edge lines)",
+     "level": 1,
+     "start": "2027-10-06",
+     "finish": "2027-10-11",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "04.002",
+     "name": "Reflective road sign, with post and footing",
+     "level": 1,
+     "start": "2027-09-22",
+     "finish": "2027-09-27",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "04.003",
+     "name": "BMSNA4/T steel safety barrier, N2 containment",
+     "level": 1,
+     "start": "2027-09-20",
+     "finish": "2027-10-04",
+     "duration": 11,
+     "critical": false
+    },
+    {
+     "code": "04.004",
+     "name": "PVC edge marker post, every 50 m on each side",
+     "level": 1,
+     "start": "2027-09-22",
+     "finish": "2027-09-27",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "05",
+     "name": "Landscaping",
+     "level": 0,
+     "start": "2027-07-09",
+     "finish": "2027-07-27",
+     "duration": 13,
+     "critical": false
+    },
+    {
+     "code": "05.001",
+     "name": "Spreading site topsoil on the slopes, 20 cm",
+     "level": 1,
+     "start": "2027-07-09",
+     "finish": "2027-07-26",
+     "duration": 12,
+     "critical": false
+    },
+    {
+     "code": "05.002",
+     "name": "Slope hydroseeding",
+     "level": 1,
+     "start": "2027-07-16",
+     "finish": "2027-07-27",
+     "duration": 8,
+     "critical": false
+    },
+    {
+     "code": "06",
+     "name": "Waste management",
+     "level": 0,
+     "start": "2027-04-05",
+     "finish": "2027-10-13",
+     "duration": 138,
+     "critical": true
+    },
+    {
+     "code": "06.001",
+     "name": "Construction and demolition waste management",
+     "level": 1,
+     "start": "2027-04-05",
+     "finish": "2027-10-13",
+     "duration": 138,
+     "critical": true
+    },
+    {
+     "code": "07",
+     "name": "Health and safety",
+     "level": 0,
+     "start": "2027-04-05",
+     "finish": "2027-10-13",
+     "duration": 138,
+     "critical": true
+    },
+    {
+     "code": "07.001",
+     "name": "Health and safety of the works",
+     "level": 1,
+     "start": "2027-04-05",
+     "finish": "2027-10-13",
+     "duration": 138,
+     "critical": true
+    },
+    {
+     "code": "07.002",
+     "name": "Quality control: compaction, pavement and concrete",
+     "level": 1,
+     "start": "2027-10-01",
+     "finish": "2027-10-01",
+     "duration": 1,
+     "critical": false
+    }
+   ]
+  },
+  "links": [
+   {
+    "code": "01.001",
+    "name": "Survey setting out of the axis, formation edges and slope toes",
+    "unit": "km",
+    "price": 1401.6,
+    "chapter": "Earthworks",
+    "quantity": 10,
+    "amount": 14016,
+    "lines": [
+     {
+      "comment": "Axis length (plan 01)",
+      "partial": 10
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "01.002",
+    "name": "Site clearing and grubbing, with loading",
+    "unit": "m2",
+    "price": 0.22,
+    "chapter": "Earthworks",
+    "quantity": 181589.7621,
+    "amount": 39949.75,
+    "lines": [
+     {
+      "comment": "Area taken by the road and its slopes (plan 01)",
+      "partial": 181589.7621,
+      "plan": "01 General plan of the route",
+      "measure": "earth-area",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 General plan of the route",
+      "png": "cad/01.002-01.png"
+     }
+    ]
+   },
+   {
+    "code": "01.003",
+    "name": "Topsoil stripping (30 cm) and stockpiling for the slopes",
+    "unit": "m3",
+    "price": 1.15,
+    "chapter": "Earthworks",
+    "quantity": 54476.928629999995,
+    "amount": 62648.47,
+    "lines": [
+     {
+      "comment": "Affected area × 0.30 m",
+      "partial": 54476.928629999995,
+      "plan": "01 General plan of the route",
+      "measure": "earth-area",
+      "objects": 1
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "01.004",
+    "name": "Cut in soil, with dozer, excavator and haul to fill",
+    "unit": "m3",
+    "price": 2.09,
+    "chapter": "Earthworks",
+    "quantity": 211027.80843799998,
+    "amount": 441048.12,
+    "lines": [
+     {
+      "comment": "Road cut × 0.82 (soil) (sections, sheets 10 and 11)",
+      "partial": 211027.80843799998,
+      "plan": "01 General plan of the route",
+      "measure": "cut",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 General plan of the route",
+      "png": "cad/01.004-01.png"
+     }
+    ]
+   },
+   {
+    "code": "01.005",
+    "name": "Cut in rock with breaker and controlled blasting",
+    "unit": "m3",
+    "price": 6.25,
+    "chapter": "Earthworks",
+    "quantity": 46323.177462,
+    "amount": 289519.86,
+    "lines": [
+     {
+      "comment": "Road cut × 0.18 (rock)",
+      "partial": 46323.177462,
+      "plan": "01 General plan of the route",
+      "measure": "cut",
+      "objects": 1
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "01.006",
+    "name": "Embankment with site-won material, in 30 cm layers compacted to 98 % MP",
+    "unit": "m3",
+    "price": 0.87,
+    "chapter": "Earthworks",
+    "quantity": 227237.5543,
+    "amount": 197696.67,
+    "lines": [
+     {
+      "comment": "Road fill (sections, sheets 10 and 11)",
+      "partial": 227237.5543,
+      "plan": "01 General plan of the route",
+      "measure": "fill",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 General plan of the route",
+      "png": "cad/01.006-01.png"
+     }
+    ]
+   },
+   {
+    "code": "01.007",
+    "name": "Loading and haulage of the surplus to a licensed tip, with tipping fee",
+    "unit": "m3",
+    "price": 5.32,
+    "chapter": "Earthworks",
+    "quantity": 36136.1179,
+    "amount": 192244.15,
+    "lines": [
+     {
+      "comment": "Cut − fill, swollen × 1.20 (sheet 13)",
+      "partial": 36136.1179,
+      "plan": "01 General plan of the route",
+      "measure": "haul",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "01 General plan of the route",
+      "png": "cad/01.007-01.png"
+     }
+    ]
+   },
+   {
+    "code": "01.008",
+    "name": "Trimming of cut and fill slopes",
+    "unit": "m2",
+    "price": 0.62,
+    "chapter": "Earthworks",
+    "quantity": 66589.9806,
+    "amount": 41285.79,
+    "lines": [
+     {
+      "comment": "Slopes: affected area − formation",
+      "partial": 181589.7621,
+      "plan": "01 General plan of the route",
+      "measure": "earth-area",
+      "objects": 1
+     },
+     {
+      "comment": "Minus the formation",
+      "partial": -114999.7815
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "01.009",
+    "name": "Selected-soil capping layer (E2 formation), 50 cm",
+    "unit": "m3",
+    "price": 7.05,
+    "chapter": "Earthworks",
+    "quantity": 57499.89075,
+    "amount": 405374.23,
+    "lines": [
+     {
+      "comment": "Under the pavement, along the whole road",
+      "partial": 57499.89075
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "02.001",
+    "name": "C20 concrete-lined V-ditch, 1.5 m wide, in cuttings",
+    "unit": "m",
+    "price": 17.46,
+    "chapter": "Drainage",
+    "quantity": 9440,
+    "amount": 164822.4,
+    "lines": [
+     {
+      "comment": "Lengths in cut, both sides (sheet 14): 5 stretches",
+      "partial": 9440
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "02.002",
+    "name": "Cross culvert with Ø1,800 mm reinforced concrete pipe on a concrete bed",
+    "unit": "m",
+    "price": 483.84,
+    "chapter": "Drainage",
+    "quantity": 118.5,
+    "amount": 57335.04,
+    "lines": [
+     {
+      "comment": "Culvert at 1+730: fill width + 4 m",
+      "partial": 21.2
+     },
+     {
+      "comment": "Culvert at 4+290: fill width + 4 m",
+      "partial": 42.4
+     },
+     {
+      "comment": "Culvert at 5+420: fill width + 4 m",
+      "partial": 19.9
+     },
+     {
+      "comment": "Culvert at 8+420: fill width + 4 m",
+      "partial": 35
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "02.003",
+    "name": "Culvert headwall with C30 concrete wing walls",
+    "unit": "ud",
+    "price": 1945.26,
+    "chapter": "Drainage",
+    "quantity": 8,
+    "amount": 15562.08,
+    "lines": [
+     {
+      "comment": "Two per culvert",
+      "partial": 8
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "02.004",
+    "name": "Precast down drain on fill slopes, with chamber",
+    "unit": "ud",
+    "price": 346.85,
+    "chapter": "Drainage",
+    "quantity": 22,
+    "amount": 7630.7,
+    "lines": [
+     {
+      "comment": "One every 100 m where the fill is above 2 m (sheet 14)",
+      "partial": 22
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "03.001",
+    "name": "Crushed aggregate base, 25 cm, compacted to 100 % MP",
+    "unit": "m3",
+    "price": 22.76,
+    "chapter": "Pavement",
+    "quantity": 27249.948225,
+    "amount": 620208.82,
+    "lines": [
+     {
+      "comment": "Carriageway and shoulders, with the extra width",
+      "partial": 27249.948225
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "03.002",
+    "name": "Prime coat with C60BF4 IMP emulsion, 1.0 kg/m²",
+    "unit": "m2",
+    "price": 0.55,
+    "chapter": "Pavement",
+    "quantity": 102999.8043,
+    "amount": 56649.89,
+    "lines": [
+     {
+      "comment": "On the aggregate base",
+      "partial": 102999.8043
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "03.003",
+    "name": "AC22 bin S binder course, 7 cm",
+    "unit": "t",
+    "price": 45.62,
+    "chapter": "Pavement",
+    "quantity": 17407.216926225003,
+    "amount": 794117.24,
+    "lines": [
+     {
+      "comment": "Carriageway and shoulders × 7 cm × 2.45 t/m³",
+      "partial": 17407.216926225003
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "03.004",
+    "name": "Tack coat with C60B3 ADH emulsion, 0.5 kg/m²",
+    "unit": "m2",
+    "price": 0.26,
+    "chapter": "Pavement",
+    "quantity": 99999.81,
+    "amount": 25999.95,
+    "lines": [
+     {
+      "comment": "On the binder course",
+      "partial": 99999.81
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "03.005",
+    "name": "AC16 surf D surface course, 5 cm",
+    "unit": "t",
+    "price": 52.38,
+    "chapter": "Pavement",
+    "quantity": 12249.976725,
+    "amount": 641653.78,
+    "lines": [
+     {
+      "comment": "Carriageway and shoulders × 5 cm × 2.45 t/m³",
+      "partial": 12249.976725
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "04.001",
+    "name": "10 cm reflective road marking (centre and edge lines)",
+    "unit": "m",
+    "price": 0.34,
+    "chapter": "Signs, markings and barriers",
+    "quantity": 29999.943,
+    "amount": 10199.98,
+    "lines": [
+     {
+      "comment": "Centre line and two edge lines",
+      "partial": 29999.943
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "04.002",
+    "name": "Reflective road sign, with post and footing",
+    "unit": "ud",
+    "price": 217.04,
+    "chapter": "Signs, markings and barriers",
+    "quantity": 39,
+    "amount": 8464.56,
+    "lines": [
+     {
+      "comment": "Bends, junctions and limits (one every 250 m)",
+      "partial": 39
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "04.003",
+    "name": "BMSNA4/T steel safety barrier, N2 containment",
+    "unit": "m",
+    "price": 29.25,
+    "chapter": "Signs, markings and barriers",
+    "quantity": 3120,
+    "amount": 91260,
+    "lines": [
+     {
+      "comment": "Fills higher than 3 m, both sides (sheet 14): 4+040 to 4+480",
+      "partial": 960
+     },
+     {
+      "comment": "Fills higher than 3 m, both sides (sheet 14): 5+600 to 6+040",
+      "partial": 960
+     },
+     {
+      "comment": "Fills higher than 3 m, both sides (sheet 14): 8+000 to 8+560",
+      "partial": 1200
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "04.004",
+    "name": "PVC edge marker post, every 50 m on each side",
+    "unit": "ud",
+    "price": 12.86,
+    "chapter": "Signs, markings and barriers",
+    "quantity": 400,
+    "amount": 5144,
+    "lines": [
+     {
+      "comment": "Every 50 m, on both sides",
+      "partial": 400
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "05.001",
+    "name": "Spreading site topsoil on the slopes, 20 cm",
+    "unit": "m2",
+    "price": 0.36,
+    "chapter": "Landscaping",
+    "quantity": 66589.9806,
+    "amount": 23972.39,
+    "lines": [
+     {
+      "comment": "Slopes: affected area − formation",
+      "partial": 181589.7621,
+      "plan": "01 General plan of the route",
+      "measure": "earth-area",
+      "objects": 1
+     },
+     {
+      "comment": "Minus the formation",
+      "partial": -114999.7815
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "05.002",
+    "name": "Slope hydroseeding",
+    "unit": "m2",
+    "price": 0.79,
+    "chapter": "Landscaping",
+    "quantity": 66589.9806,
+    "amount": 52606.08,
+    "lines": [
+     {
+      "comment": "Slopes: affected area − formation",
+      "partial": 181589.7621,
+      "plan": "01 General plan of the route",
+      "measure": "earth-area",
+      "objects": 1
+     },
+     {
+      "comment": "Minus the formation",
+      "partial": -114999.7815
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "06.001",
+    "name": "Construction and demolition waste management",
+    "unit": "month",
+    "price": 1350,
+    "chapter": "Waste management",
+    "quantity": 14,
+    "amount": 18900,
+    "lines": [
+     {
+      "comment": "During the works",
+      "partial": 14
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "07.001",
+    "name": "Health and safety of the works",
+    "unit": "month",
+    "price": 4800,
+    "chapter": "Health and safety",
+    "quantity": 14,
+    "amount": 67200,
+    "lines": [
+     {
+      "comment": "During the works",
+      "partial": 14
+     }
+    ],
+    "sheets": []
+   },
+   {
+    "code": "07.002",
+    "name": "Quality control: compaction, pavement and concrete",
+    "unit": "ud",
+    "price": 420,
+    "chapter": "Health and safety",
+    "quantity": 39,
+    "amount": 16380,
+    "lines": [
+     {
+      "comment": "One batch every 250 m of road",
+      "partial": 39
+     }
+    ],
+    "sheets": []
+   }
+  ],
+  "files": [
+   {
+    "path": "01-plans/Plans.pdf",
+    "size": 1728865
+   },
+   {
+    "path": "01-plans/dxf/01 General plan of the route.dxf",
+    "size": 47907
+   },
+   {
+    "path": "01-plans/dxf/02 Plan of stretch 1: 0+000 to 2+500.dxf",
+    "size": 46339
+   },
+   {
+    "path": "01-plans/dxf/03 Plan of stretch 2: 2+500 to 5+000.dxf",
+    "size": 46540
+   },
+   {
+    "path": "01-plans/dxf/04 Plan of stretch 3: 5+000 to 7+500.dxf",
+    "size": 46498
+   },
+   {
+    "path": "01-plans/dxf/05 Plan of stretch 4: 7+500 to 10+000.dxf",
+    "size": 46340
+   },
+   {
+    "path": "01-plans/dxf/06 Long profile of stretch 1.dxf",
+    "size": 120864
+   },
+   {
+    "path": "01-plans/dxf/07 Long profile of stretch 2.dxf",
+    "size": 120077
+   },
+   {
+    "path": "01-plans/dxf/08 Long profile of stretch 3.dxf",
+    "size": 120432
+   },
+   {
+    "path": "01-plans/dxf/09 Long profile of stretch 4.dxf",
+    "size": 123965
+   },
+   {
+    "path": "01-plans/dxf/10 Cross sections: 0+000 to 5+000.dxf",
+    "size": 576492
+   },
+   {
+    "path": "01-plans/dxf/11 Cross sections: 5+500 to 10+000.dxf",
+    "size": 526048
+   },
+   {
+    "path": "01-plans/dxf/12 Typical section and pavement.dxf",
+    "size": 6179
+   },
+   {
+    "path": "01-plans/dxf/13 Mass haul diagram.dxf",
+    "size": 56485
+   },
+   {
+    "path": "01-plans/dxf/14 Drainage, signs and barriers scheme.dxf",
+    "size": 107779
+   },
+   {
+    "path": "01-plans/png/01.png",
+    "size": 136759
+   },
+   {
+    "path": "01-plans/png/02.png",
+    "size": 144391
+   },
+   {
+    "path": "01-plans/png/03.png",
+    "size": 150985
+   },
+   {
+    "path": "01-plans/png/04.png",
+    "size": 182614
+   },
+   {
+    "path": "01-plans/png/05.png",
+    "size": 147577
+   },
+   {
+    "path": "01-plans/png/06.png",
+    "size": 83806
+   },
+   {
+    "path": "01-plans/png/07.png",
+    "size": 84416
+   },
+   {
+    "path": "01-plans/png/08.png",
+    "size": 88734
+   },
+   {
+    "path": "01-plans/png/09.png",
+    "size": 87848
+   },
+   {
+    "path": "01-plans/png/10.png",
+    "size": 125227
+   },
+   {
+    "path": "01-plans/png/11.png",
+    "size": 124991
+   },
+   {
+    "path": "01-plans/png/12.png",
+    "size": 85814
+   },
+   {
+    "path": "01-plans/png/13.png",
+    "size": 109555
+   },
+   {
+    "path": "01-plans/png/14.png",
+    "size": 99363
+   },
+   {
+    "path": "02-render/3D view of the stream crossing.png",
+    "size": 34105
+   },
+   {
+    "path": "03-budget/Budget (BIM30 Excel).xlsx",
+    "size": 82927
+   },
+   {
+    "path": "03-budget/Budget (report).xlsx",
+    "size": 19431
+   },
+   {
+    "path": "03-budget/Budget (unit price analysis).pdf",
+    "size": 80403
+   },
+   {
+    "path": "03-budget/Budget.bc3",
+    "size": 10108
+   },
+   {
+    "path": "03-budget/Budget.docx",
+    "size": 23456
+   },
+   {
+    "path": "03-budget/Budget.pdf",
+    "size": 14114
+   },
+   {
+    "path": "03-budget/Budget.pptx",
+    "size": 43969
+   },
+   {
+    "path": "04-schedule/Schedule.xlsx",
+    "size": 22141
+   },
+   {
+    "path": "04-schedule/Schedule.xml",
+    "size": 27916
+   },
+   {
+    "path": "05-documents/Road report.docx",
+    "size": 121470
+   },
+   {
+    "path": "05-documents/Sections and volumes.xlsx",
+    "size": 268220
+   },
+   {
+    "path": "05-documents/Survey points.xlsx",
+    "size": 1463913
+   },
+   {
+    "path": "10 km road.b30",
+    "size": 2260992
+   }
+  ]
+ }
+}

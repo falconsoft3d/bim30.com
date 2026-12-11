@@ -50,8 +50,8 @@ export const DOSSIER: Record<Lang, DossierText> = {
       chips: ["macOS y Windows", "Español e inglés", "Sus obras, en su equipo"],
       badges: [
         { value: "BC3", label: "de ida y vuelta, sin diferencias" },
-        { value: "40", label: "herramientas para la IA" },
-        { value: "6", label: "obras de ejemplo completas" },
+        { value: "41", label: "herramientas para la IA" },
+        { value: "7", label: "obras de ejemplo completas" },
       ],
     },
     offer: {
@@ -105,13 +105,13 @@ export const DOSSIER: Record<Lang, DossierText> = {
       eyebrow: "IA y API",
       title: "Una IA que conoce la obra",
       text: "La pestaña IA abre un chat con el modelo que elija, que conoce la obra abierta. Y con la API y el servidor MCP, un asistente como Claude puede crear la obra entera: dibujar los planos, medir, presupuestar, programar y sacar los documentos.",
-      points: ["Claude, GPT, Gemini, Mistral, DeepSeek u Ollama en su equipo", "Servidores MCP para tarifas, ERP o carpetas de obras", "La IA ve la app: capturas de la ventana por la API", "Las seis obras de ejemplo se hicieron enteras por la API"],
+      points: ["Claude, GPT, Gemini, Mistral, DeepSeek u Ollama en su equipo", "Servidores MCP para tarifas, ERP o carpetas de obras", "La IA ve la app: capturas de la ventana por la API", "Las siete obras de ejemplo se hicieron enteras por la API"],
       code: "curl -X POST localhost:7130/api/v1/items \\\n  -H 'Authorization: Bearer b30_…' \\\n  -d '{\"chapter\":\"02\",\"name\":\"Excavación\",\"unit\":\"m3\"}'",
-      providers: "40 herramientas MCP · REST · token de solo lectura",
+      providers: "41 herramientas MCP · REST · token de solo lectura",
     },
     examples: {
       eyebrow: "Obras de ejemplo",
-      title: "Seis obras completas, para descargar",
+      title: "Siete obras completas, para descargar",
       text: "Cada una con sus planos, su vista 3D, su presupuesto medido desde los planos, su programación y sus documentos, en una carpeta que se abre con BIM30.",
       items: [
         { slug: "casa-mediterranea", name: "Casa de dos plantas", fact: "10 planos · 3 dormitorios" },
@@ -120,6 +120,7 @@ export const DOSSIER: Record<Lang, DossierText> = {
         { slug: "puente-bailey", name: "Puente Bailey", fact: "30,48 m · cálculo de la celosía" },
         { slug: "lancha-flybridge", name: "Lancha con flybridge", fact: "12,40 m · formas y pesos" },
         { slug: "movimiento-tierras", name: "Movimiento de tierras", fact: "5 ha · 23.617 m³ de desmonte" },
+        { slug: "carretera-10-km", name: "Carretera de 10 km", fact: "Perfiles cada 20 m · diagrama de masas" },
       ],
     },
     license: {
@@ -158,8 +159,8 @@ export const DOSSIER: Record<Lang, DossierText> = {
       chips: ["macOS and Windows", "English and Spanish", "Your projects stay on your computer"],
       badges: [
         { value: "BC3", label: "round trip, no differences" },
-        { value: "40", label: "tools for AI" },
-        { value: "6", label: "complete sample projects" },
+        { value: "41", label: "tools for AI" },
+        { value: "7", label: "complete sample projects" },
       ],
     },
     offer: {
@@ -213,13 +214,13 @@ export const DOSSIER: Record<Lang, DossierText> = {
       eyebrow: "AI and API",
       title: "An AI that knows the project",
       text: "The AI tab opens a chat with the model you choose, which knows the open project. And with the API and the MCP server, an assistant such as Claude can build the whole project: draw the plans, measure, price, schedule and produce the documents.",
-      points: ["Claude, GPT, Gemini, Mistral, DeepSeek or Ollama on your computer", "MCP servers for supplier prices, your ERP or project folders", "The AI sees the app: window screenshots through the API", "All six sample projects were built entirely through the API"],
+      points: ["Claude, GPT, Gemini, Mistral, DeepSeek or Ollama on your computer", "MCP servers for supplier prices, your ERP or project folders", "The AI sees the app: window screenshots through the API", "All seven sample projects were built entirely through the API"],
       code: "curl -X POST localhost:7130/api/v1/items \\\n  -H 'Authorization: Bearer b30_…' \\\n  -d '{\"chapter\":\"02\",\"name\":\"Excavation\",\"unit\":\"m3\"}'",
-      providers: "40 MCP tools · REST · read-only tokens",
+      providers: "41 MCP tools · REST · read-only tokens",
     },
     examples: {
       eyebrow: "Sample projects",
-      title: "Six complete projects to download",
+      title: "Seven complete projects to download",
       text: "Each with its drawings, 3D view, budget measured from the drawings, schedule and documents, in one folder that opens in BIM30.",
       items: [
         { slug: "casa-mediterranea", name: "Two-storey house", fact: "10 drawings · 3 bedrooms" },
@@ -228,6 +229,7 @@ export const DOSSIER: Record<Lang, DossierText> = {
         { slug: "puente-bailey", name: "Bailey bridge", fact: "30.48 m · truss analysis" },
         { slug: "lancha-flybridge", name: "Flybridge motor yacht", fact: "12.40 m · lines and weights" },
         { slug: "movimiento-tierras", name: "Earthworks", fact: "5 ha · 23,617 m³ of cut" },
+        { slug: "carretera-10-km", name: "10 km road", fact: "Sections every 20 m · mass haul" },
       ],
     },
     license: {
