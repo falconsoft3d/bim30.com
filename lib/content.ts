@@ -11,7 +11,7 @@ export const DOWNLOADS = {
 export const manualPdf = (lang: Lang) => `/manual/BIM30-Manual-${lang}.pdf`;
 export const shot = (lang: Lang, name: string) => `/shots/${lang}/${name}.jpg`;
 export const HOME: Record<Lang, string> = { es: "/", en: "/en" };
-export const VERSION = "1.0.203";
+export const VERSION = "1.0.204";
 /** La página de la licencia y cómo pedir la profesional. */
 export const LICENSE_PAGE: Record<Lang, string> = { es: "/licencia", en: "/en/license" };
 export const NEWS_PAGE: Record<Lang, string> = { es: "/novedades", en: "/en/news" };
@@ -466,6 +466,7 @@ const es: Content = {
     lead: "BIM30 sale con una versión nueva cada vez que mejora algo. Aquí está lo que trae cada una, de la más reciente a la más antigua; la app y el manual de la descarga siempre son los de la última.",
     back: "Volver a BIM30",
     items: [
+      { version: "1.0.204", date: "11 dic 2026", text: "La base de precios a mano en el presupuesto: una franja «Base de precios» en el borde derecho, junto al visor BIM, abre al lado la base que se importó, lista para arrastrar sus partidas a los capítulos; «Base al lado» también en la pestaña Inicio." },
       { version: "1.0.203", date: "11 dic 2026", text: "Décima obra de ejemplo: una casa sobre una cascada, inspirada en la Casa de la Cascada y redibujada con planos propios, hecha entera por la API: veinte láminas con plantas, alzados, secciones, el terreno con el arroyo, la estructura con dos voladizos calculados y las instalaciones; el modelo 3D con la cascada y la poza. El render de un plano con terreno enseña ahora lo que queda bajo la cota 0." },
       { version: "1.0.202", date: "11 dic 2026", text: "SIG en el CAD: ubicar el plano con su latitud y su longitud sobre OpenStreetMap, satélite, un mapa topográfico o teselas propias; datos en cada objeto, colores y leyenda por un dato y rótulos por otro; importar GeoJSON y CSV y exportar GeoJSON; láminas con el mapa, la leyenda y el norte; rutas /gis en la API, mediciones filtradas por datos y tres herramientas MCP nuevas (46). Novena obra de ejemplo: el alumbrado y el arbolado de un barrio de Madrid, hecho entero por la API." },
       { version: "1.0.201", date: "11 dic 2026", text: "Piezas en STL en el CAD: importar STL como mallas que en planta se ven en 3D y se miden, y en alzado, lateral e isométrica se dibujan con las aristas ocultas quitadas; exportar a STL; láminas en milímetros a 1:1, 1:2 y 1:5; rutas /stl en la API y dos herramientas MCP nuevas (43). Octava obra de ejemplo: un brazo robótico de escritorio impreso en 3D, hecho entero por la API." },
@@ -909,6 +910,7 @@ const en: Content = {
     lead: "BIM30 gets a new version every time something improves. Here is what each one brings, newest first; the app and the manual you download are always the latest.",
     back: "Back to BIM30",
     items: [
+      { version: "1.0.204", date: "Dec 11, 2026", text: "The price database at hand in the budget: a «Price database» strip on the right edge, next to the BIM viewer, opens the imported database alongside, ready to drag its items into the chapters; «Database alongside» on the Home tab too." },
       { version: "1.0.203", date: "Dec 11, 2026", text: "Tenth sample project: a house over a waterfall, inspired by Fallingwater and redrawn with our own drawings, built entirely through the API: twenty sheets with floor plans, elevations, sections, the ground with the stream, the structure with two analysed cantilevers and the building services; the 3D model with the waterfall and the pool. The render of a plan with terrain now shows what lies below level 0." },
       { version: "1.0.202", date: "Dec 11, 2026", text: "GIS in the CAD: locate the plan with its latitude and longitude on OpenStreetMap, satellite, a topographic map or your own tiles; data on each object, colours and a legend by one field and labels by another; import GeoJSON and CSV and export GeoJSON; sheets with the map, the legend and the north arrow; /gis routes in the API, measurements filtered by data and three new MCP tools (46). Ninth sample project: the street lighting and trees of a Madrid neighbourhood, built entirely through the API." },
       { version: "1.0.201", date: "Dec 11, 2026", text: "STL parts in the CAD: import STL as meshes that show in 3D and are measured in top view, and are drawn with hidden edges removed in front, side and isometric views; export to STL; sheets in millimetres at 1:1, 1:2 and 1:5; /stl routes in the API and two new MCP tools (43). Eighth sample project: a 3D-printed desktop robot arm, built entirely through the API." },
