@@ -11,6 +11,7 @@ import puente from "./examples/puente-bailey.json";
 import lancha from "./examples/lancha-flybridge.json";
 import tierras from "./examples/movimiento-tierras.json";
 import carretera from "./examples/carretera-10-km.json";
+import brazo from "./examples/brazo-robotico.json";
 import type { Lang } from "@/lib/content";
 
 type Alternates = Record<Lang, string>;
@@ -71,6 +72,16 @@ export type Road = {
   mass_max: number;
   mass_min: number;
 };
+/** Un aparato de piezas impresas en 3D (las piezas medidas por la app sobre sus STL, las bandejas y lo que se compra). */
+export type Robot = {
+  parts: { code: string; name: string; qty: number; grams: number; hours: number; volume_cm3: number; size_mm: number[] }[];
+  beds: { parts: string[]; grams: number; hours: number }[];
+  bought: { code: string; qty: number; name: string }[];
+  kg: number;
+  reach_mm: number;
+  export_triangles: number;
+  sheets: number[];
+};
 export type ExampleData = Omit<Base, "rooms" | "built"> & {
   rooms?: Base["rooms"] | null;
   built: { ground: number; upper?: number };
@@ -79,6 +90,7 @@ export type ExampleData = Omit<Base, "rooms" | "built"> & {
   electrical?: Electrical | null;
   earthworks?: Earthworks | null;
   road?: Road | null;
+  robot?: Robot | null;
 };
 
 /** La cifra de cabecera cuando no son metros construidos (la eslora de una lancha). */
@@ -109,6 +121,8 @@ type ExampleText = {
   earthworksText?: string;
   /** El texto de la sección de la carretera (si la obra lo tiene). */
   roadText?: string;
+  /** El texto de la sección de las piezas impresas (si la obra las tiene). */
+  robotText?: string;
   /** La primera cifra de la obra en vez de los m² construidos (y sin el precio por m²). */
   headline?: Headline;
 };
@@ -396,6 +410,48 @@ export const EXAMPLES: Example[] = [
       },
     },
   },
+  {
+    slug: brazo.slug,
+    script: "brazo_robotico.py",
+    data: { es: brazo.es as unknown as ExampleData, en: brazo.en as unknown as ExampleData },
+    featuredItem: "01.001",
+    text: {
+      es: {
+        summary: "Brazo robótico de escritorio de cuatro ejes y pinza, con sus piezas impresas en 3D: las piezas en STL, nueve láminas, el presupuesto con el filamento medido desde el modelo y la programación.",
+        intro:
+          "Un brazo robótico de escritorio de cuatro ejes (giro de la base, hombro, codo y muñeca) y pinza, para docencia y pequeñas tareas de manipulación: 340 mm de alcance, 250 g de carga, cinco servos y ocho piezas impresas en PETG. Todo se ha hecho con BIM30 por su API: las piezas se importan desde STL y la app las dibuja en planta, alzado, lateral e isométrica con las aristas ocultas quitadas, mide su volumen y lo lleva al presupuesto; nueve láminas (conjunto, despiece, cada pieza acotada, bandejas de impresión, esquema eléctrico, alcance y lista de piezas), el modelo 3D montado con sus servos, el presupuesto, la programación, la memoria y el conjunto exportado otra vez a STL por la app.",
+        source:
+          "El brazo se ha diseñado para este ejemplo: las piezas, los planos, el presupuesto y la programación son propios. Los precios de los componentes son orientativos.",
+        facts: ["4 ejes y pinza", "340 mm de alcance", "8 piezas en STL", "712 g de PETG", "Hecho por la API"],
+        renderNote:
+          "La vista 3D sale del modelo de la obra: las piezas importadas desde STL en su posición de montaje, con los cinco servos en gris.",
+        what: "El brazo",
+        budgetText:
+          "La partida del filamento se mide desde el modelo 3D: la app suma el volumen de las mallas de la capa de piezas y lo pasa a kilos de PETG (densidad y relleno en el factor). Los servos se cuentan en el modelo por su nombre BIM. Si se cambia una pieza y se vuelve a importar su STL, el presupuesto se pone al día.",
+        how: "Un guion en Python genera las piezas en STL y escribe las llamadas a la API de la app (167): la app importa cada STL en sus cuatro vistas, dibuja las láminas, monta el modelo 3D, crea el presupuesto midiendo desde las mallas, programa el trabajo, lo guarda, exporta todo (también el conjunto en STL) y escribe la memoria con la tabla de piezas.",
+        robotText:
+          "Cada pieza es un STL que la app mide: su tamaño, su superficie y su volumen. El peso es el volumen por la densidad del PETG y por lo que pesa una pieza con tres perímetros, cuatro capas arriba y abajo y relleno del 25 %; el tiempo, unos 11 g por hora. Las piezas caben en tres bandejas de 220 × 220 mm.",
+        headline: { value: "712 g", label: "de PETG en 8 piezas" },
+      },
+      en: {
+        summary: "A four-axis desktop robot arm with a gripper and 3D-printed parts: the parts as STL, nine sheets, the budget with the filament measured from the model, and the schedule.",
+        intro:
+          "A four-axis desktop robot arm (base rotation, shoulder, elbow and wrist) with a gripper, for teaching and light handling: 340 mm reach, 250 g payload, five servos and eight parts printed in PETG. Everything was made with BIM30 through its API: the parts are imported from STL and the app draws them in top, front, side and isometric views with hidden edges removed, measures their volume and takes it to the budget; nine sheets (assembly, exploded view, every part dimensioned, print beds, wiring, reach and parts list), the assembled 3D model with its servos, the budget, the schedule, the report and the assembly exported back to STL by the app.",
+        source:
+          "The arm was designed for this example: the parts, the drawings, the budget and the schedule are our own. Component prices are indicative.",
+        facts: ["4 axes and gripper", "340 mm reach", "8 parts as STL", "712 g of PETG", "Built through the API"],
+        renderNote:
+          "The 3D view comes from the project's model: the parts imported from STL in their assembled position, with the five servos in grey.",
+        what: "The arm",
+        budgetText:
+          "The filament item is measured from the 3D model: the app adds up the volume of the meshes on the parts layer and turns it into kilos of PETG (density and infill in the factor). The servos are counted in the model by their BIM name. If a part changes and its STL is imported again, the budget updates.",
+        how: "A Python script generates the parts as STL and writes the calls to the app's API (167): the app imports each STL in its four views, draws the sheets, assembles the 3D model, builds the budget measuring from the meshes, schedules the work, saves it, exports everything (the assembly as STL too) and writes the report with the parts table.",
+        robotText:
+          "Each part is an STL the app measures: its size, surface and volume. The weight is the volume times the density of PETG and what a part with three perimeters, four top and bottom layers and 25 % infill weighs; the time, about 11 g per hour. The parts fit on three 220 × 220 mm beds.",
+        headline: { value: "712 g", label: "of PETG in 8 parts" },
+      },
+    },
+  },
 ];
 
 export function exampleOf(slug: string): Example | undefined {
@@ -533,6 +589,19 @@ export const EXAMPLES_UI = {
       vertical: "El alzado: vértices de la rasante",
       vcurve: "Acuerdo",
       slope: "Pendiente",
+      robot: "Las piezas impresas",
+      robotLine: "{k} kg de PETG · {r} mm de alcance · el conjunto exportado por la app a STL: {t} triángulos.",
+      part: "Pieza",
+      qty: "Cant.",
+      sizeMm: "Tamaño (mm)",
+      volume: "Volumen",
+      weight: "Peso",
+      printTime: "Impresión",
+      beds: "Las bandejas de impresión",
+      bed: "Bandeja",
+      bought: "Lo que se compra",
+      robotSheets: "Las láminas de las piezas",
+      total: "Total",
     },
     slides: {
       house: "La casa",
@@ -664,6 +733,19 @@ export const EXAMPLES_UI = {
       vertical: "The profile: grade line vertices",
       vcurve: "Vertical curve",
       slope: "Grade",
+      robot: "The printed parts",
+      robotLine: "{k} kg of PETG · {r} mm reach · the assembly exported by the app to STL: {t} triangles.",
+      part: "Part",
+      qty: "Qty",
+      sizeMm: "Size (mm)",
+      volume: "Volume",
+      weight: "Weight",
+      printTime: "Printing",
+      beds: "The print beds",
+      bed: "Bed",
+      bought: "Bought components",
+      robotSheets: "The parts sheets",
+      total: "Total",
     },
     slides: {
       house: "The house",

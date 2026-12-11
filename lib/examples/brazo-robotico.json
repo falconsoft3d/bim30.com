@@ -1,0 +1,1473 @@
+{
+ "slug": "brazo-robotico",
+ "es": {
+  "name": "Brazo robótico de escritorio impreso en 3D",
+  "b30": "Brazo robótico impreso en 3D.b30",
+  "zip": {
+   "path": "brazo-robotico-es.zip",
+   "size": 1514616
+  },
+  "dirs": {
+   "planos": "01-planos",
+   "render": "02-render",
+   "pres": "03-presupuesto",
+   "prog": "04-programacion",
+   "docs": "05-documentos",
+   "data": "datos"
+  },
+  "plans": [
+   {
+    "name": "01 Conjunto: vistas y cotas generales",
+    "png": "01-planos/png/01.png"
+   },
+   {
+    "name": "02 Despiece (vista explosionada)",
+    "png": "01-planos/png/02.png"
+   },
+   {
+    "name": "03 Base y plato giratorio",
+    "png": "01-planos/png/03.png"
+   },
+   {
+    "name": "04 Brazo y antebrazo",
+    "png": "01-planos/png/04.png"
+   },
+   {
+    "name": "05 Muñeca y pinza",
+    "png": "01-planos/png/05.png"
+   },
+   {
+    "name": "06 Bandejas de impresión",
+    "png": "01-planos/png/06.png"
+   },
+   {
+    "name": "07 Esquema eléctrico",
+    "png": "01-planos/png/07.png"
+   },
+   {
+    "name": "08 Alcance y espacio de trabajo",
+    "png": "01-planos/png/08.png"
+   },
+   {
+    "name": "09 Lista de piezas y materiales",
+    "png": "01-planos/png/09.png"
+   }
+  ],
+  "view3d": "02-render/Vista 3D del brazo.png",
+  "rooms": null,
+  "areas": null,
+  "analysis": null,
+  "electrical": null,
+  "earthworks": null,
+  "road": null,
+  "robot": {
+   "parts": [
+    {
+     "code": "P1",
+     "name": "Base",
+     "qty": 1,
+     "grams": 359.5,
+     "hours": 32.68,
+     "volume_cm3": 629.0,
+     "size_mm": [
+      150.0,
+      150.0,
+      45.0
+     ]
+    },
+    {
+     "code": "P2",
+     "name": "Plato giratorio",
+     "qty": 1,
+     "grams": 130.7,
+     "hours": 11.88,
+     "volume_cm3": 228.7,
+     "size_mm": [
+      130.0,
+      130.0,
+      105.0
+     ]
+    },
+    {
+     "code": "P3",
+     "name": "Brazo",
+     "qty": 1,
+     "grams": 121.7,
+     "hours": 11.06,
+     "volume_cm3": 212.91,
+     "size_mm": [
+      190.0,
+      40.0,
+      30.0
+     ]
+    },
+    {
+     "code": "P4",
+     "name": "Antebrazo",
+     "qty": 1,
+     "grams": 66.7,
+     "hours": 6.06,
+     "volume_cm3": 116.69,
+     "size_mm": [
+      162.0,
+      32.0,
+      24.0
+     ]
+    },
+    {
+     "code": "P5",
+     "name": "Muñeca",
+     "qty": 1,
+     "grams": 19.1,
+     "hours": 1.73,
+     "volume_cm3": 33.37,
+     "size_mm": [
+      40.0,
+      36.0,
+      24.0
+     ]
+    },
+    {
+     "code": "P6",
+     "name": "Base de la pinza",
+     "qty": 1,
+     "grams": 9.8,
+     "hours": 0.89,
+     "volume_cm3": 17.22,
+     "size_mm": [
+      64.0,
+      34.0,
+      8.0
+     ]
+    },
+    {
+     "code": "P7",
+     "name": "Dedo de la pinza",
+     "qty": 2,
+     "grams": 4.6,
+     "hours": 0.42,
+     "volume_cm3": 8.03,
+     "size_mm": [
+      14.0,
+      56.0,
+      8.0
+     ]
+    }
+   ],
+   "beds": [
+    {
+     "parts": [
+      "P1",
+      "P7",
+      "P7"
+     ],
+     "grams": 364.1,
+     "hours": 33.1
+    },
+    {
+     "parts": [
+      "P2",
+      "P5",
+      "P6"
+     ],
+     "grams": 159.6,
+     "hours": 14.51
+    },
+    {
+     "parts": [
+      "P3",
+      "P4"
+     ],
+     "grams": 188.4,
+     "hours": 17.12
+    }
+   ],
+   "bought": [
+    {
+     "code": "MG996R",
+     "qty": 4,
+     "name": "Servo MG996R, 11 kg·cm, piñones metálicos"
+    },
+    {
+     "code": "SG90",
+     "qty": 1,
+     "name": "Microservo SG90 (pinza)"
+    },
+    {
+     "code": "6008",
+     "qty": 1,
+     "name": "Rodamiento 6008-2RS bajo el plato giratorio"
+    },
+    {
+     "code": "NANO",
+     "qty": 1,
+     "name": "Arduino Nano (ATmega328P)"
+    },
+    {
+     "code": "PCA",
+     "qty": 1,
+     "name": "Controlador de servos PCA9685 (I2C)"
+    },
+    {
+     "code": "PSU",
+     "qty": 1,
+     "name": "Fuente 6 V · 10 A"
+    },
+    {
+     "code": "M3",
+     "qty": 40,
+     "name": "Tornillos M3 × 12 con tuerca"
+    },
+    {
+     "code": "M4",
+     "qty": 6,
+     "name": "Ejes M4 × 40 con tuerca autoblocante"
+    }
+   ],
+   "kg": 0.7120890000000001,
+   "reach_mm": 340.0,
+   "export_triangles": 2472,
+   "sheets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "built": {
+   "parts": 8
+  },
+  "budget": {
+   "currency": "EUR",
+   "cost": 675.1,
+   "sale": 776.51,
+   "items": 14,
+   "resources": 15,
+   "chapters": [
+    {
+     "code": "01",
+     "name": "Piezas impresas en 3D",
+     "amount": 106.03,
+     "items": 2
+    },
+    {
+     "code": "02",
+     "name": "Motores y transmisión",
+     "amount": 78.6,
+     "items": 3
+    },
+    {
+     "code": "03",
+     "name": "Electrónica y cableado",
+     "amount": 96.85,
+     "items": 4
+    },
+    {
+     "code": "04",
+     "name": "Tornillería y accesorios",
+     "amount": 12.12,
+     "items": 2
+    },
+    {
+     "code": "05",
+     "name": "Montaje, programación y pruebas",
+     "amount": 381.5,
+     "items": 3
+    }
+   ]
+  },
+  "schedule": {
+   "start": "2027-01-11",
+   "finish": "2027-01-25",
+   "days": 11,
+   "tasks": [
+    {
+     "code": "01",
+     "name": "Piezas impresas en 3D",
+     "level": 0,
+     "start": "2027-01-11",
+     "finish": "2027-01-18",
+     "duration": 6,
+     "critical": true
+    },
+    {
+     "code": "01.001",
+     "name": "Impresión 3D en PETG de las piezas estructurales (relleno 25 %, capa 0,2 mm), con soportes, purga y posprocesado",
+     "level": 1,
+     "start": "2027-01-11",
+     "finish": "2027-01-15",
+     "duration": 5,
+     "critical": true
+    },
+    {
+     "code": "01.002",
+     "name": "Insertos roscados M3 colocados en caliente en las piezas impresas",
+     "level": 1,
+     "start": "2027-01-18",
+     "finish": "2027-01-18",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "02",
+     "name": "Motores y transmisión",
+     "level": 0,
+     "start": "2027-01-11",
+     "finish": "2027-01-15",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "02.001",
+     "name": "Servo MG996R montado en su alojamiento, con su brazo y tornillos",
+     "level": 1,
+     "start": "2027-01-11",
+     "finish": "2027-01-15",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "02.002",
+     "name": "Microservo SG90 de la pinza",
+     "level": 1,
+     "start": "2027-01-11",
+     "finish": "2027-01-15",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "02.003",
+     "name": "Rodamiento del giro de la base, encajado a presión",
+     "level": 1,
+     "start": "2027-01-11",
+     "finish": "2027-01-15",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "03",
+     "name": "Electrónica y cableado",
+     "level": 0,
+     "start": "2027-01-11",
+     "finish": "2027-01-20",
+     "duration": 8,
+     "critical": true
+    },
+    {
+     "code": "03.001",
+     "name": "Placa Arduino Nano con su programa",
+     "level": 1,
+     "start": "2027-01-11",
+     "finish": "2027-01-15",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "03.002",
+     "name": "Controlador PCA9685 conectado por I2C",
+     "level": 1,
+     "start": "2027-01-11",
+     "finish": "2027-01-15",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "03.003",
+     "name": "Fuente de alimentación 6 V · 10 A con interruptor y fusible",
+     "level": 1,
+     "start": "2027-01-11",
+     "finish": "2027-01-15",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "03.004",
+     "name": "Cableado de servos, alimentación e I2C, con extensiones y bridas",
+     "level": 1,
+     "start": "2027-01-20",
+     "finish": "2027-01-20",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "04",
+     "name": "Tornillería y accesorios",
+     "level": 0,
+     "start": "2027-01-11",
+     "finish": "2027-01-19",
+     "duration": 7,
+     "critical": false
+    },
+    {
+     "code": "04.001",
+     "name": "Tornillería, ejes M4 y tuercas autoblocantes",
+     "level": 1,
+     "start": "2027-01-11",
+     "finish": "2027-01-13",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "04.002",
+     "name": "Pies de goma antideslizantes bajo la base",
+     "level": 1,
+     "start": "2027-01-19",
+     "finish": "2027-01-19",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "05",
+     "name": "Montaje, programación y pruebas",
+     "level": 0,
+     "start": "2027-01-19",
+     "finish": "2027-01-25",
+     "duration": 5,
+     "critical": true
+    },
+    {
+     "code": "05.001",
+     "name": "Montaje mecánico del brazo: ejes, servos, rodamiento y pinza",
+     "level": 1,
+     "start": "2027-01-19",
+     "finish": "2027-01-19",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "05.002",
+     "name": "Programación: cinemática inversa, posiciones de reposo y límites de cada eje",
+     "level": 1,
+     "start": "2027-01-21",
+     "finish": "2027-01-22",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "05.003",
+     "name": "Calibración de los servos y pruebas de carga (250 g) y de repetibilidad",
+     "level": 1,
+     "start": "2027-01-25",
+     "finish": "2027-01-25",
+     "duration": 1,
+     "critical": true
+    }
+   ]
+  },
+  "links": [
+   {
+    "code": "01.001",
+    "name": "Impresión 3D en PETG de las piezas estructurales (relleno 25 %, capa 0,2 mm), con soportes, purga y posprocesado",
+    "unit": "kg",
+    "price": 118.01,
+    "chapter": "Piezas impresas en 3D",
+    "quantity": 0.7120890000000001,
+    "amount": 84.03,
+    "lines": [
+     {
+      "comment": "P1 Base: volumen de la malla × 1,27 g/cm³ × 45 %",
+      "partial": 0.3594735,
+      "plan": "Modelo 3D (piezas montadas)",
+      "measure": "volume",
+      "objects": 1
+     },
+     {
+      "comment": "P2 Plato giratorio: volumen de la malla × 1,27 g/cm³ × 45 %",
+      "partial": 0.1308735,
+      "plan": "Modelo 3D (piezas montadas)",
+      "measure": "volume",
+      "objects": 1
+     },
+     {
+      "comment": "P3 Brazo: volumen de la malla × 1,27 g/cm³ × 45 %",
+      "partial": 0.1217295,
+      "plan": "Modelo 3D (piezas montadas)",
+      "measure": "volume",
+      "objects": 1
+     },
+     {
+      "comment": "P4 Antebrazo: volumen de la malla × 1,27 g/cm³ × 45 %",
+      "partial": 0.0668655,
+      "plan": "Modelo 3D (piezas montadas)",
+      "measure": "volume",
+      "objects": 1
+     },
+     {
+      "comment": "P5 Muñeca: volumen de la malla × 1,27 g/cm³ × 45 %",
+      "partial": 0.0188595,
+      "plan": "Modelo 3D (piezas montadas)",
+      "measure": "volume",
+      "objects": 1
+     },
+     {
+      "comment": "P6 Base de la pinza: volumen de la malla × 1,27 g/cm³ × 45 %",
+      "partial": 0.0097155,
+      "plan": "Modelo 3D (piezas montadas)",
+      "measure": "volume",
+      "objects": 1
+     },
+     {
+      "comment": "P7 Dedo de la pinza: volumen de la malla × 1,27 g/cm³ × 45 %",
+      "partial": 0.004572,
+      "plan": "Modelo 3D (piezas montadas)",
+      "measure": "volume",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Modelo 3D (piezas montadas)",
+      "png": "cad/01.001-10.png"
+     }
+    ]
+   },
+   {
+    "code": "02.001",
+    "name": "Servo MG996R montado en su alojamiento, con su brazo y tornillos",
+    "unit": "ud",
+    "price": 13.9,
+    "chapter": "Motores y transmisión",
+    "quantity": 4,
+    "amount": 55.6,
+    "lines": [
+     {
+      "comment": "Base, hombro, codo y muñeca (modelo 3D)",
+      "partial": 4,
+      "plan": "Modelo 3D (piezas montadas)",
+      "measure": "count",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Modelo 3D (piezas montadas)",
+      "png": "cad/02.001-10.png"
+     }
+    ]
+   },
+   {
+    "code": "02.002",
+    "name": "Microservo SG90 de la pinza",
+    "unit": "ud",
+    "price": 7.3,
+    "chapter": "Motores y transmisión",
+    "quantity": 1,
+    "amount": 7.3,
+    "lines": [
+     {
+      "comment": "Pinza (modelo 3D)",
+      "partial": 1,
+      "plan": "Modelo 3D (piezas montadas)",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Modelo 3D (piezas montadas)",
+      "png": "cad/02.002-10.png"
+     }
+    ]
+   }
+  ],
+  "files": [
+   {
+    "path": "01-planos/Planos.pdf",
+    "size": 388958
+   },
+   {
+    "path": "01-planos/dxf/01 Conjunto: vistas y cotas generales.dxf",
+    "size": 488827
+   },
+   {
+    "path": "01-planos/dxf/02 Despiece (vista explosionada).dxf",
+    "size": 62490
+   },
+   {
+    "path": "01-planos/dxf/03 Base y plato giratorio.dxf",
+    "size": 298828
+   },
+   {
+    "path": "01-planos/dxf/04 Brazo y antebrazo.dxf",
+    "size": 144649
+   },
+   {
+    "path": "01-planos/dxf/05 Muñeca y pinza.dxf",
+    "size": 52163
+   },
+   {
+    "path": "01-planos/dxf/06 Bandejas de impresión.dxf",
+    "size": 338971
+   },
+   {
+    "path": "01-planos/dxf/07 Esquema eléctrico.dxf",
+    "size": 8628
+   },
+   {
+    "path": "01-planos/dxf/08 Alcance y espacio de trabajo.dxf",
+    "size": 31651
+   },
+   {
+    "path": "01-planos/dxf/09 Lista de piezas y materiales.dxf",
+    "size": 4664
+   },
+   {
+    "path": "01-planos/png/01.png",
+    "size": 118987
+   },
+   {
+    "path": "01-planos/png/02.png",
+    "size": 101731
+   },
+   {
+    "path": "01-planos/png/03.png",
+    "size": 135938
+   },
+   {
+    "path": "01-planos/png/04.png",
+    "size": 99097
+   },
+   {
+    "path": "01-planos/png/05.png",
+    "size": 98422
+   },
+   {
+    "path": "01-planos/png/06.png",
+    "size": 89499
+   },
+   {
+    "path": "01-planos/png/07.png",
+    "size": 107805
+   },
+   {
+    "path": "01-planos/png/08.png",
+    "size": 83180
+   },
+   {
+    "path": "01-planos/png/09.png",
+    "size": 124553
+   },
+   {
+    "path": "02-render/Vista 3D del brazo.png",
+    "size": 51967
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (BIM30 Excel).xlsx",
+    "size": 34658
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (análisis de precios).pdf",
+    "size": 30530
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (informe).xlsx",
+    "size": 13628
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.bc3",
+    "size": 4865
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.docx",
+    "size": 21296
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.pdf",
+    "size": 8945
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.pptx",
+    "size": 40640
+   },
+   {
+    "path": "04-programacion/Programación.xlsx",
+    "size": 14465
+   },
+   {
+    "path": "04-programacion/Programación.xml",
+    "size": 15721
+   },
+   {
+    "path": "05-documentos/Lista de piezas.xlsx",
+    "size": 11531
+   },
+   {
+    "path": "05-documentos/Memoria del brazo robótico.docx",
+    "size": 52730
+   },
+   {
+    "path": "05-documentos/STL/Conjunto montado (exportado por BIM30).stl",
+    "size": 123684
+   },
+   {
+    "path": "05-documentos/STL/P1 Base.stl",
+    "size": 33684
+   },
+   {
+    "path": "05-documentos/STL/P2 Plato giratorio.stl",
+    "size": 34884
+   },
+   {
+    "path": "05-documentos/STL/P3 Brazo.stl",
+    "size": 16684
+   },
+   {
+    "path": "05-documentos/STL/P4 Antebrazo.stl",
+    "size": 16684
+   },
+   {
+    "path": "05-documentos/STL/P5 Muñeca.stl",
+    "size": 4884
+   },
+   {
+    "path": "05-documentos/STL/P6 Base de la pinza.stl",
+    "size": 5884
+   },
+   {
+    "path": "05-documentos/STL/P7 Dedo de la pinza.stl",
+    "size": 1284
+   },
+   {
+    "path": "Brazo robótico impreso en 3D.b30",
+    "size": 2375680
+   }
+  ]
+ },
+ "en": {
+  "name": "3D-printed desktop robot arm",
+  "b30": "3D-printed robot arm.b30",
+  "zip": {
+   "path": "brazo-robotico-en.zip",
+   "size": 1461373
+  },
+  "dirs": {
+   "planos": "01-plans",
+   "render": "02-render",
+   "pres": "03-budget",
+   "prog": "04-schedule",
+   "docs": "05-documents",
+   "data": "data"
+  },
+  "plans": [
+   {
+    "name": "01 Assembly: views and overall dimensions",
+    "png": "01-plans/png/01.png"
+   },
+   {
+    "name": "02 Exploded view",
+    "png": "01-plans/png/02.png"
+   },
+   {
+    "name": "03 Base and turntable",
+    "png": "01-plans/png/03.png"
+   },
+   {
+    "name": "04 Upper arm and forearm",
+    "png": "01-plans/png/04.png"
+   },
+   {
+    "name": "05 Wrist and gripper",
+    "png": "01-plans/png/05.png"
+   },
+   {
+    "name": "06 Print beds",
+    "png": "01-plans/png/06.png"
+   },
+   {
+    "name": "07 Wiring diagram",
+    "png": "01-plans/png/07.png"
+   },
+   {
+    "name": "08 Reach and work envelope",
+    "png": "01-plans/png/08.png"
+   },
+   {
+    "name": "09 Parts and materials list",
+    "png": "01-plans/png/09.png"
+   }
+  ],
+  "view3d": "02-render/3D view of the arm.png",
+  "rooms": null,
+  "areas": null,
+  "analysis": null,
+  "electrical": null,
+  "earthworks": null,
+  "road": null,
+  "robot": {
+   "parts": [
+    {
+     "code": "P1",
+     "name": "Base",
+     "qty": 1,
+     "grams": 359.5,
+     "hours": 32.68,
+     "volume_cm3": 629.0,
+     "size_mm": [
+      150.0,
+      150.0,
+      45.0
+     ]
+    },
+    {
+     "code": "P2",
+     "name": "Turntable",
+     "qty": 1,
+     "grams": 130.7,
+     "hours": 11.88,
+     "volume_cm3": 228.7,
+     "size_mm": [
+      130.0,
+      130.0,
+      105.0
+     ]
+    },
+    {
+     "code": "P3",
+     "name": "Upper arm",
+     "qty": 1,
+     "grams": 121.7,
+     "hours": 11.06,
+     "volume_cm3": 212.91,
+     "size_mm": [
+      190.0,
+      40.0,
+      30.0
+     ]
+    },
+    {
+     "code": "P4",
+     "name": "Forearm",
+     "qty": 1,
+     "grams": 66.7,
+     "hours": 6.06,
+     "volume_cm3": 116.69,
+     "size_mm": [
+      162.0,
+      32.0,
+      24.0
+     ]
+    },
+    {
+     "code": "P5",
+     "name": "Wrist",
+     "qty": 1,
+     "grams": 19.1,
+     "hours": 1.73,
+     "volume_cm3": 33.37,
+     "size_mm": [
+      40.0,
+      36.0,
+      24.0
+     ]
+    },
+    {
+     "code": "P6",
+     "name": "Gripper base",
+     "qty": 1,
+     "grams": 9.8,
+     "hours": 0.89,
+     "volume_cm3": 17.22,
+     "size_mm": [
+      64.0,
+      34.0,
+      8.0
+     ]
+    },
+    {
+     "code": "P7",
+     "name": "Gripper finger",
+     "qty": 2,
+     "grams": 4.6,
+     "hours": 0.42,
+     "volume_cm3": 8.03,
+     "size_mm": [
+      14.0,
+      56.0,
+      8.0
+     ]
+    }
+   ],
+   "beds": [
+    {
+     "parts": [
+      "P1",
+      "P7",
+      "P7"
+     ],
+     "grams": 364.1,
+     "hours": 33.1
+    },
+    {
+     "parts": [
+      "P2",
+      "P5",
+      "P6"
+     ],
+     "grams": 159.6,
+     "hours": 14.51
+    },
+    {
+     "parts": [
+      "P3",
+      "P4"
+     ],
+     "grams": 188.4,
+     "hours": 17.12
+    }
+   ],
+   "bought": [
+    {
+     "code": "MG996R",
+     "qty": 4,
+     "name": "MG996R servo, 11 kg·cm, metal gears"
+    },
+    {
+     "code": "SG90",
+     "qty": 1,
+     "name": "SG90 micro servo (gripper)"
+    },
+    {
+     "code": "6008",
+     "qty": 1,
+     "name": "6008-2RS bearing under the turntable"
+    },
+    {
+     "code": "NANO",
+     "qty": 1,
+     "name": "Arduino Nano (ATmega328P)"
+    },
+    {
+     "code": "PCA",
+     "qty": 1,
+     "name": "PCA9685 servo driver (I2C)"
+    },
+    {
+     "code": "PSU",
+     "qty": 1,
+     "name": "6 V · 10 A power supply"
+    },
+    {
+     "code": "M3",
+     "qty": 40,
+     "name": "M3 × 12 screws with nuts"
+    },
+    {
+     "code": "M4",
+     "qty": 6,
+     "name": "M4 × 40 pins with lock nuts"
+    }
+   ],
+   "kg": 0.7120890000000001,
+   "reach_mm": 340.0,
+   "export_triangles": 2472,
+   "sheets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "built": {
+   "parts": 8
+  },
+  "budget": {
+   "currency": "EUR",
+   "cost": 675.1,
+   "sale": 776.51,
+   "items": 14,
+   "resources": 15,
+   "chapters": [
+    {
+     "code": "01",
+     "name": "3D-printed parts",
+     "amount": 106.03,
+     "items": 2
+    },
+    {
+     "code": "02",
+     "name": "Motors and drive",
+     "amount": 78.6,
+     "items": 3
+    },
+    {
+     "code": "03",
+     "name": "Electronics and wiring",
+     "amount": 96.85,
+     "items": 4
+    },
+    {
+     "code": "04",
+     "name": "Fasteners and accessories",
+     "amount": 12.12,
+     "items": 2
+    },
+    {
+     "code": "05",
+     "name": "Assembly, programming and testing",
+     "amount": 381.5,
+     "items": 3
+    }
+   ]
+  },
+  "schedule": {
+   "start": "2027-01-11",
+   "finish": "2027-01-25",
+   "days": 11,
+   "tasks": [
+    {
+     "code": "01",
+     "name": "3D-printed parts",
+     "level": 0,
+     "start": "2027-01-11",
+     "finish": "2027-01-18",
+     "duration": 6,
+     "critical": true
+    },
+    {
+     "code": "01.001",
+     "name": "3D printing of the structural parts in PETG (25 % infill, 0.2 mm layers), with supports, purge and post-processing",
+     "level": 1,
+     "start": "2027-01-11",
+     "finish": "2027-01-15",
+     "duration": 5,
+     "critical": true
+    },
+    {
+     "code": "01.002",
+     "name": "M3 heat-set inserts fitted into the printed parts",
+     "level": 1,
+     "start": "2027-01-18",
+     "finish": "2027-01-18",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "02",
+     "name": "Motors and drive",
+     "level": 0,
+     "start": "2027-01-11",
+     "finish": "2027-01-15",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "02.001",
+     "name": "MG996R servo fitted in its housing, with horn and screws",
+     "level": 1,
+     "start": "2027-01-11",
+     "finish": "2027-01-15",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "02.002",
+     "name": "SG90 gripper micro servo",
+     "level": 1,
+     "start": "2027-01-11",
+     "finish": "2027-01-15",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "02.003",
+     "name": "Base turning bearing, press-fitted",
+     "level": 1,
+     "start": "2027-01-11",
+     "finish": "2027-01-15",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "03",
+     "name": "Electronics and wiring",
+     "level": 0,
+     "start": "2027-01-11",
+     "finish": "2027-01-20",
+     "duration": 8,
+     "critical": true
+    },
+    {
+     "code": "03.001",
+     "name": "Arduino Nano board with its firmware",
+     "level": 1,
+     "start": "2027-01-11",
+     "finish": "2027-01-15",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "03.002",
+     "name": "PCA9685 driver connected over I2C",
+     "level": 1,
+     "start": "2027-01-11",
+     "finish": "2027-01-15",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "03.003",
+     "name": "6 V · 10 A power supply with switch and fuse",
+     "level": 1,
+     "start": "2027-01-11",
+     "finish": "2027-01-15",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "03.004",
+     "name": "Servo, power and I2C wiring, with extensions and ties",
+     "level": 1,
+     "start": "2027-01-20",
+     "finish": "2027-01-20",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "04",
+     "name": "Fasteners and accessories",
+     "level": 0,
+     "start": "2027-01-11",
+     "finish": "2027-01-19",
+     "duration": 7,
+     "critical": false
+    },
+    {
+     "code": "04.001",
+     "name": "Screws, M4 pins and lock nuts",
+     "level": 1,
+     "start": "2027-01-11",
+     "finish": "2027-01-13",
+     "duration": 3,
+     "critical": false
+    },
+    {
+     "code": "04.002",
+     "name": "Non-slip rubber feet under the base",
+     "level": 1,
+     "start": "2027-01-19",
+     "finish": "2027-01-19",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "05",
+     "name": "Assembly, programming and testing",
+     "level": 0,
+     "start": "2027-01-19",
+     "finish": "2027-01-25",
+     "duration": 5,
+     "critical": true
+    },
+    {
+     "code": "05.001",
+     "name": "Mechanical assembly of the arm: pins, servos, bearing and gripper",
+     "level": 1,
+     "start": "2027-01-19",
+     "finish": "2027-01-19",
+     "duration": 1,
+     "critical": true
+    },
+    {
+     "code": "05.002",
+     "name": "Programming: inverse kinematics, rest positions and joint limits",
+     "level": 1,
+     "start": "2027-01-21",
+     "finish": "2027-01-22",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "05.003",
+     "name": "Servo calibration and payload (250 g) and repeatability tests",
+     "level": 1,
+     "start": "2027-01-25",
+     "finish": "2027-01-25",
+     "duration": 1,
+     "critical": true
+    }
+   ]
+  },
+  "links": [
+   {
+    "code": "01.001",
+    "name": "3D printing of the structural parts in PETG (25 % infill, 0.2 mm layers), with supports, purge and post-processing",
+    "unit": "kg",
+    "price": 118.01,
+    "chapter": "3D-printed parts",
+    "quantity": 0.7120890000000001,
+    "amount": 84.03,
+    "lines": [
+     {
+      "comment": "P1 Base: mesh volume × 1.27 g/cm³ × 45 %",
+      "partial": 0.3594735,
+      "plan": "3D model (assembled parts)",
+      "measure": "volume",
+      "objects": 1
+     },
+     {
+      "comment": "P2 Turntable: mesh volume × 1.27 g/cm³ × 45 %",
+      "partial": 0.1308735,
+      "plan": "3D model (assembled parts)",
+      "measure": "volume",
+      "objects": 1
+     },
+     {
+      "comment": "P3 Upper arm: mesh volume × 1.27 g/cm³ × 45 %",
+      "partial": 0.1217295,
+      "plan": "3D model (assembled parts)",
+      "measure": "volume",
+      "objects": 1
+     },
+     {
+      "comment": "P4 Forearm: mesh volume × 1.27 g/cm³ × 45 %",
+      "partial": 0.0668655,
+      "plan": "3D model (assembled parts)",
+      "measure": "volume",
+      "objects": 1
+     },
+     {
+      "comment": "P5 Wrist: mesh volume × 1.27 g/cm³ × 45 %",
+      "partial": 0.0188595,
+      "plan": "3D model (assembled parts)",
+      "measure": "volume",
+      "objects": 1
+     },
+     {
+      "comment": "P6 Gripper base: mesh volume × 1.27 g/cm³ × 45 %",
+      "partial": 0.0097155,
+      "plan": "3D model (assembled parts)",
+      "measure": "volume",
+      "objects": 1
+     },
+     {
+      "comment": "P7 Gripper finger: mesh volume × 1.27 g/cm³ × 45 %",
+      "partial": 0.004572,
+      "plan": "3D model (assembled parts)",
+      "measure": "volume",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "3D model (assembled parts)",
+      "png": "cad/01.001-10.png"
+     }
+    ]
+   },
+   {
+    "code": "02.001",
+    "name": "MG996R servo fitted in its housing, with horn and screws",
+    "unit": "ud",
+    "price": 13.9,
+    "chapter": "Motors and drive",
+    "quantity": 4,
+    "amount": 55.6,
+    "lines": [
+     {
+      "comment": "Base, shoulder, elbow and wrist (3D model)",
+      "partial": 4,
+      "plan": "3D model (assembled parts)",
+      "measure": "count",
+      "objects": 4
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "3D model (assembled parts)",
+      "png": "cad/02.001-10.png"
+     }
+    ]
+   },
+   {
+    "code": "02.002",
+    "name": "SG90 gripper micro servo",
+    "unit": "ud",
+    "price": 7.3,
+    "chapter": "Motors and drive",
+    "quantity": 1,
+    "amount": 7.3,
+    "lines": [
+     {
+      "comment": "Gripper (3D model)",
+      "partial": 1,
+      "plan": "3D model (assembled parts)",
+      "measure": "count",
+      "objects": 1
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "3D model (assembled parts)",
+      "png": "cad/02.002-10.png"
+     }
+    ]
+   }
+  ],
+  "files": [
+   {
+    "path": "01-plans/Plans.pdf",
+    "size": 388530
+   },
+   {
+    "path": "01-plans/dxf/01 Assembly: views and overall dimensions.dxf",
+    "size": 485089
+   },
+   {
+    "path": "01-plans/dxf/02 Exploded view.dxf",
+    "size": 61731
+   },
+   {
+    "path": "01-plans/dxf/03 Base and turntable.dxf",
+    "size": 296611
+   },
+   {
+    "path": "01-plans/dxf/04 Upper arm and forearm.dxf",
+    "size": 143681
+   },
+   {
+    "path": "01-plans/dxf/05 Wrist and gripper.dxf",
+    "size": 52025
+   },
+   {
+    "path": "01-plans/dxf/06 Print beds.dxf",
+    "size": 336678
+   },
+   {
+    "path": "01-plans/dxf/07 Wiring diagram.dxf",
+    "size": 8238
+   },
+   {
+    "path": "01-plans/dxf/08 Reach and work envelope.dxf",
+    "size": 31282
+   },
+   {
+    "path": "01-plans/dxf/09 Parts and materials list.dxf",
+    "size": 4469
+   },
+   {
+    "path": "01-plans/png/01.png",
+    "size": 113981
+   },
+   {
+    "path": "01-plans/png/02.png",
+    "size": 96186
+   },
+   {
+    "path": "01-plans/png/03.png",
+    "size": 132174
+   },
+   {
+    "path": "01-plans/png/04.png",
+    "size": 96249
+   },
+   {
+    "path": "01-plans/png/05.png",
+    "size": 93348
+   },
+   {
+    "path": "01-plans/png/06.png",
+    "size": 82334
+   },
+   {
+    "path": "01-plans/png/07.png",
+    "size": 105212
+   },
+   {
+    "path": "01-plans/png/08.png",
+    "size": 79181
+   },
+   {
+    "path": "01-plans/png/09.png",
+    "size": 109218
+   },
+   {
+    "path": "02-render/3D view of the arm.png",
+    "size": 51967
+   },
+   {
+    "path": "03-budget/Budget (BIM30 Excel).xlsx",
+    "size": 34174
+   },
+   {
+    "path": "03-budget/Budget (report).xlsx",
+    "size": 13454
+   },
+   {
+    "path": "03-budget/Budget (unit price analysis).pdf",
+    "size": 29826
+   },
+   {
+    "path": "03-budget/Budget.bc3",
+    "size": 4554
+   },
+   {
+    "path": "03-budget/Budget.docx",
+    "size": 21213
+   },
+   {
+    "path": "03-budget/Budget.pdf",
+    "size": 8825
+   },
+   {
+    "path": "03-budget/Budget.pptx",
+    "size": 40582
+   },
+   {
+    "path": "04-schedule/Schedule.xlsx",
+    "size": 14302
+   },
+   {
+    "path": "04-schedule/Schedule.xml",
+    "size": 15533
+   },
+   {
+    "path": "05-documents/Parts list.xlsx",
+    "size": 11471
+   },
+   {
+    "path": "05-documents/Robot arm report.docx",
+    "size": 52411
+   },
+   {
+    "path": "05-documents/STL/Assembled arm (exported by BIM30).stl",
+    "size": 123684
+   },
+   {
+    "path": "05-documents/STL/P1 Base.stl",
+    "size": 33684
+   },
+   {
+    "path": "05-documents/STL/P2 Turntable.stl",
+    "size": 34884
+   },
+   {
+    "path": "05-documents/STL/P3 Upper arm.stl",
+    "size": 16684
+   },
+   {
+    "path": "05-documents/STL/P4 Forearm.stl",
+    "size": 16684
+   },
+   {
+    "path": "05-documents/STL/P5 Wrist.stl",
+    "size": 4884
+   },
+   {
+    "path": "05-documents/STL/P6 Gripper base.stl",
+    "size": 5884
+   },
+   {
+    "path": "05-documents/STL/P7 Gripper finger.stl",
+    "size": 1284
+   },
+   {
+    "path": "3D-printed robot arm.b30",
+    "size": 2375680
+   }
+  ]
+ }
+}

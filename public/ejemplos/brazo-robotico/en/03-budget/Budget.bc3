@@ -1,0 +1,73 @@
+~V||FIEBDC-3/2020\11122026|DMarlon Studio|3D-printed desktop robot arm\|ANSI||2||||
+~K|\2\2\3\2\2\2\2\EUR\|0\13\6\0\21\|
+~X||MARGEN\Margen comercial\%\NATURALEZA\Naturaleza del recurso\\IFC\Identificador BIM (IFC)\\|
+~C|OBRA##||3D-printed desktop robot arm|675.1|11122026|0|
+~D|OBRA##|01#\1\1\02#\1\1\03#\1\1\04#\1\1\05#\1\1\|
+~X|OBRA##|MARGEN\15\|
+~C|01#||3D-printed parts|106.03|11122026|0|
+~D|01#|01.001\1\0.712089\01.002\1\20\|
+~C|02#||Motors and drive|78.6|11122026|0|
+~D|02#|02.001\1\4\02.002\1\1\02.003\1\1\|
+~C|03#||Electronics and wiring|96.85|11122026|0|
+~D|03#|03.001\1\1\03.002\1\1\03.003\1\1\03.004\1\1\|
+~C|04#||Fasteners and accessories|12.12|11122026|0|
+~D|04#|04.001\1\1\04.002\1\4\|
+~C|05#||Assembly, programming and testing|381.5|11122026|0|
+~D|05#|05.001\1\3.5\05.002\1\6\05.003\1\2.5\|
+~C|01.001|kg|3D printing of the structural parts in PETG (25 % infill, 0.2 mm layers), with supports, purge and post-processing|118.01|11122026|0|
+~D|01.001|MT.PETG\1\1.08\EQ.IMP\1\90.9091\MO.TIM\1\1.5\|
+~C|MT.PETG|kg|1.75 mm PETG filament (1 kg spool)|24|11122026|3|
+~C|EQ.IMP|h|220 × 220 mm FDM 3D printer: depreciation, upkeep and power|0.65|11122026|2|
+~C|MO.TIM|h|3D printing technician (setup and post-processing)|22|11122026|1|
+~C|01.002|ud|M3 heat-set inserts fitted into the printed parts|1.1|11122026|0|
+~D|01.002|MO.TIM\1\0.05\|
+~C|02.001|ud|MG996R servo fitted in its housing, with horn and screws|13.9|11122026|0|
+~D|02.001|MT.MG996\1\1\MO.MEC\1\0.25\|
+~C|MT.MG996|ud|MG996R 11 kg·cm metal-gear servo|7.9|11122026|3|
+~C|MO.MEC|h|Mechanical and electronics assembly technician|24|11122026|1|
+~C|02.002|ud|SG90 gripper micro servo|7.3|11122026|0|
+~D|02.002|MT.SG90\1\1\MO.MEC\1\0.2\|
+~C|MT.SG90|ud|SG90 9 g micro servo|2.5|11122026|3|
+~C|02.003|ud|Base turning bearing, press-fitted|15.7|11122026|0|
+~D|02.003|MT.6008\1\1\MO.MEC\1\0.3\|
+~C|MT.6008|ud|6008-2RS bearing|8.5|11122026|3|
+~C|03.001|ud|Arduino Nano board with its firmware|17.3|11122026|0|
+~D|03.001|MT.NANO\1\1\MO.MEC\1\0.2\|
+~C|MT.NANO|ud|Arduino Nano board with USB cable|12.5|11122026|3|
+~C|03.002|ud|PCA9685 driver connected over I2C|14.1|11122026|0|
+~D|03.002|MT.PCA\1\1\MO.MEC\1\0.3\|
+~C|MT.PCA|ud|16-channel PCA9685 servo driver|6.9|11122026|3|
+~C|03.003|ud|6 V · 10 A power supply with switch and fuse|26.1|11122026|0|
+~D|03.003|MT.PSU\1\1\MO.MEC\1\0.3\|
+~C|MT.PSU|ud|6 V · 10 A power supply with switch|18.9|11122026|3|
+~C|03.004|ud|Servo, power and I2C wiring, with extensions and ties|39.35|11122026|0|
+~D|03.004|MT.CAB\1\1\MO.MEC\1\1.2\%MA\1\0.03\|
+~C|MT.CAB|ud|Wires, Dupont connectors, servo extensions and ties|9.4|11122026|3|
+~C|%MA|%|Ancillary means|0|11122026|0|
+~C|04.001|ud|Screws, M4 pins and lock nuts|7.8|11122026|0|
+~D|04.001|MT.TOR\1\1\|
+~C|MT.TOR|ud|M3 and M4 screws, lock nuts and heat-set inserts|7.8|11122026|3|
+~C|04.002|ud|Non-slip rubber feet under the base|1.08|11122026|0|
+~D|04.002|MT.PIE\1\1\MO.MEC\1\0.02\|
+~C|MT.PIE|ud|Non-slip rubber feet|0.6|11122026|3|
+~C|05.001|h|Mechanical assembly of the arm: pins, servos, bearing and gripper|24|11122026|0|
+~D|05.001|MO.MEC\1\1\|
+~C|05.002|h|Programming: inverse kinematics, rest positions and joint limits|35|11122026|0|
+~D|05.002|MO.PRG\1\1\|
+~C|MO.PRG|h|Programming and calibration engineer|35|11122026|1|
+~C|05.003|h|Servo calibration and payload (250 g) and repeatability tests|35|11122026|0|
+~D|05.003|MO.PRG\1\1\|
+~M|01#\01.001||0.712089|\P1 Base: mesh volume × 1.27 g/cm³ × 45 %\0.000629\571.5\\\\P2 Turntable: mesh volume × 1.27 g/cm³ × 45 %\0.000229\571.5\\\\P3 Upper arm: mesh volume × 1.27 g/cm³ × 45 %\0.000213\571.5\\\\P4 Forearm: mesh volume × 1.27 g/cm³ × 45 %\0.000117\571.5\\\\P5 Wrist: mesh volume × 1.27 g/cm³ × 45 %\0.000033\571.5\\\\P6 Gripper base: mesh volume × 1.27 g/cm³ × 45 %\0.000017\571.5\\\\P7 Gripper finger: mesh volume × 1.27 g/cm³ × 45 %\0.000008\571.5\\\|
+~M|01#\01.002||20|\Base (6), turntable (6), wrist (4), gripper (4)\20\\\\|
+~M|02#\02.001||4|\Base, shoulder, elbow and wrist (3D model)\4\\\\|
+~M|02#\02.002||1|\Gripper (3D model)\1\\\\|
+~M|02#\02.003||1|\Under the turntable\1\\\\|
+~M|03#\03.001||1|\Control\1\\\\|
+~M|03#\03.002||1|\Five servo channels\1\\\\|
+~M|03#\03.003||1|\Sheet 07\1\\\\|
+~M|03#\03.004||1|\As per the diagram (sheet 07)\1\\\\|
+~M|04#\04.001||1|\Full set\1\\\\|
+~M|04#\04.002||4|\Base\4\\\\|
+~M|05#\05.001||3.5|\Assembly in order (sheet 02)\3.5\\\\|
+~M|05#\05.002||6|\Arduino firmware and control app\6\\\\|
+~M|05#\05.003||2.5|\Tests with checklist\2.5\\\\|

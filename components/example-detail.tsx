@@ -505,6 +505,96 @@ function RoadTables({ lang, rd, u, compact = false }: { lang: Lang; rd: NonNulla
   );
 }
 
+function RobotTables({ lang, rb, u, compact = false }: { lang: Lang; rb: NonNullable<ExampleData["robot"]>; u: ExamplesUi; compact?: boolean }) {
+  const s = u.sections;
+  const th = "py-1.5 pr-3 text-left font-medium text-muted";
+  const td = "py-1.5 pr-3 tabular-nums";
+  const tg = rb.parts.reduce((a, p) => a + p.grams, 0);
+  const tt = rb.parts.reduce((a, p) => a + p.hours, 0);
+  const parts = (
+    <div className="overflow-x-auto">
+      <table className="w-full text-sm">
+        <thead className="border-b border-line">
+          <tr>
+            <th className={th}>{s.part}</th>
+            <th className={th}>{s.qty}</th>
+            <th className={th}>{s.sizeMm}</th>
+            <th className={th}>{s.volume}</th>
+            <th className={th}>{s.weight}</th>
+            <th className={th}>{s.printTime}</th>
+          </tr>
+        </thead>
+        <tbody className="divide-y divide-line/60">
+          {rb.parts.map((p) => (
+            <tr key={p.code}>
+              <td className="py-1.5 pr-3">
+                <span className="font-mono text-xs text-muted">{p.code}</span> {p.name}
+              </td>
+              <td className={td}>{p.qty}</td>
+              <td className={td}>{p.size_mm.map((v) => num(lang, v, 0)).join(" × ")}</td>
+              <td className={td}>{num(lang, p.volume_cm3, 1)} cm³</td>
+              <td className={td}>{num(lang, p.grams, 0)} g</td>
+              <td className={td}>{num(lang, p.hours, 1)} h</td>
+            </tr>
+          ))}
+          <tr className="font-medium">
+            <td className="py-1.5 pr-3">{s.total}</td>
+            <td className={td}>{rb.parts.reduce((a, p) => a + p.qty, 0)}</td>
+            <td className={td} />
+            <td className={td} />
+            <td className={td}>{num(lang, tg, 0)} g</td>
+            <td className={td}>{num(lang, tt, 1)} h</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  );
+  if (compact) return parts;
+  return (
+    <div className="space-y-10">
+      {parts}
+      <div className="grid gap-8 lg:grid-cols-2">
+        <div className="overflow-x-auto">
+          <p className="mb-3 text-xs font-medium tracking-wide text-muted uppercase">{s.beds}</p>
+          <table className="w-full text-sm">
+            <thead className="border-b border-line">
+              <tr>
+                <th className={th}>{s.bed}</th>
+                <th className={th}>{s.part}</th>
+                <th className={th}>{s.weight}</th>
+                <th className={th}>{s.printTime}</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-line/60">
+              {rb.beds.map((b, i) => (
+                <tr key={i}>
+                  <td className={td}>{i + 1}</td>
+                  <td className="py-1.5 pr-3 font-mono text-xs">{b.parts.join(", ")}</td>
+                  <td className={td}>{num(lang, b.grams, 0)} g</td>
+                  <td className={td}>{num(lang, b.hours, 1)} h</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <div className="overflow-x-auto">
+          <p className="mb-3 text-xs font-medium tracking-wide text-muted uppercase">{s.bought}</p>
+          <table className="w-full text-sm">
+            <tbody className="divide-y divide-line/60">
+              {rb.bought.map((b) => (
+                <tr key={b.code}>
+                  <td className="py-1.5 pr-3">{b.name}</td>
+                  <td className={td}>× {b.qty}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 function ButtonLink({ href, children, primary = false, download = false }: { href: string; children: React.ReactNode; primary?: boolean; download?: boolean }) {
   return (
     <a
@@ -781,6 +871,28 @@ export function ExampleDetail({ lang, slug }: { lang: Lang; slug: string }) {
           </Section>
         )}
 
+        {d.robot && (
+          <Section id="piezas" title={s.robot} text={x.robotText}>
+            <p className="-mt-3 mb-6 text-sm text-muted">
+              {s.robotLine
+                .replace("{k}", num(lang, d.robot.kg, 2))
+                .replace("{r}", num(lang, d.robot.reach_mm, 0))
+                .replace("{t}", num(lang, d.robot.export_triangles, 0))}
+            </p>
+            <RobotTables lang={lang} rb={d.robot} u={u} />
+            <p className="mt-10 mb-3 text-xs font-medium tracking-wide text-muted uppercase">{s.robotSheets}</p>
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {d.robot.sheets.map((i) => d.plans[i]).filter(Boolean).map((p) => (
+                <a key={p.png} href={f(p.png)} className="overflow-hidden rounded-lg border border-line bg-white">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={f(p.png)} alt={p.name} width={1984} height={1403} loading="lazy" className="h-auto w-full" />
+                  <span className="block border-t border-line px-3 py-2 text-sm">{p.name}</span>
+                </a>
+              ))}
+            </div>
+          </Section>
+        )}
+
         {d.earthworks && (
           <Section id="movimiento-tierras" title={s.earthworks} text={x.earthworksText}>
             <p className="-mt-3 mb-6 text-sm text-muted">
@@ -911,7 +1023,7 @@ export function ExamplePresentation({ lang, slug }: { lang: Lang; slug: string }
   const f = (p: string) => exampleFile(slug, lang, p);
   const pairs = [0, 2, 4, 6, 8].map((i) => d.plans.slice(i, i + 2)).filter((pp) => pp.length > 0);
   const top = d.links.find((q) => q.code === e.featuredItem) ?? d.links[0] ?? null;
-  const total = 6 + pairs.length + (top ? 1 : 0) + (d.analysis ? 1 : 0) + (d.electrical ? 1 : 0) + (d.earthworks ? 1 : 0) + (d.road ? 1 : 0);
+  const total = 6 + pairs.length + (top ? 1 : 0) + (d.analysis ? 1 : 0) + (d.electrical ? 1 : 0) + (d.earthworks ? 1 : 0) + (d.road ? 1 : 0) + (d.robot ? 1 : 0);
   let n = 0;
   return (
     <>
@@ -992,6 +1104,17 @@ export function ExamplePresentation({ lang, slug }: { lang: Lang; slug: string }
           </SlideTitle>
           <div className="min-h-0 flex-1 overflow-hidden text-xs sm:text-sm [&_td]:py-[0.3%]">
             <ElectricalTable lang={lang} el={d.electrical} u={u} compact />
+          </div>
+        </Slide>
+      )}
+
+      {d.robot && (
+        <Slide n={++n} total={total} name={d.name}>
+          <SlideTitle eyebrow={s.robot}>
+            {num(lang, d.robot.kg, 2)} kg PETG · {num(lang, d.robot.reach_mm, 0)} mm
+          </SlideTitle>
+          <div className="min-h-0 flex-1 overflow-hidden text-xs sm:text-sm [&_td]:py-[0.6%]">
+            <RobotTables lang={lang} rb={d.robot} u={u} compact />
           </div>
         </Slide>
       )}

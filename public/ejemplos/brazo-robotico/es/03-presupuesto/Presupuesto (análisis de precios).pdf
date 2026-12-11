@@ -1,0 +1,553 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R ] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 11158 >>
+stream
+0 0 0 rg BT /F2 14 Tf 36 791.89 Td (Análisis de precios unitarios \(APU\)) Tj ET
+0.39 0.45 0.55 rg BT /F1 8.5 Tf 36 777.89 Td (Brazo robótico de escritorio impreso en 3D  ·  Estándar  ·  11/12/2026) Tj ET
+0.9 0.91 0.92 rg 36 753.39 523.28 12.5 re f
+0 0 0 rg BT /F2 8 Tf 39 756.99 Td (Código) Tj ET
+0 0 0 rg BT /F2 8 Tf 98.24 756.99 Td (Descripción) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 756.99 Td (Unidad) Tj ET
+0 0 0 rg BT /F2 8 Tf 354.2 756.99 Td (Cuadrilla) Tj ET
+0 0 0 rg BT /F2 8 Tf 408.51 756.99 Td (Cantidad) Tj ET
+0 0 0 rg BT /F2 8 Tf 472.58 756.99 Td (Precio) Tj ET
+0 0 0 rg BT /F2 8 Tf 530.04 756.99 Td (Parcial) Tj ET
+0.94 0.96 0.98 rg 36 725.39 523.28 26 re f
+0 0 0 rg BT /F2 8.5 Tf 39 742.49 Td (01.001   Impresión 3D en PETG de las piezas estructurales \(relleno 25 %, capa 0,2 mm\), con soportes, purga y posprocesado  ) Tj ET
+0 0 0 rg BT /F2 8.5 Tf 39 729.99 Td (\(kg\)) Tj ET
+0.8 0.84 0.88 RG 0.5 w 36 714.39 m 559.28 714.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 717.49 Td (Materiales) Tj ET
+0 0 0 rg BT /F1 8 Tf 39 704.99 Td (MT.PETG) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 704.99 Td (Filamento PETG 1,75 mm \(bobina de 1 kg\)) Tj ET
+0 0 0 rg BT /F1 8 Tf 310.51 704.99 Td (kg) Tj ET
+0 0 0 rg BT /F1 8 Tf 418.27 704.99 Td (1,0800) Tj ET
+0 0 0 rg BT /F1 8 Tf 477.02 704.99 Td (24,00) Tj ET
+0 0 0 rg BT /F1 8 Tf 536.26 704.99 Td (25,92) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 701.39 m 559.28 701.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 692.49 Td (Subtotal Materiales) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 692.49 Td (25,92) Tj ET
+0.8 0.84 0.88 RG 0.5 w 36 676.89 m 559.28 676.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 679.99 Td (Mano de obra) Tj ET
+0 0 0 rg BT /F1 8 Tf 39 667.49 Td (MO.TIM) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 667.49 Td (Técnico de impresión 3D \(preparación y posprocesado\)) Tj ET
+0 0 0 rg BT /F1 8 Tf 310.51 667.49 Td (h) Tj ET
+0 0 0 rg BT /F1 8 Tf 418.27 667.49 Td (1,5000) Tj ET
+0 0 0 rg BT /F1 8 Tf 477.02 667.49 Td (22,00) Tj ET
+0 0 0 rg BT /F1 8 Tf 536.26 667.49 Td (33,00) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 663.89 m 559.28 663.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 654.99 Td (Subtotal Mano de obra) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 654.99 Td (33,00) Tj ET
+0.8 0.84 0.88 RG 0.5 w 36 639.39 m 559.28 639.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 642.49 Td (Equipo y herramienta) Tj ET
+0 0 0 rg BT /F1 8 Tf 39 629.99 Td (EQ.IMP) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 629.99 Td (Impresora 3D FDM de 220 × 220 mm: amortización, ma…) Tj ET
+0 0 0 rg BT /F1 8 Tf 310.51 629.99 Td (h) Tj ET
+0 0 0 rg BT /F1 8 Tf 413.83 629.99 Td (90,9091) Tj ET
+0 0 0 rg BT /F1 8 Tf 481.47 629.99 Td (0,65) Tj ET
+0 0 0 rg BT /F1 8 Tf 536.26 629.99 Td (59,09) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 626.39 m 559.28 626.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 617.49 Td (Subtotal Equipo y herramienta) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 617.49 Td (59,09) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 613.89 m 559.28 613.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 604.99 Td (Costo directo) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 604.99 Td (kg) Tj ET
+0 0 0 rg BT /F2 8 Tf 531.82 604.99 Td (118,01) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 592.49 Td (Gastos generales y beneficio \(19,00 %\)) Tj ET
+0 0 0 rg BT /F1 8 Tf 536.26 592.49 Td (22,42) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 588.89 m 559.28 588.89 l S
+0.86 0.93 0.88 rg 36 576.39 523.28 12.5 re f
+0 0 0 rg BT /F2 8 Tf 98.24 579.99 Td (Precio unitario) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 579.99 Td (kg) Tj ET
+0 0 0 rg BT /F2 8 Tf 531.82 579.99 Td (140,43) Tj ET
+0.94 0.96 0.98 rg 36 555.39 523.28 13.5 re f
+0 0 0 rg BT /F2 8.5 Tf 39 559.99 Td (01.002   Insertos roscados M3 colocados en caliente en las piezas impresas   \(ud\)) Tj ET
+0.8 0.84 0.88 RG 0.5 w 36 544.39 m 559.28 544.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 547.49 Td (Mano de obra) Tj ET
+0 0 0 rg BT /F1 8 Tf 39 534.99 Td (MO.TIM) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 534.99 Td (Técnico de impresión 3D \(preparación y posprocesado\)) Tj ET
+0 0 0 rg BT /F1 8 Tf 310.51 534.99 Td (h) Tj ET
+0 0 0 rg BT /F1 8 Tf 418.27 534.99 Td (0,0500) Tj ET
+0 0 0 rg BT /F1 8 Tf 477.02 534.99 Td (22,00) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 534.99 Td (1,10) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 531.39 m 559.28 531.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 522.49 Td (Subtotal Mano de obra) Tj ET
+0 0 0 rg BT /F2 8 Tf 540.71 522.49 Td (1,10) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 518.89 m 559.28 518.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 509.99 Td (Costo directo) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 509.99 Td (ud) Tj ET
+0 0 0 rg BT /F2 8 Tf 540.71 509.99 Td (1,10) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 497.49 Td (Gastos generales y beneficio \(19,00 %\)) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 497.49 Td (0,21) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 493.89 m 559.28 493.89 l S
+0.86 0.93 0.88 rg 36 481.39 523.28 12.5 re f
+0 0 0 rg BT /F2 8 Tf 98.24 484.99 Td (Precio unitario) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 484.99 Td (ud) Tj ET
+0 0 0 rg BT /F2 8 Tf 540.71 484.99 Td (1,31) Tj ET
+0.94 0.96 0.98 rg 36 460.39 523.28 13.5 re f
+0 0 0 rg BT /F2 8.5 Tf 39 464.99 Td (02.001   Servo MG996R montado en su alojamiento, con su brazo y tornillos   \(ud\)) Tj ET
+0.8 0.84 0.88 RG 0.5 w 36 449.39 m 559.28 449.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 452.49 Td (Materiales) Tj ET
+0 0 0 rg BT /F1 8 Tf 39 439.99 Td (MT.MG996) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 439.99 Td (Servo MG996R 11 kg·cm con piñones metálicos) Tj ET
+0 0 0 rg BT /F1 8 Tf 310.51 439.99 Td (ud) Tj ET
+0 0 0 rg BT /F1 8 Tf 418.27 439.99 Td (1,0000) Tj ET
+0 0 0 rg BT /F1 8 Tf 481.47 439.99 Td (7,90) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 439.99 Td (7,90) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 436.39 m 559.28 436.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 427.49 Td (Subtotal Materiales) Tj ET
+0 0 0 rg BT /F2 8 Tf 540.71 427.49 Td (7,90) Tj ET
+0.8 0.84 0.88 RG 0.5 w 36 411.89 m 559.28 411.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 414.99 Td (Mano de obra) Tj ET
+0 0 0 rg BT /F1 8 Tf 39 402.49 Td (MO.MEC) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 402.49 Td (Técnico de montaje mecánico y electrónico) Tj ET
+0 0 0 rg BT /F1 8 Tf 310.51 402.49 Td (h) Tj ET
+0 0 0 rg BT /F1 8 Tf 418.27 402.49 Td (0,2500) Tj ET
+0 0 0 rg BT /F1 8 Tf 477.02 402.49 Td (24,00) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 402.49 Td (6,00) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 398.89 m 559.28 398.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 389.99 Td (Subtotal Mano de obra) Tj ET
+0 0 0 rg BT /F2 8 Tf 540.71 389.99 Td (6,00) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 386.39 m 559.28 386.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 377.49 Td (Costo directo) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 377.49 Td (ud) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 377.49 Td (13,90) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 364.99 Td (Gastos generales y beneficio \(19,00 %\)) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 364.99 Td (2,64) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 361.39 m 559.28 361.39 l S
+0.86 0.93 0.88 rg 36 348.89 523.28 12.5 re f
+0 0 0 rg BT /F2 8 Tf 98.24 352.49 Td (Precio unitario) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 352.49 Td (ud) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 352.49 Td (16,54) Tj ET
+0.94 0.96 0.98 rg 36 327.89 523.28 13.5 re f
+0 0 0 rg BT /F2 8.5 Tf 39 332.49 Td (02.002   Microservo SG90 de la pinza   \(ud\)) Tj ET
+0.8 0.84 0.88 RG 0.5 w 36 316.89 m 559.28 316.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 319.99 Td (Materiales) Tj ET
+0 0 0 rg BT /F1 8 Tf 39 307.49 Td (MT.SG90) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 307.49 Td (Microservo SG90 9 g) Tj ET
+0 0 0 rg BT /F1 8 Tf 310.51 307.49 Td (ud) Tj ET
+0 0 0 rg BT /F1 8 Tf 418.27 307.49 Td (1,0000) Tj ET
+0 0 0 rg BT /F1 8 Tf 481.47 307.49 Td (2,50) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 307.49 Td (2,50) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 303.89 m 559.28 303.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 294.99 Td (Subtotal Materiales) Tj ET
+0 0 0 rg BT /F2 8 Tf 540.71 294.99 Td (2,50) Tj ET
+0.8 0.84 0.88 RG 0.5 w 36 279.39 m 559.28 279.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 282.49 Td (Mano de obra) Tj ET
+0 0 0 rg BT /F1 8 Tf 39 269.99 Td (MO.MEC) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 269.99 Td (Técnico de montaje mecánico y electrónico) Tj ET
+0 0 0 rg BT /F1 8 Tf 310.51 269.99 Td (h) Tj ET
+0 0 0 rg BT /F1 8 Tf 418.27 269.99 Td (0,2000) Tj ET
+0 0 0 rg BT /F1 8 Tf 477.02 269.99 Td (24,00) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 269.99 Td (4,80) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 266.39 m 559.28 266.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 257.49 Td (Subtotal Mano de obra) Tj ET
+0 0 0 rg BT /F2 8 Tf 540.71 257.49 Td (4,80) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 253.89 m 559.28 253.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 244.99 Td (Costo directo) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 244.99 Td (ud) Tj ET
+0 0 0 rg BT /F2 8 Tf 540.71 244.99 Td (7,30) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 232.49 Td (Gastos generales y beneficio \(19,00 %\)) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 232.49 Td (1,39) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 228.89 m 559.28 228.89 l S
+0.86 0.93 0.88 rg 36 216.39 523.28 12.5 re f
+0 0 0 rg BT /F2 8 Tf 98.24 219.99 Td (Precio unitario) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 219.99 Td (ud) Tj ET
+0 0 0 rg BT /F2 8 Tf 540.71 219.99 Td (8,69) Tj ET
+0.94 0.96 0.98 rg 36 195.39 523.28 13.5 re f
+0 0 0 rg BT /F2 8.5 Tf 39 199.99 Td (02.003   Rodamiento del giro de la base, encajado a presión   \(ud\)) Tj ET
+0.8 0.84 0.88 RG 0.5 w 36 184.39 m 559.28 184.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 187.49 Td (Materiales) Tj ET
+0 0 0 rg BT /F1 8 Tf 39 174.99 Td (MT.6008) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 174.99 Td (Rodamiento 6008-2RS) Tj ET
+0 0 0 rg BT /F1 8 Tf 310.51 174.99 Td (ud) Tj ET
+0 0 0 rg BT /F1 8 Tf 418.27 174.99 Td (1,0000) Tj ET
+0 0 0 rg BT /F1 8 Tf 481.47 174.99 Td (8,50) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 174.99 Td (8,50) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 171.39 m 559.28 171.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 162.49 Td (Subtotal Materiales) Tj ET
+0 0 0 rg BT /F2 8 Tf 540.71 162.49 Td (8,50) Tj ET
+0.8 0.84 0.88 RG 0.5 w 36 146.89 m 559.28 146.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 149.99 Td (Mano de obra) Tj ET
+0 0 0 rg BT /F1 8 Tf 39 137.49 Td (MO.MEC) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 137.49 Td (Técnico de montaje mecánico y electrónico) Tj ET
+0 0 0 rg BT /F1 8 Tf 310.51 137.49 Td (h) Tj ET
+0 0 0 rg BT /F1 8 Tf 418.27 137.49 Td (0,3000) Tj ET
+0 0 0 rg BT /F1 8 Tf 477.02 137.49 Td (24,00) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 137.49 Td (7,20) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 133.89 m 559.28 133.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 124.99 Td (Subtotal Mano de obra) Tj ET
+0 0 0 rg BT /F2 8 Tf 540.71 124.99 Td (7,20) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 121.39 m 559.28 121.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 112.49 Td (Costo directo) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 112.49 Td (ud) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 112.49 Td (15,70) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 99.99 Td (Gastos generales y beneficio \(19,00 %\)) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 99.99 Td (2,98) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 96.39 m 559.28 96.39 l S
+0.86 0.93 0.88 rg 36 83.89 523.28 12.5 re f
+0 0 0 rg BT /F2 8 Tf 98.24 87.49 Td (Precio unitario) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 87.49 Td (ud) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 87.49 Td (18,68) Tj ET
+0.58 0.64 0.72 RG 0.5 w 36 46 m 559.28 46 l S
+0.39 0.45 0.55 rg BT /F1 7.5 Tf 36 36 Td (Análisis de precios unitarios \(APU\)  ·  Presupuestos de obra  ·  Licencia educativa · uso no comercial) Tj ET
+0.39 0.45 0.55 rg BT /F1 7.5 Tf 513 36 Td (Página 1 de 3) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 11009 >>
+stream
+0 0 0 rg BT /F2 14 Tf 36 791.89 Td (Análisis de precios unitarios \(APU\)) Tj ET
+0.39 0.45 0.55 rg BT /F1 8.5 Tf 36 777.89 Td (Brazo robótico de escritorio impreso en 3D  ·  Estándar  ·  11/12/2026) Tj ET
+0.9 0.91 0.92 rg 36 753.39 523.28 12.5 re f
+0 0 0 rg BT /F2 8 Tf 39 756.99 Td (Código) Tj ET
+0 0 0 rg BT /F2 8 Tf 98.24 756.99 Td (Descripción) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 756.99 Td (Unidad) Tj ET
+0 0 0 rg BT /F2 8 Tf 354.2 756.99 Td (Cuadrilla) Tj ET
+0 0 0 rg BT /F2 8 Tf 408.51 756.99 Td (Cantidad) Tj ET
+0 0 0 rg BT /F2 8 Tf 472.58 756.99 Td (Precio) Tj ET
+0 0 0 rg BT /F2 8 Tf 530.04 756.99 Td (Parcial) Tj ET
+0.94 0.96 0.98 rg 36 737.89 523.28 13.5 re f
+0 0 0 rg BT /F2 8.5 Tf 39 742.49 Td (03.001   Placa Arduino Nano con su programa   \(ud\)) Tj ET
+0.8 0.84 0.88 RG 0.5 w 36 726.89 m 559.28 726.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 729.99 Td (Materiales) Tj ET
+0 0 0 rg BT /F1 8 Tf 39 717.49 Td (MT.NANO) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 717.49 Td (Placa Arduino Nano con cable USB) Tj ET
+0 0 0 rg BT /F1 8 Tf 310.51 717.49 Td (ud) Tj ET
+0 0 0 rg BT /F1 8 Tf 418.27 717.49 Td (1,0000) Tj ET
+0 0 0 rg BT /F1 8 Tf 477.02 717.49 Td (12,50) Tj ET
+0 0 0 rg BT /F1 8 Tf 536.26 717.49 Td (12,50) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 713.89 m 559.28 713.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 704.99 Td (Subtotal Materiales) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 704.99 Td (12,50) Tj ET
+0.8 0.84 0.88 RG 0.5 w 36 689.39 m 559.28 689.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 692.49 Td (Mano de obra) Tj ET
+0 0 0 rg BT /F1 8 Tf 39 679.99 Td (MO.MEC) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 679.99 Td (Técnico de montaje mecánico y electrónico) Tj ET
+0 0 0 rg BT /F1 8 Tf 310.51 679.99 Td (h) Tj ET
+0 0 0 rg BT /F1 8 Tf 418.27 679.99 Td (0,2000) Tj ET
+0 0 0 rg BT /F1 8 Tf 477.02 679.99 Td (24,00) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 679.99 Td (4,80) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 676.39 m 559.28 676.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 667.49 Td (Subtotal Mano de obra) Tj ET
+0 0 0 rg BT /F2 8 Tf 540.71 667.49 Td (4,80) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 663.89 m 559.28 663.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 654.99 Td (Costo directo) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 654.99 Td (ud) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 654.99 Td (17,30) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 642.49 Td (Gastos generales y beneficio \(19,00 %\)) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 642.49 Td (3,29) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 638.89 m 559.28 638.89 l S
+0.86 0.93 0.88 rg 36 626.39 523.28 12.5 re f
+0 0 0 rg BT /F2 8 Tf 98.24 629.99 Td (Precio unitario) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 629.99 Td (ud) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 629.99 Td (20,59) Tj ET
+0.94 0.96 0.98 rg 36 605.39 523.28 13.5 re f
+0 0 0 rg BT /F2 8.5 Tf 39 609.99 Td (03.002   Controlador PCA9685 conectado por I2C   \(ud\)) Tj ET
+0.8 0.84 0.88 RG 0.5 w 36 594.39 m 559.28 594.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 597.49 Td (Materiales) Tj ET
+0 0 0 rg BT /F1 8 Tf 39 584.99 Td (MT.PCA) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 584.99 Td (Controlador de servos PCA9685 de 16 canales) Tj ET
+0 0 0 rg BT /F1 8 Tf 310.51 584.99 Td (ud) Tj ET
+0 0 0 rg BT /F1 8 Tf 418.27 584.99 Td (1,0000) Tj ET
+0 0 0 rg BT /F1 8 Tf 481.47 584.99 Td (6,90) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 584.99 Td (6,90) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 581.39 m 559.28 581.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 572.49 Td (Subtotal Materiales) Tj ET
+0 0 0 rg BT /F2 8 Tf 540.71 572.49 Td (6,90) Tj ET
+0.8 0.84 0.88 RG 0.5 w 36 556.89 m 559.28 556.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 559.99 Td (Mano de obra) Tj ET
+0 0 0 rg BT /F1 8 Tf 39 547.49 Td (MO.MEC) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 547.49 Td (Técnico de montaje mecánico y electrónico) Tj ET
+0 0 0 rg BT /F1 8 Tf 310.51 547.49 Td (h) Tj ET
+0 0 0 rg BT /F1 8 Tf 418.27 547.49 Td (0,3000) Tj ET
+0 0 0 rg BT /F1 8 Tf 477.02 547.49 Td (24,00) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 547.49 Td (7,20) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 543.89 m 559.28 543.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 534.99 Td (Subtotal Mano de obra) Tj ET
+0 0 0 rg BT /F2 8 Tf 540.71 534.99 Td (7,20) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 531.39 m 559.28 531.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 522.49 Td (Costo directo) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 522.49 Td (ud) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 522.49 Td (14,10) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 509.99 Td (Gastos generales y beneficio \(19,00 %\)) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 509.99 Td (2,68) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 506.39 m 559.28 506.39 l S
+0.86 0.93 0.88 rg 36 493.89 523.28 12.5 re f
+0 0 0 rg BT /F2 8 Tf 98.24 497.49 Td (Precio unitario) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 497.49 Td (ud) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 497.49 Td (16,78) Tj ET
+0.94 0.96 0.98 rg 36 472.89 523.28 13.5 re f
+0 0 0 rg BT /F2 8.5 Tf 39 477.49 Td (03.003   Fuente de alimentación 6 V · 10 A con interruptor y fusible   \(ud\)) Tj ET
+0.8 0.84 0.88 RG 0.5 w 36 461.89 m 559.28 461.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 464.99 Td (Materiales) Tj ET
+0 0 0 rg BT /F1 8 Tf 39 452.49 Td (MT.PSU) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 452.49 Td (Fuente de alimentación 6 V · 10 A con interruptor) Tj ET
+0 0 0 rg BT /F1 8 Tf 310.51 452.49 Td (ud) Tj ET
+0 0 0 rg BT /F1 8 Tf 418.27 452.49 Td (1,0000) Tj ET
+0 0 0 rg BT /F1 8 Tf 477.02 452.49 Td (18,90) Tj ET
+0 0 0 rg BT /F1 8 Tf 536.26 452.49 Td (18,90) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 448.89 m 559.28 448.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 439.99 Td (Subtotal Materiales) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 439.99 Td (18,90) Tj ET
+0.8 0.84 0.88 RG 0.5 w 36 424.39 m 559.28 424.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 427.49 Td (Mano de obra) Tj ET
+0 0 0 rg BT /F1 8 Tf 39 414.99 Td (MO.MEC) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 414.99 Td (Técnico de montaje mecánico y electrónico) Tj ET
+0 0 0 rg BT /F1 8 Tf 310.51 414.99 Td (h) Tj ET
+0 0 0 rg BT /F1 8 Tf 418.27 414.99 Td (0,3000) Tj ET
+0 0 0 rg BT /F1 8 Tf 477.02 414.99 Td (24,00) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 414.99 Td (7,20) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 411.39 m 559.28 411.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 402.49 Td (Subtotal Mano de obra) Tj ET
+0 0 0 rg BT /F2 8 Tf 540.71 402.49 Td (7,20) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 398.89 m 559.28 398.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 389.99 Td (Costo directo) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 389.99 Td (ud) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 389.99 Td (26,10) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 377.49 Td (Gastos generales y beneficio \(19,00 %\)) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 377.49 Td (4,96) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 373.89 m 559.28 373.89 l S
+0.86 0.93 0.88 rg 36 361.39 523.28 12.5 re f
+0 0 0 rg BT /F2 8 Tf 98.24 364.99 Td (Precio unitario) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 364.99 Td (ud) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 364.99 Td (31,06) Tj ET
+0.94 0.96 0.98 rg 36 340.39 523.28 13.5 re f
+0 0 0 rg BT /F2 8.5 Tf 39 344.99 Td (03.004   Cableado de servos, alimentación e I2C, con extensiones y bridas   \(ud\)) Tj ET
+0.8 0.84 0.88 RG 0.5 w 36 329.39 m 559.28 329.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 332.49 Td (Materiales) Tj ET
+0 0 0 rg BT /F1 8 Tf 39 319.99 Td (MT.CAB) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 319.99 Td (Cables, conectores Dupont, extensiones de servo y bri…) Tj ET
+0 0 0 rg BT /F1 8 Tf 310.51 319.99 Td (ud) Tj ET
+0 0 0 rg BT /F1 8 Tf 418.27 319.99 Td (1,0000) Tj ET
+0 0 0 rg BT /F1 8 Tf 481.47 319.99 Td (9,40) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 319.99 Td (9,40) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 316.39 m 559.28 316.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 307.49 Td (Subtotal Materiales) Tj ET
+0 0 0 rg BT /F2 8 Tf 540.71 307.49 Td (9,40) Tj ET
+0.8 0.84 0.88 RG 0.5 w 36 291.89 m 559.28 291.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 294.99 Td (Mano de obra) Tj ET
+0 0 0 rg BT /F1 8 Tf 39 282.49 Td (MO.MEC) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 282.49 Td (Técnico de montaje mecánico y electrónico) Tj ET
+0 0 0 rg BT /F1 8 Tf 310.51 282.49 Td (h) Tj ET
+0 0 0 rg BT /F1 8 Tf 418.27 282.49 Td (1,2000) Tj ET
+0 0 0 rg BT /F1 8 Tf 477.02 282.49 Td (24,00) Tj ET
+0 0 0 rg BT /F1 8 Tf 536.26 282.49 Td (28,80) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 278.89 m 559.28 278.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 269.99 Td (Subtotal Mano de obra) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 269.99 Td (28,80) Tj ET
+0.8 0.84 0.88 RG 0.5 w 36 254.39 m 559.28 254.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 257.49 Td (Otros) Tj ET
+0 0 0 rg BT /F1 8 Tf 39 244.99 Td (%MA) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 244.99 Td (Medios auxiliares) Tj ET
+0 0 0 rg BT /F1 8 Tf 310.51 244.99 Td (%) Tj ET
+0 0 0 rg BT /F1 8 Tf 417.83 244.99 Td (3,00 %) Tj ET
+0 0 0 rg BT /F1 8 Tf 477.02 244.99 Td (38,20) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 244.99 Td (1,15) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 241.39 m 559.28 241.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 232.49 Td (Subtotal Otros) Tj ET
+0 0 0 rg BT /F2 8 Tf 540.71 232.49 Td (1,15) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 228.89 m 559.28 228.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 219.99 Td (Costo directo) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 219.99 Td (ud) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 219.99 Td (39,35) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 207.49 Td (Gastos generales y beneficio \(19,00 %\)) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 207.49 Td (7,48) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 203.89 m 559.28 203.89 l S
+0.86 0.93 0.88 rg 36 191.39 523.28 12.5 re f
+0 0 0 rg BT /F2 8 Tf 98.24 194.99 Td (Precio unitario) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 194.99 Td (ud) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 194.99 Td (46,83) Tj ET
+0.94 0.96 0.98 rg 36 170.39 523.28 13.5 re f
+0 0 0 rg BT /F2 8.5 Tf 39 174.99 Td (04.001   Tornillería, ejes M4 y tuercas autoblocantes   \(ud\)) Tj ET
+0.8 0.84 0.88 RG 0.5 w 36 159.39 m 559.28 159.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 162.49 Td (Materiales) Tj ET
+0 0 0 rg BT /F1 8 Tf 39 149.99 Td (MT.TOR) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 149.99 Td (Tornillería M3 y M4, tuercas autoblocantes e insertos té…) Tj ET
+0 0 0 rg BT /F1 8 Tf 310.51 149.99 Td (ud) Tj ET
+0 0 0 rg BT /F1 8 Tf 418.27 149.99 Td (1,0000) Tj ET
+0 0 0 rg BT /F1 8 Tf 481.47 149.99 Td (7,80) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 149.99 Td (7,80) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 146.39 m 559.28 146.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 137.49 Td (Subtotal Materiales) Tj ET
+0 0 0 rg BT /F2 8 Tf 540.71 137.49 Td (7,80) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 133.89 m 559.28 133.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 124.99 Td (Costo directo) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 124.99 Td (ud) Tj ET
+0 0 0 rg BT /F2 8 Tf 540.71 124.99 Td (7,80) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 112.49 Td (Gastos generales y beneficio \(19,00 %\)) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 112.49 Td (1,48) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 108.89 m 559.28 108.89 l S
+0.86 0.93 0.88 rg 36 96.39 523.28 12.5 re f
+0 0 0 rg BT /F2 8 Tf 98.24 99.99 Td (Precio unitario) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 99.99 Td (ud) Tj ET
+0 0 0 rg BT /F2 8 Tf 540.71 99.99 Td (9,28) Tj ET
+0.58 0.64 0.72 RG 0.5 w 36 46 m 559.28 46 l S
+0.39 0.45 0.55 rg BT /F1 7.5 Tf 36 36 Td (Análisis de precios unitarios \(APU\)  ·  Presupuestos de obra  ·  Licencia educativa · uso no comercial) Tj ET
+0.39 0.45 0.55 rg BT /F1 7.5 Tf 513 36 Td (Página 2 de 3) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 7160 >>
+stream
+0 0 0 rg BT /F2 14 Tf 36 791.89 Td (Análisis de precios unitarios \(APU\)) Tj ET
+0.39 0.45 0.55 rg BT /F1 8.5 Tf 36 777.89 Td (Brazo robótico de escritorio impreso en 3D  ·  Estándar  ·  11/12/2026) Tj ET
+0.9 0.91 0.92 rg 36 753.39 523.28 12.5 re f
+0 0 0 rg BT /F2 8 Tf 39 756.99 Td (Código) Tj ET
+0 0 0 rg BT /F2 8 Tf 98.24 756.99 Td (Descripción) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 756.99 Td (Unidad) Tj ET
+0 0 0 rg BT /F2 8 Tf 354.2 756.99 Td (Cuadrilla) Tj ET
+0 0 0 rg BT /F2 8 Tf 408.51 756.99 Td (Cantidad) Tj ET
+0 0 0 rg BT /F2 8 Tf 472.58 756.99 Td (Precio) Tj ET
+0 0 0 rg BT /F2 8 Tf 530.04 756.99 Td (Parcial) Tj ET
+0.94 0.96 0.98 rg 36 737.89 523.28 13.5 re f
+0 0 0 rg BT /F2 8.5 Tf 39 742.49 Td (04.002   Pies de goma antideslizantes bajo la base   \(ud\)) Tj ET
+0.8 0.84 0.88 RG 0.5 w 36 726.89 m 559.28 726.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 729.99 Td (Materiales) Tj ET
+0 0 0 rg BT /F1 8 Tf 39 717.49 Td (MT.PIE) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 717.49 Td (Pies de goma antideslizantes) Tj ET
+0 0 0 rg BT /F1 8 Tf 310.51 717.49 Td (ud) Tj ET
+0 0 0 rg BT /F1 8 Tf 418.27 717.49 Td (1,0000) Tj ET
+0 0 0 rg BT /F1 8 Tf 481.47 717.49 Td (0,60) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 717.49 Td (0,60) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 713.89 m 559.28 713.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 704.99 Td (Subtotal Materiales) Tj ET
+0 0 0 rg BT /F2 8 Tf 540.71 704.99 Td (0,60) Tj ET
+0.8 0.84 0.88 RG 0.5 w 36 689.39 m 559.28 689.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 692.49 Td (Mano de obra) Tj ET
+0 0 0 rg BT /F1 8 Tf 39 679.99 Td (MO.MEC) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 679.99 Td (Técnico de montaje mecánico y electrónico) Tj ET
+0 0 0 rg BT /F1 8 Tf 310.51 679.99 Td (h) Tj ET
+0 0 0 rg BT /F1 8 Tf 418.27 679.99 Td (0,0200) Tj ET
+0 0 0 rg BT /F1 8 Tf 477.02 679.99 Td (24,00) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 679.99 Td (0,48) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 676.39 m 559.28 676.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 667.49 Td (Subtotal Mano de obra) Tj ET
+0 0 0 rg BT /F2 8 Tf 540.71 667.49 Td (0,48) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 663.89 m 559.28 663.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 654.99 Td (Costo directo) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 654.99 Td (ud) Tj ET
+0 0 0 rg BT /F2 8 Tf 540.71 654.99 Td (1,08) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 642.49 Td (Gastos generales y beneficio \(19,00 %\)) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 642.49 Td (0,21) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 638.89 m 559.28 638.89 l S
+0.86 0.93 0.88 rg 36 626.39 523.28 12.5 re f
+0 0 0 rg BT /F2 8 Tf 98.24 629.99 Td (Precio unitario) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 629.99 Td (ud) Tj ET
+0 0 0 rg BT /F2 8 Tf 540.71 629.99 Td (1,29) Tj ET
+0.94 0.96 0.98 rg 36 605.39 523.28 13.5 re f
+0 0 0 rg BT /F2 8.5 Tf 39 609.99 Td (05.001   Montaje mecánico del brazo: ejes, servos, rodamiento y pinza   \(h\)) Tj ET
+0.8 0.84 0.88 RG 0.5 w 36 594.39 m 559.28 594.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 597.49 Td (Mano de obra) Tj ET
+0 0 0 rg BT /F1 8 Tf 39 584.99 Td (MO.MEC) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 584.99 Td (Técnico de montaje mecánico y electrónico) Tj ET
+0 0 0 rg BT /F1 8 Tf 310.51 584.99 Td (h) Tj ET
+0 0 0 rg BT /F1 8 Tf 418.27 584.99 Td (1,0000) Tj ET
+0 0 0 rg BT /F1 8 Tf 477.02 584.99 Td (24,00) Tj ET
+0 0 0 rg BT /F1 8 Tf 536.26 584.99 Td (24,00) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 581.39 m 559.28 581.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 572.49 Td (Subtotal Mano de obra) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 572.49 Td (24,00) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 568.89 m 559.28 568.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 559.99 Td (Costo directo) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 559.99 Td (h) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 559.99 Td (24,00) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 547.49 Td (Gastos generales y beneficio \(19,00 %\)) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 547.49 Td (4,56) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 543.89 m 559.28 543.89 l S
+0.86 0.93 0.88 rg 36 531.39 523.28 12.5 re f
+0 0 0 rg BT /F2 8 Tf 98.24 534.99 Td (Precio unitario) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 534.99 Td (h) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 534.99 Td (28,56) Tj ET
+0.94 0.96 0.98 rg 36 510.39 523.28 13.5 re f
+0 0 0 rg BT /F2 8.5 Tf 39 514.99 Td (05.002   Programación: cinemática inversa, posiciones de reposo y límites de cada eje   \(h\)) Tj ET
+0.8 0.84 0.88 RG 0.5 w 36 499.39 m 559.28 499.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 502.49 Td (Mano de obra) Tj ET
+0 0 0 rg BT /F1 8 Tf 39 489.99 Td (MO.PRG) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 489.99 Td (Ingeniero de programación y calibración) Tj ET
+0 0 0 rg BT /F1 8 Tf 310.51 489.99 Td (h) Tj ET
+0 0 0 rg BT /F1 8 Tf 418.27 489.99 Td (1,0000) Tj ET
+0 0 0 rg BT /F1 8 Tf 477.02 489.99 Td (35,00) Tj ET
+0 0 0 rg BT /F1 8 Tf 536.26 489.99 Td (35,00) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 486.39 m 559.28 486.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 477.49 Td (Subtotal Mano de obra) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 477.49 Td (35,00) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 473.89 m 559.28 473.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 464.99 Td (Costo directo) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 464.99 Td (h) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 464.99 Td (35,00) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 452.49 Td (Gastos generales y beneficio \(19,00 %\)) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 452.49 Td (6,65) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 448.89 m 559.28 448.89 l S
+0.86 0.93 0.88 rg 36 436.39 523.28 12.5 re f
+0 0 0 rg BT /F2 8 Tf 98.24 439.99 Td (Precio unitario) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 439.99 Td (h) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 439.99 Td (41,65) Tj ET
+0.94 0.96 0.98 rg 36 415.39 523.28 13.5 re f
+0 0 0 rg BT /F2 8.5 Tf 39 419.99 Td (05.003   Calibración de los servos y pruebas de carga \(250 g\) y de repetibilidad   \(h\)) Tj ET
+0.8 0.84 0.88 RG 0.5 w 36 404.39 m 559.28 404.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 407.49 Td (Mano de obra) Tj ET
+0 0 0 rg BT /F1 8 Tf 39 394.99 Td (MO.PRG) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 394.99 Td (Ingeniero de programación y calibración) Tj ET
+0 0 0 rg BT /F1 8 Tf 310.51 394.99 Td (h) Tj ET
+0 0 0 rg BT /F1 8 Tf 418.27 394.99 Td (1,0000) Tj ET
+0 0 0 rg BT /F1 8 Tf 477.02 394.99 Td (35,00) Tj ET
+0 0 0 rg BT /F1 8 Tf 536.26 394.99 Td (35,00) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 391.39 m 559.28 391.39 l S
+0 0 0 rg BT /F2 8 Tf 98.24 382.49 Td (Subtotal Mano de obra) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 382.49 Td (35,00) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 378.89 m 559.28 378.89 l S
+0 0 0 rg BT /F2 8 Tf 98.24 369.99 Td (Costo directo) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 369.99 Td (h) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 369.99 Td (35,00) Tj ET
+0 0 0 rg BT /F1 8 Tf 98.24 357.49 Td (Gastos generales y beneficio \(19,00 %\)) Tj ET
+0 0 0 rg BT /F1 8 Tf 540.71 357.49 Td (6,65) Tj ET
+0.58 0.64 0.72 RG 0.5 w 500.04 353.89 m 559.28 353.89 l S
+0.86 0.93 0.88 rg 36 341.39 523.28 12.5 re f
+0 0 0 rg BT /F2 8 Tf 98.24 344.99 Td (Precio unitario) Tj ET
+0 0 0 rg BT /F2 8 Tf 310.51 344.99 Td (h) Tj ET
+0 0 0 rg BT /F2 8 Tf 536.26 344.99 Td (41,65) Tj ET
+0.58 0.64 0.72 RG 0.5 w 36 46 m 559.28 46 l S
+0.39 0.45 0.55 rg BT /F1 7.5 Tf 36 36 Td (Análisis de precios unitarios \(APU\)  ·  Presupuestos de obra  ·  Licencia educativa · uso no comercial) Tj ET
+0.39 0.45 0.55 rg BT /F1 7.5 Tf 513 36 Td (Página 3 de 3) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000134 00000 n 
+0000000231 00000 n 
+0000000333 00000 n 
+0000000475 00000 n 
+0000011685 00000 n 
+0000011827 00000 n 
+0000022888 00000 n 
+0000023031 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+30243
+%%EOF
