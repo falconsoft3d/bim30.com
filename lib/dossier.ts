@@ -50,8 +50,8 @@ export const DOSSIER: Record<Lang, DossierText> = {
       chips: ["macOS y Windows", "Español e inglés", "Sus obras, en su equipo"],
       badges: [
         { value: "BC3", label: "de ida y vuelta, sin diferencias" },
-        { value: "43", label: "herramientas para la IA" },
-        { value: "8", label: "obras de ejemplo completas" },
+        { value: "46", label: "herramientas para la IA" },
+        { value: "9", label: "obras de ejemplo completas" },
       ],
     },
     offer: {
@@ -105,13 +105,13 @@ export const DOSSIER: Record<Lang, DossierText> = {
       eyebrow: "IA y API",
       title: "Una IA que conoce la obra",
       text: "La pestaña IA abre un chat con el modelo que elija, que conoce la obra abierta. Y con la API y el servidor MCP, un asistente como Claude puede crear la obra entera: dibujar los planos, medir, presupuestar, programar y sacar los documentos.",
-      points: ["Claude, GPT, Gemini, Mistral, DeepSeek u Ollama en su equipo", "Servidores MCP para tarifas, ERP o carpetas de obras", "La IA ve la app: capturas de la ventana por la API", "Las ocho obras de ejemplo se hicieron enteras por la API"],
+      points: ["Claude, GPT, Gemini, Mistral, DeepSeek u Ollama en su equipo", "Servidores MCP para tarifas, ERP o carpetas de obras", "La IA ve la app: capturas de la ventana por la API", "Las nueve obras de ejemplo se hicieron enteras por la API"],
       code: "curl -X POST localhost:7130/api/v1/items \\\n  -H 'Authorization: Bearer b30_…' \\\n  -d '{\"chapter\":\"02\",\"name\":\"Excavación\",\"unit\":\"m3\"}'",
-      providers: "43 herramientas MCP · REST · token de solo lectura",
+      providers: "46 herramientas MCP · REST · token de solo lectura",
     },
     examples: {
       eyebrow: "Obras de ejemplo",
-      title: "Ocho obras completas, para descargar",
+      title: "Nueve obras completas, para descargar",
       text: "Cada una con sus planos, su vista 3D, su presupuesto medido desde los planos, su programación y sus documentos, en una carpeta que se abre con BIM30.",
       items: [
         { slug: "casa-mediterranea", name: "Casa de dos plantas", fact: "10 planos · 3 dormitorios" },
@@ -122,6 +122,7 @@ export const DOSSIER: Record<Lang, DossierText> = {
         { slug: "movimiento-tierras", name: "Movimiento de tierras", fact: "5 ha · 23.617 m³ de desmonte" },
         { slug: "carretera-10-km", name: "Carretera de 10 km", fact: "Perfiles cada 20 m · diagrama de masas" },
         { slug: "brazo-robotico", name: "Brazo robótico", fact: "8 piezas en STL · impreso en 3D" },
+        { slug: "alumbrado-arbolado-barrio", name: "Alumbrado y arbolado", fact: "475 puntos sobre el mapa · SIG" },
       ],
     },
     license: {
@@ -132,7 +133,7 @@ export const DOSSIER: Record<Lang, DossierText> = {
         { name: "BC3", what: "FIEBDC-3, presupuestos y bases de precios" },
         { name: "Excel", what: "Presupuesto, informes y cuadros" },
         { name: "PDF y Word", what: "Presupuesto, memoria y certificaciones" },
-        { name: "DXF, DWG, IFC, STL", what: "Planos, modelo BIM y piezas 3D" },
+        { name: "DXF, DWG, IFC, STL, GeoJSON", what: "Planos, modelo BIM, piezas 3D y mapas" },
         { name: "PowerPoint", what: "La obra en diapositivas" },
         { name: "XML", what: "La programación" },
       ],
@@ -160,8 +161,8 @@ export const DOSSIER: Record<Lang, DossierText> = {
       chips: ["macOS and Windows", "English and Spanish", "Your projects stay on your computer"],
       badges: [
         { value: "BC3", label: "round trip, no differences" },
-        { value: "43", label: "tools for AI" },
-        { value: "8", label: "complete sample projects" },
+        { value: "46", label: "tools for AI" },
+        { value: "9", label: "complete sample projects" },
       ],
     },
     offer: {
@@ -215,13 +216,13 @@ export const DOSSIER: Record<Lang, DossierText> = {
       eyebrow: "AI and API",
       title: "An AI that knows the project",
       text: "The AI tab opens a chat with the model you choose, which knows the open project. And with the API and the MCP server, an assistant such as Claude can build the whole project: draw the plans, measure, price, schedule and produce the documents.",
-      points: ["Claude, GPT, Gemini, Mistral, DeepSeek or Ollama on your computer", "MCP servers for supplier prices, your ERP or project folders", "The AI sees the app: window screenshots through the API", "All eight sample projects were built entirely through the API"],
+      points: ["Claude, GPT, Gemini, Mistral, DeepSeek or Ollama on your computer", "MCP servers for supplier prices, your ERP or project folders", "The AI sees the app: window screenshots through the API", "All nine sample projects were built entirely through the API"],
       code: "curl -X POST localhost:7130/api/v1/items \\\n  -H 'Authorization: Bearer b30_…' \\\n  -d '{\"chapter\":\"02\",\"name\":\"Excavation\",\"unit\":\"m3\"}'",
-      providers: "43 MCP tools · REST · read-only tokens",
+      providers: "46 MCP tools · REST · read-only tokens",
     },
     examples: {
       eyebrow: "Sample projects",
-      title: "Eight complete projects to download",
+      title: "Nine complete projects to download",
       text: "Each with its drawings, 3D view, budget measured from the drawings, schedule and documents, in one folder that opens in BIM30.",
       items: [
         { slug: "casa-mediterranea", name: "Two-storey house", fact: "10 drawings · 3 bedrooms" },
@@ -232,6 +233,7 @@ export const DOSSIER: Record<Lang, DossierText> = {
         { slug: "movimiento-tierras", name: "Earthworks", fact: "5 ha · 23,617 m³ of cut" },
         { slug: "carretera-10-km", name: "10 km road", fact: "Sections every 20 m · mass haul" },
         { slug: "brazo-robotico", name: "Robot arm", fact: "8 parts as STL · 3D-printed" },
+        { slug: "alumbrado-arbolado-barrio", name: "Street lighting and trees", fact: "475 points on the map · GIS" },
       ],
     },
     license: {
@@ -242,7 +244,7 @@ export const DOSSIER: Record<Lang, DossierText> = {
         { name: "BC3", what: "FIEBDC-3 budgets and price databases" },
         { name: "Excel", what: "Budget, reports and tables" },
         { name: "PDF and Word", what: "Budget, report and valuations" },
-        { name: "DXF, DWG, IFC, STL", what: "Drawings, BIM model and 3D parts" },
+        { name: "DXF, DWG, IFC, STL, GeoJSON", what: "Drawings, BIM model, 3D parts and maps" },
         { name: "PowerPoint", what: "The project as slides" },
         { name: "XML", what: "The schedule" },
       ],

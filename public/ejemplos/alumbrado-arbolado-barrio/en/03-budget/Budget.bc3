@@ -1,0 +1,83 @@
+~V||FIEBDC-3/2020\11122026|DMarlon Studio|Street lighting and trees of a neighbourhood\|ANSI||2||||
+~K|\2\2\3\2\2\2\2\EUR\|0\13\6\0\21\|
+~X||MARGEN\Margen comercial\%\NATURALEZA\Naturaleza del recurso\\IFC\Identificador BIM (IFC)\\|
+~C|OBRA##||Street lighting and trees of a neighbourhood|142954.85|11122026|0|
+~D|OBRA##|01#\1\1\02#\1\1\03#\1\1\04#\1\1\|
+~X|OBRA##|MARGEN\15\|
+~C|01#||Street lighting|104636.41|11122026|0|
+~D|01#|01.001\1\153\01.002\1\85\01.003\1\68\01.004\1\26\01.005\1\495.2714\01.006\1\544.79854\01.007\1\3\|
+~C|02#||Trees|27070.44|11122026|0|
+~D|02#|02.001\1\48\02.002\1\24\02.003\1\67\02.004\1\48\|
+~C|03#||Street furniture|6198|11122026|0|
+~D|03#|03.001\1\12\03.002\1\6\|
+~C|04#||Health, safety and waste|5050|11122026|0|
+~D|04#|04.001\1\1\04.002\1\1\|
+~C|01.001|ud|Removal of an existing sodium luminaire with its gear, and transport to a waste manager|32.73|11122026|0|
+~D|01.001|MO.OF1\1\0.35\MO.AYU\1\0.35\EQ.CES\1\0.35\|
+~C|MO.OF1|h|Qualified electrician|24.5|11122026|1|
+~C|MO.AYU|h|Electrician's mate|21|11122026|1|
+~C|EQ.CES|h|Truck with 12 m aerial platform|48|11122026|2|
+~C|01.002|ud|60 W LED road luminaire on an existing 9 m column, connected and set|347.92|11122026|0|
+~D|01.002|MT.LED60\1\1\MO.OF1\1\0.6\MO.AYU\1\0.6\EQ.CES\1\0.6\%MA\1\0.02\|
+~C|MT.LED60|ud|60 W LED road luminaire, 3000 K, dimmable|285|11122026|3|
+~C|%MA|%|Ancillary means|0|11122026|0|
+~C|01.003|ud|40 W LED luminaire on an existing 6 m wall bracket, connected and set|280.25|11122026|0|
+~D|01.003|MT.LED40\1\1\MO.OF1\1\0.5\MO.AYU\1\0.5\EQ.CES\1\0.5\%MA\1\0.02\|
+~C|MT.LED40|ud|40 W LED luminaire for wall bracket|228|11122026|3|
+~C|01.004|ud|New light point: 4 m cast iron column, foundation, pit and 30 W LED lantern|785.2|11122026|0|
+~D|01.004|MT.COL4\1\1\MT.CIM\1\1\MT.LED30\1\1\MO.OF1\1\1.6\MO.AYU\1\1.6\EQ.GRU\1\0.5\%MA\1\0.02\|
+~C|MT.COL4|ud|4 m cast iron column with base|265|11122026|3|
+~C|MT.CIM|ud|Column foundation: HM-20 concrete, bolts and pit|96|11122026|3|
+~C|MT.LED30|ud|30 W LED heritage-style lantern|310|11122026|3|
+~C|EQ.GRU|h|Crane truck|52|11122026|2|
+~C|01.005|m|Duct under the pavement with two 90 mm tubes in a 0.40 × 0.60 m trench, with paving reinstatement|34.66|11122026|0|
+~D|01.005|MT.TUB\1\2.1\MT.HOR\1\1\MO.PEO\1\0.45\MO.OF1\1\0.1\EQ.RET\1\0.08\%MA\1\0.02\|
+~C|MT.TUB|m|90 mm double-wall corrugated duct|2.1|11122026|3|
+~C|MT.HOR|m|HM-20 concrete and paving reinstatement|14.8|11122026|3|
+~C|MO.PEO|h|Labourer|19.2|11122026|1|
+~C|EQ.RET|h|Backhoe loader|46|11122026|2|
+~C|01.006|m|Lighting line with RV-K 0.6/1 kV 4 × 6 mm² cable in the duct|6.88|11122026|0|
+~D|01.006|MT.RVK\1\1\MO.OF1\1\0.05\MO.AYU\1\0.05\|
+~C|MT.RVK|m|RV-K 0.6/1 kV 4 × 6 mm² cable|4.6|11122026|3|
+~C|01.007|ud|Control panel with astronomical clock, remote management and two circuits, connected|3223|11122026|0|
+~D|01.007|MT.CUA\1\1\MO.OF1\1\6\MO.AYU\1\6\|
+~C|MT.CUA|ud|Control panel with astronomical clock and remote management|2950|11122026|3|
+~C|02.001|ud|Planting of a 16-18 cm girth tree in an existing tree pit, with stake and establishment watering|217.68|11122026|0|
+~D|02.001|MT.ARB\1\1\MT.TUT\1\1\MO.JAR\1\1.2\MO.PEO\1\0.6\EQ.GRU\1\0.15\|
+~C|MT.ARB|ud|16-18 cm girth container tree|145|11122026|3|
+~C|MT.TUT|ud|Stake, establishment watering and topsoil|26|11122026|3|
+~C|MO.JAR|h|Qualified gardener|22.8|11122026|1|
+~C|02.002|ud|Felling and stump removal of a dead or diseased tree, with removal of the debris|134|11122026|0|
+~D|02.002|MO.JAR\1\2.2\MO.PEO\1\2.2\EQ.GRU\1\0.8\|
+~C|02.003|ud|Formative and maintenance pruning of a street tree, with aerial platform|75|11122026|0|
+~D|02.003|MO.JAR\1\1.1\MO.PEO\1\1.1\EQ.CES\1\0.6\|
+~C|02.004|ud|1.2 × 1.2 m cast iron tree grate, fitted|174.6|11122026|0|
+~D|02.004|MT.REJ\1\1\MO.PEO\1\0.5\|
+~C|MT.REJ|ud|1.2 × 1.2 m cast iron tree grate|165|11122026|3|
+~C|03.001|ud|Wood and cast iron bench with backrest, anchored to the paving|439.2|11122026|0|
+~D|03.001|MT.BAN\1\1\MO.PEO\1\1\|
+~C|MT.BAN|ud|Wood and cast iron bench with backrest|420|11122026|3|
+~C|03.002|ud|60 l litter bin with post, anchored|154.6|11122026|0|
+~D|03.002|MT.PAP\1\1\MO.PEO\1\0.5\|
+~C|MT.PAP|ud|60 l litter bin with post|145|11122026|3|
+~C|04.001|ud|Site health and safety: signs for the street work zones, protections and supervision|3200|11122026|0|
+~D|04.001|MT.SYS\1\1\|
+~C|MT.SYS|ud|Health and safety measures|3200|11122026|3|
+~C|04.002|ud|Waste management: luminaires (WEEE), green waste and trench soil|1850|11122026|0|
+~D|04.002|MT.RES\1\1\|
+~C|MT.RES|ud|Waste management (WEEE luminaires, green waste and soil)|1850|11122026|3|
+~M|01#\01.001||153|\Lamps to replace (GIS)\153\\\\|
+~M|01#\01.002||85|\9 m columns to replace (GIS)\85\\\\|
+~M|01#\01.003||68|\Wall brackets to replace (GIS)\68\\\\|
+~M|01#\01.004||26|\New lamps (GIS)\26\\\\|
+~M|01#\01.005||495.2714|\New ducts (sheet 04)\495.2714\\\\|
+~M|01#\01.006||544.79854|\The duct and 10 % for the lamp connections\495.2714\1.1\\\|
+~M|01#\01.007||3|\Control panels (GIS)\3\\\\|
+~M|02#\02.001||48|\Empty tree pits (GIS)\24\\\\\Trees replaced (GIS)\24\\\\|
+~M|02#\02.002||24|\Trees replaced (GIS)\24\\\\|
+~M|02#\02.003||67|\Trees to prune (GIS)\67\\\\|
+~M|02#\02.004||48|\Empty tree pits (GIS)\24\\\\\Trees replaced (GIS)\24\\\\|
+~M|03#\03.001||12|\Benches in the square (GIS)\12\\\\|
+~M|03#\03.002||6|\Litter bins in the square (GIS)\6\\\\|
+~M|04#\04.001||1|\Basic health and safety study\1\\\\|
+~M|04#\04.002||1|\Waste management study\1\\\\|

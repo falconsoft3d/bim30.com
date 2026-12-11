@@ -1,0 +1,83 @@
+~V||FIEBDC-3/2020\11122026|DMarlon Studio|Alumbrado público y arbolado de un barrio\|ANSI||2||||
+~K|\2\2\3\2\2\2\2\EUR\|0\13\6\0\21\|
+~X||MARGEN\Margen comercial\%\NATURALEZA\Naturaleza del recurso\\IFC\Identificador BIM (IFC)\\|
+~C|OBRA##||Alumbrado público y arbolado de un barrio|142954.85|11122026|0|
+~D|OBRA##|01#\1\1\02#\1\1\03#\1\1\04#\1\1\|
+~X|OBRA##|MARGEN\15\|
+~C|01#||Alumbrado público|104636.41|11122026|0|
+~D|01#|01.001\1\153\01.002\1\85\01.003\1\68\01.004\1\26\01.005\1\495.2714\01.006\1\544.79854\01.007\1\3\|
+~C|02#||Arbolado|27070.44|11122026|0|
+~D|02#|02.001\1\48\02.002\1\24\02.003\1\67\02.004\1\48\|
+~C|03#||Mobiliario urbano|6198|11122026|0|
+~D|03#|03.001\1\12\03.002\1\6\|
+~C|04#||Seguridad, salud y residuos|5050|11122026|0|
+~D|04#|04.001\1\1\04.002\1\1\|
+~C|01.001|ud|Desmontaje de luminaria existente de vapor de sodio, con su equipo, y traslado a gestor de residuos|32.73|11122026|0|
+~D|01.001|MO.OF1\1\0.35\MO.AYU\1\0.35\EQ.CES\1\0.35\|
+~C|MO.OF1|h|Oficial 1ª electricista|24.5|11122026|1|
+~C|MO.AYU|h|Ayudante electricista|21|11122026|1|
+~C|EQ.CES|h|Camión con cesta elevadora de 12 m|48|11122026|2|
+~C|01.002|ud|Luminaria vial LED de 60 W en columna existente de 9 m, conectada y regulada|347.92|11122026|0|
+~D|01.002|MT.LED60\1\1\MO.OF1\1\0.6\MO.AYU\1\0.6\EQ.CES\1\0.6\%MA\1\0.02\|
+~C|MT.LED60|ud|Luminaria vial LED 60 W, 3000 K, regulable|285|11122026|3|
+~C|%MA|%|Medios auxiliares|0|11122026|0|
+~C|01.003|ud|Luminaria LED de 40 W en brazo mural existente de 6 m, conectada y regulada|280.25|11122026|0|
+~D|01.003|MT.LED40\1\1\MO.OF1\1\0.5\MO.AYU\1\0.5\EQ.CES\1\0.5\%MA\1\0.02\|
+~C|MT.LED40|ud|Luminaria LED 40 W para brazo mural|228|11122026|3|
+~C|01.004|ud|Punto de luz nuevo: columna de fundición de 4 m, cimentación, arqueta y luminaria LED de 30 W|785.2|11122026|0|
+~D|01.004|MT.COL4\1\1\MT.CIM\1\1\MT.LED30\1\1\MO.OF1\1\1.6\MO.AYU\1\1.6\EQ.GRU\1\0.5\%MA\1\0.02\|
+~C|MT.COL4|ud|Columna de fundición de 4 m con su base|265|11122026|3|
+~C|MT.CIM|ud|Cimentación de columna: hormigón HM-20, pernos y arqueta|96|11122026|3|
+~C|MT.LED30|ud|Luminaria LED 30 W de estilo fernandino|310|11122026|3|
+~C|EQ.GRU|h|Camión grúa|52|11122026|2|
+~C|01.005|m|Canalización bajo acera con dos tubos de 90 mm en zanja de 0,40 × 0,60 m, con reposición del pavimento|34.66|11122026|0|
+~D|01.005|MT.TUB\1\2.1\MT.HOR\1\1\MO.PEO\1\0.45\MO.OF1\1\0.1\EQ.RET\1\0.08\%MA\1\0.02\|
+~C|MT.TUB|m|Tubo corrugado de doble pared de 90 mm|2.1|11122026|3|
+~C|MT.HOR|m|Hormigón HM-20 y reposición de baldosa|14.8|11122026|3|
+~C|MO.PEO|h|Peón ordinario|19.2|11122026|1|
+~C|EQ.RET|h|Retroexcavadora mixta|46|11122026|2|
+~C|01.006|m|Línea de alumbrado con conductor RV-K 0,6/1 kV 4 × 6 mm² por canalización|6.88|11122026|0|
+~D|01.006|MT.RVK\1\1\MO.OF1\1\0.05\MO.AYU\1\0.05\|
+~C|MT.RVK|m|Conductor RV-K 0,6/1 kV 4 × 6 mm²|4.6|11122026|3|
+~C|01.007|ud|Cuadro de mando con reloj astronómico, telegestión y dos circuitos, conectado|3223|11122026|0|
+~D|01.007|MT.CUA\1\1\MO.OF1\1\6\MO.AYU\1\6\|
+~C|MT.CUA|ud|Cuadro de mando con reloj astronómico y telegestión|2950|11122026|3|
+~C|02.001|ud|Plantación de árbol de 16-18 cm de perímetro en alcorque existente, con tutor y riego de implantación|217.68|11122026|0|
+~D|02.001|MT.ARB\1\1\MT.TUT\1\1\MO.JAR\1\1.2\MO.PEO\1\0.6\EQ.GRU\1\0.15\|
+~C|MT.ARB|ud|Árbol de 16-18 cm de perímetro en contenedor|145|11122026|3|
+~C|MT.TUT|ud|Tutor, riego de implantación y tierra vegetal|26|11122026|3|
+~C|MO.JAR|h|Oficial jardinero|22.8|11122026|1|
+~C|02.002|ud|Apeo y destoconado de árbol seco o enfermo, con retirada de restos|134|11122026|0|
+~D|02.002|MO.JAR\1\2.2\MO.PEO\1\2.2\EQ.GRU\1\0.8\|
+~C|02.003|ud|Poda de formación y mantenimiento de árbol de alineación, con plataforma elevadora|75|11122026|0|
+~D|02.003|MO.JAR\1\1.1\MO.PEO\1\1.1\EQ.CES\1\0.6\|
+~C|02.004|ud|Rejilla de alcorque de fundición de 1,2 × 1,2 m, colocada|174.6|11122026|0|
+~D|02.004|MT.REJ\1\1\MO.PEO\1\0.5\|
+~C|MT.REJ|ud|Rejilla de alcorque de fundición de 1,2 × 1,2 m|165|11122026|3|
+~C|03.001|ud|Banco de madera y fundición con respaldo, anclado al pavimento|439.2|11122026|0|
+~D|03.001|MT.BAN\1\1\MO.PEO\1\1\|
+~C|MT.BAN|ud|Banco de madera y fundición con respaldo|420|11122026|3|
+~C|03.002|ud|Papelera de 60 l con poste, anclada|154.6|11122026|0|
+~D|03.002|MT.PAP\1\1\MO.PEO\1\0.5\|
+~C|MT.PAP|ud|Papelera de 60 l con poste|145|11122026|3|
+~C|04.001|ud|Seguridad y salud de la obra: señalización de las zonas de trabajo en la calle, protecciones y vigilancia|3200|11122026|0|
+~D|04.001|MT.SYS\1\1\|
+~C|MT.SYS|ud|Medidas de seguridad y salud|3200|11122026|3|
+~C|04.002|ud|Gestión de residuos: luminarias (RAEE), restos vegetales y tierras de las zanjas|1850|11122026|0|
+~D|04.002|MT.RES\1\1\|
+~C|MT.RES|ud|Gestión de residuos (luminarias RAEE, restos vegetales y tierras)|1850|11122026|3|
+~M|01#\01.001||153|\Farolas a sustituir (SIG)\153\\\\|
+~M|01#\01.002||85|\Columnas de 9 m a sustituir (SIG)\85\\\\|
+~M|01#\01.003||68|\Brazos murales a sustituir (SIG)\68\\\\|
+~M|01#\01.004||26|\Farolas nuevas (SIG)\26\\\\|
+~M|01#\01.005||495.2714|\Canalizaciones nuevas (lámina 04)\495.2714\\\\|
+~M|01#\01.006||544.79854|\La canalización y un 10 % de entradas a las farolas\495.2714\1.1\\\|
+~M|01#\01.007||3|\Cuadros de mando (SIG)\3\\\\|
+~M|02#\02.001||48|\Alcorques vacíos (SIG)\24\\\\\Árboles que se sustituyen (SIG)\24\\\\|
+~M|02#\02.002||24|\Árboles que se sustituyen (SIG)\24\\\\|
+~M|02#\02.003||67|\Árboles que se podan (SIG)\67\\\\|
+~M|02#\02.004||48|\Alcorques vacíos (SIG)\24\\\\\Árboles que se sustituyen (SIG)\24\\\\|
+~M|03#\03.001||12|\Bancos de la plaza (SIG)\12\\\\|
+~M|03#\03.002||6|\Papeleras de la plaza (SIG)\6\\\\|
+~M|04#\04.001||1|\Estudio básico de seguridad y salud\1\\\\|
+~M|04#\04.002||1|\Estudio de gestión de residuos\1\\\\|

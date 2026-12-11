@@ -505,6 +505,56 @@ function RoadTables({ lang, rd, u, compact = false }: { lang: Lang; rd: NonNulla
   );
 }
 
+/** Los colores de unos valores: los de la leyenda de la lámina que los tiene todos. */
+function gisColors(g: NonNullable<ExampleData["gis"]>, keys: string[]): Record<string, string> {
+  const sh = g.sheets.find((q) => q.legend.length > 0 && keys.every((k) => q.legend.some((l) => l.label === k)));
+  return Object.fromEntries((sh?.legend ?? []).map((l) => [l.label, l.color]));
+}
+
+function GisTables({ g, u, compact = false }: { g: NonNullable<ExampleData["gis"]>; u: ExamplesUi; compact?: boolean }) {
+  const s = u.sections;
+  const th = "py-1.5 pr-3 text-left font-medium text-muted";
+  const td = "py-1.5 pr-3 tabular-nums";
+  const table = (title: string, col: string, rows: [string, number][]) => {
+    const c = gisColors(g, rows.map((r) => r[0]));
+    return (
+      <div className="overflow-x-auto">
+        <p className="mb-3 text-xs font-medium tracking-wide text-muted uppercase">{title}</p>
+        <table className="w-full text-sm">
+          <thead className="border-b border-line">
+            <tr>
+              <th className={th}>{col}</th>
+              <th className={th}>{s.gisCount}</th>
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-line/60">
+            {rows.map(([k, v]) => (
+              <tr key={k}>
+                <td className="py-1.5 pr-3">
+                  <span className="mr-2 inline-block size-3 rounded-full border border-black/20 align-[-1px]" style={{ background: c[k] ?? "#9E9E9E" }} />
+                  {k}
+                </td>
+                <td className={td}>{v}</td>
+              </tr>
+            ))}
+            <tr className="font-medium">
+              <td className="py-1.5 pr-3">{s.total}</td>
+              <td className={td}>{rows.reduce((a, r) => a + r[1], 0)}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    );
+  };
+  return (
+    <div className={compact ? "grid grid-cols-3 gap-6" : "grid gap-8 md:grid-cols-2 lg:grid-cols-3"}>
+      {table(s.gisLamps, s.gisAction, Object.entries(g.lamp_actions))}
+      {table(s.gisTreeActions, s.gisAction, Object.entries(g.tree_actions))}
+      {table(s.gisSpecies, s.gisSpeciesCol, g.species.map((q) => [q.name, q.count] as [string, number]))}
+    </div>
+  );
+}
+
 function RobotTables({ lang, rb, u, compact = false }: { lang: Lang; rb: NonNullable<ExampleData["robot"]>; u: ExamplesUi; compact?: boolean }) {
   const s = u.sections;
   const th = "py-1.5 pr-3 text-left font-medium text-muted";
@@ -795,7 +845,7 @@ export function ExampleDetail({ lang, slug }: { lang: Lang; slug: string }) {
           </div>
         </Section>
 
-        <Section id="vista-3d" title={s.view3d} text={x.renderNote}>
+        <Section id="vista-3d" title={x.viewTitle ?? s.view3d} text={x.renderNote}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={f(d.view3d)} alt={`${s.view3d} · ${d.name}`} width={1536} height={1024} loading="lazy" className="h-auto w-full max-w-4xl rounded-xl border border-line" />
         </Section>
@@ -871,6 +921,51 @@ export function ExampleDetail({ lang, slug }: { lang: Lang; slug: string }) {
           </Section>
         )}
 
+        {d.gis && (
+          <Section id="sig" title={s.gis} text={x.gisText}>
+            <p className="-mt-3 mb-6 text-sm text-muted">
+              {s.gisLine
+                .replace("{l}", num(lang, d.gis.lamps, 0))
+                .replace("{t}", num(lang, d.gis.trees, 0))
+                .replace("{f}", num(lang, d.gis.benches + d.gis.bins, 0))
+                .replace("{c}", num(lang, d.gis.panels, 0))
+                .replace("{m}", num(lang, d.gis.duct_m, 0))
+                .replace("{a}", num(lang, d.gis.kw_before, 2))
+                .replace("{b}", num(lang, d.gis.kw_after, 2))
+                .replace("{e}", num(lang, d.gis.kwh_saved, 0))
+                .replace("{s}", num(lang, d.gis.eur_saved, 0))}
+            </p>
+            <GisTables g={d.gis} u={u} />
+            <p className="mt-10 mb-3 text-xs font-medium tracking-wide text-muted uppercase">{s.gisSheets}</p>
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {d.gis.sheets.map((sh, i) => ({ sh, p: d.plans[i] })).filter((q) => q.p).map(({ sh, p }) => (
+                <a key={p.png} href={f(p.png)} className="overflow-hidden rounded-lg border border-line bg-white">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={f(p.png)} alt={p.name} width={1984} height={1403} loading="lazy" className="h-auto w-full" />
+                  <span className="block border-t border-line px-3 py-2 text-sm">{p.name}</span>
+                  {sh.legend.length > 0 && (
+                    <span className="flex flex-wrap gap-x-3 gap-y-1 px-3 pb-3 text-xs text-muted">
+                      {sh.legend.filter((l) => l.count > 0).map((l) => (
+                        <span key={l.label} className="whitespace-nowrap">
+                          <span className="mr-1 inline-block size-2.5 rounded-full border border-black/20" style={{ background: l.color }} />
+                          {l.label} ({l.count})
+                        </span>
+                      ))}
+                    </span>
+                  )}
+                </a>
+              ))}
+            </div>
+            {d.gis.geojson && (
+              <p className="mt-6 text-sm">
+                <a href={f(`${d.dirs.docs}/${d.gis.geojson}`)} className="font-medium text-brand hover:underline">
+                  {s.gisGeojson}
+                </a>
+              </p>
+            )}
+          </Section>
+        )}
+
         {d.robot && (
           <Section id="piezas" title={s.robot} text={x.robotText}>
             <p className="-mt-3 mb-6 text-sm text-muted">
@@ -920,9 +1015,11 @@ export function ExampleDetail({ lang, slug }: { lang: Lang; slug: string }) {
           </Section>
         )}
 
-        <Section id="superficies" title={s.rooms}>
-          <Rooms lang={lang} d={d} u={u} />
-        </Section>
+        {(d.rooms || d.areas) && (
+          <Section id="superficies" title={s.rooms}>
+            <Rooms lang={lang} d={d} u={u} />
+          </Section>
+        )}
 
         <Section id="presupuesto" title={s.budget} text={x.budgetText}>
           <div className="max-w-4xl">
@@ -1023,7 +1120,7 @@ export function ExamplePresentation({ lang, slug }: { lang: Lang; slug: string }
   const f = (p: string) => exampleFile(slug, lang, p);
   const pairs = [0, 2, 4, 6, 8].map((i) => d.plans.slice(i, i + 2)).filter((pp) => pp.length > 0);
   const top = d.links.find((q) => q.code === e.featuredItem) ?? d.links[0] ?? null;
-  const total = 6 + pairs.length + (top ? 1 : 0) + (d.analysis ? 1 : 0) + (d.electrical ? 1 : 0) + (d.earthworks ? 1 : 0) + (d.road ? 1 : 0) + (d.robot ? 1 : 0);
+  const total = 6 + pairs.length + (top ? 1 : 0) + (d.analysis ? 1 : 0) + (d.electrical ? 1 : 0) + (d.earthworks ? 1 : 0) + (d.road ? 1 : 0) + (d.robot ? 1 : 0) + (d.gis ? 1 : 0);
   let n = 0;
   return (
     <>
@@ -1081,7 +1178,7 @@ export function ExamplePresentation({ lang, slug }: { lang: Lang; slug: string }
       ))}
 
       <Slide n={++n} total={total} name={d.name}>
-        <SlideTitle eyebrow={s.view3d}>{d.name}</SlideTitle>
+        <SlideTitle eyebrow={x.viewTitle ?? s.view3d}>{d.name}</SlideTitle>
         <div className="flex min-h-0 flex-1 items-center justify-center">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={f(d.view3d)} alt={d.name} width={1536} height={1024} className="h-auto max-h-full w-auto max-w-full rounded-lg object-contain" />
@@ -1104,6 +1201,17 @@ export function ExamplePresentation({ lang, slug }: { lang: Lang; slug: string }
           </SlideTitle>
           <div className="min-h-0 flex-1 overflow-hidden text-xs sm:text-sm [&_td]:py-[0.3%]">
             <ElectricalTable lang={lang} el={d.electrical} u={u} compact />
+          </div>
+        </Slide>
+      )}
+
+      {d.gis && (
+        <Slide n={++n} total={total} name={d.name}>
+          <SlideTitle eyebrow={s.gis}>
+            {num(lang, d.gis.lamps, 0)} · {num(lang, d.gis.trees, 0)} · {num(lang, d.gis.kw_before, 2)} → {num(lang, d.gis.kw_after, 2)} kW
+          </SlideTitle>
+          <div className="min-h-0 flex-1 overflow-hidden text-xs sm:text-sm [&_td]:py-[0.5%]">
+            <GisTables g={d.gis} u={u} compact />
           </div>
         </Slide>
       )}

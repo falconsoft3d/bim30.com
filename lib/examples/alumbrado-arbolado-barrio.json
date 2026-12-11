@@ -1,0 +1,2043 @@
+{
+ "slug": "alumbrado-arbolado-barrio",
+ "es": {
+  "name": "Alumbrado público y arbolado de un barrio",
+  "b30": "Alumbrado y arbolado del barrio.b30",
+  "zip": {
+   "path": "alumbrado-arbolado-barrio-es.zip",
+   "size": 10741420
+  },
+  "dirs": {
+   "planos": "01-planos",
+   "render": "02-render",
+   "pres": "03-presupuesto",
+   "prog": "04-programacion",
+   "docs": "05-documentos",
+   "data": "datos"
+  },
+  "plans": [
+   {
+    "name": "Situación",
+    "png": "01-planos/png/01.png"
+   },
+   {
+    "name": "Alumbrado: actuación en cada farola",
+    "png": "01-planos/png/02.png"
+   },
+   {
+    "name": "Alumbrado: potencia actual (W)",
+    "png": "01-planos/png/03.png"
+   },
+   {
+    "name": "Alumbrado: cuadros, circuitos y canalizaciones",
+    "png": "01-planos/png/04.png"
+   },
+   {
+    "name": "Arbolado: especies",
+    "png": "01-planos/png/05.png"
+   },
+   {
+    "name": "Arbolado: actuación en cada árbol",
+    "png": "01-planos/png/06.png"
+   },
+   {
+    "name": "Plaza de Olavide: arbolado, mobiliario y alumbrado",
+    "png": "01-planos/png/07.png"
+   },
+   {
+    "name": "Inventario completo",
+    "png": "01-planos/png/08.png"
+   }
+  ],
+  "view3d": "02-render/La pestaña SIG de BIM30.png",
+  "rooms": null,
+  "areas": null,
+  "analysis": null,
+  "electrical": null,
+  "earthworks": null,
+  "road": null,
+  "robot": null,
+  "gis": {
+   "center": [
+    40.4325,
+    -3.7027501
+   ],
+   "origin": [
+    40.43,
+    -3.7065
+   ],
+   "size_m": [
+    635.5,
+    556.6
+   ],
+   "lamps": 239,
+   "lamp_actions": {
+    "sustituir": 153,
+    "mantener": 60,
+    "nueva": 26
+   },
+   "trees": 236,
+   "tree_actions": {
+    "podar": 67,
+    "conservar": 121,
+    "sustituir": 24,
+    "plantar": 24
+   },
+   "species": [
+    {
+     "name": "Almez",
+     "count": 55
+    },
+    {
+     "name": "Plátano de sombra",
+     "count": 39
+    },
+    {
+     "name": "Olmo de Siberia",
+     "count": 36
+    },
+    {
+     "name": "Cinamomo",
+     "count": 35
+    },
+    {
+     "name": "Peral de flor",
+     "count": 29
+    },
+    {
+     "name": "Aligustre",
+     "count": 22
+    },
+    {
+     "name": "Sófora",
+     "count": 20
+    }
+   ],
+   "benches": 12,
+   "bins": 6,
+   "panels": 3,
+   "duct_m": 495.2714,
+   "kw_before": 26.81,
+   "kw_after": 11.36,
+   "kwh_saved": 63331,
+   "eur_saved": 10133,
+   "sheets": [
+    {
+     "name": "Situación",
+     "base": "topo",
+     "color_by": "",
+     "legend": []
+    },
+    {
+     "name": "Alumbrado: actuación en cada farola",
+     "base": "osm",
+     "color_by": "actuación",
+     "legend": [
+      {
+       "label": "sustituir",
+       "color": "#2E7DD7",
+       "count": 153
+      },
+      {
+       "label": "mantener",
+       "color": "#E8590C",
+       "count": 60
+      },
+      {
+       "label": "nueva",
+       "color": "#2F9E44",
+       "count": 26
+      }
+     ]
+    },
+    {
+     "name": "Alumbrado: potencia actual (W)",
+     "base": "osm",
+     "color_by": "potencia",
+     "legend": [
+      {
+       "label": "0 – 50",
+       "color": "#FFE08A",
+       "count": 68
+      },
+      {
+       "label": "50 – 100",
+       "color": "#FDB863",
+       "count": 86
+      },
+      {
+       "label": "100 – 150",
+       "color": "#F57C3E",
+       "count": 63
+      },
+      {
+       "label": "150 – 200",
+       "color": "#D9432B",
+       "count": 0
+      },
+      {
+       "label": "200 – 250",
+       "color": "#99171C",
+       "count": 22
+      }
+     ]
+    },
+    {
+     "name": "Alumbrado: cuadros, circuitos y canalizaciones",
+     "base": "osm",
+     "color_by": "circuito",
+     "legend": [
+      {
+       "label": "C3.2",
+       "color": "#2E7DD7",
+       "count": 59
+      },
+      {
+       "label": "C2.2",
+       "color": "#E8590C",
+       "count": 55
+      },
+      {
+       "label": "C3.1",
+       "color": "#2F9E44",
+       "count": 39
+      },
+      {
+       "label": "C1.1",
+       "color": "#AE3EC9",
+       "count": 29
+      },
+      {
+       "label": "C2.1",
+       "color": "#F59F00",
+       "count": 29
+      },
+      {
+       "label": "C1.2",
+       "color": "#0CA678",
+       "count": 28
+      }
+     ]
+    },
+    {
+     "name": "Arbolado: especies",
+     "base": "osm",
+     "color_by": "especie",
+     "legend": [
+      {
+       "label": "Almez",
+       "color": "#2E7DD7",
+       "count": 55
+      },
+      {
+       "label": "Plátano de sombra",
+       "color": "#E8590C",
+       "count": 39
+      },
+      {
+       "label": "Olmo de Siberia",
+       "color": "#2F9E44",
+       "count": 36
+      },
+      {
+       "label": "Cinamomo",
+       "color": "#AE3EC9",
+       "count": 35
+      },
+      {
+       "label": "Peral de flor",
+       "color": "#F59F00",
+       "count": 29
+      },
+      {
+       "label": "Aligustre",
+       "color": "#0CA678",
+       "count": 22
+      },
+      {
+       "label": "Sófora",
+       "color": "#E64980",
+       "count": 20
+      }
+     ]
+    },
+    {
+     "name": "Arbolado: actuación en cada árbol",
+     "base": "osm",
+     "color_by": "actuación",
+     "legend": [
+      {
+       "label": "conservar",
+       "color": "#2E7DD7",
+       "count": 121
+      },
+      {
+       "label": "podar",
+       "color": "#E8590C",
+       "count": 67
+      },
+      {
+       "label": "plantar",
+       "color": "#2F9E44",
+       "count": 24
+      },
+      {
+       "label": "sustituir",
+       "color": "#AE3EC9",
+       "count": 24
+      }
+     ]
+    },
+    {
+     "name": "Plaza de Olavide: arbolado, mobiliario y alumbrado",
+     "base": "osm",
+     "color_by": "elemento",
+     "legend": [
+      {
+       "label": "farola",
+       "color": "#2E7DD7",
+       "count": 239
+      },
+      {
+       "label": "árbol",
+       "color": "#E8590C",
+       "count": 236
+      },
+      {
+       "label": "banco",
+       "color": "#2F9E44",
+       "count": 12
+      },
+      {
+       "label": "papelera",
+       "color": "#AE3EC9",
+       "count": 6
+      }
+     ]
+    },
+    {
+     "name": "Inventario completo",
+     "base": "osm",
+     "color_by": "elemento",
+     "legend": [
+      {
+       "label": "farola",
+       "color": "#2E7DD7",
+       "count": 239
+      },
+      {
+       "label": "árbol",
+       "color": "#E8590C",
+       "count": 236
+      },
+      {
+       "label": "banco",
+       "color": "#2F9E44",
+       "count": 12
+      },
+      {
+       "label": "papelera",
+       "color": "#AE3EC9",
+       "count": 6
+      },
+      {
+       "label": "cuadro",
+       "color": "#F59F00",
+       "count": 3
+      }
+     ]
+    }
+   ],
+   "geojson": "Inventario.geojson"
+  },
+  "built": {
+   "lamps": 239,
+   "trees": 236
+  },
+  "budget": {
+   "currency": "EUR",
+   "cost": 142954.85,
+   "sale": 164397.81,
+   "items": 15,
+   "resources": 24,
+   "chapters": [
+    {
+     "code": "01",
+     "name": "Alumbrado público",
+     "amount": 104636.41,
+     "items": 7
+    },
+    {
+     "code": "02",
+     "name": "Arbolado",
+     "amount": 27070.44,
+     "items": 4
+    },
+    {
+     "code": "03",
+     "name": "Mobiliario urbano",
+     "amount": 6198,
+     "items": 2
+    },
+    {
+     "code": "04",
+     "name": "Seguridad, salud y residuos",
+     "amount": 5050,
+     "items": 2
+    }
+   ]
+  },
+  "schedule": {
+   "start": "2027-03-01",
+   "finish": "2027-03-31",
+   "days": 23,
+   "tasks": [
+    {
+     "code": "01",
+     "name": "Alumbrado público",
+     "level": 0,
+     "start": "2027-03-01",
+     "finish": "2027-03-30",
+     "duration": 22,
+     "critical": true
+    },
+    {
+     "code": "01.001",
+     "name": "Desmontaje de luminaria existente de vapor de sodio, con su equipo, y traslado a gestor de residuos",
+     "level": 1,
+     "start": "2027-03-11",
+     "finish": "2027-03-23",
+     "duration": 9,
+     "critical": true
+    },
+    {
+     "code": "01.002",
+     "name": "Luminaria vial LED de 60 W en columna existente de 9 m, conectada y regulada",
+     "level": 1,
+     "start": "2027-03-15",
+     "finish": "2027-03-24",
+     "duration": 8,
+     "critical": false
+    },
+    {
+     "code": "01.003",
+     "name": "Luminaria LED de 40 W en brazo mural existente de 6 m, conectada y regulada",
+     "level": 1,
+     "start": "2027-03-17",
+     "finish": "2027-03-30",
+     "duration": 10,
+     "critical": true
+    },
+    {
+     "code": "01.004",
+     "name": "Punto de luz nuevo: columna de fundición de 4 m, cimentación, arqueta y luminaria LED de 30 W",
+     "level": 1,
+     "start": "2027-03-15",
+     "finish": "2027-03-26",
+     "duration": 10,
+     "critical": true
+    },
+    {
+     "code": "01.005",
+     "name": "Canalización bajo acera con dos tubos de 90 mm en zanja de 0,40 × 0,60 m, con reposición del pavimento",
+     "level": 1,
+     "start": "2027-03-04",
+     "finish": "2027-03-19",
+     "duration": 12,
+     "critical": true
+    },
+    {
+     "code": "01.006",
+     "name": "Línea de alumbrado con conductor RV-K 0,6/1 kV 4 × 6 mm² por canalización",
+     "level": 1,
+     "start": "2027-03-11",
+     "finish": "2027-03-18",
+     "duration": 6,
+     "critical": false
+    },
+    {
+     "code": "01.007",
+     "name": "Cuadro de mando con reloj astronómico, telegestión y dos circuitos, conectado",
+     "level": 1,
+     "start": "2027-03-01",
+     "finish": "2027-03-10",
+     "duration": 8,
+     "critical": true
+    },
+    {
+     "code": "02",
+     "name": "Arbolado",
+     "level": 0,
+     "start": "2027-03-01",
+     "finish": "2027-03-12",
+     "duration": 10,
+     "critical": false
+    },
+    {
+     "code": "02.001",
+     "name": "Plantación de árbol de 16-18 cm de perímetro en alcorque existente, con tutor y riego de implantación",
+     "level": 1,
+     "start": "2027-03-05",
+     "finish": "2027-03-11",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "02.002",
+     "name": "Apeo y destoconado de árbol seco o enfermo, con retirada de restos",
+     "level": 1,
+     "start": "2027-03-01",
+     "finish": "2027-03-04",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "02.003",
+     "name": "Poda de formación y mantenimiento de árbol de alineación, con plataforma elevadora",
+     "level": 1,
+     "start": "2027-03-01",
+     "finish": "2027-03-12",
+     "duration": 10,
+     "critical": false
+    },
+    {
+     "code": "02.004",
+     "name": "Rejilla de alcorque de fundición de 1,2 × 1,2 m, colocada",
+     "level": 1,
+     "start": "2027-03-08",
+     "finish": "2027-03-11",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "03",
+     "name": "Mobiliario urbano",
+     "level": 0,
+     "start": "2027-03-29",
+     "finish": "2027-03-31",
+     "duration": 3,
+     "critical": true
+    },
+    {
+     "code": "03.001",
+     "name": "Banco de madera y fundición con respaldo, anclado al pavimento",
+     "level": 1,
+     "start": "2027-03-29",
+     "finish": "2027-03-31",
+     "duration": 3,
+     "critical": true
+    },
+    {
+     "code": "03.002",
+     "name": "Papelera de 60 l con poste, anclada",
+     "level": 1,
+     "start": "2027-03-30",
+     "finish": "2027-03-31",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "04",
+     "name": "Seguridad, salud y residuos",
+     "level": 0,
+     "start": "2027-03-01",
+     "finish": "2027-03-31",
+     "duration": 23,
+     "critical": true
+    },
+    {
+     "code": "04.001",
+     "name": "Seguridad y salud de la obra: señalización de las zonas de trabajo en la calle, protecciones y vigilancia",
+     "level": 1,
+     "start": "2027-03-01",
+     "finish": "2027-03-01",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "04.002",
+     "name": "Gestión de residuos: luminarias (RAEE), restos vegetales y tierras de las zanjas",
+     "level": 1,
+     "start": "2027-03-31",
+     "finish": "2027-03-31",
+     "duration": 1,
+     "critical": true
+    }
+   ]
+  },
+  "links": [
+   {
+    "code": "01.001",
+    "name": "Desmontaje de luminaria existente de vapor de sodio, con su equipo, y traslado a gestor de residuos",
+    "unit": "ud",
+    "price": 32.73,
+    "chapter": "Alumbrado público",
+    "quantity": 153,
+    "amount": 5007.69,
+    "lines": [
+     {
+      "comment": "Farolas a sustituir (SIG)",
+      "partial": 153,
+      "plan": "Alumbrado: actuación en cada farola",
+      "measure": "count",
+      "objects": 153
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Alumbrado: actuación en cada farola",
+      "png": "cad/01.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "01.002",
+    "name": "Luminaria vial LED de 60 W en columna existente de 9 m, conectada y regulada",
+    "unit": "ud",
+    "price": 347.92,
+    "chapter": "Alumbrado público",
+    "quantity": 85,
+    "amount": 29573.2,
+    "lines": [
+     {
+      "comment": "Columnas de 9 m a sustituir (SIG)",
+      "partial": 85,
+      "plan": "Alumbrado: actuación en cada farola",
+      "measure": "count",
+      "objects": 85
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Alumbrado: actuación en cada farola",
+      "png": "cad/01.002-02.png"
+     }
+    ]
+   },
+   {
+    "code": "01.003",
+    "name": "Luminaria LED de 40 W en brazo mural existente de 6 m, conectada y regulada",
+    "unit": "ud",
+    "price": 280.25,
+    "chapter": "Alumbrado público",
+    "quantity": 68,
+    "amount": 19057,
+    "lines": [
+     {
+      "comment": "Brazos murales a sustituir (SIG)",
+      "partial": 68,
+      "plan": "Alumbrado: actuación en cada farola",
+      "measure": "count",
+      "objects": 68
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Alumbrado: actuación en cada farola",
+      "png": "cad/01.003-02.png"
+     }
+    ]
+   },
+   {
+    "code": "01.004",
+    "name": "Punto de luz nuevo: columna de fundición de 4 m, cimentación, arqueta y luminaria LED de 30 W",
+    "unit": "ud",
+    "price": 785.2,
+    "chapter": "Alumbrado público",
+    "quantity": 26,
+    "amount": 20415.2,
+    "lines": [
+     {
+      "comment": "Farolas nuevas (SIG)",
+      "partial": 26,
+      "plan": "Alumbrado: actuación en cada farola",
+      "measure": "count",
+      "objects": 26
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Alumbrado: actuación en cada farola",
+      "png": "cad/01.004-02.png"
+     }
+    ]
+   },
+   {
+    "code": "01.005",
+    "name": "Canalización bajo acera con dos tubos de 90 mm en zanja de 0,40 × 0,60 m, con reposición del pavimento",
+    "unit": "m",
+    "price": 34.66,
+    "chapter": "Alumbrado público",
+    "quantity": 495.2714,
+    "amount": 17166.11,
+    "lines": [
+     {
+      "comment": "Canalizaciones nuevas (lámina 04)",
+      "partial": 495.2714,
+      "plan": "Alumbrado: cuadros, circuitos y canalizaciones",
+      "measure": "length",
+      "objects": 12
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Alumbrado: cuadros, circuitos y canalizaciones",
+      "png": "cad/01.005-04.png"
+     }
+    ]
+   },
+   {
+    "code": "01.006",
+    "name": "Línea de alumbrado con conductor RV-K 0,6/1 kV 4 × 6 mm² por canalización",
+    "unit": "m",
+    "price": 6.88,
+    "chapter": "Alumbrado público",
+    "quantity": 544.7985400000001,
+    "amount": 3748.21,
+    "lines": [
+     {
+      "comment": "La canalización y un 10 % de entradas a las farolas",
+      "partial": 544.7985400000001,
+      "plan": "Alumbrado: cuadros, circuitos y canalizaciones",
+      "measure": "length",
+      "objects": 12
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Alumbrado: cuadros, circuitos y canalizaciones",
+      "png": "cad/01.006-04.png"
+     }
+    ]
+   },
+   {
+    "code": "01.007",
+    "name": "Cuadro de mando con reloj astronómico, telegestión y dos circuitos, conectado",
+    "unit": "ud",
+    "price": 3223,
+    "chapter": "Alumbrado público",
+    "quantity": 3,
+    "amount": 9669,
+    "lines": [
+     {
+      "comment": "Cuadros de mando (SIG)",
+      "partial": 3,
+      "plan": "Alumbrado: cuadros, circuitos y canalizaciones",
+      "measure": "count",
+      "objects": 3
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Alumbrado: cuadros, circuitos y canalizaciones",
+      "png": "cad/01.007-04.png"
+     }
+    ]
+   },
+   {
+    "code": "02.001",
+    "name": "Plantación de árbol de 16-18 cm de perímetro en alcorque existente, con tutor y riego de implantación",
+    "unit": "ud",
+    "price": 217.68,
+    "chapter": "Arbolado",
+    "quantity": 48,
+    "amount": 10448.64,
+    "lines": [
+     {
+      "comment": "Alcorques vacíos (SIG)",
+      "partial": 24,
+      "plan": "Arbolado: actuación en cada árbol",
+      "measure": "count",
+      "objects": 24
+     },
+     {
+      "comment": "Árboles que se sustituyen (SIG)",
+      "partial": 24,
+      "plan": "Arbolado: actuación en cada árbol",
+      "measure": "count",
+      "objects": 24
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Arbolado: actuación en cada árbol",
+      "png": "cad/02.001-06.png"
+     }
+    ]
+   },
+   {
+    "code": "02.002",
+    "name": "Apeo y destoconado de árbol seco o enfermo, con retirada de restos",
+    "unit": "ud",
+    "price": 134,
+    "chapter": "Arbolado",
+    "quantity": 24,
+    "amount": 3216,
+    "lines": [
+     {
+      "comment": "Árboles que se sustituyen (SIG)",
+      "partial": 24,
+      "plan": "Arbolado: actuación en cada árbol",
+      "measure": "count",
+      "objects": 24
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Arbolado: actuación en cada árbol",
+      "png": "cad/02.002-06.png"
+     }
+    ]
+   },
+   {
+    "code": "02.003",
+    "name": "Poda de formación y mantenimiento de árbol de alineación, con plataforma elevadora",
+    "unit": "ud",
+    "price": 75,
+    "chapter": "Arbolado",
+    "quantity": 67,
+    "amount": 5025,
+    "lines": [
+     {
+      "comment": "Árboles que se podan (SIG)",
+      "partial": 67,
+      "plan": "Arbolado: actuación en cada árbol",
+      "measure": "count",
+      "objects": 67
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Arbolado: actuación en cada árbol",
+      "png": "cad/02.003-06.png"
+     }
+    ]
+   },
+   {
+    "code": "02.004",
+    "name": "Rejilla de alcorque de fundición de 1,2 × 1,2 m, colocada",
+    "unit": "ud",
+    "price": 174.6,
+    "chapter": "Arbolado",
+    "quantity": 48,
+    "amount": 8380.8,
+    "lines": [
+     {
+      "comment": "Alcorques vacíos (SIG)",
+      "partial": 24,
+      "plan": "Arbolado: actuación en cada árbol",
+      "measure": "count",
+      "objects": 24
+     },
+     {
+      "comment": "Árboles que se sustituyen (SIG)",
+      "partial": 24,
+      "plan": "Arbolado: actuación en cada árbol",
+      "measure": "count",
+      "objects": 24
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Arbolado: actuación en cada árbol",
+      "png": "cad/02.004-06.png"
+     }
+    ]
+   },
+   {
+    "code": "03.001",
+    "name": "Banco de madera y fundición con respaldo, anclado al pavimento",
+    "unit": "ud",
+    "price": 439.2,
+    "chapter": "Mobiliario urbano",
+    "quantity": 12,
+    "amount": 5270.4,
+    "lines": [
+     {
+      "comment": "Bancos de la plaza (SIG)",
+      "partial": 12,
+      "plan": "Plaza de Olavide: arbolado, mobiliario y alumbrado",
+      "measure": "count",
+      "objects": 12
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Plaza de Olavide: arbolado, mobiliario y alumbrado",
+      "png": "cad/03.001-07.png"
+     }
+    ]
+   },
+   {
+    "code": "03.002",
+    "name": "Papelera de 60 l con poste, anclada",
+    "unit": "ud",
+    "price": 154.6,
+    "chapter": "Mobiliario urbano",
+    "quantity": 6,
+    "amount": 927.6,
+    "lines": [
+     {
+      "comment": "Papeleras de la plaza (SIG)",
+      "partial": 6,
+      "plan": "Plaza de Olavide: arbolado, mobiliario y alumbrado",
+      "measure": "count",
+      "objects": 6
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Plaza de Olavide: arbolado, mobiliario y alumbrado",
+      "png": "cad/03.002-07.png"
+     }
+    ]
+   }
+  ],
+  "files": [
+   {
+    "path": "01-planos/Planos.pdf",
+    "size": 4137127
+   },
+   {
+    "path": "01-planos/dxf/Alumbrado - actuación en cada farola.dxf",
+    "size": 19675
+   },
+   {
+    "path": "01-planos/dxf/Alumbrado - cuadros, circuitos y canalizaciones.dxf",
+    "size": 25164
+   },
+   {
+    "path": "01-planos/dxf/Alumbrado - potencia actual (W).dxf",
+    "size": 19675
+   },
+   {
+    "path": "01-planos/dxf/Arbolado - actuación en cada árbol.dxf",
+    "size": 20859
+   },
+   {
+    "path": "01-planos/dxf/Arbolado - especies.dxf",
+    "size": 20859
+   },
+   {
+    "path": "01-planos/dxf/Inventario completo.dxf",
+    "size": 41316
+   },
+   {
+    "path": "01-planos/dxf/Plaza de Olavide - arbolado, mobiliario y alumbrado.dxf",
+    "size": 46195
+   },
+   {
+    "path": "01-planos/dxf/Situación.dxf",
+    "size": 44748
+   },
+   {
+    "path": "01-planos/png/01.png",
+    "size": 1147664
+   },
+   {
+    "path": "01-planos/png/02.png",
+    "size": 917226
+   },
+   {
+    "path": "01-planos/png/03.png",
+    "size": 908154
+   },
+   {
+    "path": "01-planos/png/04.png",
+    "size": 914014
+   },
+   {
+    "path": "01-planos/png/05.png",
+    "size": 906517
+   },
+   {
+    "path": "01-planos/png/06.png",
+    "size": 905394
+   },
+   {
+    "path": "01-planos/png/07.png",
+    "size": 436690
+   },
+   {
+    "path": "01-planos/png/08.png",
+    "size": 990585
+   },
+   {
+    "path": "02-render/La pestaña SIG de BIM30.png",
+    "size": 781331
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (BIM30 Excel).xlsx",
+    "size": 45756
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (análisis de precios).pdf",
+    "size": 44473
+   },
+   {
+    "path": "03-presupuesto/Presupuesto (informe).xlsx",
+    "size": 14013
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.bc3",
+    "size": 5820
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.docx",
+    "size": 20202
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.pdf",
+    "size": 9164
+   },
+   {
+    "path": "03-presupuesto/Presupuesto.pptx",
+    "size": 38967
+   },
+   {
+    "path": "04-programacion/Programación.xlsx",
+    "size": 15348
+   },
+   {
+    "path": "04-programacion/Programación.xml",
+    "size": 16569
+   },
+   {
+    "path": "05-documentos/Inventario.geojson",
+    "size": 148160
+   },
+   {
+    "path": "05-documentos/Inventario.xlsx",
+    "size": 297910
+   },
+   {
+    "path": "05-documentos/Memoria.docx",
+    "size": 42616
+   },
+   {
+    "path": "Alumbrado y arbolado del barrio.b30",
+    "size": 585728
+   }
+  ]
+ },
+ "en": {
+  "name": "Street lighting and trees of a neighbourhood",
+  "b30": "Neighbourhood lighting and trees.b30",
+  "zip": {
+   "path": "alumbrado-arbolado-barrio-en.zip",
+   "size": 10719460
+  },
+  "dirs": {
+   "planos": "01-plans",
+   "render": "02-render",
+   "pres": "03-budget",
+   "prog": "04-schedule",
+   "docs": "05-documents",
+   "data": "datos"
+  },
+  "plans": [
+   {
+    "name": "Location",
+    "png": "01-plans/png/01.png"
+   },
+   {
+    "name": "Lighting: action at each lamp",
+    "png": "01-plans/png/02.png"
+   },
+   {
+    "name": "Lighting: current power (W)",
+    "png": "01-plans/png/03.png"
+   },
+   {
+    "name": "Lighting: panels, circuits and ducts",
+    "png": "01-plans/png/04.png"
+   },
+   {
+    "name": "Trees: species",
+    "png": "01-plans/png/05.png"
+   },
+   {
+    "name": "Trees: action at each tree",
+    "png": "01-plans/png/06.png"
+   },
+   {
+    "name": "Plaza de Olavide: trees, furniture and lighting",
+    "png": "01-plans/png/07.png"
+   },
+   {
+    "name": "Full inventory",
+    "png": "01-plans/png/08.png"
+   }
+  ],
+  "view3d": "02-render/The GIS tab of BIM30.png",
+  "rooms": null,
+  "areas": null,
+  "analysis": null,
+  "electrical": null,
+  "earthworks": null,
+  "road": null,
+  "robot": null,
+  "gis": {
+   "center": [
+    40.4325,
+    -3.7027501
+   ],
+   "origin": [
+    40.43,
+    -3.7065
+   ],
+   "size_m": [
+    635.5,
+    556.6
+   ],
+   "lamps": 239,
+   "lamp_actions": {
+    "replace": 153,
+    "keep": 60,
+    "new": 26
+   },
+   "trees": 236,
+   "tree_actions": {
+    "prune": 67,
+    "keep": 121,
+    "replace": 24,
+    "plant": 24
+   },
+   "species": [
+    {
+     "name": "Hackberry",
+     "count": 55
+    },
+    {
+     "name": "London plane",
+     "count": 39
+    },
+    {
+     "name": "Siberian elm",
+     "count": 36
+    },
+    {
+     "name": "Chinaberry",
+     "count": 35
+    },
+    {
+     "name": "Callery pear",
+     "count": 29
+    },
+    {
+     "name": "Glossy privet",
+     "count": 22
+    },
+    {
+     "name": "Pagoda tree",
+     "count": 20
+    }
+   ],
+   "benches": 12,
+   "bins": 6,
+   "panels": 3,
+   "duct_m": 495.2714,
+   "kw_before": 26.81,
+   "kw_after": 11.36,
+   "kwh_saved": 63331,
+   "eur_saved": 10133,
+   "sheets": [
+    {
+     "name": "Location",
+     "base": "topo",
+     "color_by": "",
+     "legend": []
+    },
+    {
+     "name": "Lighting: action at each lamp",
+     "base": "osm",
+     "color_by": "action",
+     "legend": [
+      {
+       "label": "replace",
+       "color": "#2E7DD7",
+       "count": 153
+      },
+      {
+       "label": "keep",
+       "color": "#E8590C",
+       "count": 60
+      },
+      {
+       "label": "new",
+       "color": "#2F9E44",
+       "count": 26
+      }
+     ]
+    },
+    {
+     "name": "Lighting: current power (W)",
+     "base": "osm",
+     "color_by": "power",
+     "legend": [
+      {
+       "label": "0 – 50",
+       "color": "#FFE08A",
+       "count": 68
+      },
+      {
+       "label": "50 – 100",
+       "color": "#FDB863",
+       "count": 86
+      },
+      {
+       "label": "100 – 150",
+       "color": "#F57C3E",
+       "count": 63
+      },
+      {
+       "label": "150 – 200",
+       "color": "#D9432B",
+       "count": 0
+      },
+      {
+       "label": "200 – 250",
+       "color": "#99171C",
+       "count": 22
+      }
+     ]
+    },
+    {
+     "name": "Lighting: panels, circuits and ducts",
+     "base": "osm",
+     "color_by": "circuit",
+     "legend": [
+      {
+       "label": "C3.2",
+       "color": "#2E7DD7",
+       "count": 59
+      },
+      {
+       "label": "C2.2",
+       "color": "#E8590C",
+       "count": 55
+      },
+      {
+       "label": "C3.1",
+       "color": "#2F9E44",
+       "count": 39
+      },
+      {
+       "label": "C1.1",
+       "color": "#AE3EC9",
+       "count": 29
+      },
+      {
+       "label": "C2.1",
+       "color": "#F59F00",
+       "count": 29
+      },
+      {
+       "label": "C1.2",
+       "color": "#0CA678",
+       "count": 28
+      }
+     ]
+    },
+    {
+     "name": "Trees: species",
+     "base": "osm",
+     "color_by": "species",
+     "legend": [
+      {
+       "label": "Hackberry",
+       "color": "#2E7DD7",
+       "count": 55
+      },
+      {
+       "label": "London plane",
+       "color": "#E8590C",
+       "count": 39
+      },
+      {
+       "label": "Siberian elm",
+       "color": "#2F9E44",
+       "count": 36
+      },
+      {
+       "label": "Chinaberry",
+       "color": "#AE3EC9",
+       "count": 35
+      },
+      {
+       "label": "Callery pear",
+       "color": "#F59F00",
+       "count": 29
+      },
+      {
+       "label": "Glossy privet",
+       "color": "#0CA678",
+       "count": 22
+      },
+      {
+       "label": "Pagoda tree",
+       "color": "#E64980",
+       "count": 20
+      }
+     ]
+    },
+    {
+     "name": "Trees: action at each tree",
+     "base": "osm",
+     "color_by": "action",
+     "legend": [
+      {
+       "label": "keep",
+       "color": "#2E7DD7",
+       "count": 121
+      },
+      {
+       "label": "prune",
+       "color": "#E8590C",
+       "count": 67
+      },
+      {
+       "label": "plant",
+       "color": "#2F9E44",
+       "count": 24
+      },
+      {
+       "label": "replace",
+       "color": "#AE3EC9",
+       "count": 24
+      }
+     ]
+    },
+    {
+     "name": "Plaza de Olavide: trees, furniture and lighting",
+     "base": "osm",
+     "color_by": "element",
+     "legend": [
+      {
+       "label": "street lamp",
+       "color": "#2E7DD7",
+       "count": 239
+      },
+      {
+       "label": "tree",
+       "color": "#E8590C",
+       "count": 236
+      },
+      {
+       "label": "bench",
+       "color": "#2F9E44",
+       "count": 12
+      },
+      {
+       "label": "litter bin",
+       "color": "#AE3EC9",
+       "count": 6
+      }
+     ]
+    },
+    {
+     "name": "Full inventory",
+     "base": "osm",
+     "color_by": "element",
+     "legend": [
+      {
+       "label": "street lamp",
+       "color": "#2E7DD7",
+       "count": 239
+      },
+      {
+       "label": "tree",
+       "color": "#E8590C",
+       "count": 236
+      },
+      {
+       "label": "bench",
+       "color": "#2F9E44",
+       "count": 12
+      },
+      {
+       "label": "litter bin",
+       "color": "#AE3EC9",
+       "count": 6
+      },
+      {
+       "label": "control panel",
+       "color": "#F59F00",
+       "count": 3
+      }
+     ]
+    }
+   ],
+   "geojson": "Inventory.geojson"
+  },
+  "built": {
+   "lamps": 239,
+   "trees": 236
+  },
+  "budget": {
+   "currency": "EUR",
+   "cost": 142954.85,
+   "sale": 164397.81,
+   "items": 15,
+   "resources": 24,
+   "chapters": [
+    {
+     "code": "01",
+     "name": "Street lighting",
+     "amount": 104636.41,
+     "items": 7
+    },
+    {
+     "code": "02",
+     "name": "Trees",
+     "amount": 27070.44,
+     "items": 4
+    },
+    {
+     "code": "03",
+     "name": "Street furniture",
+     "amount": 6198,
+     "items": 2
+    },
+    {
+     "code": "04",
+     "name": "Health, safety and waste",
+     "amount": 5050,
+     "items": 2
+    }
+   ]
+  },
+  "schedule": {
+   "start": "2027-03-01",
+   "finish": "2027-03-31",
+   "days": 23,
+   "tasks": [
+    {
+     "code": "01",
+     "name": "Street lighting",
+     "level": 0,
+     "start": "2027-03-01",
+     "finish": "2027-03-30",
+     "duration": 22,
+     "critical": true
+    },
+    {
+     "code": "01.001",
+     "name": "Removal of an existing sodium luminaire with its gear, and transport to a waste manager",
+     "level": 1,
+     "start": "2027-03-11",
+     "finish": "2027-03-23",
+     "duration": 9,
+     "critical": true
+    },
+    {
+     "code": "01.002",
+     "name": "60 W LED road luminaire on an existing 9 m column, connected and set",
+     "level": 1,
+     "start": "2027-03-15",
+     "finish": "2027-03-24",
+     "duration": 8,
+     "critical": false
+    },
+    {
+     "code": "01.003",
+     "name": "40 W LED luminaire on an existing 6 m wall bracket, connected and set",
+     "level": 1,
+     "start": "2027-03-17",
+     "finish": "2027-03-30",
+     "duration": 10,
+     "critical": true
+    },
+    {
+     "code": "01.004",
+     "name": "New light point: 4 m cast iron column, foundation, pit and 30 W LED lantern",
+     "level": 1,
+     "start": "2027-03-15",
+     "finish": "2027-03-26",
+     "duration": 10,
+     "critical": true
+    },
+    {
+     "code": "01.005",
+     "name": "Duct under the pavement with two 90 mm tubes in a 0.40 × 0.60 m trench, with paving reinstatement",
+     "level": 1,
+     "start": "2027-03-04",
+     "finish": "2027-03-19",
+     "duration": 12,
+     "critical": true
+    },
+    {
+     "code": "01.006",
+     "name": "Lighting line with RV-K 0.6/1 kV 4 × 6 mm² cable in the duct",
+     "level": 1,
+     "start": "2027-03-11",
+     "finish": "2027-03-18",
+     "duration": 6,
+     "critical": false
+    },
+    {
+     "code": "01.007",
+     "name": "Control panel with astronomical clock, remote management and two circuits, connected",
+     "level": 1,
+     "start": "2027-03-01",
+     "finish": "2027-03-10",
+     "duration": 8,
+     "critical": true
+    },
+    {
+     "code": "02",
+     "name": "Trees",
+     "level": 0,
+     "start": "2027-03-01",
+     "finish": "2027-03-12",
+     "duration": 10,
+     "critical": false
+    },
+    {
+     "code": "02.001",
+     "name": "Planting of a 16-18 cm girth tree in an existing tree pit, with stake and establishment watering",
+     "level": 1,
+     "start": "2027-03-05",
+     "finish": "2027-03-11",
+     "duration": 5,
+     "critical": false
+    },
+    {
+     "code": "02.002",
+     "name": "Felling and stump removal of a dead or diseased tree, with removal of the debris",
+     "level": 1,
+     "start": "2027-03-01",
+     "finish": "2027-03-04",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "02.003",
+     "name": "Formative and maintenance pruning of a street tree, with aerial platform",
+     "level": 1,
+     "start": "2027-03-01",
+     "finish": "2027-03-12",
+     "duration": 10,
+     "critical": false
+    },
+    {
+     "code": "02.004",
+     "name": "1.2 × 1.2 m cast iron tree grate, fitted",
+     "level": 1,
+     "start": "2027-03-08",
+     "finish": "2027-03-11",
+     "duration": 4,
+     "critical": false
+    },
+    {
+     "code": "03",
+     "name": "Street furniture",
+     "level": 0,
+     "start": "2027-03-29",
+     "finish": "2027-03-31",
+     "duration": 3,
+     "critical": true
+    },
+    {
+     "code": "03.001",
+     "name": "Wood and cast iron bench with backrest, anchored to the paving",
+     "level": 1,
+     "start": "2027-03-29",
+     "finish": "2027-03-31",
+     "duration": 3,
+     "critical": true
+    },
+    {
+     "code": "03.002",
+     "name": "60 l litter bin with post, anchored",
+     "level": 1,
+     "start": "2027-03-30",
+     "finish": "2027-03-31",
+     "duration": 2,
+     "critical": true
+    },
+    {
+     "code": "04",
+     "name": "Health, safety and waste",
+     "level": 0,
+     "start": "2027-03-01",
+     "finish": "2027-03-31",
+     "duration": 23,
+     "critical": true
+    },
+    {
+     "code": "04.001",
+     "name": "Site health and safety: signs for the street work zones, protections and supervision",
+     "level": 1,
+     "start": "2027-03-01",
+     "finish": "2027-03-01",
+     "duration": 1,
+     "critical": false
+    },
+    {
+     "code": "04.002",
+     "name": "Waste management: luminaires (WEEE), green waste and trench soil",
+     "level": 1,
+     "start": "2027-03-31",
+     "finish": "2027-03-31",
+     "duration": 1,
+     "critical": true
+    }
+   ]
+  },
+  "links": [
+   {
+    "code": "01.001",
+    "name": "Removal of an existing sodium luminaire with its gear, and transport to a waste manager",
+    "unit": "ud",
+    "price": 32.73,
+    "chapter": "Street lighting",
+    "quantity": 153,
+    "amount": 5007.69,
+    "lines": [
+     {
+      "comment": "Lamps to replace (GIS)",
+      "partial": 153,
+      "plan": "Lighting: action at each lamp",
+      "measure": "count",
+      "objects": 153
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Lighting: action at each lamp",
+      "png": "cad/01.001-02.png"
+     }
+    ]
+   },
+   {
+    "code": "01.002",
+    "name": "60 W LED road luminaire on an existing 9 m column, connected and set",
+    "unit": "ud",
+    "price": 347.92,
+    "chapter": "Street lighting",
+    "quantity": 85,
+    "amount": 29573.2,
+    "lines": [
+     {
+      "comment": "9 m columns to replace (GIS)",
+      "partial": 85,
+      "plan": "Lighting: action at each lamp",
+      "measure": "count",
+      "objects": 85
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Lighting: action at each lamp",
+      "png": "cad/01.002-02.png"
+     }
+    ]
+   },
+   {
+    "code": "01.003",
+    "name": "40 W LED luminaire on an existing 6 m wall bracket, connected and set",
+    "unit": "ud",
+    "price": 280.25,
+    "chapter": "Street lighting",
+    "quantity": 68,
+    "amount": 19057,
+    "lines": [
+     {
+      "comment": "Wall brackets to replace (GIS)",
+      "partial": 68,
+      "plan": "Lighting: action at each lamp",
+      "measure": "count",
+      "objects": 68
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Lighting: action at each lamp",
+      "png": "cad/01.003-02.png"
+     }
+    ]
+   },
+   {
+    "code": "01.004",
+    "name": "New light point: 4 m cast iron column, foundation, pit and 30 W LED lantern",
+    "unit": "ud",
+    "price": 785.2,
+    "chapter": "Street lighting",
+    "quantity": 26,
+    "amount": 20415.2,
+    "lines": [
+     {
+      "comment": "New lamps (GIS)",
+      "partial": 26,
+      "plan": "Lighting: action at each lamp",
+      "measure": "count",
+      "objects": 26
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Lighting: action at each lamp",
+      "png": "cad/01.004-02.png"
+     }
+    ]
+   },
+   {
+    "code": "01.005",
+    "name": "Duct under the pavement with two 90 mm tubes in a 0.40 × 0.60 m trench, with paving reinstatement",
+    "unit": "m",
+    "price": 34.66,
+    "chapter": "Street lighting",
+    "quantity": 495.2714,
+    "amount": 17166.11,
+    "lines": [
+     {
+      "comment": "New ducts (sheet 04)",
+      "partial": 495.2714,
+      "plan": "Lighting: panels, circuits and ducts",
+      "measure": "length",
+      "objects": 12
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Lighting: panels, circuits and ducts",
+      "png": "cad/01.005-04.png"
+     }
+    ]
+   },
+   {
+    "code": "01.006",
+    "name": "Lighting line with RV-K 0.6/1 kV 4 × 6 mm² cable in the duct",
+    "unit": "m",
+    "price": 6.88,
+    "chapter": "Street lighting",
+    "quantity": 544.7985400000001,
+    "amount": 3748.21,
+    "lines": [
+     {
+      "comment": "The duct and 10 % for the lamp connections",
+      "partial": 544.7985400000001,
+      "plan": "Lighting: panels, circuits and ducts",
+      "measure": "length",
+      "objects": 12
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Lighting: panels, circuits and ducts",
+      "png": "cad/01.006-04.png"
+     }
+    ]
+   },
+   {
+    "code": "01.007",
+    "name": "Control panel with astronomical clock, remote management and two circuits, connected",
+    "unit": "ud",
+    "price": 3223,
+    "chapter": "Street lighting",
+    "quantity": 3,
+    "amount": 9669,
+    "lines": [
+     {
+      "comment": "Control panels (GIS)",
+      "partial": 3,
+      "plan": "Lighting: panels, circuits and ducts",
+      "measure": "count",
+      "objects": 3
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Lighting: panels, circuits and ducts",
+      "png": "cad/01.007-04.png"
+     }
+    ]
+   },
+   {
+    "code": "02.001",
+    "name": "Planting of a 16-18 cm girth tree in an existing tree pit, with stake and establishment watering",
+    "unit": "ud",
+    "price": 217.68,
+    "chapter": "Trees",
+    "quantity": 48,
+    "amount": 10448.64,
+    "lines": [
+     {
+      "comment": "Empty tree pits (GIS)",
+      "partial": 24,
+      "plan": "Trees: action at each tree",
+      "measure": "count",
+      "objects": 24
+     },
+     {
+      "comment": "Trees replaced (GIS)",
+      "partial": 24,
+      "plan": "Trees: action at each tree",
+      "measure": "count",
+      "objects": 24
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Trees: action at each tree",
+      "png": "cad/02.001-06.png"
+     }
+    ]
+   },
+   {
+    "code": "02.002",
+    "name": "Felling and stump removal of a dead or diseased tree, with removal of the debris",
+    "unit": "ud",
+    "price": 134,
+    "chapter": "Trees",
+    "quantity": 24,
+    "amount": 3216,
+    "lines": [
+     {
+      "comment": "Trees replaced (GIS)",
+      "partial": 24,
+      "plan": "Trees: action at each tree",
+      "measure": "count",
+      "objects": 24
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Trees: action at each tree",
+      "png": "cad/02.002-06.png"
+     }
+    ]
+   },
+   {
+    "code": "02.003",
+    "name": "Formative and maintenance pruning of a street tree, with aerial platform",
+    "unit": "ud",
+    "price": 75,
+    "chapter": "Trees",
+    "quantity": 67,
+    "amount": 5025,
+    "lines": [
+     {
+      "comment": "Trees to prune (GIS)",
+      "partial": 67,
+      "plan": "Trees: action at each tree",
+      "measure": "count",
+      "objects": 67
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Trees: action at each tree",
+      "png": "cad/02.003-06.png"
+     }
+    ]
+   },
+   {
+    "code": "02.004",
+    "name": "1.2 × 1.2 m cast iron tree grate, fitted",
+    "unit": "ud",
+    "price": 174.6,
+    "chapter": "Trees",
+    "quantity": 48,
+    "amount": 8380.8,
+    "lines": [
+     {
+      "comment": "Empty tree pits (GIS)",
+      "partial": 24,
+      "plan": "Trees: action at each tree",
+      "measure": "count",
+      "objects": 24
+     },
+     {
+      "comment": "Trees replaced (GIS)",
+      "partial": 24,
+      "plan": "Trees: action at each tree",
+      "measure": "count",
+      "objects": 24
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Trees: action at each tree",
+      "png": "cad/02.004-06.png"
+     }
+    ]
+   },
+   {
+    "code": "03.001",
+    "name": "Wood and cast iron bench with backrest, anchored to the paving",
+    "unit": "ud",
+    "price": 439.2,
+    "chapter": "Street furniture",
+    "quantity": 12,
+    "amount": 5270.4,
+    "lines": [
+     {
+      "comment": "Benches in the square (GIS)",
+      "partial": 12,
+      "plan": "Plaza de Olavide: trees, furniture and lighting",
+      "measure": "count",
+      "objects": 12
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Plaza de Olavide: trees, furniture and lighting",
+      "png": "cad/03.001-07.png"
+     }
+    ]
+   },
+   {
+    "code": "03.002",
+    "name": "60 l litter bin with post, anchored",
+    "unit": "ud",
+    "price": 154.6,
+    "chapter": "Street furniture",
+    "quantity": 6,
+    "amount": 927.6,
+    "lines": [
+     {
+      "comment": "Litter bins in the square (GIS)",
+      "partial": 6,
+      "plan": "Plaza de Olavide: trees, furniture and lighting",
+      "measure": "count",
+      "objects": 6
+     }
+    ],
+    "sheets": [
+     {
+      "plan": "Plaza de Olavide: trees, furniture and lighting",
+      "png": "cad/03.002-07.png"
+     }
+    ]
+   }
+  ],
+  "files": [
+   {
+    "path": "01-plans/Plans.pdf",
+    "size": 4137041
+   },
+   {
+    "path": "01-plans/dxf/Full inventory.dxf",
+    "size": 37952
+   },
+   {
+    "path": "01-plans/dxf/Lighting - action at each lamp.dxf",
+    "size": 18703
+   },
+   {
+    "path": "01-plans/dxf/Lighting - current power (W).dxf",
+    "size": 18703
+   },
+   {
+    "path": "01-plans/dxf/Lighting - panels, circuits and ducts.dxf",
+    "size": 22831
+   },
+   {
+    "path": "01-plans/dxf/Location.dxf",
+    "size": 45541
+   },
+   {
+    "path": "01-plans/dxf/Plaza de Olavide - trees, furniture and lighting.dxf",
+    "size": 41490
+   },
+   {
+    "path": "01-plans/dxf/Trees - action at each tree.dxf",
+    "size": 18482
+   },
+   {
+    "path": "01-plans/dxf/Trees - species.dxf",
+    "size": 18482
+   },
+   {
+    "path": "01-plans/png/01.png",
+    "size": 1146342
+   },
+   {
+    "path": "01-plans/png/02.png",
+    "size": 915234
+   },
+   {
+    "path": "01-plans/png/03.png",
+    "size": 906359
+   },
+   {
+    "path": "01-plans/png/04.png",
+    "size": 912507
+   },
+   {
+    "path": "01-plans/png/05.png",
+    "size": 905773
+   },
+   {
+    "path": "01-plans/png/06.png",
+    "size": 902642
+   },
+   {
+    "path": "01-plans/png/07.png",
+    "size": 435889
+   },
+   {
+    "path": "01-plans/png/08.png",
+    "size": 989107
+   },
+   {
+    "path": "02-render/The GIS tab of BIM30.png",
+    "size": 773922
+   },
+   {
+    "path": "03-budget/Budget (BIM30 Excel).xlsx",
+    "size": 45077
+   },
+   {
+    "path": "03-budget/Budget (report).xlsx",
+    "size": 13843
+   },
+   {
+    "path": "03-budget/Budget (unit price analysis).pdf",
+    "size": 43660
+   },
+   {
+    "path": "03-budget/Budget.bc3",
+    "size": 5524
+   },
+   {
+    "path": "03-budget/Budget.docx",
+    "size": 20137
+   },
+   {
+    "path": "03-budget/Budget.pdf",
+    "size": 9135
+   },
+   {
+    "path": "03-budget/Budget.pptx",
+    "size": 38927
+   },
+   {
+    "path": "04-schedule/Schedule.xlsx",
+    "size": 15189
+   },
+   {
+    "path": "04-schedule/Schedule.xml",
+    "size": 16436
+   },
+   {
+    "path": "05-documents/Inventory.geojson",
+    "size": 140780
+   },
+   {
+    "path": "05-documents/Inventory.xlsx",
+    "size": 296679
+   },
+   {
+    "path": "05-documents/Report.docx",
+    "size": 42305
+   },
+   {
+    "path": "Neighbourhood lighting and trees.b30",
+    "size": 552960
+   }
+  ]
+ }
+}

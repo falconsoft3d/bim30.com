@@ -12,6 +12,7 @@ import lancha from "./examples/lancha-flybridge.json";
 import tierras from "./examples/movimiento-tierras.json";
 import carretera from "./examples/carretera-10-km.json";
 import brazo from "./examples/brazo-robotico.json";
+import alumbrado from "./examples/alumbrado-arbolado-barrio.json";
 import type { Lang } from "@/lib/content";
 
 type Alternates = Record<Lang, string>;
@@ -82,6 +83,27 @@ export type Robot = {
   export_triangles: number;
   sheets: number[];
 };
+/** El SIG (pestaña SIG, por la API): el inventario de puntos con datos sobre el mapa y las láminas coloreadas por un dato. */
+export type Gis = {
+  center: number[];
+  origin: number[];
+  size_m: number[];
+  lamps: number;
+  lamp_actions: Record<string, number>;
+  trees: number;
+  tree_actions: Record<string, number>;
+  species: { name: string; count: number }[];
+  benches: number;
+  bins: number;
+  panels: number;
+  duct_m: number;
+  kw_before: number;
+  kw_after: number;
+  kwh_saved: number;
+  eur_saved: number;
+  geojson?: string;
+  sheets: { name: string; base: string; color_by: string; legend: { label: string; color: string; count: number }[] }[];
+};
 export type ExampleData = Omit<Base, "rooms" | "built"> & {
   rooms?: Base["rooms"] | null;
   built: { ground: number; upper?: number };
@@ -91,6 +113,7 @@ export type ExampleData = Omit<Base, "rooms" | "built"> & {
   earthworks?: Earthworks | null;
   road?: Road | null;
   robot?: Robot | null;
+  gis?: Gis | null;
 };
 
 /** La cifra de cabecera cuando no son metros construidos (la eslora de una lancha). */
@@ -107,6 +130,8 @@ type ExampleText = {
   facts: string[];
   /** El texto para el render con IA. */
   renderNote: string;
+  /** El título de la sección de la imagen, si no es la vista 3D (la pestaña SIG, por ejemplo). */
+  viewTitle?: string;
   /** Qué es la obra, para la diapositiva de las superficies («La casa»). */
   what: string;
   /** El presupuesto: de dónde salen las mediciones. */
@@ -123,6 +148,8 @@ type ExampleText = {
   roadText?: string;
   /** El texto de la sección de las piezas impresas (si la obra las tiene). */
   robotText?: string;
+  /** El texto de la sección del SIG (si la obra lo tiene). */
+  gisText?: string;
   /** La primera cifra de la obra en vez de los m² construidos (y sin el precio por m²). */
   headline?: Headline;
 };
@@ -452,6 +479,50 @@ export const EXAMPLES: Example[] = [
       },
     },
   },
+  {
+    slug: alumbrado.slug,
+    script: "alumbrado_barrio.py",
+    data: { es: alumbrado.es as unknown as ExampleData, en: alumbrado.en as unknown as ExampleData },
+    featuredItem: "01.001",
+    text: {
+      es: {
+        summary: "Renovación del alumbrado público y el arbolado de unas manzanas de Madrid, en el SIG de BIM30: 239 farolas y 236 árboles con sus datos sobre el mapa, ocho láminas y el presupuesto medido por datos.",
+        intro:
+          "La renovación del alumbrado público y el arbolado de unas manzanas de Chamberí (Madrid), alrededor de la plaza de Olavide. Todo se ha hecho con BIM30 por su API, en la pestaña SIG: el plano se ubica con su latitud y su longitud sobre OpenStreetMap, las calles son las de verdad y cada farola, árbol, banco y cuadro es un punto con sus datos (tipo, potencia, especie, circuito, actuación). Ocho láminas A3 sobre el mapa colorean el inventario por un dato cada una; el presupuesto mide cada partida contando los puntos con unos datos; hay programación, memoria y el inventario en Excel y en GeoJSON.",
+        source:
+          "Las calles son las de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL); el inventario de farolas, árboles y mobiliario, los cuadros, el presupuesto y la programación son inventados para el ejemplo.",
+        facts: ["239 farolas", "236 árboles", "3 cuadros de mando", "8 láminas sobre el mapa", "Hecho por la API"],
+        renderNote:
+          "La pestaña SIG de la app con la obra abierta: el plano sobre OpenStreetMap, las farolas y los árboles con su color y la leyenda, tal como la sacó la propia app (POST /api/v1/screenshot con la vista gis).",
+        viewTitle: "La pestaña SIG",
+        what: "El barrio",
+        budgetText:
+          "Cada partida se mide en el plano contando los puntos con unos datos: las farolas que se sustituyen, las nuevas, los árboles que se podan o se plantan. La medición por la API lleva un filtro data ({\"actuación\": \"sustituir\"}): si se cambia un dato en el plano, el presupuesto se pone al día.",
+        how: "Un guion en Python lee las calles de OpenStreetMap (un GeoJSON), reparte en ellas las farolas y los árboles y escribe las llamadas a la API de la app (205): la app ubica el plano, añade los puntos con sus datos (POST /plans/{n}/gis/points), dibuja los cuadros y las zanjas, colorea cada lámina por un dato, crea el presupuesto midiendo por datos, programa el trabajo, lo guarda y lo exporta todo, también el inventario en GeoJSON.",
+        gisText:
+          "Cada punto lleva sus datos como pares clave = valor; la app colorea las láminas por uno de ellos (textos, un color por valor; números, en cinco intervalos) y saca la leyenda con cuántos hay de cada. Las farolas de vapor de sodio se sustituyen por LED y las calles de coexistencia y la plaza reciben columnas nuevas; la potencia y el ahorro salen de los datos de cada farola, con 4.100 horas de encendido al año.",
+        headline: { value: "475", label: "farolas y árboles sobre el mapa" },
+      },
+      en: {
+        summary: "Renewal of the street lighting and trees of a few blocks in Madrid, in BIM30's GIS: 239 lamps and 236 trees with their data on the map, eight sheets and the budget measured by data.",
+        intro:
+          "The renewal of the street lighting and trees of a few blocks of Chamberí (Madrid), around Plaza de Olavide. Everything was made with BIM30 through its API, on the GIS tab: the plan is located with its latitude and longitude on OpenStreetMap, the streets are the real ones, and every lamp, tree, bench and control panel is a point with its data (type, power, species, circuit, action). Eight A3 sheets on the map each colour the inventory by one field; the budget measures each item by counting the points with given data; there is a schedule, a report and the inventory in Excel and GeoJSON.",
+        source:
+          "The streets come from OpenStreetMap (© OpenStreetMap contributors, ODbL); the inventory of lamps, trees and furniture, the control panels, the budget and the schedule are made up for the example.",
+        facts: ["239 street lamps", "236 trees", "3 control panels", "8 sheets on the map", "Built through the API"],
+        renderNote:
+          "The app's GIS tab with the project open: the plan on OpenStreetMap, the lamps and trees in their colours with the legend, exactly as the app itself captured it (POST /api/v1/screenshot with the gis view).",
+        viewTitle: "The GIS tab",
+        what: "The neighbourhood",
+        budgetText:
+          "Each item is measured on the plan by counting the points with given data: the lamps being replaced, the new ones, the trees to prune or plant. The API measurement carries a data filter ({\"action\": \"replace\"}): if a value changes on the plan, the budget updates.",
+        how: "A Python script reads the streets from OpenStreetMap (a GeoJSON), lays out the lamps and trees along them and writes the calls to the app's API (205): the app locates the plan, adds the points with their data (POST /plans/{n}/gis/points), draws the panels and trenches, colours each sheet by one field, builds the budget measuring by data, schedules the work, saves it and exports everything, the inventory as GeoJSON included.",
+        gisText:
+          "Each point carries its data as key = value pairs; the app colours the sheets by one of them (texts, one colour per value; numbers, in five intervals) and draws the legend with how many of each. The sodium lamps are replaced by LED and the shared streets and the square get new columns; the power and the savings come from each lamp's data, with 4,100 burning hours a year.",
+        headline: { value: "475", label: "lamps and trees on the map" },
+      },
+    },
+  },
 ];
 
 export function exampleOf(slug: string): Example | undefined {
@@ -601,6 +672,16 @@ export const EXAMPLES_UI = {
       bed: "Bandeja",
       bought: "Lo que se compra",
       robotSheets: "Las láminas de las piezas",
+      gis: "El inventario sobre el mapa",
+      gisLine: "{l} farolas · {t} árboles · {f} bancos y papeleras · {c} cuadros · {m} m de canalización · de {a} kW a {b} kW: {e} kWh y {s} € menos al año.",
+      gisLamps: "Las farolas, por actuación",
+      gisTreeActions: "Los árboles, por actuación",
+      gisSpecies: "Los árboles, por especie",
+      gisSheets: "Las láminas sobre el mapa, con su leyenda",
+      gisAction: "Actuación",
+      gisSpeciesCol: "Especie",
+      gisCount: "Ud.",
+      gisGeojson: "El inventario en GeoJSON, para abrirlo en QGIS o en cualquier SIG",
       total: "Total",
     },
     slides: {
@@ -745,6 +826,16 @@ export const EXAMPLES_UI = {
       bed: "Bed",
       bought: "Bought components",
       robotSheets: "The parts sheets",
+      gis: "The inventory on the map",
+      gisLine: "{l} street lamps · {t} trees · {f} benches and bins · {c} control panels · {m} m of ducts · from {a} kW to {b} kW: {e} kWh and €{s} less a year.",
+      gisLamps: "Street lamps, by action",
+      gisTreeActions: "Trees, by action",
+      gisSpecies: "Trees, by species",
+      gisSheets: "The sheets on the map, with their legend",
+      gisAction: "Action",
+      gisSpeciesCol: "Species",
+      gisCount: "No.",
+      gisGeojson: "The inventory as GeoJSON, to open in QGIS or any GIS",
       total: "Total",
     },
     slides: {
